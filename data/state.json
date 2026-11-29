@@ -3066,6 +3066,14 @@
     "steam:4965710:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4965710:permanent_free:1"
+    },
+    "steam:5125120:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5125120:permanent_free:1"
+    },
+    "steam:4232570:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4232570:permanent_free:1"
     }
   },
   "campaigns": {
@@ -26648,11 +26656,71 @@
       },
       "bufferPostId": "6b0b6b426deb644351ece372",
       "postedAt": "2026-11-29T00:01:08.118Z"
+    },
+    "steam:5125120:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5125120:permanent_free:1",
+      "store": "steam",
+      "productId": "5125120",
+      "generation": 1,
+      "title": "Nooksville",
+      "storeUrl": "https://store.steampowered.com/app/5125120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-29T06:01:02.483Z",
+      "lastSeenAt": "2026-11-29T06:01:02.483Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Make yourself at home in Nooksville, a free-to-play online social sandbox. Customize your character, build and decorate your own space, and hang out with friends. Explore the city, play sports, drive, fly, or take a ride together.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-29T06:01:02.483Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Nooksville』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5125120/",
+        "attemptedAt": "2026-11-29T06:01:04.502Z",
+        "bufferPostId": "6b0bbfa0c2c05b6cf4d0a60e",
+        "submittedAt": "2026-11-29T06:01:06.130Z",
+        "postedAt": "2026-11-29T06:01:06.130Z"
+      },
+      "bufferPostId": "6b0bbfa0c2c05b6cf4d0a60e",
+      "postedAt": "2026-11-29T06:01:06.130Z"
+    },
+    "steam:4232570:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4232570:permanent_free:1",
+      "store": "steam",
+      "productId": "4232570",
+      "generation": 1,
+      "title": "온에어, 온기",
+      "storeUrl": "https://store.steampowered.com/app/4232570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-29T06:01:02.483Z",
+      "lastSeenAt": "2026-11-29T06:01:02.483Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Take charge of a small radio station as its new producer. Plan broadcasts, manage your crew, negotiate ad contracts, and connect with listeners over 365 days. Every decision shapes your station's future—and how its story ends.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-29T06:01:02.483Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『온에어, 온기』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4232570/",
+        "attemptedAt": "2026-11-29T06:01:06.141Z",
+        "bufferPostId": "6b0bbfa2c2c05b6cf4d0ab41",
+        "submittedAt": "2026-11-29T06:01:07.511Z",
+        "postedAt": "2026-11-29T06:01:07.511Z"
+      },
+      "bufferPostId": "6b0bbfa2c2c05b6cf4d0ab41",
+      "postedAt": "2026-11-29T06:01:07.511Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-29T03:01:05.942Z",
+    "lastSuccessfulScanAt": "2026-11-29T06:01:02.483Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -26794,6 +26862,7 @@
       "4197210": "2026-10-29T18:01:09.856Z",
       "4217360": "2026-11-01T18:01:03.136Z",
       "4223760": "2026-11-07T12:38:12.800Z",
+      "4232570": "2026-11-29T06:01:02.483Z",
       "4242850": "2026-11-21T03:01:07.171Z",
       "4246850": "2026-10-21T18:01:08.108Z",
       "4248630": "2026-10-28T03:01:23.689Z",
@@ -27113,6 +27182,7 @@
       "5121140": "2026-11-06T06:01:16.414Z",
       "5123480": "2026-10-14T15:30:36.000Z",
       "5123580": "2026-11-23T21:01:10.377Z",
+      "5125120": "2026-11-29T06:01:02.483Z",
       "5125210": "2026-11-20T15:01:27.184Z",
       "5126160": "2026-10-19T15:01:14.718Z",
       "5126170": "2026-10-20T00:01:05.177Z",

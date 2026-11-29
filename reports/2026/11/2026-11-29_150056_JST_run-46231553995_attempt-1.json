@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46231553995",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-29T06:00:56.531Z",
+    "finishedAt": "2026-11-29T06:01:07.540Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46231553995"
+  },
+  "detection": {
+    "searched": 109,
+    "candidates": 11,
+    "verified": 2,
+    "newPromotions": 2,
+    "knownPromotions": 0,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5125120",
+      "title": "Nooksville",
+      "storeUrl": "https://store.steampowered.com/app/5125120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125120/2358074b0540fbc1a73aacdffe8fea75700977e3/header.jpg?t=1795845820",
+      "officialDescription": "Make yourself at home in Nooksville, a free-to-play online social sandbox. Customize your character, build and decorate your own space, and hang out with friends. Explore the city, play sports, drive, fly, or take a ride together."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4232570",
+      "title": "온에어, 온기",
+      "storeUrl": "https://store.steampowered.com/app/4232570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4232570/7d26a8fb3aa4accf5c85f53a4f1b1a2f9adac65a/header.jpg?t=1795842917",
+      "officialDescription": "Take charge of a small radio station as its new producer. Plan broadcasts, manage your crew, negotiate ad contracts, and connect with listeners over 365 days. Every decision shapes your station's future—and how its story ends."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5125120:permanent_free:1",
+      "productId": "5125120",
+      "title": "Nooksville",
+      "status": "sent",
+      "bufferPostId": "6b0bbfa0c2c05b6cf4d0a60e"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4232570:permanent_free:1",
+      "productId": "4232570",
+      "title": "온에어, 온기",
+      "status": "sent",
+      "bufferPostId": "6b0bbfa2c2c05b6cf4d0ab41"
+    }
+  ],
+  "errors": []
+}
