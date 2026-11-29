@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46275948685",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-29T15:00:55.403Z",
+    "finishedAt": "2026-11-29T15:01:06.839Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46275948685"
+  },
+  "detection": {
+    "searched": 109,
+    "candidates": 11,
+    "verified": 2,
+    "newPromotions": 2,
+    "knownPromotions": 0,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4444880",
+      "title": "Ascend",
+      "storeUrl": "https://store.steampowered.com/app/4444880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4444880/c882574ed2bbb5e163dc1746bb397689dc2b1c49/header.jpg?t=1795883128",
+      "officialDescription": "Climb, struggle, and cooperate your way to the summit—solo or chained to your friends. Collect items that attach to your chain and make the climb even harder. Face dangerous obstacles, solve challenging puzzles, and try not to drag your friends down. Can you and your friends reach the top?"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5570020",
+      "title": "Saurora",
+      "storeUrl": "https://store.steampowered.com/app/5570020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5570020/a941324730af82224461e0c477ef2479e4fb241c/header.jpg?t=1795872249",
+      "officialDescription": "Survive as a dinosaur on a 4 km island. Start as a hatchling, find food and water, stay away from the wrong animals and grow up. Play alone in free roam, or join an online server with friends, strangers and things that want to eat you."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4444880:permanent_free:1",
+      "productId": "4444880",
+      "title": "Ascend",
+      "status": "sent",
+      "bufferPostId": "6b0c3e2e29c771e720b0bfad"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5570020:permanent_free:1",
+      "productId": "5570020",
+      "title": "Saurora",
+      "status": "sent",
+      "bufferPostId": "6b0c3e3129c771e720b0c216"
+    }
+  ],
+  "errors": []
+}

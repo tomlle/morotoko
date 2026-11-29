@@ -3074,6 +3074,14 @@
     "steam:4232570:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4232570:permanent_free:1"
+    },
+    "steam:4444880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4444880:permanent_free:1"
+    },
+    "steam:5570020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5570020:permanent_free:1"
     }
   },
   "campaigns": {
@@ -26716,11 +26724,71 @@
       },
       "bufferPostId": "6b0bbfa2c2c05b6cf4d0ab41",
       "postedAt": "2026-11-29T06:01:07.511Z"
+    },
+    "steam:4444880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4444880:permanent_free:1",
+      "store": "steam",
+      "productId": "4444880",
+      "generation": 1,
+      "title": "Ascend",
+      "storeUrl": "https://store.steampowered.com/app/4444880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-29T15:01:01.571Z",
+      "lastSeenAt": "2026-11-29T15:01:01.571Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Climb, struggle, and cooperate your way to the summit—solo or chained to your friends. Collect items that attach to your chain and make the climb even harder. Face dangerous obstacles, solve challenging puzzles, and try not to drag your friends down. Can you and your friends reach the top?",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-29T15:01:01.571Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Ascend』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4444880/",
+        "attemptedAt": "2026-11-29T15:01:02.394Z",
+        "bufferPostId": "6b0c3e2e29c771e720b0bfad",
+        "submittedAt": "2026-11-29T15:01:05.028Z",
+        "postedAt": "2026-11-29T15:01:05.028Z"
+      },
+      "bufferPostId": "6b0c3e2e29c771e720b0bfad",
+      "postedAt": "2026-11-29T15:01:05.028Z"
+    },
+    "steam:5570020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5570020:permanent_free:1",
+      "store": "steam",
+      "productId": "5570020",
+      "generation": 1,
+      "title": "Saurora",
+      "storeUrl": "https://store.steampowered.com/app/5570020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-29T15:01:01.571Z",
+      "lastSeenAt": "2026-11-29T15:01:01.571Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Survive as a dinosaur on a 4 km island. Start as a hatchling, find food and water, stay away from the wrong animals and grow up. Play alone in free roam, or join an online server with friends, strangers and things that want to eat you.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-29T15:01:01.571Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Saurora』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5570020/",
+        "attemptedAt": "2026-11-29T15:01:05.035Z",
+        "bufferPostId": "6b0c3e3129c771e720b0c216",
+        "submittedAt": "2026-11-29T15:01:06.825Z",
+        "postedAt": "2026-11-29T15:01:06.825Z"
+      },
+      "bufferPostId": "6b0c3e3129c771e720b0c216",
+      "postedAt": "2026-11-29T15:01:06.825Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-29T12:01:03.534Z",
+    "lastSuccessfulScanAt": "2026-11-29T15:01:01.571Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -26905,6 +26973,7 @@
       "4437450": "2026-11-18T12:01:09.615Z",
       "4437770": "2026-10-17T21:01:00.535Z",
       "4440750": "2026-11-21T06:01:07.566Z",
+      "4444880": "2026-11-29T15:01:01.571Z",
       "4450900": "2026-11-03T21:01:10.649Z",
       "4452480": "2026-11-03T06:01:07.148Z",
       "4463860": "2026-10-30T12:01:07.408Z",
@@ -27575,6 +27644,7 @@
       "5559200": "2026-11-24T06:01:02.972Z",
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
+      "5570020": "2026-11-29T15:01:01.571Z",
       "5577110": "2026-11-27T03:01:10.348Z",
       "5578650": "2026-11-28T03:01:15.269Z",
       "5579870": "2026-11-27T03:01:10.348Z",
