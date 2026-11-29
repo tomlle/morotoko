@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46292755723",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-29T18:01:01.643Z",
+    "finishedAt": "2026-11-29T18:01:09.941Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46292755723"
+  },
+  "detection": {
+    "searched": 109,
+    "candidates": 10,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4824200",
+      "title": "Desert Survival",
+      "storeUrl": "https://store.steampowered.com/app/4824200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824200/f71c057eede53b533e4942fef9da624fd35edf4e/header.jpg?t=1795972425",
+      "officialDescription": "あなたを殺そうとする砂漠で15分間生き延びろ。アラビア民話の群れと戦い、属性ビルドと武器進化を鍛え、デイリー契約に応え、ラン間で強くなる。基本無料 - 一戦ごとに違う物語が生まれます。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4824200:permanent_free:1",
+      "productId": "4824200",
+      "title": "Desert Survival",
+      "status": "sent",
+      "bufferPostId": "6b0c6864fdca5b4894ee4024"
+    }
+  ],
+  "errors": []
+}
