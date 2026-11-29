@@ -3062,6 +3062,10 @@
     "steam:4935600:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4935600:permanent_free:1"
+    },
+    "steam:4965710:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4965710:permanent_free:1"
     }
   },
   "campaigns": {
@@ -26614,11 +26618,41 @@
       },
       "bufferPostId": "6b0b41155e276ead9fd32c48",
       "postedAt": "2026-11-28T21:01:11.276Z"
+    },
+    "steam:4965710:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4965710:permanent_free:1",
+      "store": "steam",
+      "productId": "4965710",
+      "generation": 1,
+      "title": "Hyper-Realistic Fishing Sim",
+      "storeUrl": "https://store.steampowered.com/app/4965710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-29T00:01:06.174Z",
+      "lastSeenAt": "2026-11-29T00:01:06.174Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Cast your way through hordes of fish, explode arcade cabinets, and kill Poseidon in this tiny endless fishing combat game!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-29T00:01:06.174Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hyper-Realistic Fishing Sim』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4965710/",
+        "attemptedAt": "2026-11-29T00:01:06.793Z",
+        "bufferPostId": "6b0b6b426deb644351ece372",
+        "submittedAt": "2026-11-29T00:01:08.118Z",
+        "postedAt": "2026-11-29T00:01:08.118Z"
+      },
+      "bufferPostId": "6b0b6b426deb644351ece372",
+      "postedAt": "2026-11-29T00:01:08.118Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-28T21:01:07.888Z",
+    "lastSuccessfulScanAt": "2026-11-29T00:01:06.174Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -26967,6 +27001,7 @@
       "4959560": "2026-11-07T12:38:12.800Z",
       "4961260": "2026-11-24T12:01:05.527Z",
       "4963800": "2026-10-14T15:30:36.000Z",
+      "4965710": "2026-11-29T00:01:06.174Z",
       "4967370": "2026-11-07T12:38:12.800Z",
       "4969000": "2026-11-18T03:01:11.268Z",
       "4972120": "2026-11-19T06:01:04.315Z",

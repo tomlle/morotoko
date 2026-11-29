@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46204296760",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-29T00:01:00.190Z",
+    "finishedAt": "2026-11-29T00:01:08.140Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46204296760"
+  },
+  "detection": {
+    "searched": 109,
+    "candidates": 10,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4965710",
+      "title": "Hyper-Realistic Fishing Sim",
+      "storeUrl": "https://store.steampowered.com/app/4965710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4965710/9e083f295f9bb1afeaa6af31e41b1d7e381b5a8f/header.jpg?t=1795821517",
+      "officialDescription": "Cast your way through hordes of fish, explode arcade cabinets, and kill Poseidon in this tiny endless fishing combat game!"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4965710:permanent_free:1",
+      "productId": "4965710",
+      "title": "Hyper-Realistic Fishing Sim",
+      "status": "sent",
+      "bufferPostId": "6b0b6b426deb644351ece372"
+    }
+  ],
+  "errors": []
+}
