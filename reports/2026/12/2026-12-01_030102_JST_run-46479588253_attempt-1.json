@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46479588253",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-30T18:01:02.666Z",
+    "finishedAt": "2026-11-30T18:01:28.751Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46479588253"
+  },
+  "detection": {
+    "searched": 117,
+    "candidates": 26,
+    "verified": 9,
+    "newPromotions": 9,
+    "knownPromotions": 0,
+    "excluded": 17,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 9,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5464540",
+      "title": "Space Nanny",
+      "storeUrl": "https://store.steampowered.com/app/5464540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464540/156915b693ef9e5e9fa1efa437238bcaffb38a72/header.jpg?t=1796060991",
+      "officialDescription": "ミニゲーム同士が操作を共有する、カオスなSFマルチタスクゲーム。宇宙人の赤ちゃんが間違ったボタンを押しまくる中、複数の課題をこなし、赤ちゃんを放り投げて、警報や煙、停電でパネルが大混乱になる前にいたずらを元に戻そう。大きな赤いボタンだけは絶対に押させないで！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4134620",
+      "title": "IIIIIIlI",
+      "storeUrl": "https://store.steampowered.com/app/4134620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134620/5247d821b1bb690f167dde6efa1bf1ada090604e/header_japanese.jpg?t=1796059105",
+      "officialDescription": "「描いて、化けて、缶を蹴れ」。 ドット絵のステージで繰り広げられる、お絵かき×缶蹴りの非対称対戦アクション。 自分にもステージにも落書きして溶け込む「擬態」と、数分で決着するハイスピードな読み合い。 最大16人のオンライン対戦を、AIボットやフレンドと気軽に楽しめる。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5415190",
+      "title": "Collec",
+      "storeUrl": "https://store.steampowered.com/app/5415190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415190/9e871554749a058bf794161a4756ea858ebd5823/header.jpg?t=1796059702",
+      "officialDescription": "Open packs and collect a world of wildlife, dinosaurs, distant stars and curiosities. Admire your cards, trade with friends and build a team for five-card duels. A free game with one collection shared between the web and Steam."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5101720",
+      "title": "CastleGuard: Operation Graveyard",
+      "storeUrl": "https://store.steampowered.com/app/5101720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101720/941939c6531a39045b2bbb1f765ce035ef8e54d6/header.jpg?t=1796058143",
+      "officialDescription": "CastleGuard: Operation Graveyard is a round-based co-op shooter in low-poly. Survive wave after wave, earn points for every hit and every kill, and spend them to push deeper into the base — before the next round starts."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5536390",
+      "title": "Glyphwild",
+      "storeUrl": "https://store.steampowered.com/app/5536390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5536390/9363e04e291376a4f3fa22eedb036bc599e20b67/header.jpg?t=1796057119",
+      "officialDescription": "Glyphwildは、ルーンを組み合わせて戦う3Dのバレットヘブン系ローグライト。稲妻のルーンの下に火球のルーンをはめれば、感電した敵に火球が降り注ぐ。奔放なルーンの連鎖を組み上げ、6つの生きた谷で何千もの魔物と巨大なボスをなぎ倒せ。ソロでもオンライン協力プレイでも。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5253350",
+      "title": "Lootale Slash",
+      "storeUrl": "https://store.steampowered.com/app/5253350/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5253350/12d320cdafcc35af3731a566f08156015ba700bb/header.jpg?t=1796056835",
+      "officialDescription": "Lootale Slashは、ドット絵のアクションMMORPGです。共有ワールドを探索し、6つのクラスから選び、ダンジョンとワールドボスに挑み、レア装備を集めて、自分だけのプレイスタイルを作ろう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4633650",
+      "title": "Cluckin' Crash",
+      "storeUrl": "https://store.steampowered.com/app/4633650/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633650/16b33db68024f76643ce267a72c9b6085005adac/header.jpg?t=1796057699",
+      "officialDescription": "Cluckin’ Crash is an asymmetrical multiplayer party game where a chicken sprints through wild platform courses while a driver tries to crash, ram, and knock it off the map. Fast-paced best-of-five rounds create unpredictable physics chaos."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3513130",
+      "title": "Infinilearn Math Game",
+      "storeUrl": "https://store.steampowered.com/app/3513130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513130/9b426d6b7e701e1e305729db62fceb33fa29e853/header.jpg?t=1796055710",
+      "officialDescription": "A retro-style math RPG where students battle monsters by solving math problems. Explore an epic story, level up your character, and master math. Used by 100,000+ students and teachers."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5099900",
+      "title": "Bundoro",
+      "storeUrl": "https://store.steampowered.com/app/5099900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099900/09a521417ff804c6e79abf1969ee02b7c1fcf894/header.jpg?t=1796054440",
+      "officialDescription": "ポモドーロタイマーとデスクトップのおとも、Steamインベントリの要素を組み合わせたゲーム。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5464540:permanent_free:1",
+      "productId": "5464540",
+      "title": "Space Nanny",
+      "status": "sent",
+      "bufferPostId": "6b0db9ecebee9098c6bf3927"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4134620:permanent_free:1",
+      "productId": "4134620",
+      "title": "IIIIIIlI",
+      "status": "sent",
+      "bufferPostId": "6b0db9eeab3d991795e4bbff"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5415190:permanent_free:1",
+      "productId": "5415190",
+      "title": "Collec",
+      "status": "sent",
+      "bufferPostId": "6b0db9efebee9098c6bf3af4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5101720:permanent_free:1",
+      "productId": "5101720",
+      "title": "CastleGuard: Operation Graveyard",
+      "status": "sent",
+      "bufferPostId": "6b0db9f03f8bfc141ebc9526"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5536390:permanent_free:1",
+      "productId": "5536390",
+      "title": "Glyphwild",
+      "status": "sent",
+      "bufferPostId": "6b0db9f21905b1dabbc891cf"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5253350:permanent_free:1",
+      "productId": "5253350",
+      "title": "Lootale Slash",
+      "status": "sent",
+      "bufferPostId": "6b0db9f3a5d374c1a86c0083"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4633650:permanent_free:1",
+      "productId": "4633650",
+      "title": "Cluckin' Crash",
+      "status": "sent",
+      "bufferPostId": "6b0db9f4ab3d991795e4c16c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3513130:permanent_free:1",
+      "productId": "3513130",
+      "title": "Infinilearn Math Game",
+      "status": "sent",
+      "bufferPostId": "6b0db9f6ebee9098c6bf4434"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5099900:permanent_free:1",
+      "productId": "5099900",
+      "title": "Bundoro",
+      "status": "sent",
+      "bufferPostId": "6b0db9f7a5d374c1a86c02e5"
+    }
+  ],
+  "errors": []
+}
