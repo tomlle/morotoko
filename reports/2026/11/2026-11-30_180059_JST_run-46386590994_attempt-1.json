@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46386590994",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-30T09:00:59.709Z",
+    "finishedAt": "2026-11-30T09:01:17.935Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46386590994"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 5,
+    "knownPromotions": 0,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5386090",
+      "title": "HexWorldDefence",
+      "storeUrl": "https://store.steampowered.com/app/5386090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5386090/5cffd237b7b1483bc6d0256dd03ac96cdb8ed88c/header.jpg?t=1796025649",
+      "officialDescription": "置いたユニットが、そのまま敵の通り道になる六角タイルのタワーディフェンス。迷路を作り、ユニットを進化させ、51ウェーブを耐え抜こう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5547370",
+      "title": "文明融合",
+      "storeUrl": "https://store.steampowered.com/app/5547370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5547370/9c6313dd52312effa38f13ba960e39b36fd139a4/header.jpg?t=1796007906",
+      "officialDescription": "A history-driven merge puzzler. Water meets fire and becomes steam; steam pushes the first machine — 223 elements, 10 Chinese dynasties, 74 levels, from a Stone Age campfire to a Qing-era firearms workshop. Every invention cites a real source."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5103030",
+      "title": "a sproutingale",
+      "storeUrl": "https://store.steampowered.com/app/5103030/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5103030/99603af9d0c3ba22593575ce2187f28228d4a4f0/header.jpg?t=1796021842",
+      "officialDescription": "A hand-made dual-story delivered through handwriting and mixed media illustrations: Ek'mer guides the fae-kind on their journey through Hell while two doctoral students, Gus & Gwen, become friends."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5590730",
+      "title": "HONKSHOT",
+      "storeUrl": "https://store.steampowered.com/app/5590730/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590730/cdacc0d95f262f98880022350e1a877d8872f0a0/header.jpg?t=1796020981",
+      "officialDescription": "HONKSHOTは、ドリフト、ジャンプ、砲撃を駆使して4台のデスマッチで10キルを目指すハイスピードなアーケード・カーバトルゲーム！フレンドとオンラインで遊んだり、ボット相手にソロで練習したり、20台で戦うWeapon RaceやJunkyard Royaleに挑戦しよう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5178800",
+      "title": "Dragonbound: Wings of Magic",
+      "storeUrl": "https://store.steampowered.com/app/5178800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178800/196786e900b7e679c9d8dae22739003be6420f57/header.jpg?t=1795941539",
+      "officialDescription": "· A revolutionary dragon-riding magic adventure! · Log in to claim the exclusive SSR pet \"\"Dudu River Sprite\"\"! · Wonders below. Dragons above."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5386090:permanent_free:1",
+      "productId": "5386090",
+      "title": "HexWorldDefence",
+      "status": "sent",
+      "bufferPostId": "6b0d3b55e88bd9210b39657c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5547370:permanent_free:1",
+      "productId": "5547370",
+      "title": "文明融合",
+      "status": "sent",
+      "bufferPostId": "6b0d3b5615035160ec197a1d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5103030:permanent_free:1",
+      "productId": "5103030",
+      "title": "a sproutingale",
+      "status": "sent",
+      "bufferPostId": "6b0d3b58c1f25bc86537a929"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5590730:permanent_free:1",
+      "productId": "5590730",
+      "title": "HONKSHOT",
+      "status": "sent",
+      "bufferPostId": "6b0d3b5b5f81e331a992dc00"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5178800:permanent_free:1",
+      "productId": "5178800",
+      "title": "Dragonbound: Wings of Magic",
+      "status": "sent",
+      "bufferPostId": "6b0d3b5c11708d9fc8958973"
+    }
+  ],
+  "errors": []
+}

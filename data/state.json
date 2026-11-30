@@ -3094,6 +3094,26 @@
     "steam:5220670:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5220670:permanent_free:1"
+    },
+    "steam:5386090:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5386090:permanent_free:1"
+    },
+    "steam:5547370:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5547370:permanent_free:1"
+    },
+    "steam:5103030:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5103030:permanent_free:1"
+    },
+    "steam:5590730:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5590730:permanent_free:1"
+    },
+    "steam:5178800:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5178800:permanent_free:1"
     }
   },
   "campaigns": {
@@ -26886,11 +26906,161 @@
       },
       "bufferPostId": "6b0d112229c771e7201143f8",
       "postedAt": "2026-11-30T06:01:07.287Z"
+    },
+    "steam:5386090:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5386090:permanent_free:1",
+      "store": "steam",
+      "productId": "5386090",
+      "generation": 1,
+      "title": "HexWorldDefence",
+      "storeUrl": "https://store.steampowered.com/app/5386090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T09:01:06.492Z",
+      "lastSeenAt": "2026-11-30T09:01:06.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "置いたユニットが、そのまま敵の通り道になる六角タイルのタワーディフェンス。迷路を作り、ユニットを進化させ、51ウェーブを耐え抜こう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T09:01:06.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『HexWorldDefence』\n✨ いつでも無料でプレイ\n\n置いたユニットが、そのまま敵の通り道になる六角タイルのタワーディフェンス。迷路を作り、ユニットを進化させ、51ウェーブを耐え抜こう。\n\nhttps://store.steampowered.com/app/5386090/",
+        "attemptedAt": "2026-11-30T09:01:09.024Z",
+        "bufferPostId": "6b0d3b55e88bd9210b39657c",
+        "submittedAt": "2026-11-30T09:01:10.604Z",
+        "postedAt": "2026-11-30T09:01:10.604Z"
+      },
+      "bufferPostId": "6b0d3b55e88bd9210b39657c",
+      "postedAt": "2026-11-30T09:01:10.604Z"
+    },
+    "steam:5547370:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5547370:permanent_free:1",
+      "store": "steam",
+      "productId": "5547370",
+      "generation": 1,
+      "title": "文明融合",
+      "storeUrl": "https://store.steampowered.com/app/5547370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T09:01:06.492Z",
+      "lastSeenAt": "2026-11-30T09:01:06.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A history-driven merge puzzler. Water meets fire and becomes steam; steam pushes the first machine — 223 elements, 10 Chinese dynasties, 74 levels, from a Stone Age campfire to a Qing-era firearms workshop. Every invention cites a real source.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T09:01:06.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『文明融合』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5547370/",
+        "attemptedAt": "2026-11-30T09:01:10.617Z",
+        "bufferPostId": "6b0d3b5615035160ec197a1d",
+        "submittedAt": "2026-11-30T09:01:12.124Z",
+        "postedAt": "2026-11-30T09:01:12.124Z"
+      },
+      "bufferPostId": "6b0d3b5615035160ec197a1d",
+      "postedAt": "2026-11-30T09:01:12.124Z"
+    },
+    "steam:5103030:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5103030:permanent_free:1",
+      "store": "steam",
+      "productId": "5103030",
+      "generation": 1,
+      "title": "a sproutingale",
+      "storeUrl": "https://store.steampowered.com/app/5103030/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T09:01:06.492Z",
+      "lastSeenAt": "2026-11-30T09:01:06.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A hand-made dual-story delivered through handwriting and mixed media illustrations: Ek'mer guides the fae-kind on their journey through Hell while two doctoral students, Gus & Gwen, become friends.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T09:01:06.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『a sproutingale』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5103030/",
+        "attemptedAt": "2026-11-30T09:01:12.133Z",
+        "bufferPostId": "6b0d3b58c1f25bc86537a929",
+        "submittedAt": "2026-11-30T09:01:15.127Z",
+        "postedAt": "2026-11-30T09:01:15.127Z"
+      },
+      "bufferPostId": "6b0d3b58c1f25bc86537a929",
+      "postedAt": "2026-11-30T09:01:15.127Z"
+    },
+    "steam:5590730:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5590730:permanent_free:1",
+      "store": "steam",
+      "productId": "5590730",
+      "generation": 1,
+      "title": "HONKSHOT",
+      "storeUrl": "https://store.steampowered.com/app/5590730/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T09:01:06.492Z",
+      "lastSeenAt": "2026-11-30T09:01:06.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "HONKSHOTは、ドリフト、ジャンプ、砲撃を駆使して4台のデスマッチで10キルを目指すハイスピードなアーケード・カーバトルゲーム！フレンドとオンラインで遊んだり、ボット相手にソロで練習したり、20台で戦うWeapon RaceやJunkyard Royaleに挑戦しよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T09:01:06.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『HONKSHOT』\n✨ いつでも無料でプレイ\n\nHONKSHOTは、ドリフト、ジャンプ、砲撃を駆使して4台のデスマッチで10キルを目指すハイスピードなアーケード・カーバトルゲーム！フレンドとオンラインで遊んだり、ボット相手にソロで練習したり、20…\n\nhttps://store.steampowered.com/app/5590730/",
+        "attemptedAt": "2026-11-30T09:01:15.144Z",
+        "bufferPostId": "6b0d3b5b5f81e331a992dc00",
+        "submittedAt": "2026-11-30T09:01:16.555Z",
+        "postedAt": "2026-11-30T09:01:16.555Z"
+      },
+      "bufferPostId": "6b0d3b5b5f81e331a992dc00",
+      "postedAt": "2026-11-30T09:01:16.555Z"
+    },
+    "steam:5178800:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5178800:permanent_free:1",
+      "store": "steam",
+      "productId": "5178800",
+      "generation": 1,
+      "title": "Dragonbound: Wings of Magic",
+      "storeUrl": "https://store.steampowered.com/app/5178800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T09:01:06.492Z",
+      "lastSeenAt": "2026-11-30T09:01:06.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "· A revolutionary dragon-riding magic adventure! · Log in to claim the exclusive SSR pet \"\"Dudu River Sprite\"\"! · Wonders below. Dragons above.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T09:01:06.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dragonbound: Wings of Magic』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5178800/",
+        "attemptedAt": "2026-11-30T09:01:16.564Z",
+        "bufferPostId": "6b0d3b5c11708d9fc8958973",
+        "submittedAt": "2026-11-30T09:01:17.916Z",
+        "postedAt": "2026-11-30T09:01:17.916Z"
+      },
+      "bufferPostId": "6b0d3b5c11708d9fc8958973",
+      "postedAt": "2026-11-30T09:01:17.916Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-30T06:01:03.557Z",
+    "lastSuccessfulScanAt": "2026-11-30T09:01:06.492Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -27338,6 +27508,7 @@
       "5099990": "2026-10-14T15:30:36.000Z",
       "5100440": "2026-10-14T18:01:12.359Z",
       "5102260": "2026-11-20T18:01:12.152Z",
+      "5103030": "2026-11-30T09:01:06.492Z",
       "5105400": "2026-10-14T15:30:36.000Z",
       "5105650": "2026-11-11T03:01:13.820Z",
       "5108310": "2026-10-18T12:00:59.249Z",
@@ -27388,6 +27559,7 @@
       "5175130": "2026-11-19T21:01:06.896Z",
       "5178180": "2026-10-20T09:01:01.492Z",
       "5178350": "2026-10-14T15:30:36.000Z",
+      "5178800": "2026-11-30T09:01:06.492Z",
       "5179280": "2026-10-23T03:01:08.088Z",
       "5180840": "2026-10-14T15:30:36.000Z",
       "5182760": "2026-11-19T00:01:12.361Z",
@@ -27618,6 +27790,7 @@
       "5382570": "2026-10-23T03:01:08.088Z",
       "5382620": "2026-11-06T06:01:16.414Z",
       "5384900": "2026-10-23T12:01:18.754Z",
+      "5386090": "2026-11-30T09:01:06.492Z",
       "5386310": "2026-11-02T15:01:13.453Z",
       "5387790": "2026-10-30T21:01:07.872Z",
       "5389120": "2026-11-02T15:01:13.453Z",
@@ -27743,6 +27916,7 @@
       "5533130": "2026-11-20T15:01:27.184Z",
       "5533560": "2026-11-24T03:01:13.098Z",
       "5541800": "2026-11-17T09:01:05.156Z",
+      "5547370": "2026-11-30T09:01:06.492Z",
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
@@ -27754,6 +27928,7 @@
       "5578650": "2026-11-28T03:01:15.269Z",
       "5579870": "2026-11-27T03:01:10.348Z",
       "5584920": "2026-11-28T00:01:07.706Z",
+      "5590730": "2026-11-30T09:01:06.492Z",
       "5591420": "2026-11-27T18:01:15.297Z"
     }
   }
