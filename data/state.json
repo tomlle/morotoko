@@ -3086,6 +3086,14 @@
     "steam:4824200:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4824200:permanent_free:1"
+    },
+    "steam:5381720:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5381720:permanent_free:1"
+    },
+    "steam:5220670:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5220670:permanent_free:1"
     }
   },
   "campaigns": {
@@ -26818,11 +26826,71 @@
       },
       "bufferPostId": "6b0c6864fdca5b4894ee4024",
       "postedAt": "2026-11-29T18:01:09.924Z"
+    },
+    "steam:5381720:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5381720:permanent_free:1",
+      "store": "steam",
+      "productId": "5381720",
+      "generation": 1,
+      "title": "Artillery Deluxe",
+      "storeUrl": "https://store.steampowered.com/app/5381720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T06:01:03.557Z",
+      "lastSeenAt": "2026-11-30T06:01:03.557Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A turn-based artillery duel with 40 weapons and destructible terrain. Draft your arsenal, adjust your aim, account for wind and outscore your opponent. Battle the AI, share one computer with a friend, or connect over LAN and direct online multiplayer.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T06:01:03.557Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Artillery Deluxe』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5381720/",
+        "attemptedAt": "2026-11-30T06:01:04.352Z",
+        "bufferPostId": "6b0d1120ccd886702865e9ea",
+        "submittedAt": "2026-11-30T06:01:05.692Z",
+        "postedAt": "2026-11-30T06:01:05.692Z"
+      },
+      "bufferPostId": "6b0d1120ccd886702865e9ea",
+      "postedAt": "2026-11-30T06:01:05.692Z"
+    },
+    "steam:5220670:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5220670:permanent_free:1",
+      "store": "steam",
+      "productId": "5220670",
+      "generation": 1,
+      "title": "BE@RBRICK HEROES",
+      "storeUrl": "https://store.steampowered.com/app/5220670/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T06:01:03.557Z",
+      "lastSeenAt": "2026-11-30T06:01:03.557Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "一緒に走って、跳んで、ゴールを目指して競い合おう！オリジナルミッションの制作やBE@RBRICK(BEARBRICK)のコレクション、広大なMMORPGの世界での冒険やクラフトまで。仲間と一緒に遊び、創り出す、あなただけの冒険へ！LET'S PLAY & CONNECT!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T06:01:03.557Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『BE@RBRICK HEROES』\n✨ いつでも無料でプレイ\n\n一緒に走って、跳んで、ゴールを目指して競い合おう！オリジナルミッションの制作やBE@RBRICK(BEARBRICK)のコレクション、広大なMMORPGの世界での冒険やクラフトまで。仲間と一緒に遊び、創り…\n\nhttps://store.steampowered.com/app/5220670/",
+        "attemptedAt": "2026-11-30T06:01:05.714Z",
+        "bufferPostId": "6b0d112229c771e7201143f8",
+        "submittedAt": "2026-11-30T06:01:07.287Z",
+        "postedAt": "2026-11-30T06:01:07.287Z"
+      },
+      "bufferPostId": "6b0d112229c771e7201143f8",
+      "postedAt": "2026-11-30T06:01:07.287Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-30T03:01:03.230Z",
+    "lastSuccessfulScanAt": "2026-11-30T06:01:03.557Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -27353,6 +27421,7 @@
       "5218360": "2026-11-20T09:01:08.183Z",
       "5219930": "2026-11-06T09:01:10.595Z",
       "5220530": "2026-11-12T18:01:08.650Z",
+      "5220670": "2026-11-30T06:01:03.557Z",
       "5220890": "2026-10-16T18:01:10.079Z",
       "5222880": "2026-11-18T06:01:05.627Z",
       "5223700": "2026-10-14T15:30:36.000Z",
@@ -27543,6 +27612,7 @@
       "5379860": "2026-11-13T12:01:06.895Z",
       "5380340": "2026-10-29T09:01:05.116Z",
       "5380390": "2026-11-07T12:38:12.800Z",
+      "5381720": "2026-11-30T06:01:03.557Z",
       "5382010": "2026-11-06T06:01:16.414Z",
       "5382160": "2026-10-29T15:01:15.623Z",
       "5382570": "2026-10-23T03:01:08.088Z",
