@@ -3170,6 +3170,10 @@
     "steam:5099900:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5099900:permanent_free:1"
+    },
+    "steam:5492650:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5492650:permanent_free:1"
     }
   },
   "campaigns": {
@@ -27532,11 +27536,41 @@
       },
       "bufferPostId": "6b0db9f7a5d374c1a86c02e5",
       "postedAt": "2026-11-30T18:01:28.726Z"
+    },
+    "steam:5492650:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5492650:permanent_free:1",
+      "store": "steam",
+      "productId": "5492650",
+      "generation": 1,
+      "title": "Cripta",
+      "storeUrl": "https://store.steampowered.com/app/5492650/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T21:01:10.495Z",
+      "lastSeenAt": "2026-11-30T21:01:10.495Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A co-op roguelike for up to five heroes. Descend a crypt that changes every run, pick gifts, curses and relics, level your skills at the anvil and face the Kings of six worlds, alone or with friends, all the way down to the Hollow Seraph.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T21:01:10.495Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cripta』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5492650/",
+        "attemptedAt": "2026-11-30T21:01:13.352Z",
+        "bufferPostId": "6b0de41999f1e23e93504433",
+        "submittedAt": "2026-11-30T21:01:15.167Z",
+        "postedAt": "2026-11-30T21:01:15.167Z"
+      },
+      "bufferPostId": "6b0de41999f1e23e93504433",
+      "postedAt": "2026-11-30T21:01:15.167Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-30T18:01:12.690Z",
+    "lastSuccessfulScanAt": "2026-11-30T21:01:10.495Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -28374,6 +28408,7 @@
       "5489480": "2026-11-25T12:01:04.968Z",
       "5490450": "2026-11-15T00:01:05.244Z",
       "5490870": "2026-11-08T06:01:05.672Z",
+      "5492650": "2026-11-30T21:01:10.495Z",
       "5494850": "2026-11-17T09:01:05.156Z",
       "5496510": "2026-11-13T00:01:07.533Z",
       "5498810": "2026-11-09T12:01:11.937Z",
