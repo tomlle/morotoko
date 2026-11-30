@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46414508650",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-30T12:01:04.985Z",
+    "finishedAt": "2026-11-30T12:01:17.170Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46414508650"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 12,
+    "verified": 2,
+    "newPromotions": 2,
+    "knownPromotions": 0,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5584050",
+      "title": "AI Mogul",
+      "storeUrl": "https://store.steampowered.com/app/5584050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584050/dab16959ae54c24e4707d40e07b6e44ad461a69e/header.jpg?t=1796038130",
+      "officialDescription": "『AIモーグル』はAI企業を経営するシミュレーションゲームです。小さなチームから始めて、モデルの訓練に必要なGPUと電力を確保し、できたモデルを売り込みます。同じ顧客を狙うAI企業は、ほかにもいくつもあります。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3784840",
+      "title": "H.A.M. – Hamster Automated Mining",
+      "storeUrl": "https://store.steampowered.com/app/3784840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3784840/8d8f5c13d8c379c0b9dc2211a96046b2c2df232c/header.jpg?t=1796031188",
+      "officialDescription": "An idle clicker-management hybrid: Exploit your hamsters (yes, humanely, of course) to mine Bitecoins for you. But watch out — they have needs. SO send them to the spa or get some burgers at the inbuild diner and don’t let them unionize!"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5584050:permanent_free:1",
+      "productId": "5584050",
+      "title": "AI Mogul",
+      "status": "sent",
+      "bufferPostId": "6b0d658ad9d4d73db2ddbbf6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3784840:permanent_free:1",
+      "productId": "3784840",
+      "title": "H.A.M. – Hamster Automated Mining",
+      "status": "sent",
+      "bufferPostId": "6b0d658b60a182a6eb8343cd"
+    }
+  ],
+  "errors": []
+}
