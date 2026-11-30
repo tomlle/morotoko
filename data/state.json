@@ -3122,6 +3122,18 @@
     "steam:3784840:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3784840:permanent_free:1"
+    },
+    "steam:5513350:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5513350:permanent_free:1"
+    },
+    "steam:4773320:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4773320:permanent_free:1"
+    },
+    "steam:5510590:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5510590:permanent_free:1"
     }
   },
   "campaigns": {
@@ -27124,11 +27136,101 @@
       },
       "bufferPostId": "6b0d658b60a182a6eb8343cd",
       "postedAt": "2026-11-30T12:01:17.145Z"
+    },
+    "steam:5513350:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5513350:permanent_free:1",
+      "store": "steam",
+      "productId": "5513350",
+      "generation": 1,
+      "title": "みんなでのぼれ！ネオン階段",
+      "storeUrl": "https://store.steampowered.com/app/5513350/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T15:01:10.385Z",
+      "lastSeenAt": "2026-11-30T15:01:10.385Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "同じ向きなら「まっすぐ」、反対なら「ふりむく」。ボタン2つで頭の回転の速さを競う、ネオン階段のアクション。友だちとのタイマン、アイテムありの4人対戦、崩れる階段のサバイバルで、一番速いのはだれだ！？ 300種類以上の着せかえ、育てるネオンペット、放置で世界一周のさんぽも。ブラウザ版ともいっしょに遊べる、基本無料のゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T15:01:10.385Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『みんなでのぼれ！ネオン階段』\n✨ いつでも無料でプレイ\n\n同じ向きなら「まっすぐ」、反対なら「ふりむく」。ボタン2つで頭の回転の速さを競う、ネオン階段のアクション。友だちとのタイマン、アイテムありの4人対戦、崩れる階段のサバイバ…\n\nhttps://store.steampowered.com/app/5513350/",
+        "attemptedAt": "2026-11-30T15:01:20.013Z",
+        "bufferPostId": "6b0d8fc0b4dc369814f63f6c",
+        "submittedAt": "2026-11-30T15:01:22.897Z",
+        "postedAt": "2026-11-30T15:01:22.897Z"
+      },
+      "bufferPostId": "6b0d8fc0b4dc369814f63f6c",
+      "postedAt": "2026-11-30T15:01:22.897Z"
+    },
+    "steam:4773320:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4773320:permanent_free:1",
+      "store": "steam",
+      "productId": "4773320",
+      "generation": 1,
+      "title": "Bet Shop Simulator Prologue",
+      "storeUrl": "https://store.steampowered.com/app/4773320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T15:01:10.385Z",
+      "lastSeenAt": "2026-11-30T15:01:10.385Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "街のベッティングショップを経営しよう！ベット券を発行し、お釣りを渡し、お客さんと一緒に試合を観戦。ゴールが決まれば店中が大騒ぎ、ベットが外れればテレビが壊される。掃除して、飾って、店を広げよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T15:01:10.385Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bet Shop Simulator Prologue』\n✨ いつでも無料でプレイ\n\n街のベッティングショップを経営しよう！ベット券を発行し、お釣りを渡し、お客さんと一緒に試合を観戦。ゴールが決まれば店中が大騒ぎ、ベットが外れればテレビが壊される。掃除…\n\nhttps://store.steampowered.com/app/4773320/",
+        "attemptedAt": "2026-11-30T15:01:22.910Z",
+        "bufferPostId": "6b0d8fc4bf72170de70475dc",
+        "submittedAt": "2026-11-30T15:01:26.699Z",
+        "postedAt": "2026-11-30T15:01:26.699Z"
+      },
+      "bufferPostId": "6b0d8fc4bf72170de70475dc",
+      "postedAt": "2026-11-30T15:01:26.699Z"
+    },
+    "steam:5510590:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5510590:permanent_free:1",
+      "store": "steam",
+      "productId": "5510590",
+      "generation": 1,
+      "title": "Miner Shop Simulator : Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5510590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-11-30T15:01:10.385Z",
+      "lastSeenAt": "2026-11-30T15:01:10.385Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『Miner Shop Simulator』は、採掘とショップ経営を楽しめるシミュレーションゲームです。資源を掘り出し、鉱石を精製して価値ある商品に加工。棚に並べてお客さんを接客し、小さな鉱石店を繁盛店へと成長させましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-11-30T15:01:10.385Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Miner Shop Simulator : Prologue』\n✨ いつでも無料でプレイ\n\n『Miner Shop Simulator』は、採掘とショップ経営を楽しめるシミュレーションゲームです。資源を掘り出し、鉱石を精製して価値ある商品に加工。棚に並べてお客さんを接客し、…\n\nhttps://store.steampowered.com/app/5510590/",
+        "attemptedAt": "2026-11-30T15:01:26.712Z",
+        "bufferPostId": "6b0d8fc7b4dc369814f64cbd",
+        "submittedAt": "2026-11-30T15:01:29.560Z",
+        "postedAt": "2026-11-30T15:01:29.560Z"
+      },
+      "bufferPostId": "6b0d8fc7b4dc369814f64cbd",
+      "postedAt": "2026-11-30T15:01:29.560Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-11-30T12:01:11.173Z",
+    "lastSuccessfulScanAt": "2026-11-30T15:01:10.385Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -27392,6 +27494,7 @@
       "4766670": "2026-11-06T09:01:10.595Z",
       "4769150": "2026-10-19T18:01:19.647Z",
       "4770880": "2026-10-31T09:00:59.059Z",
+      "4773320": "2026-11-30T15:01:10.385Z",
       "4773800": "2026-11-06T06:01:16.414Z",
       "4773930": "2026-10-23T03:01:08.088Z",
       "4775990": "2026-10-24T00:01:05.299Z",
@@ -27966,8 +28069,10 @@
       "5504190": "2026-11-24T00:01:09.151Z",
       "5505310": "2026-11-19T18:01:18.855Z",
       "5507480": "2026-11-17T18:01:08.800Z",
+      "5510590": "2026-11-30T15:01:10.385Z",
       "5510730": "2026-11-23T21:01:10.377Z",
       "5512840": "2026-11-15T09:01:06.193Z",
+      "5513350": "2026-11-30T15:01:10.385Z",
       "5514130": "2026-11-26T18:01:03.997Z",
       "5515070": "2026-11-24T12:01:05.527Z",
       "5515850": "2026-11-16T18:01:09.149Z",

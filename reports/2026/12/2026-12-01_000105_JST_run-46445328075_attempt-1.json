@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46445328075",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-30T15:01:05.687Z",
+    "finishedAt": "2026-11-30T15:01:29.585Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46445328075"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5513350",
+      "title": "みんなでのぼれ！ネオン階段",
+      "storeUrl": "https://store.steampowered.com/app/5513350/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513350/aceb6c2e963367b8b80a45e44e7c2e803f1c293a/header_japanese.jpg?t=1796050813",
+      "officialDescription": "同じ向きなら「まっすぐ」、反対なら「ふりむく」。ボタン2つで頭の回転の速さを競う、ネオン階段のアクション。友だちとのタイマン、アイテムありの4人対戦、崩れる階段のサバイバルで、一番速いのはだれだ！？ 300種類以上の着せかえ、育てるネオンペット、放置で世界一周のさんぽも。ブラウザ版ともいっしょに遊べる、基本無料のゲームです。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4773320",
+      "title": "Bet Shop Simulator Prologue",
+      "storeUrl": "https://store.steampowered.com/app/4773320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773320/7f5642e34e3f59ec8dcfaaae00dcb8219b4daa9c/header.jpg?t=1796049649",
+      "officialDescription": "街のベッティングショップを経営しよう！ベット券を発行し、お釣りを渡し、お客さんと一緒に試合を観戦。ゴールが決まれば店中が大騒ぎ、ベットが外れればテレビが壊される。掃除して、飾って、店を広げよう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5510590",
+      "title": "Miner Shop Simulator : Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5510590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5510590/06232638ab73a17e8712ef444906c38b68fab4a2/header.jpg?t=1796049255",
+      "officialDescription": "『Miner Shop Simulator』は、採掘とショップ経営を楽しめるシミュレーションゲームです。資源を掘り出し、鉱石を精製して価値ある商品に加工。棚に並べてお客さんを接客し、小さな鉱石店を繁盛店へと成長させましょう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5513350:permanent_free:1",
+      "productId": "5513350",
+      "title": "みんなでのぼれ！ネオン階段",
+      "status": "sent",
+      "bufferPostId": "6b0d8fc0b4dc369814f63f6c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4773320:permanent_free:1",
+      "productId": "4773320",
+      "title": "Bet Shop Simulator Prologue",
+      "status": "sent",
+      "bufferPostId": "6b0d8fc4bf72170de70475dc"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5510590:permanent_free:1",
+      "productId": "5510590",
+      "title": "Miner Shop Simulator : Prologue",
+      "status": "sent",
+      "bufferPostId": "6b0d8fc7b4dc369814f64cbd"
+    }
+  ],
+  "errors": []
+}
