@@ -3198,6 +3198,10 @@
     "steam:1358830:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:1358830:permanent_free:1"
+    },
+    "steam:5219020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5219020:permanent_free:1"
     }
   },
   "campaigns": {
@@ -27770,11 +27774,41 @@
       },
       "bufferPostId": "6b0e3877ea667602cb7f7eb9",
       "postedAt": "2026-12-01T03:01:13.147Z"
+    },
+    "steam:5219020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5219020:permanent_free:1",
+      "store": "steam",
+      "productId": "5219020",
+      "generation": 1,
+      "title": "Abyss Floors",
+      "storeUrl": "https://store.steampowered.com/app/5219020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T06:01:03.561Z",
+      "lastSeenAt": "2026-12-01T06:01:03.561Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A dark-fantasy semi-idle MMORPG where you don't fight the fight — you engineer it. Pick your build, gear and hunting ground, then watch tick-by-tick combat carve you down through 19 zones of a descending abyss. A real player-run economy, clans, opt-in PvP. Farm. Upgrade. Conquer.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T06:01:03.561Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Abyss Floors』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5219020/",
+        "attemptedAt": "2026-12-01T06:01:05.958Z",
+        "bufferPostId": "6b0e62a20da1630b29caa209",
+        "submittedAt": "2026-12-01T06:01:07.368Z",
+        "postedAt": "2026-12-01T06:01:07.368Z"
+      },
+      "bufferPostId": "6b0e62a20da1630b29caa209",
+      "postedAt": "2026-12-01T06:01:07.368Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-01T03:01:09.694Z",
+    "lastSuccessfulScanAt": "2026-12-01T06:01:03.561Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -28315,6 +28349,7 @@
       "5217620": "2026-10-14T15:30:36.000Z",
       "5218350": "2026-10-14T15:30:36.000Z",
       "5218360": "2026-11-20T09:01:08.183Z",
+      "5219020": "2026-12-01T06:01:03.561Z",
       "5219930": "2026-11-06T09:01:10.595Z",
       "5220530": "2026-11-12T18:01:08.650Z",
       "5220670": "2026-11-30T06:01:03.557Z",

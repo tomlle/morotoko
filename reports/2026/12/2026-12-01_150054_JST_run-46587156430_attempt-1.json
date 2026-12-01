@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46587156430",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-01T06:00:54.925Z",
+    "finishedAt": "2026-12-01T06:01:07.385Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46587156430"
+  },
+  "detection": {
+    "searched": 115,
+    "candidates": 16,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5219020",
+      "title": "Abyss Floors",
+      "storeUrl": "https://store.steampowered.com/app/5219020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219020/fd4a5737b9d9de436152e5482748ae78324eb260/header.jpg?t=1796094786",
+      "officialDescription": "A dark-fantasy semi-idle MMORPG where you don't fight the fight — you engineer it. Pick your build, gear and hunting ground, then watch tick-by-tick combat carve you down through 19 zones of a descending abyss. A real player-run economy, clans, opt-in PvP. Farm. Upgrade. Conquer."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5219020:permanent_free:1",
+      "productId": "5219020",
+      "title": "Abyss Floors",
+      "status": "sent",
+      "bufferPostId": "6b0e62a20da1630b29caa209"
+    }
+  ],
+  "errors": []
+}
