@@ -3266,6 +3266,22 @@
     "steam:5572520:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5572520:permanent_free:1"
+    },
+    "steam:5571370:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5571370:permanent_free:1"
+    },
+    "steam:4747680:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4747680:permanent_free:1"
+    },
+    "steam:3344910:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3344910:permanent_free:1"
+    },
+    "steam:5415090:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5415090:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28095,7 +28111,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 3,
+      "postAttempts": 4,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
@@ -28348,11 +28364,131 @@
       },
       "bufferPostId": "6b0f0b7732ecba1ae672f1da",
       "postedAt": "2026-12-01T18:01:28.305Z"
+    },
+    "steam:5571370:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5571370:permanent_free:1",
+      "store": "steam",
+      "productId": "5571370",
+      "generation": 1,
+      "title": "Needle In A Haystack FREE",
+      "storeUrl": "https://store.steampowered.com/app/5571370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T21:01:10.270Z",
+      "lastSeenAt": "2026-12-01T21:01:10.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A game where you look for a needle in a haystack.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T21:01:10.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Needle In A Haystack FREE』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5571370/",
+        "attemptedAt": "2026-12-01T21:01:13.114Z",
+        "bufferPostId": "6b0f3599a74258e67d458428",
+        "submittedAt": "2026-12-01T21:01:15.178Z",
+        "postedAt": "2026-12-01T21:01:15.178Z"
+      },
+      "bufferPostId": "6b0f3599a74258e67d458428",
+      "postedAt": "2026-12-01T21:01:15.178Z"
+    },
+    "steam:4747680:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4747680:permanent_free:1",
+      "store": "steam",
+      "productId": "4747680",
+      "generation": 1,
+      "title": "Cardelis",
+      "storeUrl": "https://store.steampowered.com/app/4747680/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T21:01:10.270Z",
+      "lastSeenAt": "2026-12-01T21:01:10.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A competitive pixel art card collecting game. Open boosters, build your deck and face real players in PvP. Climb the leaderboard and prove you're the best!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T21:01:10.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cardelis』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4747680/",
+        "attemptedAt": "2026-12-01T21:01:15.190Z",
+        "bufferPostId": "6b0f359ba74258e67d45856f",
+        "submittedAt": "2026-12-01T21:01:17.085Z",
+        "postedAt": "2026-12-01T21:01:17.085Z"
+      },
+      "bufferPostId": "6b0f359ba74258e67d45856f",
+      "postedAt": "2026-12-01T21:01:17.085Z"
+    },
+    "steam:3344910:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3344910:permanent_free:1",
+      "store": "steam",
+      "productId": "3344910",
+      "generation": 1,
+      "title": "Drainage",
+      "storeUrl": "https://store.steampowered.com/app/3344910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T21:01:10.270Z",
+      "lastSeenAt": "2026-12-01T21:01:10.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A dark first-person action game featuring five-minute Rift runs, escalating enemy waves, four weapons, build synergies, elite threats, Guardian encounters, and persistent progression. DRAINAGE: BLOOD SIGNAL is in active pre-alpha development.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T21:01:10.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Drainage』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3344910/",
+        "attemptedAt": "2026-12-01T21:01:17.098Z",
+        "bufferPostId": "6b0f359da060e5ae2134534b",
+        "submittedAt": "2026-12-01T21:01:18.827Z",
+        "postedAt": "2026-12-01T21:01:18.827Z"
+      },
+      "bufferPostId": "6b0f359da060e5ae2134534b",
+      "postedAt": "2026-12-01T21:01:18.827Z"
+    },
+    "steam:5415090:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5415090:permanent_free:1",
+      "store": "steam",
+      "productId": "5415090",
+      "generation": 1,
+      "title": "Abandoned Below",
+      "storeUrl": "https://store.steampowered.com/app/5415090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T21:01:10.270Z",
+      "lastSeenAt": "2026-12-01T21:01:10.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "荒廃した地下バンカーで、容赦なく押し寄せるゾンビに立ち向かおう。ソロ、または最大4人の協力プレイで戦い、バリケードを築き、新たな通路を開こう。探索を重ね、できる限り長く生き延びろ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T21:01:10.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Abandoned Below』\n✨ いつでも無料でプレイ\n\n荒廃した地下バンカーで、容赦なく押し寄せるゾンビに立ち向かおう。ソロ、または最大4人の協力プレイで戦い、バリケードを築き、新たな通路を開こう。探索を重ね、できる限り長く生き延びろ。\n\nhttps://store.steampowered.com/app/5415090/",
+        "attemptedAt": "2026-12-01T21:01:18.839Z",
+        "bufferPostId": "6b0f359ea060e5ae213458c4",
+        "submittedAt": "2026-12-01T21:01:20.431Z",
+        "postedAt": "2026-12-01T21:01:20.431Z"
+      },
+      "bufferPostId": "6b0f359ea060e5ae213458c4",
+      "postedAt": "2026-12-01T21:01:20.431Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-01T18:01:16.772Z",
+    "lastSuccessfulScanAt": "2026-12-01T21:01:10.270Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -28419,6 +28555,7 @@
       "3308580": "2026-11-26T03:01:07.768Z",
       "3323980": "2026-10-21T15:01:01.280Z",
       "3339970": "2026-11-04T06:01:02.326Z",
+      "3344910": "2026-12-01T21:01:10.270Z",
       "3354290": "2026-11-12T21:01:09.146Z",
       "3371490": "2026-10-14T15:30:36.000Z",
       "3441590": "2026-11-24T03:01:13.098Z",
@@ -28618,6 +28755,7 @@
       "4744830": "2026-10-14T15:30:36.000Z",
       "4746110": "2026-10-16T09:01:06.129Z",
       "4747360": "2026-11-07T21:01:08.968Z",
+      "4747680": "2026-12-01T21:01:10.270Z",
       "4748680": "2026-11-21T09:01:07.849Z",
       "4750950": "2026-11-27T06:01:05.348Z",
       "4756450": "2026-10-22T18:01:09.344Z",
@@ -29136,6 +29274,7 @@
       "5411640": "2026-10-29T15:01:15.623Z",
       "5412000": "2026-11-13T03:01:05.989Z",
       "5412430": "2026-11-01T03:01:08.471Z",
+      "5415090": "2026-12-01T21:01:10.270Z",
       "5415190": "2026-11-30T18:01:12.690Z",
       "5415410": "2026-11-06T06:01:16.414Z",
       "5416440": "2026-11-04T03:01:08.084Z",
@@ -29252,6 +29391,7 @@
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
       "5570020": "2026-11-29T15:01:01.571Z",
+      "5571370": "2026-12-01T21:01:10.270Z",
       "5572520": "2026-12-01T18:01:16.772Z",
       "5577110": "2026-11-27T03:01:10.348Z",
       "5578650": "2026-11-28T03:01:15.269Z",

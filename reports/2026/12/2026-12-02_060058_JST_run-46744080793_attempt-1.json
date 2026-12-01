@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46744080793",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-01T21:00:58.006Z",
+    "finishedAt": "2026-12-01T21:01:20.464Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46744080793"
+  },
+  "detection": {
+    "searched": 166,
+    "candidates": 20,
+    "verified": 4,
+    "newPromotions": 4,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5571370",
+      "title": "Needle In A Haystack FREE",
+      "storeUrl": "https://store.steampowered.com/app/5571370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571370/dd552416b564cb49b1ef0206f28f548ba82907bd/header.jpg?t=1796157519",
+      "officialDescription": "A game where you look for a needle in a haystack."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4747680",
+      "title": "Cardelis",
+      "storeUrl": "https://store.steampowered.com/app/4747680/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4747680/e19e9ffd25d592bcf525db3095e479c6dca8e074/header.jpg?t=1796152742",
+      "officialDescription": "A competitive pixel art card collecting game. Open boosters, build your deck and face real players in PvP. Climb the leaderboard and prove you're the best!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3344910",
+      "title": "Drainage",
+      "storeUrl": "https://store.steampowered.com/app/3344910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3344910/c3191e0d6aa178e49e694168f7a39fe788f0866d/header.jpg?t=1796151400",
+      "officialDescription": "A dark first-person action game featuring five-minute Rift runs, escalating enemy waves, four weapons, build synergies, elite threats, Guardian encounters, and persistent progression. DRAINAGE: BLOOD SIGNAL is in active pre-alpha development."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5415090",
+      "title": "Abandoned Below",
+      "storeUrl": "https://store.steampowered.com/app/5415090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5415090/b3d330b7466f62823896ecece2dc7ac8889b4079/header.jpg?t=1796147964",
+      "officialDescription": "荒廃した地下バンカーで、容赦なく押し寄せるゾンビに立ち向かおう。ソロ、または最大4人の協力プレイで戦い、バリケードを築き、新たな通路を開こう。探索を重ね、できる限り長く生き延びろ。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5571370:permanent_free:1",
+      "productId": "5571370",
+      "title": "Needle In A Haystack FREE",
+      "status": "sent",
+      "bufferPostId": "6b0f3599a74258e67d458428"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4747680:permanent_free:1",
+      "productId": "4747680",
+      "title": "Cardelis",
+      "status": "sent",
+      "bufferPostId": "6b0f359ba74258e67d45856f"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3344910:permanent_free:1",
+      "productId": "3344910",
+      "title": "Drainage",
+      "status": "sent",
+      "bufferPostId": "6b0f359da060e5ae2134534b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5415090:permanent_free:1",
+      "productId": "5415090",
+      "title": "Abandoned Below",
+      "status": "sent",
+      "bufferPostId": "6b0f359ea060e5ae213458c4"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 4
+    }
+  ]
+}
