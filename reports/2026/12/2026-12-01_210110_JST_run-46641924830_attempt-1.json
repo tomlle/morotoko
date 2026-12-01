@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46641924830",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-01T12:01:10.049Z",
+    "finishedAt": "2026-12-01T12:01:29.412Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46641924830"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 19,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4878590",
+      "title": "Cidle Online",
+      "storeUrl": "https://store.steampowered.com/app/4878590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878590/e28621270c18a7d64ed0ee6a1ca700bc832d84ec/header.jpg?t=1796123290",
+      "officialDescription": "Build your castle, gather resources, and raid neighbors in a shared idle world. Recruit soldiers, hunt dragons and krakens, complete daily quests - all while progress ticks forward whether you're online or away."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5565060",
+      "title": "SUPER FIGHTERS -LEGENDS-",
+      "storeUrl": "https://store.steampowered.com/app/5565060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5565060/8bd56f6b42ca8e664674cd8aee1f578b4e2346a6/header.jpg?t=1796119597",
+      "officialDescription": "Pick your favourite character and jump in the fight! Defeat enemies, collect coins and grow stronger in this indie Dungeon Crawler game!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "storeUrl": "https://store.steampowered.com/app/5214360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5214360/4909eeec30f44ce44fcca42f6d94b3df2f8abfa9/header_japanese.jpg?t=1796119218",
+      "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4878590:permanent_free:1",
+      "productId": "4878590",
+      "title": "Cidle Online",
+      "status": "sent",
+      "bufferPostId": "6b0eb7110267431cef6f1970"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5565060:permanent_free:1",
+      "productId": "5565060",
+      "title": "SUPER FIGHTERS -LEGENDS-",
+      "status": "sent",
+      "bufferPostId": "6b0eb715cc8653a466967cb6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 1
+    }
+  ]
+}
