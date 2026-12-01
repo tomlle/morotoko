@@ -3190,6 +3190,14 @@
     "steam:5077520:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5077520:permanent_free:1"
+    },
+    "steam:5444230:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5444230:permanent_free:1"
+    },
+    "steam:1358830:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:1358830:permanent_free:1"
     }
   },
   "campaigns": {
@@ -27702,11 +27710,71 @@
       },
       "bufferPostId": "6b0e0e5872c127ea56010880",
       "postedAt": "2026-12-01T00:01:29.468Z"
+    },
+    "steam:5444230:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5444230:permanent_free:1",
+      "store": "steam",
+      "productId": "5444230",
+      "generation": 1,
+      "title": "Sealed Within",
+      "storeUrl": "https://store.steampowered.com/app/5444230/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T03:01:09.694Z",
+      "lastSeenAt": "2026-12-01T03:01:09.694Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Trapped in an unfamiliar, hostile, and bizarre bunker, you and your companions must discover the secrets to survival and escape... But something lurks within the chambers that seeks to prevent your freedom. Navigate the environment and complete mysterious trials to unveil the truth.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T03:01:09.694Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Sealed Within』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5444230/",
+        "attemptedAt": "2026-12-01T03:01:10.407Z",
+        "bufferPostId": "6b0e3876cf30ce2bf0348567",
+        "submittedAt": "2026-12-01T03:01:11.745Z",
+        "postedAt": "2026-12-01T03:01:11.745Z"
+      },
+      "bufferPostId": "6b0e3876cf30ce2bf0348567",
+      "postedAt": "2026-12-01T03:01:11.745Z"
+    },
+    "steam:1358830:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:1358830:permanent_free:1",
+      "store": "steam",
+      "productId": "1358830",
+      "generation": 1,
+      "title": "Operator",
+      "storeUrl": "https://store.steampowered.com/app/1358830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T03:01:09.694Z",
+      "lastSeenAt": "2026-12-01T03:01:09.694Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Run the elevator, keep the city moving. Operator is a rebuilt elevator strategy game: ferry passengers across 12 cities, survive the work week, chain combos, draft power-ups each evening and climb the leaderboards.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T03:01:09.694Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Operator』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/1358830/",
+        "attemptedAt": "2026-12-01T03:01:11.757Z",
+        "bufferPostId": "6b0e3877ea667602cb7f7eb9",
+        "submittedAt": "2026-12-01T03:01:13.147Z",
+        "postedAt": "2026-12-01T03:01:13.147Z"
+      },
+      "bufferPostId": "6b0e3877ea667602cb7f7eb9",
+      "postedAt": "2026-12-01T03:01:13.147Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-01T00:01:22.593Z",
+    "lastSuccessfulScanAt": "2026-12-01T03:01:09.694Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -27715,6 +27783,7 @@
       "1191830": "2026-10-14T15:30:36.000Z",
       "1319990": "2026-10-29T00:01:06.982Z",
       "1333410": "2026-10-14T15:30:36.000Z",
+      "1358830": "2026-12-01T03:01:09.694Z",
       "1407560": "2026-10-26T18:01:07.648Z",
       "1545060": "2026-11-10T03:01:09.985Z",
       "1573870": "2026-11-16T12:06:11.307Z",
@@ -28503,6 +28572,7 @@
       "5438380": "2026-11-22T09:01:12.161Z",
       "5442520": "2026-11-03T21:01:10.649Z",
       "5442940": "2026-11-24T00:01:09.151Z",
+      "5444230": "2026-12-01T03:01:09.694Z",
       "5446230": "2026-11-06T09:01:10.595Z",
       "5446260": "2026-11-10T15:01:08.654Z",
       "5446390": "2026-11-18T00:01:16.673Z",
