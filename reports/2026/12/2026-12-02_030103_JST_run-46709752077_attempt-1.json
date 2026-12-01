@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46709752077",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-01T18:01:03.086Z",
+    "finishedAt": "2026-12-01T18:01:28.324Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46709752077"
+  },
+  "detection": {
+    "searched": 166,
+    "candidates": 21,
+    "verified": 5,
+    "newPromotions": 5,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 5,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5008260",
+      "title": "ShootyCraft",
+      "storeUrl": "https://store.steampowered.com/app/5008260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5008260/74368c2227b63b952f09503ae56da57b2b714ae7/header.jpg?t=1796147752",
+      "officialDescription": "拠点建築、クラフト、自動化、破壊可能な環境が融合した大規模宇宙バトル。オンラインのチーム戦、フレンドとの協力プレイ、またはソロプレイ。基本プレイ無料。有料コンテンツはすべて見た目を変更するものです。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4146300",
+      "title": "Biltur Simulator",
+      "storeUrl": "https://store.steampowered.com/app/4146300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4146300/1b9a21c3c15f4226f417f5384096c56773cd843a/header.jpg?t=1795523222",
+      "officialDescription": "Biltur is an Early Access driving simulation focused on authentic traffic and realistic car physics, providing essential, zero-pressure training for new and experienced drivers to master road rules and control."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4712430",
+      "title": "Monster Meadows - Online Board Game",
+      "storeUrl": "https://store.steampowered.com/app/4712430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4712430/27a64f92c053a15a9a0a739543dce4580bcd455d/header.jpg?t=1796144447",
+      "officialDescription": "サイコロを振って魔法のボードを征服しよう！このカオスなマルチプレイヤーパーティゲームで、モンスターの巣をアップグレードし、ユニークなキャラクターの能力を解放して、友達を破産に追い込もう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3848360",
+      "title": "Snakez Arena",
+      "storeUrl": "https://store.steampowered.com/app/3848360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3848360/3fdbd37c87313c32502ea82824b6d179a07e0a37/header.jpg?t=1796064244",
+      "officialDescription": "Snakez Arenaは、独自の移動システムと特徴的な弾丸の挙動を備え、複数のゲームモードを収録した2.5Dプラットフォーム・シューティングゲームです！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5572520",
+      "title": "Map Attack",
+      "storeUrl": "https://store.steampowered.com/app/5572520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572520/175e38dbfbadf42f6eb7264256559ac7cd3397e0/header.jpg?t=1796023885",
+      "officialDescription": "Claim real-world roads and build living supply lines in a persistent online strategy game. Chain attacks across real cities, form alliances, and battle rival players for territory."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5008260:permanent_free:1",
+      "productId": "5008260",
+      "title": "ShootyCraft",
+      "status": "sent",
+      "bufferPostId": "6b0f0b7050976ccd507d3024"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4146300:permanent_free:1",
+      "productId": "4146300",
+      "title": "Biltur Simulator",
+      "status": "sent",
+      "bufferPostId": "6b0f0b7232ecba1ae672eed3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4712430:permanent_free:1",
+      "productId": "4712430",
+      "title": "Monster Meadows - Online Board Game",
+      "status": "sent",
+      "bufferPostId": "6b0f0b7350976ccd507d31f6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3848360:permanent_free:1",
+      "productId": "3848360",
+      "title": "Snakez Arena",
+      "status": "sent",
+      "bufferPostId": "6b0f0b7589c8f313a526a456"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5572520:permanent_free:1",
+      "productId": "5572520",
+      "title": "Map Attack",
+      "status": "sent",
+      "bufferPostId": "6b0f0b7732ecba1ae672f1da"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 3
+    }
+  ]
+}

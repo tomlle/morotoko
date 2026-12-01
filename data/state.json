@@ -3246,6 +3246,26 @@
     "steam:4972450:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4972450:permanent_free:1"
+    },
+    "steam:5008260:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5008260:permanent_free:1"
+    },
+    "steam:4146300:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4146300:permanent_free:1"
+    },
+    "steam:4712430:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4712430:permanent_free:1"
+    },
+    "steam:3848360:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3848360:permanent_free:1"
+    },
+    "steam:5572520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5572520:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28075,7 +28095,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 2,
+      "postAttempts": 3,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
@@ -28178,11 +28198,161 @@
       },
       "bufferPostId": "6b0ee14b8083b9c2f07df814",
       "postedAt": "2026-12-01T15:01:33.086Z"
+    },
+    "steam:5008260:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5008260:permanent_free:1",
+      "store": "steam",
+      "productId": "5008260",
+      "generation": 1,
+      "title": "ShootyCraft",
+      "storeUrl": "https://store.steampowered.com/app/5008260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T18:01:16.772Z",
+      "lastSeenAt": "2026-12-01T18:01:16.772Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "拠点建築、クラフト、自動化、破壊可能な環境が融合した大規模宇宙バトル。オンラインのチーム戦、フレンドとの協力プレイ、またはソロプレイ。基本プレイ無料。有料コンテンツはすべて見た目を変更するものです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T18:01:16.772Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ShootyCraft』\n✨ いつでも無料でプレイ\n\n拠点建築、クラフト、自動化、破壊可能な環境が融合した大規模宇宙バトル。オンラインのチーム戦、フレンドとの協力プレイ、またはソロプレイ。基本プレイ無料。有料コンテンツはすべて見た目を変…\n\nhttps://store.steampowered.com/app/5008260/",
+        "attemptedAt": "2026-12-01T18:01:20.371Z",
+        "bufferPostId": "6b0f0b7050976ccd507d3024",
+        "submittedAt": "2026-12-01T18:01:22.022Z",
+        "postedAt": "2026-12-01T18:01:22.022Z"
+      },
+      "bufferPostId": "6b0f0b7050976ccd507d3024",
+      "postedAt": "2026-12-01T18:01:22.022Z"
+    },
+    "steam:4146300:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4146300:permanent_free:1",
+      "store": "steam",
+      "productId": "4146300",
+      "generation": 1,
+      "title": "Biltur Simulator",
+      "storeUrl": "https://store.steampowered.com/app/4146300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T18:01:16.772Z",
+      "lastSeenAt": "2026-12-01T18:01:16.772Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Biltur is an Early Access driving simulation focused on authentic traffic and realistic car physics, providing essential, zero-pressure training for new and experienced drivers to master road rules and control.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T18:01:16.772Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Biltur Simulator』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4146300/",
+        "attemptedAt": "2026-12-01T18:01:22.032Z",
+        "bufferPostId": "6b0f0b7232ecba1ae672eed3",
+        "submittedAt": "2026-12-01T18:01:23.695Z",
+        "postedAt": "2026-12-01T18:01:23.695Z"
+      },
+      "bufferPostId": "6b0f0b7232ecba1ae672eed3",
+      "postedAt": "2026-12-01T18:01:23.695Z"
+    },
+    "steam:4712430:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4712430:permanent_free:1",
+      "store": "steam",
+      "productId": "4712430",
+      "generation": 1,
+      "title": "Monster Meadows - Online Board Game",
+      "storeUrl": "https://store.steampowered.com/app/4712430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T18:01:16.772Z",
+      "lastSeenAt": "2026-12-01T18:01:16.772Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "サイコロを振って魔法のボードを征服しよう！このカオスなマルチプレイヤーパーティゲームで、モンスターの巣をアップグレードし、ユニークなキャラクターの能力を解放して、友達を破産に追い込もう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T18:01:16.772Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Monster Meadows - Online Board Game』\n✨ いつでも無料でプレイ\n\nサイコロを振って魔法のボードを征服しよう！このカオスなマルチプレイヤーパーティゲームで、モンスターの巣をアップグレードし、ユニークなキャラクターの能力を解放し…\n\nhttps://store.steampowered.com/app/4712430/",
+        "attemptedAt": "2026-12-01T18:01:23.705Z",
+        "bufferPostId": "6b0f0b7350976ccd507d31f6",
+        "submittedAt": "2026-12-01T18:01:25.442Z",
+        "postedAt": "2026-12-01T18:01:25.442Z"
+      },
+      "bufferPostId": "6b0f0b7350976ccd507d31f6",
+      "postedAt": "2026-12-01T18:01:25.442Z"
+    },
+    "steam:3848360:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3848360:permanent_free:1",
+      "store": "steam",
+      "productId": "3848360",
+      "generation": 1,
+      "title": "Snakez Arena",
+      "storeUrl": "https://store.steampowered.com/app/3848360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T18:01:16.772Z",
+      "lastSeenAt": "2026-12-01T18:01:16.772Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Snakez Arenaは、独自の移動システムと特徴的な弾丸の挙動を備え、複数のゲームモードを収録した2.5Dプラットフォーム・シューティングゲームです！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T18:01:16.772Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Snakez Arena』\n✨ いつでも無料でプレイ\n\nSnakez Arenaは、独自の移動システムと特徴的な弾丸の挙動を備え、複数のゲームモードを収録した2.5Dプラットフォーム・シューティングゲームです！\n\nhttps://store.steampowered.com/app/3848360/",
+        "attemptedAt": "2026-12-01T18:01:25.451Z",
+        "bufferPostId": "6b0f0b7589c8f313a526a456",
+        "submittedAt": "2026-12-01T18:01:26.889Z",
+        "postedAt": "2026-12-01T18:01:26.889Z"
+      },
+      "bufferPostId": "6b0f0b7589c8f313a526a456",
+      "postedAt": "2026-12-01T18:01:26.889Z"
+    },
+    "steam:5572520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5572520:permanent_free:1",
+      "store": "steam",
+      "productId": "5572520",
+      "generation": 1,
+      "title": "Map Attack",
+      "storeUrl": "https://store.steampowered.com/app/5572520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-01T18:01:16.772Z",
+      "lastSeenAt": "2026-12-01T18:01:16.772Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Claim real-world roads and build living supply lines in a persistent online strategy game. Chain attacks across real cities, form alliances, and battle rival players for territory.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-01T18:01:16.772Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Map Attack』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5572520/",
+        "attemptedAt": "2026-12-01T18:01:26.899Z",
+        "bufferPostId": "6b0f0b7732ecba1ae672f1da",
+        "submittedAt": "2026-12-01T18:01:28.305Z",
+        "postedAt": "2026-12-01T18:01:28.305Z"
+      },
+      "bufferPostId": "6b0f0b7732ecba1ae672f1da",
+      "postedAt": "2026-12-01T18:01:28.305Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-01T15:01:23.486Z",
+    "lastSuccessfulScanAt": "2026-12-01T18:01:16.772Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -28284,6 +28454,7 @@
       "3839200": "2026-10-24T03:00:59.931Z",
       "3841580": "2026-10-26T18:01:07.648Z",
       "3847310": "2026-10-20T12:00:59.724Z",
+      "3848360": "2026-12-01T18:01:16.772Z",
       "3851950": "2026-10-31T03:11:06.746Z",
       "3858540": "2026-10-14T15:30:36.000Z",
       "3873120": "2026-11-02T15:01:13.453Z",
@@ -28317,6 +28488,7 @@
       "4134620": "2026-11-30T18:01:12.690Z",
       "4136550": "2026-11-23T12:01:07.122Z",
       "4140580": "2026-10-27T18:01:06.530Z",
+      "4146300": "2026-12-01T18:01:16.772Z",
       "4146650": "2026-11-06T06:01:16.414Z",
       "4150920": "2026-10-14T15:30:36.000Z",
       "4170240": "2026-10-30T21:01:07.872Z",
@@ -28430,6 +28602,7 @@
       "4706500": "2026-10-23T00:01:04.971Z",
       "4707110": "2026-11-18T15:01:17.672Z",
       "4711830": "2026-10-14T15:30:36.000Z",
+      "4712430": "2026-12-01T18:01:16.772Z",
       "4713410": "2026-10-30T18:01:08.710Z",
       "4714620": "2026-10-19T06:01:01.979Z",
       "4716340": "2026-11-23T15:01:20.190Z",
@@ -28576,6 +28749,7 @@
       "5006630": "2026-11-19T21:01:06.896Z",
       "5006800": "2026-11-02T12:01:08.821Z",
       "5007010": "2026-10-30T15:01:09.322Z",
+      "5008260": "2026-12-01T18:01:16.772Z",
       "5010310": "2026-10-26T06:01:04.083Z",
       "5010870": "2026-11-22T06:01:14.120Z",
       "5011370": "2026-11-13T15:01:22.449Z",
@@ -29078,6 +29252,7 @@
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
       "5570020": "2026-11-29T15:01:01.571Z",
+      "5572520": "2026-12-01T18:01:16.772Z",
       "5577110": "2026-11-27T03:01:10.348Z",
       "5578650": "2026-11-28T03:01:15.269Z",
       "5579870": "2026-11-27T03:01:10.348Z",
