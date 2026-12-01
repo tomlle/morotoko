@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46541573520",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-01T00:01:10.467Z",
+    "finishedAt": "2026-12-01T00:01:29.494Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46541573520"
+  },
+  "detection": {
+    "searched": 115,
+    "candidates": 19,
+    "verified": 4,
+    "newPromotions": 4,
+    "knownPromotions": 0,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5316320",
+      "title": "Carpet Combat",
+      "storeUrl": "https://store.steampowered.com/app/5316320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316320/d1feae89223743b504fe33081be8c9ed3d1547d1/header.jpg?t=1796080558",
+      "officialDescription": "Turn the living room into a battlefield in Carpet Combat, a free-to-play game of turn-based tactics and physics-driven toy battles. Position your squad, line up your shots and knock rivals down in solo AI matches or online multiplayer."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5053550",
+      "title": "CCR - Cosmic Card Realm",
+      "storeUrl": "https://store.steampowered.com/app/5053550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053550/90da8bd22f539a41741f8f09573e8652e8eca23b/header.jpg?t=1796079626",
+      "officialDescription": "『万象カード界』は、毎日の小さな発見を楽しめる基本プレイ無料のオンライン収集ゲームです。カードを引いてセットを揃え、ユニークな聖物へと鍛造し、自分だけの博物館を少しずつ充実させていきましょう。バトルも競争のプレッシャーもありません。自分のペースで、何週間、何か月、そして何年も続く収集の旅を楽しめます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5407790",
+      "title": "Adonai Dwelling: Christmas",
+      "storeUrl": "https://store.steampowered.com/app/5407790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407790/41b8afc4aa1ce25059e11b983787674a8665f587/header.jpg?t=1796075533",
+      "officialDescription": "Unravel the story of Jesus Christ's birth as told through eyewitness accounts. How much do you really know about the origins of Christmas?"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5077520",
+      "title": "The Turbo Crown",
+      "storeUrl": "https://store.steampowered.com/app/5077520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077520/b53ee4485f64a4f026847d6ea19746da86ea7535/header.jpg?t=1796075526",
+      "officialDescription": "Drive cannon-equipped toy cars, jump across giant furniture, and fly with nitro in arcade battles for up to 10 players. Fight online or against bots, master four game modes, and customize every piece with no pay-to-win advantages."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5316320:permanent_free:1",
+      "productId": "5316320",
+      "title": "Carpet Combat",
+      "status": "sent",
+      "bufferPostId": "6b0e0e54cc1c975dc36d4e19"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5053550:permanent_free:1",
+      "productId": "5053550",
+      "title": "CCR - Cosmic Card Realm",
+      "status": "sent",
+      "bufferPostId": "6b0e0e552a8bcb25401833fe"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5407790:permanent_free:1",
+      "productId": "5407790",
+      "title": "Adonai Dwelling: Christmas",
+      "status": "sent",
+      "bufferPostId": "6b0e0e572a8bcb25401834d7"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5077520:permanent_free:1",
+      "productId": "5077520",
+      "title": "The Turbo Crown",
+      "status": "sent",
+      "bufferPostId": "6b0e0e5872c127ea56010880"
+    }
+  ],
+  "errors": []
+}
