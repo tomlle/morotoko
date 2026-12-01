@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46673992761",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-01T15:01:15.009Z",
+    "finishedAt": "2026-12-01T15:01:33.106Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46673992761"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 19,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5487050",
+      "title": "Infasia : Tears of Void",
+      "storeUrl": "https://store.steampowered.com/app/5487050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487050/b4585ec87650d25f18da0a7ba91eceaddba4351b/header.jpg?t=1796131683",
+      "officialDescription": "**Infasia: Tears of Void** is a turn-based JRPG set in the world of Infasia. Take on the role of Xen and lead his growing party as they fight alongside the Beltenrekis, an organization dedicated to preserving the balance of the world."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5529340",
+      "title": "BallerZ",
+      "storeUrl": "https://store.steampowered.com/app/5529340/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529340/7d4187757dbc34c260dcc9ece5eac1822cd89243/header.jpg?t=1796129770",
+      "officialDescription": "Fast, physics-based online football in the spirit of Haxball. Dribble, curl shots, dash and ghost past defenders in matches up to 6v6. Start a club, climb a league pyramid of real divisions, play cups and friendlies, and chat with your country's community. Free to play."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4972450",
+      "title": "Aurora Core",
+      "storeUrl": "https://store.steampowered.com/app/4972450/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4972450/6acf7978b3788349c1aed33d7e0a3e41bc728661/header.jpg?t=1796044637",
+      "officialDescription": "1,000 sleepers, 100 waking hands and 1,500 light years of emptiness. As commander of the Aurora Core you assign your crew, ration oxygen and make decisions no one should survive. Will you bring your colony to Thalassa?"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5487050:permanent_free:1",
+      "productId": "5487050",
+      "title": "Infasia : Tears of Void",
+      "status": "sent",
+      "bufferPostId": "6b0ee148c4b03d54f50049ae"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5529340:permanent_free:1",
+      "productId": "5529340",
+      "title": "BallerZ",
+      "status": "sent",
+      "bufferPostId": "6b0ee1491724cfd3a9d8b9ab"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4972450:permanent_free:1",
+      "productId": "4972450",
+      "title": "Aurora Core",
+      "status": "sent",
+      "bufferPostId": "6b0ee14b8083b9c2f07df814"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 2
+    }
+  ]
+}
