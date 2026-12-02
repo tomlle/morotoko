@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46909365831",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-02T15:01:11.913Z",
+    "finishedAt": "2026-12-02T15:01:35.516Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46909365831"
+  },
+  "detection": {
+    "searched": 167,
+    "candidates": 23,
+    "verified": 6,
+    "newPromotions": 6,
+    "knownPromotions": 0,
+    "excluded": 17,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5478710",
+      "title": "EXOSECTOR",
+      "storeUrl": "https://store.steampowered.com/app/5478710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478710/d66a7ab348f53c75d8ff15efd0cfbafd44700ef7/header.jpg?t=1796222921",
+      "officialDescription": "途方もない規模の宇宙3D MMORPG。10,000の星系からなる永続的でシームレスな1つのゲームユニバースで、最大100,000人が同時にプレイ。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5327320",
+      "title": "Battles of Arunia",
+      "storeUrl": "https://store.steampowered.com/app/5327320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327320/65fa8443480d02f922c1c682a1f8d7f2b85002d3/header.jpg?t=1796219150",
+      "officialDescription": "Build an army of several different factions with different unique bonuses in a turn based tactical card game. Position your troops, manage action coins and play your Commander cards to change the battle. Collect cards, refine your deck and test your strategies against bots. Climb the ranks in PvP."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5407750",
+      "title": "Pointaway",
+      "storeUrl": "https://store.steampowered.com/app/5407750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407750/55585ced71a096aa304252688c2a62afd9c67001/header.jpg?t=1796218578",
+      "officialDescription": "Untangle a board of winding arrows, one click at a time. Find a clear path for each arrow and uncover the picture hidden beneath."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4809070",
+      "title": "Idle Pixel Battle",
+      "storeUrl": "https://store.steampowered.com/app/4809070/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4809070/53ef3c0e4cbb3165f05009ebda5712ab4e9b1585/header.jpg?t=1796216566",
+      "officialDescription": "戦利品と成長が楽しめるファンタジー系放置オートバトラーで、ヒーローのパーティを編成しよう。5つのバイオームを探索し、アーティファクトを集め、200種類を超えるアップグレードを解放。ランを自動化し、Ascendモードで新たな挑戦に立ち向かおう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5252540",
+      "title": "Days After",
+      "storeUrl": "https://store.steampowered.com/app/5252540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5252540/b6dab69a7d1f76dd340c2272e6cce5e2a3d1f720/header.jpg?t=1796214257",
+      "officialDescription": "Scavenge a dying city, build your shelter, and craft weapons to survive the zombie apocalypse. Level up your hero, tame a loyal companion, and fight off raiders, wild beasts, and hordes of the infected in this open-world survival RPG."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5446180",
+      "title": "モモクーマージ",
+      "storeUrl": "https://store.steampowered.com/app/5446180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5446180/1b3f5decfb8160bc111701299aeb65ea9c0b998c/header.jpg?t=1796153633",
+      "officialDescription": "食べ物を落としてモモクーを生み、同じモモクーを合体させて排出する腸のパズルゲーム。6体のモモクーはそれぞれ排出効果が違い、次の食べ物を見てどこに置くかを決めるだけ。アカウント不要ですぐ開始、すべてのプレイヤーがひとつのランキングで競います。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5478710:permanent_free:1",
+      "productId": "5478710",
+      "title": "EXOSECTOR",
+      "status": "sent",
+      "bufferPostId": "6b1032c640b7269fdfa6b27d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5327320:permanent_free:1",
+      "productId": "5327320",
+      "title": "Battles of Arunia",
+      "status": "sent",
+      "bufferPostId": "6b1032c857338ac70adb19a4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5407750:permanent_free:1",
+      "productId": "5407750",
+      "title": "Pointaway",
+      "status": "sent",
+      "bufferPostId": "6b1032c94a5b2d7f9f80fe37"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4809070:permanent_free:1",
+      "productId": "4809070",
+      "title": "Idle Pixel Battle",
+      "status": "sent",
+      "bufferPostId": "6b1032cb40b7269fdfa6b5f3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5252540:permanent_free:1",
+      "productId": "5252540",
+      "title": "Days After",
+      "status": "sent",
+      "bufferPostId": "6b1032ccff593e8eb8a67869"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5446180:permanent_free:1",
+      "productId": "5446180",
+      "title": "モモクーマージ",
+      "status": "sent",
+      "bufferPostId": "6b1032ce4162fbf51d076eb9"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 10
+    }
+  ]
+}

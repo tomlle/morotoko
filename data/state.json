@@ -3310,6 +3310,30 @@
     "steam:5578700:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5578700:permanent_free:1"
+    },
+    "steam:5478710:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5478710:permanent_free:1"
+    },
+    "steam:5327320:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5327320:permanent_free:1"
+    },
+    "steam:5407750:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5407750:permanent_free:1"
+    },
+    "steam:4809070:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4809070:permanent_free:1"
+    },
+    "steam:5252540:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5252540:permanent_free:1"
+    },
+    "steam:5446180:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5446180:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28139,14 +28163,14 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 9,
+      "postAttempts": 10,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
         "firstSeenAt": "2026-12-01T12:01:15.999Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『絶望ショッピング ZETSUBO SHOPPING』\n✨ いつでも無料でプレイ\n\n窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価…\n\nhttps://store.steampowered.com/app/5214360/",
         "attemptedAt": "2026-12-02T12:01:12.617Z",
-        "lastError": "Buffer post 6b100888ac2425ed993bf4e3 failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
+        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
         "failedBufferPostIds": [
           "6b0eb718d3a2bc2b537acac1",
           "6b0fde550a296cf1966885ab"
@@ -28154,7 +28178,7 @@
         "bufferPostId": "6b100888ac2425ed993bf4e3",
         "submittedAt": "2026-12-02T12:01:14.172Z"
       },
-      "lastPostError": "Buffer post 6b100888ac2425ed993bf4e3 failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
+      "lastPostError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
       "bufferPostId": "6b100888ac2425ed993bf4e3"
     },
     "steam:5487050:permanent_free:1": {
@@ -28726,11 +28750,191 @@
       },
       "bufferPostId": "6b10088aa025ae277b91f0b1",
       "postedAt": "2026-12-02T12:01:16.415Z"
+    },
+    "steam:5478710:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5478710:permanent_free:1",
+      "store": "steam",
+      "productId": "5478710",
+      "generation": 1,
+      "title": "EXOSECTOR",
+      "storeUrl": "https://store.steampowered.com/app/5478710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T15:01:19.995Z",
+      "lastSeenAt": "2026-12-02T15:01:19.995Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "途方もない規模の宇宙3D MMORPG。10,000の星系からなる永続的でシームレスな1つのゲームユニバースで、最大100,000人が同時にプレイ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T15:01:19.995Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『EXOSECTOR』\n✨ いつでも無料でプレイ\n\n途方もない規模の宇宙3D MMORPG。10,000の星系からなる永続的でシームレスな1つのゲームユニバースで、最大100,000人が同時にプレイ。\n\nhttps://store.steampowered.com/app/5478710/",
+        "attemptedAt": "2026-12-02T15:01:26.098Z",
+        "bufferPostId": "6b1032c640b7269fdfa6b27d",
+        "submittedAt": "2026-12-02T15:01:28.024Z",
+        "postedAt": "2026-12-02T15:01:28.024Z"
+      },
+      "bufferPostId": "6b1032c640b7269fdfa6b27d",
+      "postedAt": "2026-12-02T15:01:28.024Z"
+    },
+    "steam:5327320:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5327320:permanent_free:1",
+      "store": "steam",
+      "productId": "5327320",
+      "generation": 1,
+      "title": "Battles of Arunia",
+      "storeUrl": "https://store.steampowered.com/app/5327320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T15:01:19.995Z",
+      "lastSeenAt": "2026-12-02T15:01:19.995Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build an army of several different factions with different unique bonuses in a turn based tactical card game. Position your troops, manage action coins and play your Commander cards to change the battle. Collect cards, refine your deck and test your strategies against bots. Climb the ranks in PvP.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T15:01:19.995Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Battles of Arunia』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5327320/",
+        "attemptedAt": "2026-12-02T15:01:28.036Z",
+        "bufferPostId": "6b1032c857338ac70adb19a4",
+        "submittedAt": "2026-12-02T15:01:29.521Z",
+        "postedAt": "2026-12-02T15:01:29.521Z"
+      },
+      "bufferPostId": "6b1032c857338ac70adb19a4",
+      "postedAt": "2026-12-02T15:01:29.521Z"
+    },
+    "steam:5407750:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5407750:permanent_free:1",
+      "store": "steam",
+      "productId": "5407750",
+      "generation": 1,
+      "title": "Pointaway",
+      "storeUrl": "https://store.steampowered.com/app/5407750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T15:01:19.995Z",
+      "lastSeenAt": "2026-12-02T15:01:19.995Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Untangle a board of winding arrows, one click at a time. Find a clear path for each arrow and uncover the picture hidden beneath.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T15:01:19.995Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Pointaway』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5407750/",
+        "attemptedAt": "2026-12-02T15:01:29.533Z",
+        "bufferPostId": "6b1032c94a5b2d7f9f80fe37",
+        "submittedAt": "2026-12-02T15:01:30.910Z",
+        "postedAt": "2026-12-02T15:01:30.910Z"
+      },
+      "bufferPostId": "6b1032c94a5b2d7f9f80fe37",
+      "postedAt": "2026-12-02T15:01:30.910Z"
+    },
+    "steam:4809070:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4809070:permanent_free:1",
+      "store": "steam",
+      "productId": "4809070",
+      "generation": 1,
+      "title": "Idle Pixel Battle",
+      "storeUrl": "https://store.steampowered.com/app/4809070/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T15:01:19.995Z",
+      "lastSeenAt": "2026-12-02T15:01:19.995Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "戦利品と成長が楽しめるファンタジー系放置オートバトラーで、ヒーローのパーティを編成しよう。5つのバイオームを探索し、アーティファクトを集め、200種類を超えるアップグレードを解放。ランを自動化し、Ascendモードで新たな挑戦に立ち向かおう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T15:01:19.995Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Idle Pixel Battle』\n✨ いつでも無料でプレイ\n\n戦利品と成長が楽しめるファンタジー系放置オートバトラーで、ヒーローのパーティを編成しよう。5つのバイオームを探索し、アーティファクトを集め、200種類を超えるアップグレードを解放。…\n\nhttps://store.steampowered.com/app/4809070/",
+        "attemptedAt": "2026-12-02T15:01:30.923Z",
+        "bufferPostId": "6b1032cb40b7269fdfa6b5f3",
+        "submittedAt": "2026-12-02T15:01:32.582Z",
+        "postedAt": "2026-12-02T15:01:32.582Z"
+      },
+      "bufferPostId": "6b1032cb40b7269fdfa6b5f3",
+      "postedAt": "2026-12-02T15:01:32.582Z"
+    },
+    "steam:5252540:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5252540:permanent_free:1",
+      "store": "steam",
+      "productId": "5252540",
+      "generation": 1,
+      "title": "Days After",
+      "storeUrl": "https://store.steampowered.com/app/5252540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T15:01:19.995Z",
+      "lastSeenAt": "2026-12-02T15:01:19.995Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Scavenge a dying city, build your shelter, and craft weapons to survive the zombie apocalypse. Level up your hero, tame a loyal companion, and fight off raiders, wild beasts, and hordes of the infected in this open-world survival RPG.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T15:01:19.995Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Days After』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5252540/",
+        "attemptedAt": "2026-12-02T15:01:32.594Z",
+        "bufferPostId": "6b1032ccff593e8eb8a67869",
+        "submittedAt": "2026-12-02T15:01:34.002Z",
+        "postedAt": "2026-12-02T15:01:34.002Z"
+      },
+      "bufferPostId": "6b1032ccff593e8eb8a67869",
+      "postedAt": "2026-12-02T15:01:34.002Z"
+    },
+    "steam:5446180:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5446180:permanent_free:1",
+      "store": "steam",
+      "productId": "5446180",
+      "generation": 1,
+      "title": "モモクーマージ",
+      "storeUrl": "https://store.steampowered.com/app/5446180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T15:01:19.995Z",
+      "lastSeenAt": "2026-12-02T15:01:19.995Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "食べ物を落としてモモクーを生み、同じモモクーを合体させて排出する腸のパズルゲーム。6体のモモクーはそれぞれ排出効果が違い、次の食べ物を見てどこに置くかを決めるだけ。アカウント不要ですぐ開始、すべてのプレイヤーがひとつのランキングで競います。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T15:01:19.995Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『モモクーマージ』\n✨ いつでも無料でプレイ\n\n食べ物を落としてモモクーを生み、同じモモクーを合体させて排出する腸のパズルゲーム。6体のモモクーはそれぞれ排出効果が違い、次の食べ物を見てどこに置くかを決めるだけ。アカウント不要で…\n\nhttps://store.steampowered.com/app/5446180/",
+        "attemptedAt": "2026-12-02T15:01:34.014Z",
+        "bufferPostId": "6b1032ce4162fbf51d076eb9",
+        "submittedAt": "2026-12-02T15:01:35.483Z",
+        "postedAt": "2026-12-02T15:01:35.483Z"
+      },
+      "bufferPostId": "6b1032ce4162fbf51d076eb9",
+      "postedAt": "2026-12-02T15:01:35.483Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-02T12:01:09.252Z",
+    "lastSuccessfulScanAt": "2026-12-02T15:01:19.995Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29022,6 +29226,7 @@
       "4801520": "2026-10-15T15:01:06.493Z",
       "4802670": "2026-11-14T12:01:04.545Z",
       "4807880": "2026-10-16T09:01:06.129Z",
+      "4809070": "2026-12-02T15:01:19.995Z",
       "4813620": "2026-10-22T00:00:57.495Z",
       "4813930": "2026-11-03T09:01:07.048Z",
       "4818210": "2026-11-25T06:01:02.790Z",
@@ -29329,6 +29534,7 @@
       "5250500": "2026-10-16T21:01:03.467Z",
       "5252490": "2026-10-15T12:01:04.044Z",
       "5252510": "2026-10-14T15:30:36.000Z",
+      "5252540": "2026-12-02T15:01:19.995Z",
       "5253350": "2026-11-30T18:01:12.690Z",
       "5254090": "2026-10-23T18:01:08.113Z",
       "5255210": "2026-11-17T06:01:08.190Z",
@@ -29423,6 +29629,7 @@
       "5324400": "2026-11-20T06:01:06.206Z",
       "5325220": "2026-11-07T15:01:11.737Z",
       "5326340": "2026-10-31T15:01:00.614Z",
+      "5327320": "2026-12-02T15:01:19.995Z",
       "5328020": "2026-11-04T03:01:08.084Z",
       "5328820": "2026-10-16T18:01:10.079Z",
       "5329550": "2026-10-23T06:01:01.508Z",
@@ -29514,6 +29721,7 @@
       "5406780": "2026-11-28T15:01:05.698Z",
       "5407690": "2026-11-20T09:01:08.183Z",
       "5407720": "2026-11-26T15:01:17.545Z",
+      "5407750": "2026-12-02T15:01:19.995Z",
       "5407790": "2026-12-01T00:01:22.593Z",
       "5408030": "2026-11-15T06:01:04.768Z",
       "5409660": "2026-11-06T06:01:16.414Z",
@@ -29548,6 +29756,7 @@
       "5442520": "2026-11-03T21:01:10.649Z",
       "5442940": "2026-11-24T00:01:09.151Z",
       "5444230": "2026-12-01T03:01:09.694Z",
+      "5446180": "2026-12-02T15:01:19.995Z",
       "5446230": "2026-11-06T09:01:10.595Z",
       "5446260": "2026-11-10T15:01:08.654Z",
       "5446390": "2026-11-18T00:01:16.673Z",
@@ -29583,6 +29792,7 @@
       "5478080": "2026-11-21T18:01:06.068Z",
       "5478680": "2026-11-10T18:01:39.865Z",
       "5478700": "2026-11-15T09:01:06.193Z",
+      "5478710": "2026-12-02T15:01:19.995Z",
       "5479850": "2026-11-12T18:01:08.650Z",
       "5485060": "2026-11-13T15:01:22.449Z",
       "5485410": "2026-11-18T15:01:17.672Z",
