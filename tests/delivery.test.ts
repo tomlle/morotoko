@@ -16,6 +16,36 @@ const fresh = (): DeliveryState => ({
 const text = "無料配布🎁\nhttps://store.steampowered.com/app/100/";
 
 describe("durable Buffer delivery", () => {
+  it("recovers a manually sent old copy after the tracked retry was deleted", async () => {
+    const record: DeliveryState = {
+      ...fresh(),
+      status: "failed",
+      bufferPostId: "deleted-retry",
+      failedBufferPostIds: ["original"],
+    };
+    await deliverPost(
+      {
+        findPost: async (lookup) =>
+          lookup.id
+            ? undefined
+            : {
+                id: "original",
+                text,
+                status: "sent",
+                sentAt: "2026-10-09T01:00:00Z",
+              },
+        publishText: async () => {
+          throw new Error("Must not publish again");
+        },
+      },
+      record,
+      text,
+      async () => {},
+    );
+    assert.equal(record.status, "sent");
+    assert.equal(record.bufferPostId, "original");
+    assert.equal(record.postedAt, "2026-10-09T01:00:00Z");
+  });
   it("allows a later delivery after an explicitly rate-limited creation", async () => {
     const record = fresh();
     let creates = 0;
