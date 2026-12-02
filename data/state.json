@@ -3302,6 +3302,10 @@
     "steam:4074000:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4074000:permanent_free:1"
+    },
+    "steam:5475820:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5475820:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28131,19 +28135,22 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 7,
+      "postAttempts": 8,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
         "firstSeenAt": "2026-12-01T12:01:15.999Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『絶望ショッピング ZETSUBO SHOPPING』\n✨ いつでも無料でプレイ\n\n窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価…\n\nhttps://store.steampowered.com/app/5214360/",
-        "attemptedAt": "2026-12-01T12:01:27.670Z",
-        "bufferPostId": "6b0eb718d3a2bc2b537acac1",
-        "submittedAt": "2026-12-01T12:01:29.394Z",
-        "lastError": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+        "attemptedAt": "2026-12-02T09:01:09.399Z",
+        "lastError": "Buffer post 6b0fde550a296cf1966885ab failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
+        "failedBufferPostIds": [
+          "6b0eb718d3a2bc2b537acac1"
+        ],
+        "bufferPostId": "6b0fde550a296cf1966885ab",
+        "submittedAt": "2026-12-02T09:01:10.885Z"
       },
-      "bufferPostId": "6b0eb718d3a2bc2b537acac1",
-      "lastPostError": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+      "lastPostError": "Buffer post 6b0fde550a296cf1966885ab failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
+      "bufferPostId": "6b0fde550a296cf1966885ab"
     },
     "steam:5487050:permanent_free:1": {
       "kind": "permanent_free",
@@ -28654,11 +28661,41 @@
       },
       "bufferPostId": "6b0fb422667b9591ec15edd2",
       "postedAt": "2026-12-02T06:01:07.755Z"
+    },
+    "steam:5475820:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5475820:permanent_free:1",
+      "store": "steam",
+      "productId": "5475820",
+      "generation": 1,
+      "title": "Left Inside",
+      "storeUrl": "https://store.steampowered.com/app/5475820/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T09:01:07.153Z",
+      "lastSeenAt": "2026-12-02T09:01:07.153Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Left Inside is a room escape game taking place in a mysterious house. Awoke in an attic, you must find a way to escape using the objects hidden in the rooms.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T09:01:07.153Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Left Inside』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5475820/",
+        "attemptedAt": "2026-12-02T09:01:10.892Z",
+        "bufferPostId": "6b0fde576a53afa0e2e1d2d7",
+        "submittedAt": "2026-12-02T09:01:12.344Z",
+        "postedAt": "2026-12-02T09:01:12.344Z"
+      },
+      "bufferPostId": "6b0fde576a53afa0e2e1d2d7",
+      "postedAt": "2026-12-02T09:01:12.344Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-02T06:01:04.710Z",
+    "lastSuccessfulScanAt": "2026-12-02T09:01:07.153Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29506,6 +29543,7 @@
       "5473010": "2026-11-06T06:01:16.414Z",
       "5473320": "2026-11-14T18:01:03.320Z",
       "5475670": "2026-11-27T21:01:06.735Z",
+      "5475820": "2026-12-02T09:01:07.153Z",
       "5476640": "2026-11-11T21:01:10.292Z",
       "5478080": "2026-11-21T18:01:06.068Z",
       "5478680": "2026-11-10T18:01:39.865Z",
