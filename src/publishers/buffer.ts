@@ -370,6 +370,7 @@ export class BufferPublisher {
     id?: string;
     text: string;
     notBeforeAt: string;
+    excludeIds?: readonly string[];
   }): Promise<RecentBufferPost | undefined> {
     // Share the same snapshot (and in-flight request) across this batch.
     this.recentPosts ??= this.loadRecentPosts().catch((error: unknown) => {
@@ -377,7 +378,8 @@ export class BufferPublisher {
       throw error;
     });
     const posts = await this.recentPosts;
-    return [...this.createdPosts.values(), ...posts].find((post) => {
+    const matches = [...this.createdPosts.values(), ...posts].filter((post) => {
+      if (input.excludeIds?.includes(post.id)) return false;
       if (input.id) return post.id === input.id;
       const createdAt = Date.parse(post.createdAt ?? "");
       return (
@@ -386,6 +388,13 @@ export class BufferPublisher {
         createdAt >= Date.parse(input.notBeforeAt)
       );
     });
+    return (
+      matches.find((post) => post.status === "sent") ??
+      matches.find(
+        (post) => !["failed", "error", "notSent"].includes(post.status),
+      ) ??
+      matches[0]
+    );
   }
 
   private async loadOrganizationId(): Promise<string> {

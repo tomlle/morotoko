@@ -32,6 +32,7 @@ export interface DeliveryState {
   attemptedAt?: string;
   submittedAt?: string;
   bufferPostId?: string;
+  failedBufferPostIds?: string[];
   postedAt?: string;
   lastError?: string;
 }

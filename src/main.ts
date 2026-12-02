@@ -253,6 +253,7 @@ async function run(): Promise<number> {
           async () => {
             if (delivery.bufferPostId)
               campaign.endingReminderBufferPostId = delivery.bufferPostId;
+            else delete campaign.endingReminderBufferPostId;
             if (delivery.postedAt)
               campaign.endingReminderPostedAt = delivery.postedAt;
             await saveState(STATE_PATH, state);

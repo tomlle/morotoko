@@ -37,6 +37,26 @@ function publisher(posts: ReturnType<typeof post>[]) {
 }
 
 describe("campaign-specific Buffer recovery", () => {
+  it("excludes archived failures and prefers sent or queued copies over failures", async () => {
+    const { client } = publisher([
+      post({ id: "failed", status: "error" }),
+      post({ id: "queued", status: "pending" }),
+      post({ id: "sent" }),
+    ]);
+    const lookup = { text, notBeforeAt: "2026-10-09T00:00:00Z" };
+    assert.equal((await client.findPost(lookup))?.id, "sent");
+    assert.equal(
+      (await client.findPost({ ...lookup, excludeIds: ["sent"] }))?.id,
+      "queued",
+    );
+    assert.equal(
+      await client.findPost({
+        ...lookup,
+        excludeIds: ["sent", "queued", "failed"],
+      }),
+      undefined,
+    );
+  });
   it("rejects old generations, different announcement types and different channels", async () => {
     const { client } = publisher([
       post({ id: "old", createdAt: "2025-01-01T00:00:00Z" }),

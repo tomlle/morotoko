@@ -146,34 +146,127 @@ describe("durable Buffer delivery", () => {
     assert.equal(record.bufferPostId, "recovered");
   });
 
-  it("reports asynchronous failure without declaring delivery complete or creating duplicates", async () => {
+  it("recreates a confirmed failed post once and retains its old receipt", async () => {
     const record: DeliveryState = {
       ...fresh(),
       status: "submitted",
       bufferPostId: "accepted",
     };
-    await assert.rejects(
-      deliverPost(
-        {
-          findPost: async () => ({
-            id: "accepted",
-            status: "error",
-            text,
-            error: { message: "Daily posting limit reached" },
-          }),
-          publishText: async () => {
-            throw new Error("Must not create");
-          },
+    let creates = 0;
+    await deliverPost(
+      {
+        findPost: async (lookup) =>
+          lookup.excludeIds?.includes("accepted")
+            ? undefined
+            : {
+                id: "accepted",
+                status: "error",
+                text,
+                error: { message: "Daily posting limit reached" },
+              },
+        publishText: async () => {
+          creates++;
+          return { id: "replacement", status: "sent" };
         },
-        record,
-        text,
-        async () => {},
-      ),
-      /failed \(error\): Daily posting limit reached/u,
+      },
+      record,
+      text,
+      async () => {},
     );
-    assert.equal(record.status, "failed");
-    assert.equal(record.postedAt, undefined);
-    assert.match(record.lastError!, /Daily posting limit reached/u);
+    assert.equal(record.status, "sent");
+    assert.equal(record.bufferPostId, "replacement");
+    assert.deepEqual(record.failedBufferPostIds, ["accepted"]);
+    assert.equal(record.lastError, undefined);
+    assert.equal(creates, 1);
+  });
+
+  it("waits until the next batch after creation fails and retries at most once per batch", async () => {
+    const record = fresh();
+    let creates = 0;
+    const publisher = {
+      findPost: async (lookup: { id?: string }) =>
+        lookup.id
+          ? {
+              id: lookup.id,
+              status: "error",
+              text,
+            }
+          : undefined,
+      publishText: async () => ({
+        id: `attempt-${++creates}`,
+        status: "error",
+      }),
+    };
+    await assert.rejects(
+      deliverPost(publisher, record, text, async () => {}),
+      /next batch/u,
+    );
+    assert.equal(creates, 1);
+    await assert.rejects(
+      deliverPost(publisher, record, text, async () => {}),
+      /next batch/u,
+    );
+    assert.equal(creates, 2);
+    assert.deepEqual(record.failedBufferPostIds, ["attempt-1"]);
+    assert.equal(record.bufferPostId, "attempt-2");
+  });
+
+  it("recovers a manually sent replacement instead of duplicating a failed post", async () => {
+    const record: DeliveryState = {
+      ...fresh(),
+      status: "failed",
+      bufferPostId: "old",
+    };
+    await deliverPost(
+      {
+        findPost: async (lookup) =>
+          lookup.id
+            ? { id: "old", status: "error", text }
+            : { id: "manual", status: "sent", text },
+        publishText: async () => {
+          throw new Error("Must not duplicate manual recovery");
+        },
+      },
+      record,
+      text,
+      async () => {},
+    );
+    assert.equal(record.bufferPostId, "manual");
+    assert.equal(record.status, "sent");
+  });
+
+  it("preserves uncertainty and excludes the old receipt after a replacement timeout", async () => {
+    const record: DeliveryState = {
+      ...fresh(),
+      status: "failed",
+      bufferPostId: "old",
+    };
+    let creates = 0;
+    const publisher = {
+      findPost: async (lookup: {
+        id?: string;
+        excludeIds?: readonly string[];
+      }) => {
+        if (lookup.id) return { id: "old", status: "error", text };
+        assert.deepEqual(lookup.excludeIds, ["old"]);
+        return undefined;
+      },
+      publishText: async () => {
+        creates++;
+        throw new Error("Timeout");
+      },
+    };
+    await assert.rejects(
+      deliverPost(publisher, record, text, async () => {}),
+      /Timeout/u,
+    );
+    assert.equal(record.status, "uncertain");
+    assert.equal(record.bufferPostId, undefined);
+    await assert.rejects(
+      deliverPost(publisher, record, text, async () => {}),
+      /duplicate submission/u,
+    );
+    assert.equal(creates, 1);
   });
 
   it("does not resend a saved post ID missing from recent history", async () => {
@@ -197,6 +290,34 @@ describe("durable Buffer delivery", () => {
       /could not be confirmed/u,
     );
     assert.equal(record.status, "submitted");
+  });
+
+  it("keeps a failed receipt intact if the replacement history lookup fails", async () => {
+    const record: DeliveryState = {
+      ...fresh(),
+      status: "failed",
+      bufferPostId: "old",
+    };
+    await assert.rejects(
+      deliverPost(
+        {
+          findPost: async (lookup) => {
+            if (lookup.id) return { id: "old", status: "error", text };
+            throw new Error("History unavailable");
+          },
+          publishText: async () => {
+            throw new Error("Must not publish without history");
+          },
+        },
+        record,
+        text,
+        async () => {},
+      ),
+      /History unavailable/u,
+    );
+    assert.equal(record.status, "failed");
+    assert.equal(record.bufferPostId, "old");
+    assert.equal(record.failedBufferPostIds, undefined);
   });
 
   it("does not submit if the durable checkpoint fails", async () => {

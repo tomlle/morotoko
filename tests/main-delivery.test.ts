@@ -114,21 +114,40 @@ describe("entry-point delivery lifecycle", () => {
     }
   });
 
-  it("reports a later Buffer failure instead of silently marking success", async () => {
-    const root = await mkdtemp(join(tmpdir(), "radar-failed-"));
-    try {
-      assert.equal(execute(root, "queued").status, 0);
-      assert.equal(execute(root, "confirm-failed").status, 1);
-      assert.equal(
-        (await json(join(root, "data/state.json"))).campaigns["steam:100:1"]
-          .postStatus,
-        "failed",
-      );
-      assert.equal((await json(join(root, "buffer-mutations.json"))).length, 1);
-    } finally {
-      await rm(root, { recursive: true, force: true });
-    }
-  });
+  for (const paid of [false, true])
+    it(`automatically recovers a failed ${paid ? "paid transition" : "promotion"} in a later batch`, async () => {
+      const root = await mkdtemp(join(tmpdir(), "radar-failed-"));
+      try {
+        const path = join(
+          root,
+          paid ? "data/paid-transition-state.json" : "data/state.json",
+        );
+        const delivery = (state: any) =>
+          paid
+            ? state.products["steam:100"].event
+            : state.campaigns["steam:100:1"].delivery;
+        assert.equal(execute(root, "queued", paid).status, 0);
+        assert.equal(execute(root, "confirm-failed", paid).status, 0);
+        let saved = delivery(await json(path));
+        assert.equal(saved.status, "submitted");
+        assert.equal(saved.bufferPostId, "new-2");
+        assert.deepEqual(saved.failedBufferPostIds, ["new-1"]);
+        assert.equal(
+          (await json(join(root, "buffer-mutations.json"))).length,
+          2,
+        );
+        assert.equal(execute(root, "confirm", paid).status, 0);
+        saved = delivery(await json(path));
+        assert.equal(saved.status, "sent");
+        assert.equal(saved.bufferPostId, "new-2");
+        assert.equal(
+          (await json(join(root, "buffer-mutations.json"))).length,
+          2,
+        );
+      } finally {
+        await rm(root, { recursive: true, force: true });
+      }
+    });
   it("tracks a queued ending reminder and confirms it without reposting", async () => {
     const root = await mkdtemp(join(tmpdir(), "radar-reminder-"));
     try {
