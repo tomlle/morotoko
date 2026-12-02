@@ -379,7 +379,13 @@ export class BufferPublisher {
     });
     const posts = await this.recentPosts;
     const matches = [...this.createdPosts.values(), ...posts].filter((post) => {
-      if (input.excludeIds?.includes(post.id)) return false;
+      // An archived failure may have been manually saved and sent later.
+      // Exclude it only while it is still a confirmed failure.
+      if (
+        input.excludeIds?.includes(post.id) &&
+        ["failed", "error", "notSent"].includes(post.status)
+      )
+        return false;
       if (input.id) return post.id === input.id;
       const createdAt = Date.parse(post.createdAt ?? "");
       return (

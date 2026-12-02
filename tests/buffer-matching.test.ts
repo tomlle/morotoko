@@ -46,14 +46,13 @@ describe("campaign-specific Buffer recovery", () => {
     const lookup = { text, notBeforeAt: "2026-10-09T00:00:00Z" };
     assert.equal((await client.findPost(lookup))?.id, "sent");
     assert.equal(
-      (await client.findPost({ ...lookup, excludeIds: ["sent"] }))?.id,
-      "queued",
+      (await client.findPost({ ...lookup, excludeIds: ["sent", "failed"] }))
+        ?.id,
+      "sent",
     );
+    const onlyFailed = publisher([post({ id: "failed", status: "error" })]);
     assert.equal(
-      await client.findPost({
-        ...lookup,
-        excludeIds: ["sent", "queued", "failed"],
-      }),
+      await onlyFailed.client.findPost({ ...lookup, excludeIds: ["failed"] }),
       undefined,
     );
   });

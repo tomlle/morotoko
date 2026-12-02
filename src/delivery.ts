@@ -73,6 +73,21 @@ export async function deliverPost(
     if (record.bufferPostId) lookup.id = record.bufferPostId;
     let existing: RecentBufferPost | undefined =
       await publisher.findPost(lookup);
+    if (!existing && record.bufferPostId) {
+      // The tracked retry may have been deleted after an older copy was sent.
+      // Recover only an exact current-campaign sent/accepted copy, never create
+      // another post just because the tracked receipt disappeared.
+      const replacement = await publisher.findPost({
+        text: record.postText,
+        notBeforeAt: record.firstSeenAt,
+        excludeIds: record.failedBufferPostIds ?? [],
+      });
+      if (
+        replacement &&
+        !["failed", "error", "notSent"].includes(replacement.status)
+      )
+        existing = replacement;
+    }
     if (existing && ["failed", "error", "notSent"].includes(existing.status)) {
       // A server-confirmed failure can be recreated once in this batch. Keep
       // the old receipt so crash recovery never mistakes it for the new one.
