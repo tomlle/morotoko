@@ -3306,6 +3306,10 @@
     "steam:5475820:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5475820:permanent_free:1"
+    },
+    "steam:5578700:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5578700:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28135,22 +28139,23 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 8,
+      "postAttempts": 9,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
         "firstSeenAt": "2026-12-01T12:01:15.999Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『絶望ショッピング ZETSUBO SHOPPING』\n✨ いつでも無料でプレイ\n\n窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価…\n\nhttps://store.steampowered.com/app/5214360/",
-        "attemptedAt": "2026-12-02T09:01:09.399Z",
-        "lastError": "Buffer post 6b0fde550a296cf1966885ab failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
+        "attemptedAt": "2026-12-02T12:01:12.617Z",
+        "lastError": "Buffer post 6b100888ac2425ed993bf4e3 failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
         "failedBufferPostIds": [
-          "6b0eb718d3a2bc2b537acac1"
+          "6b0eb718d3a2bc2b537acac1",
+          "6b0fde550a296cf1966885ab"
         ],
-        "bufferPostId": "6b0fde550a296cf1966885ab",
-        "submittedAt": "2026-12-02T09:01:10.885Z"
+        "bufferPostId": "6b100888ac2425ed993bf4e3",
+        "submittedAt": "2026-12-02T12:01:14.172Z"
       },
-      "lastPostError": "Buffer post 6b0fde550a296cf1966885ab failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
-      "bufferPostId": "6b0fde550a296cf1966885ab"
+      "lastPostError": "Buffer post 6b100888ac2425ed993bf4e3 failed (error): Please reauthorize your channel connection.; delivery will be retried on the next batch",
+      "bufferPostId": "6b100888ac2425ed993bf4e3"
     },
     "steam:5487050:permanent_free:1": {
       "kind": "permanent_free",
@@ -28691,11 +28696,41 @@
       },
       "bufferPostId": "6b0fde576a53afa0e2e1d2d7",
       "postedAt": "2026-12-02T09:01:12.344Z"
+    },
+    "steam:5578700:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5578700:permanent_free:1",
+      "store": "steam",
+      "productId": "5578700",
+      "generation": 1,
+      "title": "Nobody Watching",
+      "storeUrl": "https://store.steampowered.com/app/5578700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T12:01:09.252Z",
+      "lastSeenAt": "2026-12-02T12:01:09.252Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Your inner child wants to kill you. A strategy game against cigarettes, sugar, coffee and beer.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T12:01:09.252Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Nobody Watching』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5578700/",
+        "attemptedAt": "2026-12-02T12:01:14.182Z",
+        "bufferPostId": "6b10088aa025ae277b91f0b1",
+        "submittedAt": "2026-12-02T12:01:16.415Z",
+        "postedAt": "2026-12-02T12:01:16.415Z"
+      },
+      "bufferPostId": "6b10088aa025ae277b91f0b1",
+      "postedAt": "2026-12-02T12:01:16.415Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-02T09:01:07.153Z",
+    "lastSuccessfulScanAt": "2026-12-02T12:01:09.252Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29608,6 +29643,7 @@
       "5572520": "2026-12-01T18:01:16.772Z",
       "5577110": "2026-11-27T03:01:10.348Z",
       "5578650": "2026-11-28T03:01:15.269Z",
+      "5578700": "2026-12-02T12:01:09.252Z",
       "5579870": "2026-11-27T03:01:10.348Z",
       "5584050": "2026-11-30T12:01:11.173Z",
       "5584920": "2026-11-28T00:01:07.706Z",
