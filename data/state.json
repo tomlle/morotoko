@@ -3298,6 +3298,10 @@
     "steam:3878980:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3878980:permanent_free:1"
+    },
+    "steam:4074000:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4074000:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28127,7 +28131,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 6,
+      "postAttempts": 7,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
@@ -28620,11 +28624,41 @@
       },
       "bufferPostId": "6b0f89f9667b9591ec04d05d",
       "postedAt": "2026-12-02T03:01:14.901Z"
+    },
+    "steam:4074000:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4074000:permanent_free:1",
+      "store": "steam",
+      "productId": "4074000",
+      "generation": 1,
+      "title": "Carouspell",
+      "storeUrl": "https://store.steampowered.com/app/4074000/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T06:01:04.710Z",
+      "lastSeenAt": "2026-12-02T06:01:04.710Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Carouspell is a dark fantasy roguelite bullet heaven where you wield revolving magic to slay hordes of monsters. Spin your Spell Chamber, collect ancient relics and assemble god-slaying combinations to survive the deepest pits of despair.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T06:01:04.710Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Carouspell』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4074000/",
+        "attemptedAt": "2026-12-02T06:01:06.425Z",
+        "bufferPostId": "6b0fb422667b9591ec15edd2",
+        "submittedAt": "2026-12-02T06:01:07.755Z",
+        "postedAt": "2026-12-02T06:01:07.755Z"
+      },
+      "bufferPostId": "6b0fb422667b9591ec15edd2",
+      "postedAt": "2026-12-02T06:01:07.755Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-02T03:01:08.723Z",
+    "lastSuccessfulScanAt": "2026-12-02T06:01:04.710Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -28749,6 +28783,7 @@
       "4026430": "2026-11-23T06:01:07.559Z",
       "4036370": "2026-10-22T12:01:30.927Z",
       "4054580": "2026-11-26T18:01:03.997Z",
+      "4074000": "2026-12-02T06:01:04.710Z",
       "4078690": "2026-11-18T15:01:17.672Z",
       "4079960": "2026-10-19T00:01:02.686Z",
       "4080860": "2026-10-14T15:30:36.000Z",
