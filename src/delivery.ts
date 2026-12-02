@@ -23,6 +23,7 @@ export function syncCampaignDelivery(campaign: CampaignState): void {
   if (!delivery) return;
   campaign.postStatus = delivery.status;
   if (delivery.bufferPostId) campaign.bufferPostId = delivery.bufferPostId;
+  else delete campaign.bufferPostId;
   if (delivery.postedAt) campaign.postedAt = delivery.postedAt;
   if (delivery.lastError) campaign.lastPostError = delivery.lastError;
   else delete campaign.lastPostError;
@@ -45,7 +46,7 @@ function recordPost(
   } else if (["failed", "error", "notSent"].includes(post.status)) {
     record.status = "failed";
     throw new Error(
-      `Buffer post ${post.id} failed (${post.status})${post.error?.message ? `: ${post.error.message}` : ""}; automatic duplicate submission is disabled`,
+      `Buffer post ${post.id} failed (${post.status})${post.error?.message ? `: ${post.error.message}` : ""}; delivery will be retried on the next batch`,
     );
   } else record.status = "submitted";
 }
@@ -59,13 +60,35 @@ export async function deliverPost(
   if (record.status === "sent") return "sent";
   record.postText ??= text;
   try {
-    const lookup: { id?: string; text: string; notBeforeAt: string } = {
+    const lookup: {
+      id?: string;
+      text: string;
+      notBeforeAt: string;
+      excludeIds?: readonly string[];
+    } = {
       text: record.postText,
       notBeforeAt: record.firstSeenAt,
+      excludeIds: record.failedBufferPostIds ?? [],
     };
     if (record.bufferPostId) lookup.id = record.bufferPostId;
-    const existing: RecentBufferPost | undefined =
+    let existing: RecentBufferPost | undefined =
       await publisher.findPost(lookup);
+    if (existing && ["failed", "error", "notSent"].includes(existing.status)) {
+      // A server-confirmed failure can be recreated once in this batch. Keep
+      // the old receipt so crash recovery never mistakes it for the new one.
+      const failedBufferPostIds = [
+        ...new Set([...(record.failedBufferPostIds ?? []), existing.id]),
+      ];
+      existing = await publisher.findPost({
+        text: record.postText,
+        notBeforeAt: record.firstSeenAt,
+        excludeIds: failedBufferPostIds,
+      });
+      record.failedBufferPostIds = failedBufferPostIds;
+      delete record.bufferPostId;
+      delete record.submittedAt;
+      record.status = "pending";
+    }
     if (existing) recordPost(record, existing);
     else {
       if (
