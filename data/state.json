@@ -3334,6 +3334,10 @@
     "steam:5446180:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5446180:permanent_free:1"
+    },
+    "steam:5115470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5115470:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28163,7 +28167,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 10,
+      "postAttempts": 11,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
@@ -28930,11 +28934,41 @@
       },
       "bufferPostId": "6b1032ce4162fbf51d076eb9",
       "postedAt": "2026-12-02T15:01:35.483Z"
+    },
+    "steam:5115470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5115470:permanent_free:1",
+      "store": "steam",
+      "productId": "5115470",
+      "generation": 1,
+      "title": "TASK: GOLIATH — The Last Organics",
+      "storeUrl": "https://store.steampowered.com/app/5115470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T18:01:13.331Z",
+      "lastSeenAt": "2026-12-02T18:01:13.331Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Earth belongs to the machines. Command ten cyber-operators through 1000 stages of automated warfare, forging gear, running research and holding sector gates for the last organics alive. Your squad keeps fighting while you sleep, because the war never stops.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T18:01:13.331Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『TASK: GOLIATH — The Last Organics』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5115470/",
+        "attemptedAt": "2026-12-02T18:01:17.360Z",
+        "bufferPostId": "6b105cedd500e15f136334a0",
+        "submittedAt": "2026-12-02T18:01:18.997Z",
+        "postedAt": "2026-12-02T18:01:18.997Z"
+      },
+      "bufferPostId": "6b105cedd500e15f136334a0",
+      "postedAt": "2026-12-02T18:01:18.997Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-02T15:01:19.995Z",
+    "lastSuccessfulScanAt": "2026-12-02T18:01:13.331Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29415,6 +29449,7 @@
       "5111880": "2026-11-06T06:01:16.414Z",
       "5112180": "2026-10-27T06:01:12.023Z",
       "5114130": "2026-10-17T12:01:03.272Z",
+      "5115470": "2026-12-02T18:01:13.331Z",
       "5115590": "2026-10-18T06:01:03.221Z",
       "5115660": "2026-11-16T21:01:09.959Z",
       "5117590": "2026-11-03T18:01:16.982Z",

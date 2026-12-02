@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46935333526",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-02T18:01:01.348Z",
+    "finishedAt": "2026-12-02T18:01:19.016Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46935333526"
+  },
+  "detection": {
+    "searched": 167,
+    "candidates": 18,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 17,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5115470",
+      "title": "TASK: GOLIATH — The Last Organics",
+      "storeUrl": "https://store.steampowered.com/app/5115470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5115470/16560b0c6dc12d6b95d1457e8e2f1b3ad2ede7c8/header.jpg?t=1796226118",
+      "officialDescription": "Earth belongs to the machines. Command ten cyber-operators through 1000 stages of automated warfare, forging gear, running research and holding sector gates for the last organics alive. Your squad keeps fighting while you sleep, because the war never stops."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5115470:permanent_free:1",
+      "productId": "5115470",
+      "title": "TASK: GOLIATH — The Last Organics",
+      "status": "sent",
+      "bufferPostId": "6b105cedd500e15f136334a0"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 11
+    }
+  ]
+}
