@@ -3282,6 +3282,22 @@
     "steam:5415090:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5415090:permanent_free:1"
+    },
+    "steam:5367660:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5367660:permanent_free:1"
+    },
+    "steam:5143140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5143140:permanent_free:1"
+    },
+    "steam:5540250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5540250:permanent_free:1"
+    },
+    "steam:3878980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3878980:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28111,7 +28127,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "failed",
-      "postAttempts": 5,
+      "postAttempts": 6,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
         "status": "failed",
@@ -28484,11 +28500,131 @@
       },
       "bufferPostId": "6b0f359ea060e5ae213458c4",
       "postedAt": "2026-12-01T21:01:20.431Z"
+    },
+    "steam:5367660:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5367660:permanent_free:1",
+      "store": "steam",
+      "productId": "5367660",
+      "generation": 1,
+      "title": "Dead Exodus",
+      "storeUrl": "https://store.steampowered.com/app/5367660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T03:01:08.723Z",
+      "lastSeenAt": "2026-12-02T03:01:08.723Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Land in a zombie-infested zone, fight your way to the primary objective, then fight your way out. Skills, loadouts, and your own customizable support squad will have your back along the way. Supports solo and co-op multiplayer, up to 16 players.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T03:01:08.723Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dead Exodus』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5367660/",
+        "attemptedAt": "2026-12-02T03:01:09.490Z",
+        "bufferPostId": "6b0f89f5f77e1a4f4aa5b514",
+        "submittedAt": "2026-12-02T03:01:10.806Z",
+        "postedAt": "2026-12-02T03:01:10.806Z"
+      },
+      "bufferPostId": "6b0f89f5f77e1a4f4aa5b514",
+      "postedAt": "2026-12-02T03:01:10.806Z"
+    },
+    "steam:5143140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5143140:permanent_free:1",
+      "store": "steam",
+      "productId": "5143140",
+      "generation": 1,
+      "title": "Treeworld: Sky Haven",
+      "storeUrl": "https://store.steampowered.com/app/5143140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T03:01:08.723Z",
+      "lastSeenAt": "2026-12-02T03:01:08.723Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build your dream squad and unwind in a whimsical floating-island world! Treeworld: Sky Haven is a cozy idle RPG where you assemble cute heroes, gear up your party, conquer mysterious mazes, and progress effortlessly—even while you relax.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T03:01:08.723Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Treeworld: Sky Haven』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5143140/",
+        "attemptedAt": "2026-12-02T03:01:10.816Z",
+        "bufferPostId": "6b0f89f64d8d8b8a735a2348",
+        "submittedAt": "2026-12-02T03:01:12.211Z",
+        "postedAt": "2026-12-02T03:01:12.211Z"
+      },
+      "bufferPostId": "6b0f89f64d8d8b8a735a2348",
+      "postedAt": "2026-12-02T03:01:12.211Z"
+    },
+    "steam:5540250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5540250:permanent_free:1",
+      "store": "steam",
+      "productId": "5540250",
+      "generation": 1,
+      "title": "Frontlines: World in Conflict",
+      "storeUrl": "https://store.steampowered.com/app/5540250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T03:01:08.723Z",
+      "lastSeenAt": "2026-12-02T03:01:08.723Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Command armies across a detailed 3D war table. Capture territories, secure bonus regions and outplan rival commanders in six-player online battles, solo skirmishes and guided training. Choose your rules, customise your commander and conquer the world.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T03:01:08.723Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Frontlines: World in Conflict』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5540250/",
+        "attemptedAt": "2026-12-02T03:01:12.221Z",
+        "bufferPostId": "6b0f89f8a547c92df836a8f7",
+        "submittedAt": "2026-12-02T03:01:13.508Z",
+        "postedAt": "2026-12-02T03:01:13.508Z"
+      },
+      "bufferPostId": "6b0f89f8a547c92df836a8f7",
+      "postedAt": "2026-12-02T03:01:13.508Z"
+    },
+    "steam:3878980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3878980:permanent_free:1",
+      "store": "steam",
+      "productId": "3878980",
+      "generation": 1,
+      "title": "Waterjacked!",
+      "storeUrl": "https://store.steampowered.com/app/3878980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-02T03:01:08.723Z",
+      "lastSeenAt": "2026-12-02T03:01:08.723Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Waterjacked! is a turn-based roguelike where you are a gunslinging succulent chosen to wield the GRID. Uncover destructive combos and develop clever strategies from an assortment of Modules, Augments, and Herbals to push back the invading robots from The Valley.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-02T03:01:08.723Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Waterjacked!』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3878980/",
+        "attemptedAt": "2026-12-02T03:01:13.518Z",
+        "bufferPostId": "6b0f89f9667b9591ec04d05d",
+        "submittedAt": "2026-12-02T03:01:14.901Z",
+        "postedAt": "2026-12-02T03:01:14.901Z"
+      },
+      "bufferPostId": "6b0f89f9667b9591ec04d05d",
+      "postedAt": "2026-12-02T03:01:14.901Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-02T00:01:14.163Z",
+    "lastSuccessfulScanAt": "2026-12-02T03:01:08.723Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -28595,6 +28731,7 @@
       "3851950": "2026-10-31T03:11:06.746Z",
       "3858540": "2026-10-14T15:30:36.000Z",
       "3873120": "2026-11-02T15:01:13.453Z",
+      "3878980": "2026-12-02T03:01:08.723Z",
       "3918850": "2026-11-24T18:01:08.103Z",
       "3920400": "2026-11-20T15:01:27.184Z",
       "3923300": "2026-10-14T15:30:36.000Z",
@@ -28988,6 +29125,7 @@
       "5138130": "2026-11-08T12:01:09.576Z",
       "5138180": "2026-10-14T15:30:36.000Z",
       "5142000": "2026-11-11T00:01:08.109Z",
+      "5143140": "2026-12-02T03:01:08.723Z",
       "5144300": "2026-10-14T15:30:36.000Z",
       "5151020": "2026-11-17T15:01:11.620Z",
       "5156550": "2026-10-21T06:00:58.776Z",
@@ -29222,6 +29360,7 @@
       "5366850": "2026-11-19T21:01:06.896Z",
       "5367090": "2026-11-01T12:01:00.497Z",
       "5367650": "2026-10-27T09:01:03.509Z",
+      "5367660": "2026-12-02T03:01:08.723Z",
       "5369820": "2026-11-09T18:01:24.470Z",
       "5371290": "2026-11-07T12:38:12.800Z",
       "5371940": "2026-10-23T00:01:04.971Z",
@@ -29380,6 +29519,7 @@
       "5533130": "2026-11-20T15:01:27.184Z",
       "5533560": "2026-11-24T03:01:13.098Z",
       "5536390": "2026-11-30T18:01:12.690Z",
+      "5540250": "2026-12-02T03:01:08.723Z",
       "5541800": "2026-11-17T09:01:05.156Z",
       "5547370": "2026-11-30T09:01:06.492Z",
       "5549620": "2026-12-01T09:01:16.360Z",

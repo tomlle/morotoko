@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46799353046",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-02T03:00:57.051Z",
+    "finishedAt": "2026-12-02T03:01:14.921Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46799353046"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 20,
+    "verified": 4,
+    "newPromotions": 4,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5367660",
+      "title": "Dead Exodus",
+      "storeUrl": "https://store.steampowered.com/app/5367660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367660/1f1fed1d7ff9bc76a7fb6e931f49f1799446fc91/header.jpg?t=1796178665",
+      "officialDescription": "Land in a zombie-infested zone, fight your way to the primary objective, then fight your way out. Skills, loadouts, and your own customizable support squad will have your back along the way. Supports solo and co-op multiplayer, up to 16 players."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5143140",
+      "title": "Treeworld: Sky Haven",
+      "storeUrl": "https://store.steampowered.com/app/5143140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143140/eb50bf7bef68ba25bda50e1a5b7100e9c665c9cd/header.jpg?t=1796179946",
+      "officialDescription": "Build your dream squad and unwind in a whimsical floating-island world! Treeworld: Sky Haven is a cozy idle RPG where you assemble cute heroes, gear up your party, conquer mysterious mazes, and progress effortlessly—even while you relax."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5540250",
+      "title": "Frontlines: World in Conflict",
+      "storeUrl": "https://store.steampowered.com/app/5540250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540250/7ab13fafacf80d50dd0a0731d07893cba2bcf029/header.jpg?t=1796172213",
+      "officialDescription": "Command armies across a detailed 3D war table. Capture territories, secure bonus regions and outplan rival commanders in six-player online battles, solo skirmishes and guided training. Choose your rules, customise your commander and conquer the world."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3878980",
+      "title": "Waterjacked!",
+      "storeUrl": "https://store.steampowered.com/app/3878980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3878980/527d80735847a788f9538a880a264658b94446ec/header.jpg?t=1796170141",
+      "officialDescription": "Waterjacked! is a turn-based roguelike where you are a gunslinging succulent chosen to wield the GRID. Uncover destructive combos and develop clever strategies from an assortment of Modules, Augments, and Herbals to push back the invading robots from The Valley."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5367660:permanent_free:1",
+      "productId": "5367660",
+      "title": "Dead Exodus",
+      "status": "sent",
+      "bufferPostId": "6b0f89f5f77e1a4f4aa5b514"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5143140:permanent_free:1",
+      "productId": "5143140",
+      "title": "Treeworld: Sky Haven",
+      "status": "sent",
+      "bufferPostId": "6b0f89f64d8d8b8a735a2348"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5540250:permanent_free:1",
+      "productId": "5540250",
+      "title": "Frontlines: World in Conflict",
+      "status": "sent",
+      "bufferPostId": "6b0f89f8a547c92df836a8f7"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3878980:permanent_free:1",
+      "productId": "3878980",
+      "title": "Waterjacked!",
+      "status": "sent",
+      "bufferPostId": "6b0f89f9667b9591ec04d05d"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer post 6b0eb718d3a2bc2b537acac1 failed (error): Please reauthorize your channel connection.; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 6
+    }
+  ]
+}
