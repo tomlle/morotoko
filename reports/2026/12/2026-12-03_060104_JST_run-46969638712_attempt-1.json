@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "46969638712",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-02T21:01:04.354Z",
+    "finishedAt": "2026-12-02T21:01:20.514Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/46969638712"
+  },
+  "detection": {
+    "searched": 167,
+    "candidates": 17,
+    "verified": 0,
+    "newPromotions": 0,
+    "knownPromotions": 0,
+    "excluded": 17,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 0,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5214360",
+      "retryCount": 12
+    }
+  ]
+}
