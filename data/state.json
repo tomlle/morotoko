@@ -3338,6 +3338,14 @@
     "steam:5115470:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5115470:permanent_free:1"
+    },
+    "steam:4842820:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4842820:permanent_free:1"
+    },
+    "steam:4950970:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4950970:permanent_free:1"
     }
   },
   "campaigns": {
@@ -28964,11 +28972,71 @@
       },
       "bufferPostId": "6b105cedd500e15f136334a0",
       "postedAt": "2026-12-02T18:01:18.997Z"
+    },
+    "steam:4842820:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4842820:permanent_free:1",
+      "store": "steam",
+      "productId": "4842820",
+      "generation": 1,
+      "title": "深淵戰紀：地下城",
+      "storeUrl": "https://store.steampowered.com/app/4842820/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T03:01:16.293Z",
+      "lastSeenAt": "2026-12-03T03:01:16.293Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "《深淵戰紀：地下城》是一款主打硬派街機打擊感的 2D 橫版捲軸動作格鬥網遊（MMOACT）。重返冒險初啟的大陸，集結多元職業勇士，深入危機四伏的深淵地下城，探尋神秘天空之城、勇登天界周旋各大勢力！浮空連招、副本開荒、熱血 PVP——這一次，真的能打！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T03:01:16.293Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『深淵戰紀：地下城』\n✨ いつでも無料でプレイ\n\n《深淵戰紀：地下城》是一款主打硬派街機打擊感的 2D 橫版捲軸動作格鬥網遊（MMOACT）。重返冒險初啟的大陸，集結多元職業勇士，深入危機四伏的深淵地下城，探尋神秘天空之城、勇登天界周旋各…\n\nhttps://store.steampowered.com/app/4842820/",
+        "attemptedAt": "2026-12-03T03:01:18.056Z",
+        "bufferPostId": "6b10db7e29c7a3183cc365be",
+        "submittedAt": "2026-12-03T03:01:19.469Z",
+        "postedAt": "2026-12-03T03:01:19.469Z"
+      },
+      "bufferPostId": "6b10db7e29c7a3183cc365be",
+      "postedAt": "2026-12-03T03:01:19.469Z"
+    },
+    "steam:4950970:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4950970:permanent_free:1",
+      "store": "steam",
+      "productId": "4950970",
+      "generation": 1,
+      "title": "MORS",
+      "storeUrl": "https://store.steampowered.com/app/4950970/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T03:01:16.293Z",
+      "lastSeenAt": "2026-12-03T03:01:16.293Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Every evening the note said tomorrow, for fifty years, and every morning the tree was still there. So Vladimir and Estragon cut it down, built a rocket from it, an oil drum and a painted can, and flew to Mars to build a factory: mining, belts, machines. Godot, presumably, is late.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T03:01:16.293Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MORS』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4950970/",
+        "attemptedAt": "2026-12-03T03:01:19.482Z",
+        "bufferPostId": "6b10db7ff2ff418fa8a38600",
+        "submittedAt": "2026-12-03T03:01:20.914Z",
+        "postedAt": "2026-12-03T03:01:20.914Z"
+      },
+      "bufferPostId": "6b10db7ff2ff418fa8a38600",
+      "postedAt": "2026-12-03T03:01:20.914Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-03T00:43:50.283Z",
+    "lastSuccessfulScanAt": "2026-12-03T03:01:16.293Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29270,6 +29338,7 @@
       "4833750": "2026-11-13T09:01:08.396Z",
       "4836460": "2026-10-28T15:01:16.098Z",
       "4838950": "2026-11-12T15:01:10.708Z",
+      "4842820": "2026-12-03T03:01:16.293Z",
       "4843280": "2026-10-14T15:30:36.000Z",
       "4843460": "2026-11-06T06:01:16.414Z",
       "4843600": "2026-11-06T06:01:16.414Z",
@@ -29331,6 +29400,7 @@
       "4946790": "2026-11-26T09:01:04.504Z",
       "4947000": "2026-11-22T03:01:13.730Z",
       "4949930": "2026-10-26T18:01:07.648Z",
+      "4950970": "2026-12-03T03:01:16.293Z",
       "4952940": "2026-11-15T18:01:15.376Z",
       "4952950": "2026-10-15T18:01:01.152Z",
       "4956060": "2026-10-14T21:01:00.572Z",
