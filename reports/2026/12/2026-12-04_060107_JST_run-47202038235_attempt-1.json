@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47202038235",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-03T21:01:07.076Z",
+    "finishedAt": "2026-12-03T21:01:26.878Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47202038235"
+  },
+  "detection": {
+    "searched": 163,
+    "candidates": 18,
+    "verified": 7,
+    "newPromotions": 5,
+    "knownPromotions": 2,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5040580",
+      "title": "おやすみ冒険隊-ボクと最後の夏休み-",
+      "storeUrl": "https://store.steampowered.com/app/5040580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040580/22042ab508e7b61af2fa6312ff6d8c68b73bce3a/header_japanese.jpg?t=1796330127",
+      "officialDescription": "懐かしくて温かくてちょっぴり切ない…… 少年少女たちによる、ひと夏のジュブナイルRPG！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4546740",
+      "title": "INDOORS: Trespasser",
+      "storeUrl": "https://store.steampowered.com/app/4546740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4546740/cb5bb056a760d6c292d276ac17cf5253ead96ba1/header.jpg?t=1796324455",
+      "officialDescription": "May 7th, 1951. Five days after the Alston family vanished inside their manor. Local policeman Lucas Smith, never returned from his investigation. Now, his son breaks in to continue the investigation in this short horror and detective escape room."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5079520",
+      "title": "The Cup: Creature Card Battler",
+      "storeUrl": "https://store.steampowered.com/app/5079520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5079520/751cb5ea6ab9c05c05cf08ebf81725fe9d577b4c/header.jpg?t=1796321710",
+      "officialDescription": "A free creature card battler and roguelike deckbuilder with the dice printed on the cards. Draft real North American animals and a few cryptids, take THE ROAD alone or with the House at your side, or fight live 1v1 while the booth calls every roll."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5271570",
+      "title": "1,000,000 Lentils & Ashes",
+      "storeUrl": "https://store.steampowered.com/app/5271570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5271570/c1307639d74eb9fb2904b2c4c6c0af916ff6af0a/header.jpg?t=1796314944",
+      "officialDescription": "レンズ豆と灰を分ける。手作業で。100万個のアイテム、2つの投入口、そしてあなた。正しく仕分けるたびに、終わりへほんの少し近づく、ミニマルな一人称視点のゲームです。幸運を。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5394800",
+      "title": "Glovebound",
+      "storeUrl": "https://store.steampowered.com/app/5394800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394800/0eb97acf400d7f2f7e8097217b415977385cfefb/header.jpg?t=1796243194",
+      "officialDescription": "GloveBound is a small top-down action adventure where you punch monsters, swap between different gloves, break through obstacles, and fight your way through a colorful world full of strange creatures."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "FPS",
+        "SF",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5271570:permanent_free:1",
+      "productId": "5271570",
+      "title": "1,000,000 Lentils & Ashes",
+      "status": "sent",
+      "bufferPostId": "6b11d89d1dec44d6e18616d6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5040580:permanent_free:1",
+      "productId": "5040580",
+      "title": "おやすみ冒険隊-ボクと最後の夏休み-",
+      "status": "sent",
+      "bufferPostId": "6b11d89f1dec44d6e18617cc"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4546740:permanent_free:1",
+      "productId": "4546740",
+      "title": "INDOORS: Trespasser",
+      "status": "sent",
+      "bufferPostId": "6b11d8a0f5181b764b4f2092"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5079520:permanent_free:1",
+      "productId": "5079520",
+      "title": "The Cup: Creature Card Battler",
+      "status": "sent",
+      "bufferPostId": "6b11d8a2f5181b764b4f2259"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5394800:permanent_free:1",
+      "productId": "5394800",
+      "title": "Glovebound",
+      "status": "sent",
+      "bufferPostId": "6b11d8a4f5181b764b4f23f5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:1268750:temporary_play:1",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "status": "sent",
+      "bufferPostId": "6b11d8a598a563bcf18d8636"
+    }
+  ],
+  "errors": []
+}
