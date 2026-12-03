@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47005591713",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-03T00:43:38.630Z",
+    "finishedAt": "2026-12-03T00:43:50.799Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47005591713"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 16,
+    "verified": 0,
+    "newPromotions": 0,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5214360:permanent_free:1",
+      "productId": "5214360",
+      "title": "絶望ショッピング ZETSUBO SHOPPING",
+      "status": "sent",
+      "bufferPostId": "6b0eb718d3a2bc2b537acac1"
+    }
+  ],
+  "errors": []
+}

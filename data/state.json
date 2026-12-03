@@ -28166,24 +28166,24 @@
       "lastSeenAt": "2026-12-01T12:01:15.999Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "failed",
-      "postAttempts": 13,
+      "postStatus": "sent",
+      "postAttempts": 14,
       "officialDescription": "窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価な食料、簡易お香、そして……",
       "delivery": {
-        "status": "failed",
+        "status": "sent",
         "firstSeenAt": "2026-12-01T12:01:15.999Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『絶望ショッピング ZETSUBO SHOPPING』\n✨ いつでも無料でプレイ\n\n窓もドアもない部屋で目が覚める。外と繋がっているのは、通販サイト「ZETSUBO.com」だけ。 毎日支給される僅かな金で、水と食料を買う。契約は30日。 商品は、飲料水、安価…\n\nhttps://store.steampowered.com/app/5214360/",
         "attemptedAt": "2026-12-02T12:01:12.617Z",
-        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
         "failedBufferPostIds": [
           "6b0eb718d3a2bc2b537acac1",
           "6b0fde550a296cf1966885ab"
         ],
-        "bufferPostId": "6b100888ac2425ed993bf4e3",
-        "submittedAt": "2026-12-02T12:01:14.172Z"
+        "bufferPostId": "6b0eb718d3a2bc2b537acac1",
+        "submittedAt": "2026-12-02T12:01:14.172Z",
+        "postedAt": "2026-12-02T12:10:22.224Z"
       },
-      "lastPostError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
-      "bufferPostId": "6b100888ac2425ed993bf4e3"
+      "bufferPostId": "6b0eb718d3a2bc2b537acac1",
+      "postedAt": "2026-12-02T12:10:22.224Z"
     },
     "steam:5487050:permanent_free:1": {
       "kind": "permanent_free",
@@ -28968,7 +28968,7 @@
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-03T00:01:18.965Z",
+    "lastSuccessfulScanAt": "2026-12-03T00:43:50.283Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
