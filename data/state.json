@@ -3358,6 +3358,22 @@
     "steam:5166830:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5166830:permanent_free:1"
+    },
+    "steam:2865190:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2865190:permanent_free:1"
+    },
+    "steam:5473030:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5473030:permanent_free:1"
+    },
+    "steam:2691250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2691250:permanent_free:1"
+    },
+    "steam:5022160:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5022160:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29134,11 +29150,131 @@
       },
       "bufferPostId": "6b115a13366e19fadbbe0080",
       "postedAt": "2026-12-03T12:01:24.853Z"
+    },
+    "steam:2865190:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2865190:permanent_free:1",
+      "store": "steam",
+      "productId": "2865190",
+      "generation": 1,
+      "title": "The Time Game",
+      "storeUrl": "https://store.steampowered.com/app/2865190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T15:01:19.874Z",
+      "lastSeenAt": "2026-12-03T15:01:19.874Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "タイムゲーム(The Time Game)は、時間のルールを捻じ曲げて相手を出し抜く、複雑な戦略カードゲームです。一人でも、友達とオンラインでも遊べます。 このゲームはスタックを使用し、プレイヤーはそこにカードを出すか、パスするかを選びます。全員がパスすると、すべての効果が発動し、エージェントたちが時間の中で前進します。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T15:01:19.874Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Time Game』\n✨ いつでも無料でプレイ\n\nタイムゲーム(The Time Game)は、時間のルールを捻じ曲げて相手を出し抜く、複雑な戦略カードゲームです。一人でも、友達とオンラインでも遊べます。 このゲームはスタックを使用し、プレイヤー…\n\nhttps://store.steampowered.com/app/2865190/",
+        "attemptedAt": "2026-12-03T15:01:22.002Z",
+        "bufferPostId": "6b118442b513ce20872aaab2",
+        "submittedAt": "2026-12-03T15:01:23.906Z",
+        "postedAt": "2026-12-03T15:01:23.906Z"
+      },
+      "bufferPostId": "6b118442b513ce20872aaab2",
+      "postedAt": "2026-12-03T15:01:23.906Z"
+    },
+    "steam:5473030:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5473030:permanent_free:1",
+      "store": "steam",
+      "productId": "5473030",
+      "generation": 1,
+      "title": "Muchi",
+      "storeUrl": "https://store.steampowered.com/app/5473030/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T15:01:19.874Z",
+      "lastSeenAt": "2026-12-03T15:01:19.874Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Muchiは、いつもの画面をちょっと居心地よくしてくれる、基本プレイ無料のデスクトップペットです。なでたり、ごはんや水をあげたり、小さな庭を育てたり。ひと息つきたいときは、ミニゲームで一緒に遊びましょう。あなたのそばでお散歩したり、遊んだり、お昼寝したりするMuchiと、毎日の合間にのんびり過ごせます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T15:01:19.874Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Muchi』\n✨ いつでも無料でプレイ\n\nMuchiは、いつもの画面をちょっと居心地よくしてくれる、基本プレイ無料のデスクトップペットです。なでたり、ごはんや水をあげたり、小さな庭を育てたり。ひと息つきたいときは、ミニゲームで一緒に遊び…\n\nhttps://store.steampowered.com/app/5473030/",
+        "attemptedAt": "2026-12-03T15:01:23.916Z",
+        "bufferPostId": "6b11844450865cf0574985fd",
+        "submittedAt": "2026-12-03T15:01:25.574Z",
+        "postedAt": "2026-12-03T15:01:25.574Z"
+      },
+      "bufferPostId": "6b11844450865cf0574985fd",
+      "postedAt": "2026-12-03T15:01:25.574Z"
+    },
+    "steam:2691250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2691250:permanent_free:1",
+      "store": "steam",
+      "productId": "2691250",
+      "generation": 1,
+      "title": "Ultra Kingdoms",
+      "storeUrl": "https://store.steampowered.com/app/2691250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T15:01:19.874Z",
+      "lastSeenAt": "2026-12-03T15:01:19.874Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Ultra Kingdoms is a popular online multiverse metaverse, combining MMORPG and P2E capability where players can build and manage their own kingdoms, explore vast lands, and interact with other players in real-time. It's known for its stunning graphics and engaging gameplay.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T15:01:19.874Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Ultra Kingdoms』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2691250/",
+        "attemptedAt": "2026-12-03T15:01:25.594Z",
+        "bufferPostId": "6b1184450e91d24230d6f201",
+        "submittedAt": "2026-12-03T15:01:27.204Z",
+        "postedAt": "2026-12-03T15:01:27.204Z"
+      },
+      "bufferPostId": "6b1184450e91d24230d6f201",
+      "postedAt": "2026-12-03T15:01:27.204Z"
+    },
+    "steam:5022160:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5022160:permanent_free:1",
+      "store": "steam",
+      "productId": "5022160",
+      "generation": 1,
+      "title": "Vesper Observatory",
+      "storeUrl": "https://store.steampowered.com/app/5022160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T15:01:19.874Z",
+      "lastSeenAt": "2026-12-03T15:01:19.874Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "基本プレイ無料のヴィクトリア朝スチームパンク・パーティーRPG。見捨てられた天文台を目覚めさせ、昇華形態を持つ10人のヒーローを集め、ヴェールの向こうにある13の世界へ。ソロでも、フレンドとの協力プレイでも。すべてのヒーローはプレイで入手できます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T15:01:19.874Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Vesper Observatory』\n✨ いつでも無料でプレイ\n\n基本プレイ無料のヴィクトリア朝スチームパンク・パーティーRPG。見捨てられた天文台を目覚めさせ、昇華形態を持つ10人のヒーローを集め、ヴェールの向こうにある13の世界へ。ソロでも、フ…\n\nhttps://store.steampowered.com/app/5022160/",
+        "attemptedAt": "2026-12-03T15:01:27.221Z",
+        "bufferPostId": "6b118447856820aba064f16f",
+        "submittedAt": "2026-12-03T15:01:28.782Z",
+        "postedAt": "2026-12-03T15:01:28.782Z"
+      },
+      "bufferPostId": "6b118447856820aba064f16f",
+      "postedAt": "2026-12-03T15:01:28.782Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-03T12:01:19.727Z",
+    "lastSuccessfulScanAt": "2026-12-03T15:01:19.874Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29178,9 +29314,11 @@
       "2551970": "2026-10-26T18:01:07.648Z",
       "2582880": "2026-10-21T12:01:06.252Z",
       "2622100": "2026-10-28T03:01:23.689Z",
+      "2691250": "2026-12-03T15:01:19.874Z",
       "2700640": "2026-10-28T15:01:16.098Z",
       "2716120": "2026-11-24T21:01:16.703Z",
       "2772070": "2026-11-14T21:01:09.395Z",
+      "2865190": "2026-12-03T15:01:19.874Z",
       "2902720": "2026-10-14T15:30:36.000Z",
       "2906990": "2026-10-23T12:01:18.754Z",
       "2919410": "2026-11-20T21:01:15.221Z",
@@ -29557,6 +29695,7 @@
       "5021380": "2026-10-14T15:30:36.000Z",
       "5021400": "2026-10-14T15:30:36.000Z",
       "5021660": "2026-11-10T12:01:08.585Z",
+      "5022160": "2026-12-03T15:01:19.874Z",
       "5023780": "2026-10-14T15:30:36.000Z",
       "5027890": "2026-11-18T00:01:16.673Z",
       "5032040": "2026-11-21T06:01:07.566Z",
@@ -29995,6 +30134,7 @@
       "5471210": "2026-11-20T06:01:06.206Z",
       "5472990": "2026-11-19T18:01:18.855Z",
       "5473010": "2026-11-06T06:01:16.414Z",
+      "5473030": "2026-12-03T15:01:19.874Z",
       "5473320": "2026-11-14T18:01:03.320Z",
       "5475670": "2026-11-27T21:01:06.735Z",
       "5475820": "2026-12-02T09:01:07.153Z",

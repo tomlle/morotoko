@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47133372227",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-03T15:01:09.171Z",
+    "finishedAt": "2026-12-03T15:01:28.808Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47133372227"
+  },
+  "detection": {
+    "searched": 166,
+    "candidates": 20,
+    "verified": 4,
+    "newPromotions": 4,
+    "knownPromotions": 0,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2865190",
+      "title": "The Time Game",
+      "storeUrl": "https://store.steampowered.com/app/2865190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2865190/b8313efc656d45228f3e2d341d35f18a17e22f86/header.jpg?t=1796309419",
+      "officialDescription": "タイムゲーム(The Time Game)は、時間のルールを捻じ曲げて相手を出し抜く、複雑な戦略カードゲームです。一人でも、友達とオンラインでも遊べます。 このゲームはスタックを使用し、プレイヤーはそこにカードを出すか、パスするかを選びます。全員がパスすると、すべての効果が発動し、エージェントたちが時間の中で前進します。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5473030",
+      "title": "Muchi",
+      "storeUrl": "https://store.steampowered.com/app/5473030/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5473030/7d842c592f3f739ea7b58cd6035d46d8dff022f8/header.jpg?t=1796309101",
+      "officialDescription": "Muchiは、いつもの画面をちょっと居心地よくしてくれる、基本プレイ無料のデスクトップペットです。なでたり、ごはんや水をあげたり、小さな庭を育てたり。ひと息つきたいときは、ミニゲームで一緒に遊びましょう。あなたのそばでお散歩したり、遊んだり、お昼寝したりするMuchiと、毎日の合間にのんびり過ごせます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2691250",
+      "title": "Ultra Kingdoms",
+      "storeUrl": "https://store.steampowered.com/app/2691250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2691250/35e6a49c620c93bdfb71a4b755d4410c90ba53a2/header.jpg?t=1796308318",
+      "officialDescription": "Ultra Kingdoms is a popular online multiverse metaverse, combining MMORPG and P2E capability where players can build and manage their own kingdoms, explore vast lands, and interact with other players in real-time. It's known for its stunning graphics and engaging gameplay."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5022160",
+      "title": "Vesper Observatory",
+      "storeUrl": "https://store.steampowered.com/app/5022160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022160/9169682ee1568eccb35b824933d62a84a6a346b6/header.jpg?t=1796304223",
+      "officialDescription": "基本プレイ無料のヴィクトリア朝スチームパンク・パーティーRPG。見捨てられた天文台を目覚めさせ、昇華形態を持つ10人のヒーローを集め、ヴェールの向こうにある13の世界へ。ソロでも、フレンドとの協力プレイでも。すべてのヒーローはプレイで入手できます。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2865190:permanent_free:1",
+      "productId": "2865190",
+      "title": "The Time Game",
+      "status": "sent",
+      "bufferPostId": "6b118442b513ce20872aaab2"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5473030:permanent_free:1",
+      "productId": "5473030",
+      "title": "Muchi",
+      "status": "sent",
+      "bufferPostId": "6b11844450865cf0574985fd"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2691250:permanent_free:1",
+      "productId": "2691250",
+      "title": "Ultra Kingdoms",
+      "status": "sent",
+      "bufferPostId": "6b1184450e91d24230d6f201"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5022160:permanent_free:1",
+      "productId": "5022160",
+      "title": "Vesper Observatory",
+      "status": "sent",
+      "bufferPostId": "6b118447856820aba064f16f"
+    }
+  ],
+  "errors": []
+}
