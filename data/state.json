@@ -3346,6 +3346,14 @@
     "steam:4950970:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4950970:permanent_free:1"
+    },
+    "steam:5470510:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5470510:permanent_free:1"
+    },
+    "steam:4769100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4769100:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29032,11 +29040,71 @@
       },
       "bufferPostId": "6b10db7ff2ff418fa8a38600",
       "postedAt": "2026-12-03T03:01:20.914Z"
+    },
+    "steam:5470510:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5470510:permanent_free:1",
+      "store": "steam",
+      "productId": "5470510",
+      "generation": 1,
+      "title": "Town of Puzzles",
+      "storeUrl": "https://store.steampowered.com/app/5470510/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T06:01:12.067Z",
+      "lastSeenAt": "2026-12-03T06:01:12.067Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A cozy match-3 puzzle RPG. Drag one gem, chain the colors and watch the board go off like fireworks while 42 neighbors with psychic Echo powers fight the creatures crawling out of the fracture in the middle of town.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T06:01:12.067Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Town of Puzzles』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5470510/",
+        "attemptedAt": "2026-12-03T06:01:13.668Z",
+        "bufferPostId": "6b1105a9f0f85dd52c5dd757",
+        "submittedAt": "2026-12-03T06:01:15.516Z",
+        "postedAt": "2026-12-03T06:01:15.516Z"
+      },
+      "bufferPostId": "6b1105a9f0f85dd52c5dd757",
+      "postedAt": "2026-12-03T06:01:15.516Z"
+    },
+    "steam:4769100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4769100:permanent_free:1",
+      "store": "steam",
+      "productId": "4769100",
+      "generation": 1,
+      "title": "Halley's Bell",
+      "storeUrl": "https://store.steampowered.com/app/4769100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T06:01:12.067Z",
+      "lastSeenAt": "2026-12-03T06:01:12.067Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Maintain your diving bell as you’re lowered into the deep sea, where even the walls of your vessel seem to echo your aloneness back at you. A short, sit n' survive thriller.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T06:01:12.067Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Halley's Bell』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4769100/",
+        "attemptedAt": "2026-12-03T06:01:15.524Z",
+        "bufferPostId": "6b1105abf2ff418fa8b45f7e",
+        "submittedAt": "2026-12-03T06:01:17.824Z",
+        "postedAt": "2026-12-03T06:01:17.824Z"
+      },
+      "bufferPostId": "6b1105abf2ff418fa8b45f7e",
+      "postedAt": "2026-12-03T06:01:17.824Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-03T03:01:16.293Z",
+    "lastSuccessfulScanAt": "2026-12-03T06:01:12.067Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29312,6 +29380,7 @@
       "4757880": "2026-11-15T15:01:07.240Z",
       "4763980": "2026-11-12T18:01:08.650Z",
       "4766670": "2026-11-06T09:01:10.595Z",
+      "4769100": "2026-12-03T06:01:12.067Z",
       "4769150": "2026-10-19T18:01:19.647Z",
       "4770880": "2026-10-31T09:00:59.059Z",
       "4773320": "2026-11-30T15:01:10.385Z",
@@ -29887,6 +29956,7 @@
       "5466110": "2026-11-10T06:01:08.537Z",
       "5467680": "2026-11-26T21:01:02.600Z",
       "5468140": "2026-11-12T06:01:04.893Z",
+      "5470510": "2026-12-03T06:01:12.067Z",
       "5471210": "2026-11-20T06:01:06.206Z",
       "5472990": "2026-11-19T18:01:18.855Z",
       "5473010": "2026-11-06T06:01:16.414Z",
