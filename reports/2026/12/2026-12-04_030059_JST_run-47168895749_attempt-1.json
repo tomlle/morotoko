@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47168895749",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-03T18:00:59.022Z",
+    "finishedAt": "2026-12-03T18:01:16.741Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47168895749"
+  },
+  "detection": {
+    "searched": 165,
+    "candidates": 17,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5271570",
+      "title": "1,000,000 Lentils & Ashes",
+      "storeUrl": "https://store.steampowered.com/app/5271570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5271570/c1307639d74eb9fb2904b2c4c6c0af916ff6af0a/header.jpg?t=1796314944",
+      "officialDescription": "レンズ豆と灰を分ける。手作業で。100万個のアイテム、2つの投入口、そしてあなた。正しく仕分けるたびに、終わりへほんの少し近づく、ミニマルな一人称視点のゲームです。幸運を。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4784980",
+      "title": "Contrail Blazer",
+      "storeUrl": "https://store.steampowered.com/app/4784980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784980/d0dde753dc11d9e9c6b448b6ec671ad2e8f7d100/header.jpg?t=1796313837",
+      "officialDescription": "サイドビューの飛行機ゲームです。飛行機雲でアイテムも敵の攻撃も囲んで自分のものにできます。弾幕げーではありません。 舞台は、氷河期が始まりつつあり、だんだん寒くなっていく星です。錆びた廃墟とか、冬に閉ざされた景色の中をのんびり飛びます。 1ミッション3分くらいで、サクッと遊べます。操作はコントローラーのみです。 主人公は二人から選ぶことが可能で、ある事件を、それぞれ別の視点から見ることになります。無料です。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5271570:permanent_free:1",
+      "productId": "5271570",
+      "title": "1,000,000 Lentils & Ashes",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 502)"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4784980:permanent_free:1",
+      "productId": "4784980",
+      "title": "Contrail Blazer",
+      "status": "sent",
+      "bufferPostId": "6b11ae69b350f86725632a26"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:1151340:temporary_play:1",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "status": "sent",
+      "bufferPostId": "6b11ae6bce729d29d116dd78"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 502)",
+      "productId": "5271570",
+      "retryCount": 1
+    }
+  ]
+}

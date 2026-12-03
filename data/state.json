@@ -3374,6 +3374,18 @@
     "steam:5022160:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5022160:permanent_free:1"
+    },
+    "steam:5271570:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5271570:permanent_free:1"
+    },
+    "steam:4784980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4784980:permanent_free:1"
+    },
+    "steam:1151340:temporary_play": {
+      "generation": 1,
+      "activeCampaignId": "steam:1151340:temporary_play:1"
     }
   },
   "campaigns": {
@@ -29270,11 +29282,122 @@
       },
       "bufferPostId": "6b118447856820aba064f16f",
       "postedAt": "2026-12-03T15:01:28.782Z"
+    },
+    "steam:5271570:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5271570:permanent_free:1",
+      "store": "steam",
+      "productId": "5271570",
+      "generation": 1,
+      "title": "1,000,000 Lentils & Ashes",
+      "storeUrl": "https://store.steampowered.com/app/5271570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T18:01:07.912Z",
+      "lastSeenAt": "2026-12-03T18:01:07.912Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "pending",
+      "postAttempts": 1,
+      "officialDescription": "レンズ豆と灰を分ける。手作業で。100万個のアイテム、2つの投入口、そしてあなた。正しく仕分けるたびに、終わりへほんの少し近づく、ミニマルな一人称視点のゲームです。幸運を。",
+      "delivery": {
+        "status": "pending",
+        "firstSeenAt": "2026-12-03T18:01:07.912Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『1,000,000 Lentils & Ashes』\n✨ いつでも無料でプレイ\n\nレンズ豆と灰を分ける。手作業で。100万個のアイテム、2つの投入口、そしてあなた。正しく仕分けるたびに、終わりへほんの少し近づく、ミニマルな一人称視点のゲームです。幸運を。\n\nhttps://store.steampowered.com/app/5271570/",
+        "lastError": "Buffer API request failed (HTTP 502)"
+      },
+      "lastPostError": "Buffer API request failed (HTTP 502)"
+    },
+    "steam:4784980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4784980:permanent_free:1",
+      "store": "steam",
+      "productId": "4784980",
+      "generation": 1,
+      "title": "Contrail Blazer",
+      "storeUrl": "https://store.steampowered.com/app/4784980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-03T18:01:07.912Z",
+      "lastSeenAt": "2026-12-03T18:01:07.912Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "サイドビューの飛行機ゲームです。飛行機雲でアイテムも敵の攻撃も囲んで自分のものにできます。弾幕げーではありません。 舞台は、氷河期が始まりつつあり、だんだん寒くなっていく星です。錆びた廃墟とか、冬に閉ざされた景色の中をのんびり飛びます。 1ミッション3分くらいで、サクッと遊べます。操作はコントローラーのみです。 主人公は二人から選ぶことが可能で、ある事件を、それぞれ別の視点から見ることになります。無料です。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T18:01:07.912Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Contrail Blazer』\n✨ いつでも無料でプレイ\n\nサイドビューの飛行機ゲームです。飛行機雲でアイテムも敵の攻撃も囲んで自分のものにできます。弾幕げーではありません。 舞台は、氷河期が始まりつつあり、だんだん寒くなっていく星です。錆…\n\nhttps://store.steampowered.com/app/4784980/",
+        "attemptedAt": "2026-12-03T18:01:12.850Z",
+        "bufferPostId": "6b11ae69b350f86725632a26",
+        "submittedAt": "2026-12-03T18:01:15.079Z",
+        "postedAt": "2026-12-03T18:01:15.079Z"
+      },
+      "bufferPostId": "6b11ae69b350f86725632a26",
+      "postedAt": "2026-12-03T18:01:15.079Z"
+    },
+    "steam:1151340:temporary_play:1": {
+      "kind": "temporary_play",
+      "id": "steam:1151340:temporary_play:1",
+      "store": "steam",
+      "productId": "1151340",
+      "generation": 1,
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "firstSeenAt": "2026-12-03T18:01:07.912Z",
+      "lastSeenAt": "2026-12-03T18:01:07.912Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-03T18:01:07.912Z",
+        "postText": "🎮 今だけ無料で遊べる！\n\n『Fallout 76』\n🆓 期間限定の無料プレイ\n⏰ 12/3 03:00〜12/10 03:00\n\n爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤー…\n\n✨ 気になっていたなら、今がチャンス！\nhttps://store.steampowered.com/app/1151340/",
+        "attemptedAt": "2026-12-03T18:01:15.099Z",
+        "bufferPostId": "6b11ae6bce729d29d116dd78",
+        "submittedAt": "2026-12-03T18:01:16.721Z",
+        "postedAt": "2026-12-03T18:01:16.721Z"
+      },
+      "bufferPostId": "6b11ae6bce729d29d116dd78",
+      "postedAt": "2026-12-03T18:01:16.721Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-03T15:01:19.874Z",
+    "lastSuccessfulScanAt": "2026-12-03T18:01:07.912Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29561,6 +29684,7 @@
       "4775990": "2026-10-24T00:01:05.299Z",
       "4776360": "2026-11-02T06:01:05.538Z",
       "4781060": "2026-11-27T12:01:07.353Z",
+      "4784980": "2026-12-03T18:01:07.912Z",
       "4788590": "2026-11-17T21:01:07.295Z",
       "4789870": "2026-11-24T06:01:02.972Z",
       "4790710": "2026-11-25T03:01:07.315Z",
@@ -29907,6 +30031,7 @@
       "5269430": "2026-10-20T09:01:01.492Z",
       "5270020": "2026-10-14T15:30:36.000Z",
       "5270410": "2026-11-06T06:01:16.414Z",
+      "5271570": "2026-12-03T18:01:07.912Z",
       "5272920": "2026-10-14T15:30:36.000Z",
       "5273460": "2026-10-22T18:01:09.344Z",
       "5276120": "2026-10-23T03:01:08.088Z",
