@@ -16,6 +16,42 @@ const fresh = (): DeliveryState => ({
 const text = "無料配布🎁\nhttps://store.steampowered.com/app/100/";
 
 describe("durable Buffer delivery", () => {
+  for (const retryExists of [false, true])
+    it(`recovers an edited original by receipt when the retry is ${retryExists ? "failed" : "deleted"}`, async () => {
+      const record: DeliveryState = {
+        ...fresh(),
+        status: "failed",
+        bufferPostId: "retry",
+        failedBufferPostIds: ["original"],
+      };
+      await deliverPost(
+        {
+          findPost: async (lookup) => {
+            if (lookup.id === "retry")
+              return retryExists
+                ? { id: "retry", status: "error", text }
+                : undefined;
+            if (lookup.id === "original")
+              return {
+                id: "original",
+                status: "sent",
+                text: "Edited in Buffer",
+                sentAt: "2026-10-09T01:00:00Z",
+              };
+            throw new Error("Known receipt must recover without text matching");
+          },
+          publishText: async () => {
+            throw new Error("Must not send another post");
+          },
+        },
+        record,
+        text,
+        async () => {},
+      );
+      assert.equal(record.status, "sent");
+      assert.equal(record.bufferPostId, "original");
+      assert.equal(record.postedAt, "2026-10-09T01:00:00Z");
+    });
   it("recovers a manually sent old copy after the tracked retry was deleted", async () => {
     const record: DeliveryState = {
       ...fresh(),

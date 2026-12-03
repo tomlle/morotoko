@@ -73,6 +73,29 @@ export async function deliverPost(
     if (record.bufferPostId) lookup.id = record.bufferPostId;
     let existing: RecentBufferPost | undefined =
       await publisher.findPost(lookup);
+    if (!existing || ["failed", "error", "notSent"].includes(existing.status)) {
+      // A known receipt remains tied to this delivery even if Buffer's Save
+      // changed its text. Prefer a manually sent original over a deleted or
+      // failed retry, without relaxing text matching for unrelated posts.
+      let accepted: RecentBufferPost | undefined;
+      for (const id of record.failedBufferPostIds ?? []) {
+        const historical = await publisher.findPost({
+          id,
+          text: record.postText,
+          notBeforeAt: record.firstSeenAt,
+        });
+        if (historical?.status === "sent") {
+          existing = historical;
+          break;
+        }
+        if (
+          historical &&
+          !["failed", "error", "notSent"].includes(historical.status)
+        )
+          accepted ??= historical;
+      }
+      if (existing?.status !== "sent" && accepted) existing = accepted;
+    }
     if (!existing && record.bufferPostId) {
       // The tracked retry may have been deleted after an older copy was sent.
       // Recover only an exact current-campaign sent/accepted copy, never create
