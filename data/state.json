@@ -3418,6 +3418,14 @@
     "steam:5378120:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5378120:permanent_free:1"
+    },
+    "steam:3411800:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3411800:permanent_free:1"
+    },
+    "steam:4873720:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4873720:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29387,7 +29395,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-04T03:01:12.493Z",
+      "lastSeenAt": "2026-12-04T06:01:12.131Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29562,7 +29570,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-04T03:01:12.493Z",
+      "lastSeenAt": "2026-12-04T06:01:12.131Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29571,8 +29579,8 @@
       "tags": [
         "オンライン協力プレイ",
         "アクション",
-        "FPS",
         "SF",
+        "FPS",
         "ファーストパーソン",
         "協力プレイ",
         "マルチプレイヤー",
@@ -29694,11 +29702,71 @@
       },
       "bufferPostId": "6b122cfda1170022f5b5329d",
       "postedAt": "2026-12-04T03:01:18.522Z"
+    },
+    "steam:3411800:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3411800:permanent_free:1",
+      "store": "steam",
+      "productId": "3411800",
+      "generation": 1,
+      "title": "GOC-GODS OF CRICKET",
+      "storeUrl": "https://store.steampowered.com/app/3411800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T06:01:12.131Z",
+      "lastSeenAt": "2026-12-04T06:01:12.131Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "\"Own the Streetz\" No teams, no rules. Just pure chaos! Gods of Cricket: Streetz is a free-for-all multiplayer cricket game where every player fights for glory. Smash sixes over rooftops, dominate gritty lanes, and outsmart rivals. Think you’ve got what it takes? Rule the streetz and become a legend.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T06:01:12.131Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『GOC-GODS OF CRICKET』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3411800/",
+        "attemptedAt": "2026-12-04T06:01:14.813Z",
+        "bufferPostId": "6b12572a2fdb99400be65e43",
+        "submittedAt": "2026-12-04T06:01:16.244Z",
+        "postedAt": "2026-12-04T06:01:16.244Z"
+      },
+      "bufferPostId": "6b12572a2fdb99400be65e43",
+      "postedAt": "2026-12-04T06:01:16.244Z"
+    },
+    "steam:4873720:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4873720:permanent_free:1",
+      "store": "steam",
+      "productId": "4873720",
+      "generation": 1,
+      "title": "Void Ripple",
+      "storeUrl": "https://store.steampowered.com/app/4873720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T06:01:12.131Z",
+      "lastSeenAt": "2026-12-04T06:01:12.131Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "敵が奏でたリズムを覚え、正確に復唱して戦うリズム×パリィアクションゲーム。敵の演奏をAIが譜面化し、プレイヤーはノーツなしでリズムを再現します。成功すると強力なパリィが発動し、共鳴の波動で敵を撃破。記憶力・リズム感・反射神経が試される、新感覚のコール＆レスポンス体験を楽しめます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T06:01:12.131Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Void Ripple』\n✨ いつでも無料でプレイ\n\n敵が奏でたリズムを覚え、正確に復唱して戦うリズム×パリィアクションゲーム。敵の演奏をAIが譜面化し、プレイヤーはノーツなしでリズムを再現します。成功すると強力なパリィが発動し、共鳴の波動…\n\nhttps://store.steampowered.com/app/4873720/",
+        "attemptedAt": "2026-12-04T06:01:16.262Z",
+        "bufferPostId": "6b12572c55e39afb9a4dcc5f",
+        "submittedAt": "2026-12-04T06:01:17.628Z",
+        "postedAt": "2026-12-04T06:01:17.628Z"
+      },
+      "bufferPostId": "6b12572c55e39afb9a4dcc5f",
+      "postedAt": "2026-12-04T06:01:17.628Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-04T03:01:12.493Z",
+    "lastSuccessfulScanAt": "2026-12-04T06:01:12.131Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29770,6 +29838,7 @@
       "3344910": "2026-12-01T21:01:10.270Z",
       "3354290": "2026-11-12T21:01:09.146Z",
       "3371490": "2026-10-14T15:30:36.000Z",
+      "3411800": "2026-12-04T06:01:12.131Z",
       "3441590": "2026-11-24T03:01:13.098Z",
       "3456950": "2026-11-26T12:01:06.959Z",
       "3463440": "2026-11-28T12:01:05.137Z",
@@ -30022,6 +30091,7 @@
       "4869940": "2026-11-12T09:01:05.060Z",
       "4870820": "2026-10-16T18:01:10.079Z",
       "4873510": "2026-10-28T03:01:23.689Z",
+      "4873720": "2026-12-04T06:01:12.131Z",
       "4877750": "2026-11-07T12:38:12.800Z",
       "4878590": "2026-12-01T12:01:15.999Z",
       "4885100": "2026-10-14T15:30:36.000Z",

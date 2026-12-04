@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47278028950",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T06:01:07.463Z",
+    "finishedAt": "2026-12-04T06:01:17.659Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47278028950"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3411800",
+      "title": "GOC-GODS OF CRICKET",
+      "storeUrl": "https://store.steampowered.com/app/3411800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3411800/1b02fdb8fda3d9b09684c6b32dbfd96fcbdcc3dd/header.jpg?t=1796360814",
+      "officialDescription": "\"Own the Streetz\" No teams, no rules. Just pure chaos! Gods of Cricket: Streetz is a free-for-all multiplayer cricket game where every player fights for glory. Smash sixes over rooftops, dominate gritty lanes, and outsmart rivals. Think you’ve got what it takes? Rule the streetz and become a legend."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4873720",
+      "title": "Void Ripple",
+      "storeUrl": "https://store.steampowered.com/app/4873720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873720/cab041033ecc21a96d2595f4d328d4bc95999082/header.jpg?t=1796273197",
+      "officialDescription": "敵が奏でたリズムを覚え、正確に復唱して戦うリズム×パリィアクションゲーム。敵の演奏をAIが譜面化し、プレイヤーはノーツなしでリズムを再現します。成功すると強力なパリィが発動し、共鳴の波動で敵を撃破。記憶力・リズム感・反射神経が試される、新感覚のコール＆レスポンス体験を楽しめます。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3411800:permanent_free:1",
+      "productId": "3411800",
+      "title": "GOC-GODS OF CRICKET",
+      "status": "sent",
+      "bufferPostId": "6b12572a2fdb99400be65e43"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4873720:permanent_free:1",
+      "productId": "4873720",
+      "title": "Void Ripple",
+      "status": "sent",
+      "bufferPostId": "6b12572c55e39afb9a4dcc5f"
+    }
+  ],
+  "errors": []
+}
