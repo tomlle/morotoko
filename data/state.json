@@ -3462,6 +3462,14 @@
     "steam:5163890:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5163890:permanent_free:1"
+    },
+    "steam:5620620:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5620620:permanent_free:1"
+    },
+    "steam:5096020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5096020:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29431,7 +29439,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-04T18:01:12.815Z",
+      "lastSeenAt": "2026-12-04T21:01:06.366Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29606,7 +29614,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-04T18:01:12.815Z",
+      "lastSeenAt": "2026-12-04T21:01:06.366Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30068,11 +30076,71 @@
       },
       "bufferPostId": "6b12fff531ea7d1e8fca5098",
       "postedAt": "2026-12-04T18:01:26.997Z"
+    },
+    "steam:5620620:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5620620:permanent_free:1",
+      "store": "steam",
+      "productId": "5620620",
+      "generation": 1,
+      "title": "Snoozin' Santa: Gift Heist",
+      "storeUrl": "https://store.steampowered.com/app/5620620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T21:01:06.366Z",
+      "lastSeenAt": "2026-12-04T21:01:06.366Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "サンタはぐっすり眠っていて、家はプレゼントでいっぱい。最大3人の仲間と忍び込み、プレゼントを盗み、窓から投げ、サンタのリストをこなして、サンタが起きる前にソリで逃げよう。心温まるクリスマスの協力型強盗ゲーム。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T21:01:06.366Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Snoozin' Santa: Gift Heist』\n✨ いつでも無料でプレイ\n\nサンタはぐっすり眠っていて、家はプレゼントでいっぱい。最大3人の仲間と忍び込み、プレゼントを盗み、窓から投げ、サンタのリストをこなして、サンタが起きる前にソリで逃げよう…\n\nhttps://store.steampowered.com/app/5620620/",
+        "attemptedAt": "2026-12-04T21:01:09.062Z",
+        "bufferPostId": "6b132a15e6d8f4e4b9ac82b8",
+        "submittedAt": "2026-12-04T21:01:11.121Z",
+        "postedAt": "2026-12-04T21:01:11.121Z"
+      },
+      "bufferPostId": "6b132a15e6d8f4e4b9ac82b8",
+      "postedAt": "2026-12-04T21:01:11.121Z"
+    },
+    "steam:5096020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5096020:permanent_free:1",
+      "store": "steam",
+      "productId": "5096020",
+      "generation": 1,
+      "title": "LYSSA: Goddess of Rage",
+      "storeUrl": "https://store.steampowered.com/app/5096020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T21:01:06.366Z",
+      "lastSeenAt": "2026-12-04T21:01:06.366Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "傭兵が支配する世界を舞台にしたタクティカルPvPカードRPG。短く激しいリアルタイムバトルでランキングを駆け上がり、伝説の戦士を雇い、指揮官を軸にデッキを組もう。同盟と共に領地を奪い、戦場の外では傭兵たちとの絆を深めよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T21:01:06.366Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『LYSSA: Goddess of Rage』\n✨ いつでも無料でプレイ\n\n傭兵が支配する世界を舞台にしたタクティカルPvPカードRPG。短く激しいリアルタイムバトルでランキングを駆け上がり、伝説の戦士を雇い、指揮官を軸にデッキを組もう。同盟と共に領地を…\n\nhttps://store.steampowered.com/app/5096020/",
+        "attemptedAt": "2026-12-04T21:01:11.130Z",
+        "bufferPostId": "6b132a176a4ff8487fb77b89",
+        "submittedAt": "2026-12-04T21:01:13.067Z",
+        "postedAt": "2026-12-04T21:01:13.067Z"
+      },
+      "bufferPostId": "6b132a176a4ff8487fb77b89",
+      "postedAt": "2026-12-04T21:01:13.067Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-04T18:01:12.815Z",
+    "lastSuccessfulScanAt": "2026-12-04T21:01:06.366Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -30556,6 +30624,7 @@
       "5094790": "2026-11-13T09:01:08.396Z",
       "5095450": "2026-11-26T21:01:02.600Z",
       "5095690": "2026-10-29T18:01:09.856Z",
+      "5096020": "2026-12-04T21:01:06.366Z",
       "5099900": "2026-11-30T18:01:12.690Z",
       "5099990": "2026-10-14T15:30:36.000Z",
       "5100440": "2026-10-14T18:01:12.359Z",
@@ -31026,7 +31095,8 @@
       "5584050": "2026-11-30T12:01:11.173Z",
       "5584920": "2026-11-28T00:01:07.706Z",
       "5590730": "2026-11-30T09:01:06.492Z",
-      "5591420": "2026-11-27T18:01:15.297Z"
+      "5591420": "2026-11-27T18:01:15.297Z",
+      "5620620": "2026-12-04T21:01:06.366Z"
     }
   }
 }

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47424314764",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T21:00:57.973Z",
+    "finishedAt": "2026-12-04T21:01:13.084Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47424314764"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5620620",
+      "title": "Snoozin' Santa: Gift Heist",
+      "storeUrl": "https://store.steampowered.com/app/5620620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620620/46ae65890b2cd099af66d814309188623e8b0ae3/header.jpg?t=1796410827",
+      "officialDescription": "サンタはぐっすり眠っていて、家はプレゼントでいっぱい。最大3人の仲間と忍び込み、プレゼントを盗み、窓から投げ、サンタのリストをこなして、サンタが起きる前にソリで逃げよう。心温まるクリスマスの協力型強盗ゲーム。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5096020",
+      "title": "LYSSA: Goddess of Rage",
+      "storeUrl": "https://store.steampowered.com/app/5096020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096020/5f1a03c2e6603cd3eabff31bebc2cc9f2825a0fa/header_alt_assets_1_japanese.jpg?t=1796408915",
+      "officialDescription": "傭兵が支配する世界を舞台にしたタクティカルPvPカードRPG。短く激しいリアルタイムバトルでランキングを駆け上がり、伝説の戦士を雇い、指揮官を軸にデッキを組もう。同盟と共に領地を奪い、戦場の外では傭兵たちとの絆を深めよう。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5620620:permanent_free:1",
+      "productId": "5620620",
+      "title": "Snoozin' Santa: Gift Heist",
+      "status": "sent",
+      "bufferPostId": "6b132a15e6d8f4e4b9ac82b8"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5096020:permanent_free:1",
+      "productId": "5096020",
+      "title": "LYSSA: Goddess of Rage",
+      "status": "sent",
+      "bufferPostId": "6b132a176a4ff8487fb77b89"
+    }
+  ],
+  "errors": []
+}
