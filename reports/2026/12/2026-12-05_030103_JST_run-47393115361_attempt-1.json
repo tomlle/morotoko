@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47393115361",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T18:01:03.488Z",
+    "finishedAt": "2026-12-04T18:01:27.031Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47393115361"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 20,
+    "verified": 8,
+    "newPromotions": 6,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4129970",
+      "title": "Late Night Chats",
+      "storeUrl": "https://store.steampowered.com/app/4129970/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4129970/8491e22a61ab54f08380ef339c190ced44b10276/header.jpg?t=1796406908",
+      "officialDescription": "It's 30 late night conversations about breakups and insecurities with your friends, but instead of closure, you get an awkward, oversharing narrator who judges every choice you make."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4280590",
+      "title": "BBVR",
+      "storeUrl": "https://store.steampowered.com/app/4280590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4280590/4b59f54ceee7889a765eb39c3dd59714c28f1f8f/header.jpg?t=1796404668",
+      "officialDescription": "BBVR is a VR brick-breaker. Fire your entire magazine into a cube with one open face and watch the balls ricochet, wear down blocks, and return to your gun. With up to 1,000 blocks, every well-aimed volley delivers satisfying large-scale destruction. Choose your face and line before the cube fills."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4882810",
+      "title": "BoxParty!",
+      "storeUrl": "https://store.steampowered.com/app/4882810/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882810/21bbe2d56d5cdffb3d9a575cb6c4bb28c8a2af60/header.jpg?t=1796404547",
+      "officialDescription": "BoxParty は、さまざまなオンラインパーティーゲームをひとつに集めたプラットフォーム！友達や世界中のプレイヤーと気軽に対戦しよう！ブラフや推理、巧妙な罠でライバルを出し抜き、イベント、ジョーカー、詳細ルールで進化した多彩なゲームモードを楽しもう！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5412730",
+      "title": "Beaked!",
+      "storeUrl": "https://store.steampowered.com/app/5412730/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5412730/f91caa1d1cb0bccbbb0b5a8f169959bac4a376d4/header.jpg?t=1796404659",
+      "officialDescription": "Beaked! is a tile-based puzzle-platformer about sound manipulation. Following a little Starling in an abstract world of wooden toys, players will learn to peck buttons, mimic noises and trick people -- all to reach the finish."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5258950",
+      "title": "A Working Solution",
+      "storeUrl": "https://store.steampowered.com/app/5258950/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258950/98806554d4f56839e8323cd78fc60639d86e197b/header.jpg?t=1796403454",
+      "officialDescription": "A Working Solution is a static visual novel about the author's personal struggles with pornography. It tells a relatively complete narrative about the struggle to know and be known."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5163890",
+      "title": "Hopperstride",
+      "storeUrl": "https://store.steampowered.com/app/5163890/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163890/a6fade412b805619774f9ab23565113de2cd3afe/header.jpg?t=1796403351",
+      "officialDescription": "Hopperstride is an endless 2D platformer where you jump, collect coins, dodge enemies and compete for the best score — solo or with friends in online multiplayer."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4129970:permanent_free:1",
+      "productId": "4129970",
+      "title": "Late Night Chats",
+      "status": "sent",
+      "bufferPostId": "6b12ffedd8e0a5f40ba22c10"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4280590:permanent_free:1",
+      "productId": "4280590",
+      "title": "BBVR",
+      "status": "sent",
+      "bufferPostId": "6b12ffefff336df634fa1593"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4882810:permanent_free:1",
+      "productId": "4882810",
+      "title": "BoxParty!",
+      "status": "sent",
+      "bufferPostId": "6b12fff0d8e0a5f40ba23411"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5412730:permanent_free:1",
+      "productId": "5412730",
+      "title": "Beaked!",
+      "status": "sent",
+      "bufferPostId": "6b12fff231ea7d1e8fca4b79"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5258950:permanent_free:1",
+      "productId": "5258950",
+      "title": "A Working Solution",
+      "status": "sent",
+      "bufferPostId": "6b12fff488def3dc6eb76e2c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5163890:permanent_free:1",
+      "productId": "5163890",
+      "title": "Hopperstride",
+      "status": "sent",
+      "bufferPostId": "6b12fff531ea7d1e8fca5098"
+    }
+  ],
+  "errors": []
+}
