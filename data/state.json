@@ -3430,6 +3430,14 @@
     "steam:3604100:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3604100:permanent_free:1"
+    },
+    "steam:5390930:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5390930:permanent_free:1"
+    },
+    "steam:5489860:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5489860:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29399,7 +29407,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-04T12:01:16.849Z",
+      "lastSeenAt": "2026-12-04T15:01:13.249Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29574,7 +29582,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-04T12:01:16.849Z",
+      "lastSeenAt": "2026-12-04T15:01:13.249Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29796,11 +29804,71 @@
       },
       "bufferPostId": "6b12815cf7e4c2b6c304e152",
       "postedAt": "2026-12-04T09:01:17.544Z"
+    },
+    "steam:5390930:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5390930:permanent_free:1",
+      "store": "steam",
+      "productId": "5390930",
+      "generation": 1,
+      "title": "Guild Adventures",
+      "storeUrl": "https://store.steampowered.com/app/5390930/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T15:01:13.249Z",
+      "lastSeenAt": "2026-12-04T15:01:13.249Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ギルド運営オートバトラー。冒険者を集めてモンスターだらけの土地へ送り出し、戦闘でゴールドや戦利品、Steamコミュニティマーケットで売却できるアイテムを手に入れよう 💰。ギルドを強化し、より危険で報酬の大きな冒険に挑もう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T15:01:13.249Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Guild Adventures』\n✨ いつでも無料でプレイ\n\nギルド運営オートバトラー。冒険者を集めてモンスターだらけの土地へ送り出し、戦闘でゴールドや戦利品、Steamコミュニティマーケットで売却できるアイテムを手に入れよう 💰。ギルドを強化し…\n\nhttps://store.steampowered.com/app/5390930/",
+        "attemptedAt": "2026-12-04T15:01:18.900Z",
+        "bufferPostId": "6b12d5bf27b613328e9b87cf",
+        "submittedAt": "2026-12-04T15:01:20.881Z",
+        "postedAt": "2026-12-04T15:01:20.881Z"
+      },
+      "bufferPostId": "6b12d5bf27b613328e9b87cf",
+      "postedAt": "2026-12-04T15:01:20.881Z"
+    },
+    "steam:5489860:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5489860:permanent_free:1",
+      "store": "steam",
+      "productId": "5489860",
+      "generation": 1,
+      "title": "Spring Village: Restore",
+      "storeUrl": "https://store.steampowered.com/app/5489860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T15:01:13.249Z",
+      "lastSeenAt": "2026-12-04T15:01:13.249Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Classic fantasy platform action roguelike. As a village adventurer, explore cursed procedural lands with branching paths and secret rooms. Fight foes and bosses with swords, bows, staves. Grab stat cards lost on death. Gather materials to restore the sacred spring and unlock permanent boons.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T15:01:13.249Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Spring Village: Restore』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5489860/",
+        "attemptedAt": "2026-12-04T15:01:20.894Z",
+        "bufferPostId": "6b12d5c197aa6e49f07979ca",
+        "submittedAt": "2026-12-04T15:01:22.522Z",
+        "postedAt": "2026-12-04T15:01:22.522Z"
+      },
+      "bufferPostId": "6b12d5c197aa6e49f07979ca",
+      "postedAt": "2026-12-04T15:01:22.522Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-04T12:01:16.849Z",
+    "lastSuccessfulScanAt": "2026-12-04T15:01:13.249Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -30587,6 +30655,7 @@
       "5389120": "2026-11-02T15:01:13.453Z",
       "5389200": "2026-11-11T12:01:11.916Z",
       "5390670": "2026-11-23T06:01:07.559Z",
+      "5390930": "2026-12-04T15:01:13.249Z",
       "5390960": "2026-11-10T18:01:39.865Z",
       "5391500": "2026-10-26T15:01:10.225Z",
       "5391510": "2026-11-09T21:01:13.739Z",
@@ -30691,6 +30760,7 @@
       "5487820": "2026-11-14T06:01:15.741Z",
       "5488370": "2026-11-18T18:01:04.021Z",
       "5489480": "2026-11-25T12:01:04.968Z",
+      "5489860": "2026-12-04T15:01:13.249Z",
       "5490450": "2026-11-15T00:01:05.244Z",
       "5490870": "2026-11-08T06:01:05.672Z",
       "5492650": "2026-11-30T21:01:10.495Z",

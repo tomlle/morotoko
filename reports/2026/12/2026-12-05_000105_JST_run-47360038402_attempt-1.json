@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47360038402",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T15:01:05.247Z",
+    "finishedAt": "2026-12-04T15:01:22.548Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47360038402"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5390930",
+      "title": "Guild Adventures",
+      "storeUrl": "https://store.steampowered.com/app/5390930/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390930/e28bbbee9893bb01be19e5da719cb8c06ea80818/header.jpg?t=1796396420",
+      "officialDescription": "ギルド運営オートバトラー。冒険者を集めてモンスターだらけの土地へ送り出し、戦闘でゴールドや戦利品、Steamコミュニティマーケットで売却できるアイテムを手に入れよう 💰。ギルドを強化し、より危険で報酬の大きな冒険に挑もう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5489860",
+      "title": "Spring Village: Restore",
+      "storeUrl": "https://store.steampowered.com/app/5489860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489860/2005243ad24669aeebedb9e38b5192a98e85d0da/header.jpg?t=1796303425",
+      "officialDescription": "Classic fantasy platform action roguelike. As a village adventurer, explore cursed procedural lands with branching paths and secret rooms. Fight foes and bosses with swords, bows, staves. Grab stat cards lost on death. Gather materials to restore the sacred spring and unlock permanent boons."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5390930:permanent_free:1",
+      "productId": "5390930",
+      "title": "Guild Adventures",
+      "status": "sent",
+      "bufferPostId": "6b12d5bf27b613328e9b87cf"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5489860:permanent_free:1",
+      "productId": "5489860",
+      "title": "Spring Village: Restore",
+      "status": "sent",
+      "bufferPostId": "6b12d5c197aa6e49f07979ca"
+    }
+  ],
+  "errors": []
+}
