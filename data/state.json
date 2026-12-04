@@ -3426,6 +3426,10 @@
     "steam:4873720:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4873720:permanent_free:1"
+    },
+    "steam:3604100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3604100:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29395,7 +29399,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-04T06:01:12.131Z",
+      "lastSeenAt": "2026-12-04T09:01:13.153Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29570,7 +29574,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-04T06:01:12.131Z",
+      "lastSeenAt": "2026-12-04T09:01:13.153Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29762,11 +29766,41 @@
       },
       "bufferPostId": "6b12572c55e39afb9a4dcc5f",
       "postedAt": "2026-12-04T06:01:17.628Z"
+    },
+    "steam:3604100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3604100:permanent_free:1",
+      "store": "steam",
+      "productId": "3604100",
+      "generation": 1,
+      "title": "Et le grain mourut",
+      "storeUrl": "https://store.steampowered.com/app/3604100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T09:01:13.153Z",
+      "lastSeenAt": "2026-12-04T09:01:13.153Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A visual novel set in 1920s Paris. As summer draws near, young students are revising their end-of-year exams. Olivier is one of them.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T09:01:13.153Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Et le grain mourut』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3604100/",
+        "attemptedAt": "2026-12-04T09:01:16.237Z",
+        "bufferPostId": "6b12815cf7e4c2b6c304e152",
+        "submittedAt": "2026-12-04T09:01:17.544Z",
+        "postedAt": "2026-12-04T09:01:17.544Z"
+      },
+      "bufferPostId": "6b12815cf7e4c2b6c304e152",
+      "postedAt": "2026-12-04T09:01:17.544Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-04T06:01:12.131Z",
+    "lastSuccessfulScanAt": "2026-12-04T09:01:13.153Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29852,6 +29886,7 @@
       "3571980": "2026-10-31T21:01:15.957Z",
       "3572070": "2026-11-25T18:01:07.624Z",
       "3587480": "2026-11-12T18:01:08.650Z",
+      "3604100": "2026-12-04T09:01:13.153Z",
       "3613080": "2026-10-31T00:01:08.172Z",
       "3618810": "2026-11-14T18:01:03.320Z",
       "3620040": "2026-10-19T18:01:19.647Z",
