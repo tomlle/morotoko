@@ -3406,6 +3406,18 @@
     "steam:1268750:temporary_play": {
       "generation": 1,
       "activeCampaignId": "steam:1268750:temporary_play:1"
+    },
+    "steam:5476940:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5476940:permanent_free:1"
+    },
+    "steam:4610210:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4610210:permanent_free:1"
+    },
+    "steam:5378120:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5378120:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29375,7 +29387,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-04T00:01:21.360Z",
+      "lastSeenAt": "2026-12-04T03:01:12.493Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29550,7 +29562,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-04T00:01:21.360Z",
+      "lastSeenAt": "2026-12-04T03:01:12.493Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29592,11 +29604,101 @@
       },
       "bufferPostId": "6b11d8a598a563bcf18d8636",
       "postedAt": "2026-12-03T21:01:26.833Z"
+    },
+    "steam:5476940:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5476940:permanent_free:1",
+      "store": "steam",
+      "productId": "5476940",
+      "generation": 1,
+      "title": "元カレ×デスゲーム",
+      "storeUrl": "https://store.steampowered.com/app/5476940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T03:01:12.493Z",
+      "lastSeenAt": "2026-12-04T03:01:12.493Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "100人の元カレ。一隻の豪華客船。海の上で待つ、死をかけた清算。プレイヤーはスー・ウェイとして、致命的な試練を設計し、一人ひとりの元カレにふさわしい罰を下す。ショパンのワルツが流れる中、彼らの嘘を暴き、同盟が崩れゆく様を見届け、すべての裏切りに決着をつける。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T03:01:12.493Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『元カレ×デスゲーム』\n✨ いつでも無料でプレイ\n\n100人の元カレ。一隻の豪華客船。海の上で待つ、死をかけた清算。プレイヤーはスー・ウェイとして、致命的な試練を設計し、一人ひとりの元カレにふさわしい罰を下す。ショパンのワルツが流れ…\n\nhttps://store.steampowered.com/app/5476940/",
+        "attemptedAt": "2026-12-04T03:01:14.520Z",
+        "bufferPostId": "6b122cfabc85def9b1a0ae53",
+        "submittedAt": "2026-12-04T03:01:15.938Z",
+        "postedAt": "2026-12-04T03:01:15.938Z"
+      },
+      "bufferPostId": "6b122cfabc85def9b1a0ae53",
+      "postedAt": "2026-12-04T03:01:15.938Z"
+    },
+    "steam:4610210:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4610210:permanent_free:1",
+      "store": "steam",
+      "productId": "4610210",
+      "generation": 1,
+      "title": "Sea_Dominator",
+      "storeUrl": "https://store.steampowered.com/app/4610210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T03:01:12.493Z",
+      "lastSeenAt": "2026-12-04T03:01:12.493Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Created by solo developer Seung-jae Lee, a huge StarCraft fan, Sea_Dominator is a foundational deep-sea RTS currently playable on Windows. Command marine units with classic resource gathering, base building, and a custom map editor, with native Linux support planned for future updates.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T03:01:12.493Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Sea_Dominator』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4610210/",
+        "attemptedAt": "2026-12-04T03:01:15.945Z",
+        "bufferPostId": "6b122cfc87adb08dd0bb000c",
+        "submittedAt": "2026-12-04T03:01:17.307Z",
+        "postedAt": "2026-12-04T03:01:17.307Z"
+      },
+      "bufferPostId": "6b122cfc87adb08dd0bb000c",
+      "postedAt": "2026-12-04T03:01:17.307Z"
+    },
+    "steam:5378120:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5378120:permanent_free:1",
+      "store": "steam",
+      "productId": "5378120",
+      "generation": 1,
+      "title": "Rune Covenant",
+      "storeUrl": "https://store.steampowered.com/app/5378120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-04T03:01:12.493Z",
+      "lastSeenAt": "2026-12-04T03:01:12.493Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build a fantasy card deck, plan tactical battles, explore solo adventures, and challenge opponents in online PvP.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-04T03:01:12.493Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Rune Covenant』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5378120/",
+        "attemptedAt": "2026-12-04T03:01:17.314Z",
+        "bufferPostId": "6b122cfda1170022f5b5329d",
+        "submittedAt": "2026-12-04T03:01:18.522Z",
+        "postedAt": "2026-12-04T03:01:18.522Z"
+      },
+      "bufferPostId": "6b122cfda1170022f5b5329d",
+      "postedAt": "2026-12-04T03:01:18.522Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-04T00:01:21.360Z",
+    "lastSuccessfulScanAt": "2026-12-04T03:01:12.493Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -29828,6 +29930,7 @@
       "4607460": "2026-11-04T00:01:23.910Z",
       "4607590": "2026-10-28T15:01:16.098Z",
       "4610030": "2026-11-23T15:01:20.190Z",
+      "4610210": "2026-12-04T03:01:12.493Z",
       "4610720": "2026-10-31T18:01:01.493Z",
       "4611710": "2026-10-14T15:30:36.000Z",
       "4620120": "2026-11-19T03:01:06.773Z",
@@ -30363,6 +30466,7 @@
       "5377010": "2026-10-27T12:01:11.410Z",
       "5377440": "2026-11-02T06:01:05.538Z",
       "5377530": "2026-10-27T18:01:06.530Z",
+      "5378120": "2026-12-04T03:01:12.493Z",
       "5379860": "2026-11-13T12:01:06.895Z",
       "5380340": "2026-10-29T09:01:05.116Z",
       "5380390": "2026-11-07T12:38:12.800Z",
@@ -30467,6 +30571,7 @@
       "5475670": "2026-11-27T21:01:06.735Z",
       "5475820": "2026-12-02T09:01:07.153Z",
       "5476640": "2026-11-11T21:01:10.292Z",
+      "5476940": "2026-12-04T03:01:12.493Z",
       "5478080": "2026-11-21T18:01:06.068Z",
       "5478680": "2026-11-10T18:01:39.865Z",
       "5478700": "2026-11-15T09:01:06.193Z",

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47255924502",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T03:01:03.051Z",
+    "finishedAt": "2026-12-04T03:01:18.545Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47255924502"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 17,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5476940",
+      "title": "元カレ×デスゲーム",
+      "storeUrl": "https://store.steampowered.com/app/5476940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476940/f6b73c51129bc64a756addbc00e6aa53b8678bfb/header.jpg?t=1796349575",
+      "officialDescription": "100人の元カレ。一隻の豪華客船。海の上で待つ、死をかけた清算。プレイヤーはスー・ウェイとして、致命的な試練を設計し、一人ひとりの元カレにふさわしい罰を下す。ショパンのワルツが流れる中、彼らの嘘を暴き、同盟が崩れゆく様を見届け、すべての裏切りに決着をつける。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4610210",
+      "title": "Sea_Dominator",
+      "storeUrl": "https://store.steampowered.com/app/4610210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4610210/af1bb2f42e705f0220a0cd49b03c24353d0451a3/header.jpg?t=1796343040",
+      "officialDescription": "Created by solo developer Seung-jae Lee, a huge StarCraft fan, Sea_Dominator is a foundational deep-sea RTS currently playable on Windows. Command marine units with classic resource gathering, base building, and a custom map editor, with native Linux support planned for future updates."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5378120",
+      "title": "Rune Covenant",
+      "storeUrl": "https://store.steampowered.com/app/5378120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378120/91bdaa19744c79afb1b7f5e6854fe072b375c1f9/header.jpg?t=1796255671",
+      "officialDescription": "Build a fantasy card deck, plan tactical battles, explore solo adventures, and challenge opponents in online PvP."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "FPS",
+        "SF",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5476940:permanent_free:1",
+      "productId": "5476940",
+      "title": "元カレ×デスゲーム",
+      "status": "sent",
+      "bufferPostId": "6b122cfabc85def9b1a0ae53"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4610210:permanent_free:1",
+      "productId": "4610210",
+      "title": "Sea_Dominator",
+      "status": "sent",
+      "bufferPostId": "6b122cfc87adb08dd0bb000c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5378120:permanent_free:1",
+      "productId": "5378120",
+      "title": "Rune Covenant",
+      "status": "sent",
+      "bufferPostId": "6b122cfda1170022f5b5329d"
+    }
+  ],
+  "errors": []
+}
