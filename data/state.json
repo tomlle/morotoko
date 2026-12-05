@@ -3522,6 +3522,14 @@
     "steam:5535640:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5535640:permanent_free:1"
+    },
+    "steam:5408400:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5408400:permanent_free:1"
+    },
+    "steam:5552320:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5552320:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29491,7 +29499,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29666,7 +29674,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30381,19 +30389,19 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T09:01:09.274Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 3,
+      "postAttempts": 4,
       "officialDescription": "手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケットまで、すべての猫を見つけたら、数字に沿って、または自由に色を塗りましょう。友だちと一緒に遊ぶこともできます！",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T09:01:09.274Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『100 Cats Lost in Russia Find & Color』\n✨ いつでも無料でプレイ\n\n手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケット…\n\nhttps://store.steampowered.com/app/3911720/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     },
     "steam:5598580:permanent_free:1": {
       "kind": "permanent_free",
@@ -30407,19 +30415,19 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 2,
+      "postAttempts": 3,
       "officialDescription": "A first-person co-op roguelite from one to 6 players. Pick one of twelve misfits, each with a weapon and an ultimate of their own, and climb a tower that never ends: a new world on every floor, bosses, perks, curses, and friends to fight over the chest with.",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Tower of Misfits』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5598580/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     },
     "steam:5428430:permanent_free:1": {
       "kind": "permanent_free",
@@ -30433,19 +30441,19 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 2,
+      "postAttempts": 3,
       "officialDescription": "Otakus to Japan! The Work Ninja Clan has seized power and banned leisure. Get ready to save Manga, Anime and Videogames! This game is a narrative, rock-driven beat-'em-up. Follow the story of Alex(Mexico), Michael (USA) and Cristina (Argentina), put your heardphones on and enjoy the travel :)",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『OTAKUS VS NINJAS CD 1』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5428430/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     },
     "steam:5069620:permanent_free:1": {
       "kind": "permanent_free",
@@ -30459,19 +30467,19 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 2,
+      "postAttempts": 3,
       "officialDescription": "Four Seasons Restaurant \"is a restaurant management game that combines classic simulation management with a warm and healing art style. Whether you're reliving the classic joys of the past or experiencing the refreshing gameplay of the four seasons, this place will be your culinary sanctuary.",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『四季餐厅』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5069620/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     },
     "steam:5597230:permanent_free:1": {
       "kind": "permanent_free",
@@ -30485,19 +30493,19 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 2,
+      "postAttempts": 3,
       "officialDescription": "息子の絵から生まれた、最大8人で遊べるアニメ調のアクション対戦ゲーム。剣をふるい、矢や火の玉を放ち、TNTを投げ、カタパルトで城壁を飛び越えよう。ソファで並んで、またはオンラインで友だちと対戦。力を合わせてぷんぷんぐんに立ち向かったり、島をめぐる冒険に出かけよう。",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『The Perfect Fight』\n✨ いつでも無料でプレイ\n\n息子の絵から生まれた、最大8人で遊べるアニメ調のアクション対戦ゲーム。剣をふるい、矢や火の玉を放ち、TNTを投げ、カタパルトで城壁を飛び越えよう。ソファで並んで、またはオンラインで…\n\nhttps://store.steampowered.com/app/5597230/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     },
     "steam:5607090:permanent_free:1": {
       "kind": "permanent_free",
@@ -30511,19 +30519,19 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T15:01:09.249Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 1,
+      "postAttempts": 2,
       "officialDescription": "Drive a real-world quadruped robot in a physics simulation. RBQ runs the same walking policy that powers Rainbow Robotics' RBQ robot dog — walk, trot and climb with a gamepad or touch, right on your Steam Deck.",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T15:01:09.249Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『RBQ』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5607090/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     },
     "steam:5535640:permanent_free:1": {
       "kind": "permanent_free",
@@ -30537,24 +30545,76 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T15:01:09.249Z",
-      "lastSeenAt": "2026-12-05T15:01:09.249Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "pending",
-      "postAttempts": 1,
+      "postAttempts": 2,
       "officialDescription": "Working the night shift at a remote roadside diner was supposed to just pay the bills. Instead, you're thrown into a web of strange patrons, unsolved disappearances, and a shadowy serial killer. Search the dark. Solve the past. Survive the shift.",
       "delivery": {
         "status": "pending",
         "firstSeenAt": "2026-12-05T15:01:09.249Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『The Last Delivery』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5535640/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.427Z"
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
+    },
+    "steam:5408400:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5408400:permanent_free:1",
+      "store": "steam",
+      "productId": "5408400",
+      "generation": 1,
+      "title": "SHOVEL BRIGADE",
+      "storeUrl": "https://store.steampowered.com/app/5408400/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T18:01:10.065Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "pending",
+      "postAttempts": 1,
+      "officialDescription": "Shovel Brigade is a free-to-play multiplayer war sandbox. Dig trenches, build bunkers, defend your camp, and survive chaotic battles with friends. Your defenses are destructible, your orders are unpredictable, and your shovel is always ready.",
+      "delivery": {
+        "status": "pending",
+        "firstSeenAt": "2026-12-05T18:01:10.065Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『SHOVEL BRIGADE』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5408400/",
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
+      },
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
+    },
+    "steam:5552320:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5552320:permanent_free:1",
+      "store": "steam",
+      "productId": "5552320",
+      "generation": 1,
+      "title": "Cafe Kinship: the game",
+      "storeUrl": "https://store.steampowered.com/app/5552320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T18:01:10.065Z",
+      "lastSeenAt": "2026-12-05T18:01:10.065Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "pending",
+      "postAttempts": 1,
+      "officialDescription": "A free multiplayer music world in the sky. Make beats on the Kinship Studios beat machines, win dance-offs, play laser tag and hide and seek, take on missions, and decorate your own AURUM HOTEL room in the Cafe Kinship tower with friends.",
+      "delivery": {
+        "status": "pending",
+        "firstSeenAt": "2026-12-05T18:01:10.065Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cafe Kinship: the game』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5552320/",
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
+      },
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.239Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-05T15:01:09.249Z",
+    "lastSuccessfulScanAt": "2026-12-05T18:01:10.065Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31376,6 +31436,7 @@
       "5407750": "2026-12-02T15:01:19.995Z",
       "5407790": "2026-12-01T00:01:22.593Z",
       "5408030": "2026-11-15T06:01:04.768Z",
+      "5408400": "2026-12-05T18:01:10.065Z",
       "5409660": "2026-11-06T06:01:16.414Z",
       "5411640": "2026-10-29T15:01:15.623Z",
       "5412000": "2026-11-13T03:01:05.989Z",
@@ -31501,6 +31562,7 @@
       "5541800": "2026-11-17T09:01:05.156Z",
       "5547370": "2026-11-30T09:01:06.492Z",
       "5549620": "2026-12-01T09:01:16.360Z",
+      "5552320": "2026-12-05T18:01:10.065Z",
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
