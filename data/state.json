@@ -3494,6 +3494,10 @@
     "steam:4570290:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4570290:permanent_free:1"
+    },
+    "steam:3911720:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3911720:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29463,7 +29467,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-05T06:01:06.409Z",
+      "lastSeenAt": "2026-12-05T09:01:09.274Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29638,7 +29642,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-05T06:01:06.409Z",
+      "lastSeenAt": "2026-12-05T09:01:09.274Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29653,8 +29657,8 @@
         "協力プレイ",
         "マルチプレイヤー",
         "コンバット",
-        "エイリアン",
         "PvE",
+        "エイリアン",
         "アーケード",
         "戦争ゲーム",
         "シューティング",
@@ -30340,11 +30344,37 @@
       },
       "bufferPostId": "6b13a8a7440ea31429662ead",
       "postedAt": "2026-12-05T06:01:13.053Z"
+    },
+    "steam:3911720:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3911720:permanent_free:1",
+      "store": "steam",
+      "productId": "3911720",
+      "generation": 1,
+      "title": "100 Cats Lost in Russia Find & Color",
+      "storeUrl": "https://store.steampowered.com/app/3911720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T09:01:09.274Z",
+      "lastSeenAt": "2026-12-05T09:01:09.274Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "pending",
+      "postAttempts": 1,
+      "officialDescription": "手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケットまで、すべての猫を見つけたら、数字に沿って、または自由に色を塗りましょう。友だちと一緒に遊ぶこともできます！",
+      "delivery": {
+        "status": "pending",
+        "firstSeenAt": "2026-12-05T09:01:09.274Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『100 Cats Lost in Russia Find & Color』\n✨ いつでも無料でプレイ\n\n手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケット…\n\nhttps://store.steampowered.com/app/3911720/",
+        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.595Z"
+      },
+      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:17.595Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-05T06:01:06.409Z",
+    "lastSuccessfulScanAt": "2026-12-05T09:01:09.274Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -30456,6 +30486,7 @@
       "3858540": "2026-10-14T15:30:36.000Z",
       "3873120": "2026-11-02T15:01:13.453Z",
       "3878980": "2026-12-02T03:01:08.723Z",
+      "3911720": "2026-12-05T09:01:09.274Z",
       "3918850": "2026-11-24T18:01:08.103Z",
       "3920400": "2026-11-20T15:01:27.184Z",
       "3923300": "2026-10-14T15:30:36.000Z",
