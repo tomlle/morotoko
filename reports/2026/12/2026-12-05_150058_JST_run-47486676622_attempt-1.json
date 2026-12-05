@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47486676622",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-05T06:00:58.197Z",
+    "finishedAt": "2026-12-05T06:01:13.078Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47486676622"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 17,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5329780",
+      "title": "Alderun",
+      "storeUrl": "https://store.steampowered.com/app/5329780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329780/8f285a4892e8e3f029625e124e297810449884cb/header.jpg?t=1796447634",
+      "officialDescription": "A MOBA game with a hero at its heart and many different battlegrounds to choose from. Level your champion, gear it at the merchants and lead an army through sieges, tower defense, 5v5 lane battles and 10v10 valley wars, online against real players or solo against the AI."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4676660",
+      "title": "キャンパスへ帰ろう II：御曹司、学校へ行く",
+      "storeUrl": "https://store.steampowered.com/app/4676660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676660/2e397d56eb9b93eb841bb6dc5ca925d75fca04fc/header.jpg?t=1796447449",
+      "officialDescription": "『Return to Campus 2』はシュールな怪作の続編！今回もオープンワールドのコメディ、さらにオンラインマルチプレイに対応！超大金持ちの御曹司となり、現代都市と中世の世界を冒険しよう。自由に探索し、クエストやNPCとの交流を楽しむもよし、ドライブやケンカで騒ぎを起こすもよし。2つの時代でハチャメチャな物語を楽しもう！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4570290",
+      "title": "Urban Echoes",
+      "storeUrl": "https://store.steampowered.com/app/4570290/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570290/298b074cae90563b1af09f116430cc05454aea6d/header.jpg?t=1796443034",
+      "officialDescription": "Urban Echoes is a relaxing skateboarding game demo with stylish retro graphics that encourages exploration, individuality, and self-discovery."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5329780:permanent_free:1",
+      "productId": "5329780",
+      "title": "Alderun",
+      "status": "sent",
+      "bufferPostId": "6b13a8a47dfe7571aa32a428"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4676660:permanent_free:1",
+      "productId": "4676660",
+      "title": "キャンパスへ帰ろう II：御曹司、学校へ行く",
+      "status": "sent",
+      "bufferPostId": "6b13a8a6440ea31429662ae9"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4570290:permanent_free:1",
+      "productId": "4570290",
+      "title": "Urban Echoes",
+      "status": "sent",
+      "bufferPostId": "6b13a8a7440ea31429662ead"
+    }
+  ],
+  "errors": []
+}

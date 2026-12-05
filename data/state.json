@@ -3482,6 +3482,18 @@
     "steam:5060070:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5060070:permanent_free:1"
+    },
+    "steam:5329780:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5329780:permanent_free:1"
+    },
+    "steam:4676660:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4676660:permanent_free:1"
+    },
+    "steam:4570290:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4570290:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29451,7 +29463,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-05T03:01:12.405Z",
+      "lastSeenAt": "2026-12-05T06:01:06.409Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29626,7 +29638,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-05T03:01:12.405Z",
+      "lastSeenAt": "2026-12-05T06:01:06.409Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30238,11 +30250,101 @@
       },
       "bufferPostId": "6b137e7ca9e9f3efc0f6fefc",
       "postedAt": "2026-12-05T03:01:17.860Z"
+    },
+    "steam:5329780:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5329780:permanent_free:1",
+      "store": "steam",
+      "productId": "5329780",
+      "generation": 1,
+      "title": "Alderun",
+      "storeUrl": "https://store.steampowered.com/app/5329780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T06:01:06.409Z",
+      "lastSeenAt": "2026-12-05T06:01:06.409Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A MOBA game with a hero at its heart and many different battlegrounds to choose from. Level your champion, gear it at the merchants and lead an army through sieges, tower defense, 5v5 lane battles and 10v10 valley wars, online against real players or solo against the AI.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-05T06:01:06.409Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Alderun』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5329780/",
+        "attemptedAt": "2026-12-05T06:01:08.649Z",
+        "bufferPostId": "6b13a8a47dfe7571aa32a428",
+        "submittedAt": "2026-12-05T06:01:10.220Z",
+        "postedAt": "2026-12-05T06:01:10.220Z"
+      },
+      "bufferPostId": "6b13a8a47dfe7571aa32a428",
+      "postedAt": "2026-12-05T06:01:10.220Z"
+    },
+    "steam:4676660:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4676660:permanent_free:1",
+      "store": "steam",
+      "productId": "4676660",
+      "generation": 1,
+      "title": "キャンパスへ帰ろう II：御曹司、学校へ行く",
+      "storeUrl": "https://store.steampowered.com/app/4676660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T06:01:06.409Z",
+      "lastSeenAt": "2026-12-05T06:01:06.409Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『Return to Campus 2』はシュールな怪作の続編！今回もオープンワールドのコメディ、さらにオンラインマルチプレイに対応！超大金持ちの御曹司となり、現代都市と中世の世界を冒険しよう。自由に探索し、クエストやNPCとの交流を楽しむもよし、ドライブやケンカで騒ぎを起こすもよし。2つの時代でハチャメチャな物語を楽しもう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-05T06:01:06.409Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『キャンパスへ帰ろう II：御曹司、学校へ行く』\n✨ いつでも無料でプレイ\n\n『Return to Campus 2』はシュールな怪作の続編！今回もオープンワールドのコメディ、さらにオンラインマルチプレイに対応！超大金持ちの御曹司となり、現代都市と…\n\nhttps://store.steampowered.com/app/4676660/",
+        "attemptedAt": "2026-12-05T06:01:10.242Z",
+        "bufferPostId": "6b13a8a6440ea31429662ae9",
+        "submittedAt": "2026-12-05T06:01:11.582Z",
+        "postedAt": "2026-12-05T06:01:11.582Z"
+      },
+      "bufferPostId": "6b13a8a6440ea31429662ae9",
+      "postedAt": "2026-12-05T06:01:11.582Z"
+    },
+    "steam:4570290:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4570290:permanent_free:1",
+      "store": "steam",
+      "productId": "4570290",
+      "generation": 1,
+      "title": "Urban Echoes",
+      "storeUrl": "https://store.steampowered.com/app/4570290/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T06:01:06.409Z",
+      "lastSeenAt": "2026-12-05T06:01:06.409Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Urban Echoes is a relaxing skateboarding game demo with stylish retro graphics that encourages exploration, individuality, and self-discovery.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-05T06:01:06.409Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Urban Echoes』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4570290/",
+        "attemptedAt": "2026-12-05T06:01:11.595Z",
+        "bufferPostId": "6b13a8a7440ea31429662ead",
+        "submittedAt": "2026-12-05T06:01:13.053Z",
+        "postedAt": "2026-12-05T06:01:13.053Z"
+      },
+      "bufferPostId": "6b13a8a7440ea31429662ead",
+      "postedAt": "2026-12-05T06:01:13.053Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-05T03:01:12.405Z",
+    "lastSuccessfulScanAt": "2026-12-05T06:01:06.409Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -30468,6 +30570,7 @@
       "4556050": "2026-11-06T06:01:16.414Z",
       "4561260": "2026-10-17T00:01:02.592Z",
       "4567680": "2026-10-14T15:30:36.000Z",
+      "4570290": "2026-12-05T06:01:06.409Z",
       "4574330": "2026-10-30T15:01:09.322Z",
       "4578590": "2026-11-14T03:01:11.349Z",
       "4594300": "2026-10-27T09:01:03.509Z",
@@ -30496,6 +30599,7 @@
       "4666760": "2026-10-14T15:30:36.000Z",
       "4667790": "2026-10-15T15:01:06.493Z",
       "4671660": "2026-11-21T03:01:07.171Z",
+      "4676660": "2026-12-05T06:01:06.409Z",
       "4693550": "2026-10-30T15:01:09.322Z",
       "4694770": "2026-10-19T03:01:01.402Z",
       "4704760": "2026-10-29T15:01:15.623Z",
@@ -30965,6 +31069,7 @@
       "5328020": "2026-11-04T03:01:08.084Z",
       "5328820": "2026-10-16T18:01:10.079Z",
       "5329550": "2026-10-23T06:01:01.508Z",
+      "5329780": "2026-12-05T06:01:06.409Z",
       "5331600": "2026-10-30T00:01:16.479Z",
       "5332430": "2026-10-30T21:01:07.872Z",
       "5333130": "2026-11-07T12:38:12.800Z",
