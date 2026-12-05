@@ -3470,6 +3470,14 @@
     "steam:5096020:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5096020:permanent_free:1"
+    },
+    "steam:5577470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5577470:permanent_free:1"
+    },
+    "steam:5469630:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5469630:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29439,7 +29447,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-04T21:01:06.366Z",
+      "lastSeenAt": "2026-12-05T00:01:10.984Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29614,7 +29622,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-04T21:01:06.366Z",
+      "lastSeenAt": "2026-12-05T00:01:10.984Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30136,11 +30144,71 @@
       },
       "bufferPostId": "6b132a176a4ff8487fb77b89",
       "postedAt": "2026-12-04T21:01:13.067Z"
+    },
+    "steam:5577470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5577470:permanent_free:1",
+      "store": "steam",
+      "productId": "5577470",
+      "generation": 1,
+      "title": "Nova 2",
+      "storeUrl": "https://store.steampowered.com/app/5577470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T00:01:10.984Z",
+      "lastSeenAt": "2026-12-05T00:01:10.984Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A voice-driven sci-fi investigation thriller. Become Operator 25, work alongside AI intelligence officer Nova 2, investigate rogue autonomous agents and uncover the threat before a dangerous network spirals out of control.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-05T00:01:10.984Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Nova 2』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5577470/",
+        "attemptedAt": "2026-12-05T00:01:14.013Z",
+        "bufferPostId": "6b13544a440ea3142943a788",
+        "submittedAt": "2026-12-05T00:01:15.800Z",
+        "postedAt": "2026-12-05T00:01:15.800Z"
+      },
+      "bufferPostId": "6b13544a440ea3142943a788",
+      "postedAt": "2026-12-05T00:01:15.800Z"
+    },
+    "steam:5469630:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5469630:permanent_free:1",
+      "store": "steam",
+      "productId": "5469630",
+      "generation": 1,
+      "title": "ASCII Realms",
+      "storeUrl": "https://store.steampowered.com/app/5469630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-05T00:01:10.984Z",
+      "lastSeenAt": "2026-12-05T00:01:10.984Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free-to-play online fantasy RPG drawn entirely in ASCII. Explore on horseback, battle monsters with real-time spells and steel, collect loot, and upgrade your equipment at the forge. Develop your character in a shared world.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-05T00:01:10.984Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ASCII Realms』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5469630/",
+        "attemptedAt": "2026-12-05T00:01:15.810Z",
+        "bufferPostId": "6b13544ba9e9f3efc0e48417",
+        "submittedAt": "2026-12-05T00:01:17.184Z",
+        "postedAt": "2026-12-05T00:01:17.184Z"
+      },
+      "bufferPostId": "6b13544ba9e9f3efc0e48417",
+      "postedAt": "2026-12-05T00:01:17.184Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-04T21:01:06.366Z",
+    "lastSuccessfulScanAt": "2026-12-05T00:01:10.984Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31015,6 +31083,7 @@
       "5466110": "2026-11-10T06:01:08.537Z",
       "5467680": "2026-11-26T21:01:02.600Z",
       "5468140": "2026-11-12T06:01:04.893Z",
+      "5469630": "2026-12-05T00:01:10.984Z",
       "5470510": "2026-12-03T06:01:12.067Z",
       "5471210": "2026-11-20T06:01:06.206Z",
       "5472990": "2026-11-19T18:01:18.855Z",
@@ -31089,6 +31158,7 @@
       "5571370": "2026-12-01T21:01:10.270Z",
       "5572520": "2026-12-01T18:01:16.772Z",
       "5577110": "2026-11-27T03:01:10.348Z",
+      "5577470": "2026-12-05T00:01:10.984Z",
       "5578650": "2026-11-28T03:01:15.269Z",
       "5578700": "2026-12-02T12:01:09.252Z",
       "5579870": "2026-11-27T03:01:10.348Z",

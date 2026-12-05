@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47451177638",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-05T00:01:03.028Z",
+    "finishedAt": "2026-12-05T00:01:17.202Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47451177638"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5577470",
+      "title": "Nova 2",
+      "storeUrl": "https://store.steampowered.com/app/5577470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577470/15c66bd81bc9e204479219124587707d10345381/header.jpg?t=1796428489",
+      "officialDescription": "A voice-driven sci-fi investigation thriller. Become Operator 25, work alongside AI intelligence officer Nova 2, investigate rogue autonomous agents and uncover the threat before a dangerous network spirals out of control."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5469630",
+      "title": "ASCII Realms",
+      "storeUrl": "https://store.steampowered.com/app/5469630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469630/405e598466bdb87cd6e98c781681b8d9d442f04f/header.jpg?t=1796423309",
+      "officialDescription": "A free-to-play online fantasy RPG drawn entirely in ASCII. Explore on horseback, battle monsters with real-time spells and steel, collect loot, and upgrade your equipment at the forge. Develop your character in a shared world."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "エイリアン",
+        "PvE",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5577470:permanent_free:1",
+      "productId": "5577470",
+      "title": "Nova 2",
+      "status": "sent",
+      "bufferPostId": "6b13544a440ea3142943a788"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5469630:permanent_free:1",
+      "productId": "5469630",
+      "title": "ASCII Realms",
+      "status": "sent",
+      "bufferPostId": "6b13544ba9e9f3efc0e48417"
+    }
+  ],
+  "errors": []
+}
