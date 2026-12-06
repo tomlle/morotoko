@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47585426485",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-06T00:01:03.716Z",
+    "finishedAt": "2026-12-06T00:01:14.039Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47585426485"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 25,
+    "verified": 13,
+    "newPromotions": 1,
+    "knownPromotions": 12,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 0,
+    "failed": 11,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4786480",
+      "title": "Voxenvale",
+      "storeUrl": "https://store.steampowered.com/app/4786480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786480/0f13b952ca4ee0ea976c5fc056f5411c07a79774/header.jpg?t=1796513160",
+      "officialDescription": "Voxenvale is a cozy blocky online realm builder where players jump, build, trade, chat, make friends, and visit each other's cubic worlds."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5607090",
+      "title": "RBQ",
+      "storeUrl": "https://store.steampowered.com/app/5607090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607090/12808cc1fbee96816afd5615050fa33090fed7e4/header.jpg?t=1796481213",
+      "officialDescription": "Drive a real-world quadruped robot in a physics simulation. RBQ runs the same walking policy that powers Rainbow Robotics' RBQ robot dog — walk, trot and climb with a gamepad or touch, right on your Steam Deck."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5182270",
+      "title": "J'ba Fofi",
+      "storeUrl": "https://store.steampowered.com/app/5182270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182270/77c57b1a5b587261daaa0215504154682094295d/header.jpg?t=1796414638",
+      "officialDescription": "\"My husband and I came across a huge eight-legged creature on a jungle trail in the Congo. It's been an hour since he got out of the car and went looking for the spider to photograph it... Should I go look for him?\""
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5535640",
+      "title": "The Last Delivery",
+      "storeUrl": "https://store.steampowered.com/app/5535640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535640/155f4bf200c01b9753a4c9526599e485f52f29b8/header.jpg?t=1796403309",
+      "officialDescription": "Working the night shift at a remote roadside diner was supposed to just pay the bills. Instead, you're thrown into a web of strange patrons, unsolved disappearances, and a shadowy serial killer. Search the dark. Solve the past. Survive the shift."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5408400",
+      "title": "SHOVEL BRIGADE",
+      "storeUrl": "https://store.steampowered.com/app/5408400/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5408400/0fc18ad383538849734d695b1989b01f655e3fdb/header.jpg?t=1796401203",
+      "officialDescription": "Shovel Brigade is a free-to-play multiplayer war sandbox. Dig trenches, build bunkers, defend your camp, and survive chaotic battles with friends. Your defenses are destructible, your orders are unpredictable, and your shovel is always ready."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3911720",
+      "title": "100 Cats Lost in Russia Find & Color",
+      "storeUrl": "https://store.steampowered.com/app/3911720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3911720/be9ff999d665ceac7da9a75a2f20340e264e4faf/header.jpg?t=1796458803",
+      "officialDescription": "手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケットまで、すべての猫を見つけたら、数字に沿って、または自由に色を塗りましょう。友だちと一緒に遊ぶこともできます！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5552320",
+      "title": "Cafe Kinship: the game",
+      "storeUrl": "https://store.steampowered.com/app/5552320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552320/8759c38ddc02fd55382ff45ecfd96729518c9327/header.jpg?t=1796395850",
+      "officialDescription": "A free multiplayer music world in the sky. Make beats on the Kinship Studios beat machines, win dance-offs, play laser tag and hide and seek, take on missions, and decorate your own AURUM HOTEL room in the Cafe Kinship tower with friends."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5598580",
+      "title": "Tower of Misfits",
+      "storeUrl": "https://store.steampowered.com/app/5598580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598580/5f77df318e105ca69d82177a4f6252b4cad8353b/header.jpg?t=1796391562",
+      "officialDescription": "A first-person co-op roguelite from one to 6 players. Pick one of twelve misfits, each with a weapon and an ultimate of their own, and climb a tower that never ends: a new world on every floor, bosses, perks, curses, and friends to fight over the chest with."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5428430",
+      "title": "OTAKUS VS NINJAS CD 1",
+      "storeUrl": "https://store.steampowered.com/app/5428430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428430/926a0def4c34b0f94c6d0e6c200c9856d7501952/header.jpg?t=1796379856",
+      "officialDescription": "Otakus to Japan! The Work Ninja Clan has seized power and banned leisure. Get ready to save Manga, Anime and Videogames! This game is a narrative, rock-driven beat-'em-up. Follow the story of Alex(Mexico), Michael (USA) and Cristina (Argentina), put your heardphones on and enjoy the travel :)"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5069620",
+      "title": "四季餐厅",
+      "storeUrl": "https://store.steampowered.com/app/5069620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5069620/105b78c10d3ebccbb8f264680e3424d7ec4d1885/header.jpg?t=1796377887",
+      "officialDescription": "Four Seasons Restaurant \"is a restaurant management game that combines classic simulation management with a warm and healing art style. Whether you're reliving the classic joys of the past or experiencing the refreshing gameplay of the four seasons, this place will be your culinary sanctuary."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5597230",
+      "title": "The Perfect Fight",
+      "storeUrl": "https://store.steampowered.com/app/5597230/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5597230/1c6f39fc776a1c56aa28ac030703a8bc9333dbb5/header.jpg?t=1796373752",
+      "officialDescription": "息子の絵から生まれた、最大8人で遊べるアニメ調のアクション対戦ゲーム。剣をふるい、矢や火の玉を放ち、TNTを投げ、カタパルトで城壁を飛び越えよう。ソファで並んで、またはオンラインで友だちと対戦。力を合わせてぷんぷんぐんに立ち向かったり、島をめぐる冒険に出かけよう。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "PvE",
+        "エイリアン",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3911720:permanent_free:1",
+      "productId": "3911720",
+      "title": "100 Cats Lost in Russia Find & Color",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5598580:permanent_free:1",
+      "productId": "5598580",
+      "title": "Tower of Misfits",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5428430:permanent_free:1",
+      "productId": "5428430",
+      "title": "OTAKUS VS NINJAS CD 1",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5069620:permanent_free:1",
+      "productId": "5069620",
+      "title": "四季餐厅",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5597230:permanent_free:1",
+      "productId": "5597230",
+      "title": "The Perfect Fight",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5607090:permanent_free:1",
+      "productId": "5607090",
+      "title": "RBQ",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5535640:permanent_free:1",
+      "productId": "5535640",
+      "title": "The Last Delivery",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5408400:permanent_free:1",
+      "productId": "5408400",
+      "title": "SHOVEL BRIGADE",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5552320:permanent_free:1",
+      "productId": "5552320",
+      "title": "Cafe Kinship: the game",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5182270:permanent_free:1",
+      "productId": "5182270",
+      "title": "J'ba Fofi",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4786480:permanent_free:1",
+      "productId": "4786480",
+      "title": "Voxenvale",
+      "status": "failed",
+      "reason": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "3911720",
+      "retryCount": 6
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5598580",
+      "retryCount": 5
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5428430",
+      "retryCount": 5
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5069620",
+      "retryCount": 5
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5597230",
+      "retryCount": 5
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5607090",
+      "retryCount": 4
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5535640",
+      "retryCount": 4
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5408400",
+      "retryCount": 3
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5552320",
+      "retryCount": 3
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "5182270",
+      "retryCount": 2
+    },
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.911Z",
+      "productId": "4786480",
+      "retryCount": 1
+    }
+  ]
+}
