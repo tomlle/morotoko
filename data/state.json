@@ -3558,6 +3558,14 @@
     "steam:5532830:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5532830:permanent_free:1"
+    },
+    "steam:5246420:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5246420:permanent_free:1"
+    },
+    "steam:5464620:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5464620:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29527,7 +29535,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-06T09:01:06.018Z",
+      "lastSeenAt": "2026-12-06T12:01:09.968Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29702,7 +29710,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-06T09:01:06.018Z",
+      "lastSeenAt": "2026-12-06T12:01:09.968Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30884,11 +30892,71 @@
       },
       "bufferPostId": "6b1524531835e1e9e931afbd",
       "postedAt": "2026-12-06T09:01:08.672Z"
+    },
+    "steam:5246420:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5246420:permanent_free:1",
+      "store": "steam",
+      "productId": "5246420",
+      "generation": 1,
+      "title": "Dash It!",
+      "storeUrl": "https://store.steampowered.com/app/5246420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T12:01:09.968Z",
+      "lastSeenAt": "2026-12-06T12:01:09.968Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ジャンプとダッシュで駆け抜けるピクセルプラットフォーマー。最大8人とリアルタイムで競うランクレース、世界1位のゴーストを追うタイムアタック、12テーマ72ステージのキャンペーン、自作マップの投稿まで。ロビーでひと休みして、着せ替えを楽しみ、自分の家を飾ろう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T12:01:09.968Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dash It!』\n✨ いつでも無料でプレイ\n\nジャンプとダッシュで駆け抜けるピクセルプラットフォーマー。最大8人とリアルタイムで競うランクレース、世界1位のゴーストを追うタイムアタック、12テーマ72ステージのキャンペーン、自作マップの投…\n\nhttps://store.steampowered.com/app/5246420/",
+        "attemptedAt": "2026-12-06T12:01:14.375Z",
+        "bufferPostId": "6b154e8a1835e1e9e9473b90",
+        "submittedAt": "2026-12-06T12:01:15.966Z",
+        "postedAt": "2026-12-06T12:01:15.966Z"
+      },
+      "bufferPostId": "6b154e8a1835e1e9e9473b90",
+      "postedAt": "2026-12-06T12:01:15.966Z"
+    },
+    "steam:5464620:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5464620:permanent_free:1",
+      "store": "steam",
+      "productId": "5464620",
+      "generation": 1,
+      "title": "Terrified Gorillas",
+      "storeUrl": "https://store.steampowered.com/app/5464620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T12:01:09.968Z",
+      "lastSeenAt": "2026-12-06T12:01:09.968Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A co-op VR horror game. You're a gorilla trapped in Primal Dynamics' abandoned test facilities, and the monsters know you're here. Climb, run and hide through mazes, sewers and the backrooms with your friends, or become the monster in Monster Hunt.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T12:01:09.968Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Terrified Gorillas』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5464620/",
+        "attemptedAt": "2026-12-06T12:01:15.980Z",
+        "bufferPostId": "6b154e8cb4760ec00e76a8ba",
+        "submittedAt": "2026-12-06T12:01:17.421Z",
+        "postedAt": "2026-12-06T12:01:17.421Z"
+      },
+      "bufferPostId": "6b154e8cb4760ec00e76a8ba",
+      "postedAt": "2026-12-06T12:01:17.421Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-06T09:01:06.018Z",
+    "lastSuccessfulScanAt": "2026-12-06T12:01:09.968Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31506,6 +31574,7 @@
       "5242290": "2026-10-26T09:01:11.947Z",
       "5245030": "2026-10-24T18:01:06.791Z",
       "5246400": "2026-10-20T12:00:59.724Z",
+      "5246420": "2026-12-06T12:01:09.968Z",
       "5246480": "2026-10-28T03:01:23.689Z",
       "5246960": "2026-11-08T12:01:09.576Z",
       "5247100": "2026-10-14T15:30:36.000Z",
@@ -31769,6 +31838,7 @@
       "5464210": "2026-11-11T12:01:11.916Z",
       "5464240": "2026-11-06T06:01:16.414Z",
       "5464540": "2026-11-30T18:01:12.690Z",
+      "5464620": "2026-12-06T12:01:09.968Z",
       "5465230": "2026-11-06T06:01:16.414Z",
       "5465830": "2026-11-16T18:01:09.149Z",
       "5465860": "2026-11-06T06:01:16.414Z",

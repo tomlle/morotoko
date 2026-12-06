@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47646832454",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-06T12:01:02.328Z",
+    "finishedAt": "2026-12-06T12:01:17.450Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47646832454"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5246420",
+      "title": "Dash It!",
+      "storeUrl": "https://store.steampowered.com/app/5246420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246420/89ee973d4723626c54d7fc015083b62b3e5289dd/header.jpg?t=1796553452",
+      "officialDescription": "ジャンプとダッシュで駆け抜けるピクセルプラットフォーマー。最大8人とリアルタイムで競うランクレース、世界1位のゴーストを追うタイムアタック、12テーマ72ステージのキャンペーン、自作マップの投稿まで。ロビーでひと休みして、着せ替えを楽しみ、自分の家を飾ろう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5464620",
+      "title": "Terrified Gorillas",
+      "storeUrl": "https://store.steampowered.com/app/5464620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464620/e8814914f68c01f683d1abf267cd730b856d1991/header.jpg?t=1796457166",
+      "officialDescription": "A co-op VR horror game. You're a gorilla trapped in Primal Dynamics' abandoned test facilities, and the monsters know you're here. Climb, run and hide through mazes, sewers and the backrooms with your friends, or become the monster in Monster Hunt."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "PvE",
+        "エイリアン",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5246420:permanent_free:1",
+      "productId": "5246420",
+      "title": "Dash It!",
+      "status": "sent",
+      "bufferPostId": "6b154e8a1835e1e9e9473b90"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5464620:permanent_free:1",
+      "productId": "5464620",
+      "title": "Terrified Gorillas",
+      "status": "sent",
+      "bufferPostId": "6b154e8cb4760ec00e76a8ba"
+    }
+  ],
+  "errors": []
+}
