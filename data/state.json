@@ -3566,6 +3566,10 @@
     "steam:5464620:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5464620:permanent_free:1"
+    },
+    "steam:5587630:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5587630:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29535,7 +29539,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-06T12:01:09.968Z",
+      "lastSeenAt": "2026-12-06T15:01:11.547Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29710,7 +29714,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-06T12:01:09.968Z",
+      "lastSeenAt": "2026-12-06T15:01:11.547Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30952,11 +30956,41 @@
       },
       "bufferPostId": "6b154e8cb4760ec00e76a8ba",
       "postedAt": "2026-12-06T12:01:17.421Z"
+    },
+    "steam:5587630:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5587630:permanent_free:1",
+      "store": "steam",
+      "productId": "5587630",
+      "generation": 1,
+      "title": "Its Just Rocks",
+      "storeUrl": "https://store.steampowered.com/app/5587630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T15:01:11.547Z",
+      "lastSeenAt": "2026-12-06T15:01:11.547Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "This is a game about rocks. You get rocks. Small ones, big ones, shiny ones, ugly ones you’ll love anyway. Some are common and some are rare enough to brag about. Trade them, swap them, stack them up, or keep the one you like best in your pocket forever. It’s rocks. You’ll get it.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T15:01:11.547Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Its Just Rocks』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5587630/",
+        "attemptedAt": "2026-12-06T15:01:14.746Z",
+        "bufferPostId": "6b1578baea578d0eb9a7f309",
+        "submittedAt": "2026-12-06T15:01:16.321Z",
+        "postedAt": "2026-12-06T15:01:16.321Z"
+      },
+      "bufferPostId": "6b1578baea578d0eb9a7f309",
+      "postedAt": "2026-12-06T15:01:16.321Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-06T12:01:09.968Z",
+    "lastSuccessfulScanAt": "2026-12-06T15:01:11.547Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31931,6 +31965,7 @@
       "5579870": "2026-11-27T03:01:10.348Z",
       "5584050": "2026-11-30T12:01:11.173Z",
       "5584920": "2026-11-28T00:01:07.706Z",
+      "5587630": "2026-12-06T15:01:11.547Z",
       "5590730": "2026-11-30T09:01:06.492Z",
       "5591420": "2026-11-27T18:01:15.297Z",
       "5597230": "2026-12-05T12:01:03.919Z",

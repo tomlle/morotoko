@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47664236972",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-06T15:01:02.875Z",
+    "finishedAt": "2026-12-06T15:01:16.349Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47664236972"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 15,
+    "verified": 3,
+    "newPromotions": 1,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5587630",
+      "title": "Its Just Rocks",
+      "storeUrl": "https://store.steampowered.com/app/5587630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587630/b81df8df7bc4e60a27e3f5d98b4eb20d0a5a600c/header.jpg?t=1796563506",
+      "officialDescription": "This is a game about rocks. You get rocks. Small ones, big ones, shiny ones, ugly ones you’ll love anyway. Some are common and some are rare enough to brag about. Trade them, swap them, stack them up, or keep the one you like best in your pocket forever. It’s rocks. You’ll get it."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "PvE",
+        "エイリアン",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5587630:permanent_free:1",
+      "productId": "5587630",
+      "title": "Its Just Rocks",
+      "status": "sent",
+      "bufferPostId": "6b1578baea578d0eb9a7f309"
+    }
+  ],
+  "errors": []
+}
