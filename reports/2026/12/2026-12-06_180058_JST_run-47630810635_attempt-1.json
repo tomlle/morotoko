@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47630810635",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-06T09:00:58.413Z",
+    "finishedAt": "2026-12-06T09:01:08.699Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47630810635"
+  },
+  "detection": {
+    "searched": 163,
+    "candidates": 14,
+    "verified": 3,
+    "newPromotions": 1,
+    "knownPromotions": 2,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5532830",
+      "title": "New Age War: Online",
+      "storeUrl": "https://store.steampowered.com/app/5532830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532830/dacf893f68753c8dc3ec6973e6cc69bacdc5089a/header.jpg?t=1796537558",
+      "officialDescription": "A first-person shooter where every bullet is a real projectile with its own speed and drop. Build your weapon from 34 guns, then fight online in lobbies of up to 32 players or against bots across a Mexican valley town, Brazilian Favela, the Ukrainian steppe and an open sea of jets."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "PvE",
+        "エイリアン",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "宇宙",
+        "基地建設",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5532830:permanent_free:1",
+      "productId": "5532830",
+      "title": "New Age War: Online",
+      "status": "sent",
+      "bufferPostId": "6b1524531835e1e9e931afbd"
+    }
+  ],
+  "errors": []
+}

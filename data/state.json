@@ -3554,6 +3554,10 @@
     "steam:2698140:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2698140:permanent_free:1"
+    },
+    "steam:5532830:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5532830:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29523,7 +29527,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-06T06:01:15.575Z",
+      "lastSeenAt": "2026-12-06T09:01:06.018Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29698,7 +29702,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-06T06:01:15.575Z",
+      "lastSeenAt": "2026-12-06T09:01:06.018Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30850,11 +30854,41 @@
       },
       "bufferPostId": "6b14fa44917a597feb921ce5",
       "postedAt": "2026-12-06T06:01:41.346Z"
+    },
+    "steam:5532830:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5532830:permanent_free:1",
+      "store": "steam",
+      "productId": "5532830",
+      "generation": 1,
+      "title": "New Age War: Online",
+      "storeUrl": "https://store.steampowered.com/app/5532830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T09:01:06.018Z",
+      "lastSeenAt": "2026-12-06T09:01:06.018Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A first-person shooter where every bullet is a real projectile with its own speed and drop. Build your weapon from 34 guns, then fight online in lobbies of up to 32 players or against bots across a Mexican valley town, Brazilian Favela, the Ukrainian steppe and an open sea of jets.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T09:01:06.018Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『New Age War: Online』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5532830/",
+        "attemptedAt": "2026-12-06T09:01:06.588Z",
+        "bufferPostId": "6b1524531835e1e9e931afbd",
+        "submittedAt": "2026-12-06T09:01:08.672Z",
+        "postedAt": "2026-12-06T09:01:08.672Z"
+      },
+      "bufferPostId": "6b1524531835e1e9e931afbd",
+      "postedAt": "2026-12-06T09:01:08.672Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-06T06:01:15.575Z",
+    "lastSuccessfulScanAt": "2026-12-06T09:01:06.018Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31800,6 +31834,7 @@
       "5531990": "2026-11-26T12:01:06.959Z",
       "5532190": "2026-11-19T00:01:12.361Z",
       "5532770": "2026-11-18T03:01:11.268Z",
+      "5532830": "2026-12-06T09:01:06.018Z",
       "5533130": "2026-11-20T15:01:27.184Z",
       "5533560": "2026-11-24T03:01:13.098Z",
       "5535640": "2026-12-05T15:01:09.249Z",
