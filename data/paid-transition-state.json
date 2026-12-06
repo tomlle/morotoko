@@ -158,6 +158,26 @@
         "convertedAt": "2026-11-24T15:01:30.820Z"
       },
       "lastConvertedAt": "2026-11-24T15:01:30.820Z"
+    },
+    "steam:4654770": {
+      "generation": 1,
+      "processedAnnouncementIds": [
+        "1851095567583552"
+      ],
+      "event": {
+        "id": "steam:4654770:paid-transition:1",
+        "status": "sent",
+        "active": true,
+        "announcementIds": [
+          "1851095567583552"
+        ],
+        "firstSeenAt": "2026-12-06T06:02:00.030Z",
+        "postText": "⚠️ 無料で入手できるのは今のうち！\n\n『Tumble Type』\n💰 現在無料 → 近日中に有料化予定\n\n気軽に楽しめるカジュアルゲーム。\n\nhttps://store.steampowered.com/app/4654770/",
+        "attemptedAt": "2026-12-06T06:02:01.104Z",
+        "bufferPostId": "6b14fa591835e1e9e91ee96f",
+        "submittedAt": "2026-12-06T06:02:02.383Z",
+        "postedAt": "2026-12-06T06:02:02.383Z"
+      }
     }
   }
 }

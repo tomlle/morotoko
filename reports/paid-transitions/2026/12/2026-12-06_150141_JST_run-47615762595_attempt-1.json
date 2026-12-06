@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "run": {
+    "startedAt": "2026-12-06T06:01:41.790Z",
+    "finishedAt": "2026-12-06T06:02:02.384Z",
+    "timezone": "Asia/Tokyo"
+  },
+  "detection": {
+    "searchedQueries": 7,
+    "candidates": 28,
+    "detectedAnnouncements": 2,
+    "detectedProducts": 2
+  },
+  "posting": {
+    "submitted": 0,
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "transitions": [
+    {
+      "productId": "4654770",
+      "title": "Tumble Type",
+      "storeUrl": "https://store.steampowered.com/app/4654770/",
+      "announcementId": "1851095567583552",
+      "announcementUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583552",
+      "announcedAt": "2026-12-06T05:19:56.000Z",
+      "officialDescription": "A frantic word puzzle where letter tiles rise, the board falls, and golden keys must be rescued. Spell fast, trigger orb powers, chase combos, unlock achievements and earn high-scores.",
+      "tags": [
+        "カジュアル",
+        "インディー",
+        "ストラテジー",
+        "無料プレイ"
+      ]
+    },
+    {
+      "productId": "2987320",
+      "title": "Animal Adventure: Rumble",
+      "storeUrl": "https://store.steampowered.com/app/2987320/",
+      "announcementId": "1848664643350650",
+      "announcementUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643350650",
+      "announcedAt": "2026-11-07T21:08:36.000Z",
+      "officialDescription": "『アニマルアドベンチャー』は、親しみやすい動物キャラクターとともに障害物を乗り越え、目的地を目指すパーティーゲームです。 シンプルな操作で幅広い年齢層が気軽にプレイでき、 多様な障害物によるPVE要素と、プレイヤー同士の競争によるPVP要素が組み合わさっています。",
+      "tags": [
+        "アクション",
+        "アドベンチャー",
+        "カジュアル",
+        "インディー",
+        "レース",
+        "スポーツ",
+        "無料プレイ",
+        "早期アクセス"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "steam:4654770:paid-transition:1",
+      "title": "Tumble Type",
+      "status": "sent",
+      "bufferPostId": "6b14fa591835e1e9e91ee96f"
+    }
+  ],
+  "errors": []
+}

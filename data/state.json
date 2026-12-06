@@ -3538,6 +3538,22 @@
     "steam:4786480:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4786480:permanent_free:1"
+    },
+    "steam:5501920:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5501920:permanent_free:1"
+    },
+    "steam:3353060:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3353060:permanent_free:1"
+    },
+    "steam:5488610:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5488610:permanent_free:1"
+    },
+    "steam:2698140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2698140:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29507,7 +29523,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29682,7 +29698,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30397,19 +30413,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T09:01:09.274Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 7,
+      "postStatus": "sent",
+      "postAttempts": 8,
       "officialDescription": "手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケットまで、すべての猫を見つけたら、数字に沿って、または自由に色を塗りましょう。友だちと一緒に遊ぶこともできます！",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T09:01:09.274Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『100 Cats Lost in Russia Find & Color』\n✨ いつでも無料でプレイ\n\n手描きの巨大なロシアの冬景色に、100匹のかわいい猫たちが隠れています！金色の玉ねぎ型ドーム、チャイコフスキーの指揮棒、チェスをするクマ、宇宙へ飛び立つロケット…\n\nhttps://store.steampowered.com/app/3911720/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:20.810Z",
+        "bufferPostId": "6b14fa311835e1e9e91ecc24",
+        "submittedAt": "2026-12-06T06:01:22.367Z",
+        "postedAt": "2026-12-06T06:01:22.367Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa311835e1e9e91ecc24",
+      "postedAt": "2026-12-06T06:01:22.367Z"
     },
     "steam:5598580:permanent_free:1": {
       "kind": "permanent_free",
@@ -30423,19 +30443,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 6,
+      "postStatus": "sent",
+      "postAttempts": 7,
       "officialDescription": "A first-person co-op roguelite from one to 6 players. Pick one of twelve misfits, each with a weapon and an ultimate of their own, and climb a tower that never ends: a new world on every floor, bosses, perks, curses, and friends to fight over the chest with.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Tower of Misfits』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5598580/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:22.380Z",
+        "bufferPostId": "6b14fa32917a597feb920d2f",
+        "submittedAt": "2026-12-06T06:01:23.707Z",
+        "postedAt": "2026-12-06T06:01:23.707Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa32917a597feb920d2f",
+      "postedAt": "2026-12-06T06:01:23.707Z"
     },
     "steam:5428430:permanent_free:1": {
       "kind": "permanent_free",
@@ -30449,19 +30473,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 6,
+      "postStatus": "sent",
+      "postAttempts": 7,
       "officialDescription": "Otakus to Japan! The Work Ninja Clan has seized power and banned leisure. Get ready to save Manga, Anime and Videogames! This game is a narrative, rock-driven beat-'em-up. Follow the story of Alex(Mexico), Michael (USA) and Cristina (Argentina), put your heardphones on and enjoy the travel :)",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『OTAKUS VS NINJAS CD 1』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5428430/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:23.717Z",
+        "bufferPostId": "6b14fa338f3fff7d72c394d1",
+        "submittedAt": "2026-12-06T06:01:25.127Z",
+        "postedAt": "2026-12-06T06:01:25.127Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa338f3fff7d72c394d1",
+      "postedAt": "2026-12-06T06:01:25.127Z"
     },
     "steam:5069620:permanent_free:1": {
       "kind": "permanent_free",
@@ -30475,19 +30503,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 6,
+      "postStatus": "sent",
+      "postAttempts": 7,
       "officialDescription": "Four Seasons Restaurant \"is a restaurant management game that combines classic simulation management with a warm and healing art style. Whether you're reliving the classic joys of the past or experiencing the refreshing gameplay of the four seasons, this place will be your culinary sanctuary.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『四季餐厅』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5069620/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:25.138Z",
+        "bufferPostId": "6b14fa35b4760ec00e4df4ea",
+        "submittedAt": "2026-12-06T06:01:26.503Z",
+        "postedAt": "2026-12-06T06:01:26.503Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa35b4760ec00e4df4ea",
+      "postedAt": "2026-12-06T06:01:26.503Z"
     },
     "steam:5597230:permanent_free:1": {
       "kind": "permanent_free",
@@ -30501,19 +30533,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T12:01:03.919Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 6,
+      "postStatus": "sent",
+      "postAttempts": 7,
       "officialDescription": "息子の絵から生まれた、最大8人で遊べるアニメ調のアクション対戦ゲーム。剣をふるい、矢や火の玉を放ち、TNTを投げ、カタパルトで城壁を飛び越えよう。ソファで並んで、またはオンラインで友だちと対戦。力を合わせてぷんぷんぐんに立ち向かったり、島をめぐる冒険に出かけよう。",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T12:01:03.919Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『The Perfect Fight』\n✨ いつでも無料でプレイ\n\n息子の絵から生まれた、最大8人で遊べるアニメ調のアクション対戦ゲーム。剣をふるい、矢や火の玉を放ち、TNTを投げ、カタパルトで城壁を飛び越えよう。ソファで並んで、またはオンラインで…\n\nhttps://store.steampowered.com/app/5597230/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:26.513Z",
+        "bufferPostId": "6b14fa366f7991d6c51907db",
+        "submittedAt": "2026-12-06T06:01:27.851Z",
+        "postedAt": "2026-12-06T06:01:27.851Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa366f7991d6c51907db",
+      "postedAt": "2026-12-06T06:01:27.851Z"
     },
     "steam:5607090:permanent_free:1": {
       "kind": "permanent_free",
@@ -30527,19 +30563,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T15:01:09.249Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 5,
+      "postStatus": "sent",
+      "postAttempts": 6,
       "officialDescription": "Drive a real-world quadruped robot in a physics simulation. RBQ runs the same walking policy that powers Rainbow Robotics' RBQ robot dog — walk, trot and climb with a gamepad or touch, right on your Steam Deck.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T15:01:09.249Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『RBQ』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5607090/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:27.861Z",
+        "bufferPostId": "6b14fa37b4760ec00e4df5e0",
+        "submittedAt": "2026-12-06T06:01:29.168Z",
+        "postedAt": "2026-12-06T06:01:29.168Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa37b4760ec00e4df5e0",
+      "postedAt": "2026-12-06T06:01:29.168Z"
     },
     "steam:5535640:permanent_free:1": {
       "kind": "permanent_free",
@@ -30553,19 +30593,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T15:01:09.249Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 5,
+      "postStatus": "sent",
+      "postAttempts": 6,
       "officialDescription": "Working the night shift at a remote roadside diner was supposed to just pay the bills. Instead, you're thrown into a web of strange patrons, unsolved disappearances, and a shadowy serial killer. Search the dark. Solve the past. Survive the shift.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T15:01:09.249Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『The Last Delivery』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5535640/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:29.178Z",
+        "bufferPostId": "6b14fa39917a597feb921069",
+        "submittedAt": "2026-12-06T06:01:30.540Z",
+        "postedAt": "2026-12-06T06:01:30.540Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa39917a597feb921069",
+      "postedAt": "2026-12-06T06:01:30.540Z"
     },
     "steam:5408400:permanent_free:1": {
       "kind": "permanent_free",
@@ -30579,19 +30623,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T18:01:10.065Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 4,
+      "postStatus": "sent",
+      "postAttempts": 5,
       "officialDescription": "Shovel Brigade is a free-to-play multiplayer war sandbox. Dig trenches, build bunkers, defend your camp, and survive chaotic battles with friends. Your defenses are destructible, your orders are unpredictable, and your shovel is always ready.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T18:01:10.065Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『SHOVEL BRIGADE』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5408400/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:30.551Z",
+        "bufferPostId": "6b14fa3ab4760ec00e4df6af",
+        "submittedAt": "2026-12-06T06:01:31.852Z",
+        "postedAt": "2026-12-06T06:01:31.852Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa3ab4760ec00e4df6af",
+      "postedAt": "2026-12-06T06:01:31.852Z"
     },
     "steam:5552320:permanent_free:1": {
       "kind": "permanent_free",
@@ -30605,19 +30653,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T18:01:10.065Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 4,
+      "postStatus": "sent",
+      "postAttempts": 5,
       "officialDescription": "A free multiplayer music world in the sky. Make beats on the Kinship Studios beat machines, win dance-offs, play laser tag and hide and seek, take on missions, and decorate your own AURUM HOTEL room in the Cafe Kinship tower with friends.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T18:01:10.065Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Cafe Kinship: the game』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5552320/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:31.862Z",
+        "bufferPostId": "6b14fa3b6f7991d6c51911a0",
+        "submittedAt": "2026-12-06T06:01:33.225Z",
+        "postedAt": "2026-12-06T06:01:33.225Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa3b6f7991d6c51911a0",
+      "postedAt": "2026-12-06T06:01:33.225Z"
     },
     "steam:5182270:permanent_free:1": {
       "kind": "permanent_free",
@@ -30631,19 +30683,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-05T21:01:11.259Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 3,
+      "postStatus": "sent",
+      "postAttempts": 4,
       "officialDescription": "\"My husband and I came across a huge eight-legged creature on a jungle trail in the Congo. It's been an hour since he got out of the car and went looking for the spider to photograph it... Should I go look for him?\"",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-05T21:01:11.259Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『J'ba Fofi』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5182270/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:33.234Z",
+        "bufferPostId": "6b14fa3d917a597feb9213f8",
+        "submittedAt": "2026-12-06T06:01:34.612Z",
+        "postedAt": "2026-12-06T06:01:34.612Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa3d917a597feb9213f8",
+      "postedAt": "2026-12-06T06:01:34.612Z"
     },
     "steam:4786480:permanent_free:1": {
       "kind": "permanent_free",
@@ -30657,24 +30713,148 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-06T00:01:13.840Z",
-      "lastSeenAt": "2026-12-06T03:01:04.292Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 2,
+      "postStatus": "sent",
+      "postAttempts": 3,
       "officialDescription": "Voxenvale is a cozy blocky online realm builder where players jump, build, trade, chat, make friends, and visit each other's cubic worlds.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-06T00:01:13.840Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Voxenvale』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4786480/",
-        "lastError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+        "attemptedAt": "2026-12-06T06:01:34.623Z",
+        "bufferPostId": "6b14fa3e6f7991d6c5191578",
+        "submittedAt": "2026-12-06T06:01:35.924Z",
+        "postedAt": "2026-12-06T06:01:35.924Z"
       },
-      "lastPostError": "Buffer API request failed (HTTP 429); retry after 2026-12-06T06:01:16.741Z"
+      "bufferPostId": "6b14fa3e6f7991d6c5191578",
+      "postedAt": "2026-12-06T06:01:35.924Z"
+    },
+    "steam:5501920:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5501920:permanent_free:1",
+      "store": "steam",
+      "productId": "5501920",
+      "generation": 1,
+      "title": "Snowcraft Multiplayer",
+      "storeUrl": "https://store.steampowered.com/app/5501920/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T06:01:15.575Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The naughty elves' red team against Santa's blue team in a 20 v 20 online snowball battle! Wind up, throw, duck behind the snow walls and pack more snowballs. Play over Steam with friends from anywhere, or practise alone. Winter war has never been this fun!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T06:01:15.575Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Snowcraft Multiplayer』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5501920/",
+        "attemptedAt": "2026-12-06T06:01:35.935Z",
+        "bufferPostId": "6b14fa408f3fff7d72c39bd8",
+        "submittedAt": "2026-12-06T06:01:37.353Z",
+        "postedAt": "2026-12-06T06:01:37.353Z"
+      },
+      "bufferPostId": "6b14fa408f3fff7d72c39bd8",
+      "postedAt": "2026-12-06T06:01:37.353Z"
+    },
+    "steam:3353060:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3353060:permanent_free:1",
+      "store": "steam",
+      "productId": "3353060",
+      "generation": 1,
+      "title": "Ninja Kaizen",
+      "storeUrl": "https://store.steampowered.com/app/3353060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T06:01:15.575Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Free-to-play, turn-based ninja RPG. Master the elements, build your jutsu, bring a pet and join a clan to fight bosses and rivals worldwide. Rise from Genin to Sage and carve your name into the global rankings. Free Ninja Kaizen account required.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T06:01:15.575Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Ninja Kaizen』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3353060/",
+        "attemptedAt": "2026-12-06T06:01:37.363Z",
+        "bufferPostId": "6b14fa416f7991d6c519195c",
+        "submittedAt": "2026-12-06T06:01:38.640Z",
+        "postedAt": "2026-12-06T06:01:38.640Z"
+      },
+      "bufferPostId": "6b14fa416f7991d6c519195c",
+      "postedAt": "2026-12-06T06:01:38.640Z"
+    },
+    "steam:5488610:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5488610:permanent_free:1",
+      "store": "steam",
+      "productId": "5488610",
+      "generation": 1,
+      "title": "终端游戏：请审判我吧",
+      "storeUrl": "https://store.steampowered.com/app/5488610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T06:01:15.575Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "《终端游戏：请审判我吧》是一款带有meta元素的文字推理解密游戏。某一天，玩家在网络上下载到了游戏，在游戏内NPC的指引下，连接各个站点、探索并综合信息进行推理，拼凑时间线，了解整个故事，并最终对游戏内的NPC的选择进行审判……",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T06:01:15.575Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『终端游戏：请审判我吧』\n✨ いつでも無料でプレイ\n\n《终端游戏：请审判我吧》是一款带有meta元素的文字推理解密游戏。某一天，玩家在网络上下载到了游戏，在游戏内NPC的指引下，连接各个站点、探索并综合信息进行推理，拼凑时间线，了解整…\n\nhttps://store.steampowered.com/app/5488610/",
+        "attemptedAt": "2026-12-06T06:01:38.651Z",
+        "bufferPostId": "6b14fa428f3fff7d72c3a07e",
+        "submittedAt": "2026-12-06T06:01:40.047Z",
+        "postedAt": "2026-12-06T06:01:40.047Z"
+      },
+      "bufferPostId": "6b14fa428f3fff7d72c3a07e",
+      "postedAt": "2026-12-06T06:01:40.047Z"
+    },
+    "steam:2698140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2698140:permanent_free:1",
+      "store": "steam",
+      "productId": "2698140",
+      "generation": 1,
+      "title": "Graalonline Worlds",
+      "storeUrl": "https://store.steampowered.com/app/2698140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-06T06:01:15.575Z",
+      "lastSeenAt": "2026-12-06T06:01:15.575Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The desktop client for GraalOnline community worlds: 2D online games that their creators build, script and run themselves. Pick a world from the list, make a character, and play with the people who live there.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-06T06:01:15.575Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Graalonline Worlds』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2698140/",
+        "attemptedAt": "2026-12-06T06:01:40.057Z",
+        "bufferPostId": "6b14fa44917a597feb921ce5",
+        "submittedAt": "2026-12-06T06:01:41.346Z",
+        "postedAt": "2026-12-06T06:01:41.346Z"
+      },
+      "bufferPostId": "6b14fa44917a597feb921ce5",
+      "postedAt": "2026-12-06T06:01:41.346Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-06T03:01:04.292Z",
+    "lastSuccessfulScanAt": "2026-12-06T06:01:15.575Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -30715,6 +30895,7 @@
       "2582880": "2026-10-21T12:01:06.252Z",
       "2622100": "2026-10-28T03:01:23.689Z",
       "2691250": "2026-12-03T15:01:19.874Z",
+      "2698140": "2026-12-06T06:01:15.575Z",
       "2700640": "2026-10-28T15:01:16.098Z",
       "2716120": "2026-11-24T21:01:16.703Z",
       "2772070": "2026-11-14T21:01:09.395Z",
@@ -30744,6 +30925,7 @@
       "3323980": "2026-10-21T15:01:01.280Z",
       "3339970": "2026-11-04T06:01:02.326Z",
       "3344910": "2026-12-01T21:01:10.270Z",
+      "3353060": "2026-12-06T06:01:15.575Z",
       "3354290": "2026-11-12T21:01:09.146Z",
       "3371490": "2026-10-14T15:30:36.000Z",
       "3411800": "2026-12-04T06:01:12.131Z",
@@ -31583,6 +31765,7 @@
       "5487790": "2026-11-15T09:01:06.193Z",
       "5487820": "2026-11-14T06:01:15.741Z",
       "5488370": "2026-11-18T18:01:04.021Z",
+      "5488610": "2026-12-06T06:01:15.575Z",
       "5489480": "2026-11-25T12:01:04.968Z",
       "5489860": "2026-12-04T15:01:13.249Z",
       "5490450": "2026-11-15T00:01:05.244Z",
@@ -31592,6 +31775,7 @@
       "5496510": "2026-11-13T00:01:07.533Z",
       "5498810": "2026-11-09T12:01:11.937Z",
       "5501320": "2026-11-13T09:01:08.396Z",
+      "5501920": "2026-12-06T06:01:15.575Z",
       "5502460": "2026-11-14T03:01:11.349Z",
       "5502850": "2026-11-11T15:01:08.794Z",
       "5504190": "2026-11-24T00:01:09.151Z",
