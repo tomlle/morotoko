@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47885534475",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-07T18:01:02.132Z",
+    "finishedAt": "2026-12-07T18:01:24.344Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47885534475"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 15,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2720120",
+      "title": "Bullet Speed",
+      "storeUrl": "https://store.steampowered.com/app/2720120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2720120/73f50b423370a09632c945bab7cbeef20c361d7a/header.jpg?t=1796665093",
+      "officialDescription": "Bullet speed is a lightning fast paced arena shooter seeing blood fueled robotic avatars cracked on adrenaline shooting each other. Move fast. Kill with style. Repeat."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2720120:permanent_free:1",
+      "productId": "2720120",
+      "title": "Bullet Speed",
+      "status": "sent",
+      "bufferPostId": "6b16f4725606304cbb0d7a66"
+    }
+  ],
+  "errors": []
+}

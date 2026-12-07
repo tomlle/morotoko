@@ -3602,6 +3602,10 @@
     "steam:5609660:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5609660:permanent_free:1"
+    },
+    "steam:2720120:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2720120:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29571,7 +29575,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-07T15:01:11.930Z",
+      "lastSeenAt": "2026-12-07T18:01:11.413Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29748,7 +29752,7 @@
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
       "lastSeenAt": "2026-12-07T15:01:11.930Z",
       "active": true,
-      "consecutiveMisses": 0,
+      "consecutiveMisses": 1,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
@@ -31270,11 +31274,41 @@
       },
       "bufferPostId": "6b16ca4761e966098b049797",
       "postedAt": "2026-12-07T15:01:28.948Z"
+    },
+    "steam:2720120:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2720120:permanent_free:1",
+      "store": "steam",
+      "productId": "2720120",
+      "generation": 1,
+      "title": "Bullet Speed",
+      "storeUrl": "https://store.steampowered.com/app/2720120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T18:01:11.413Z",
+      "lastSeenAt": "2026-12-07T18:01:11.413Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Bullet speed is a lightning fast paced arena shooter seeing blood fueled robotic avatars cracked on adrenaline shooting each other. Move fast. Kill with style. Repeat.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T18:01:11.413Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bullet Speed』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2720120/",
+        "attemptedAt": "2026-12-07T18:01:20.980Z",
+        "bufferPostId": "6b16f4725606304cbb0d7a66",
+        "submittedAt": "2026-12-07T18:01:24.318Z",
+        "postedAt": "2026-12-07T18:01:24.318Z"
+      },
+      "bufferPostId": "6b16f4725606304cbb0d7a66",
+      "postedAt": "2026-12-07T18:01:24.318Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-07T15:01:11.930Z",
+    "lastSuccessfulScanAt": "2026-12-07T18:01:11.413Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31319,6 +31353,7 @@
       "2698140": "2026-12-06T06:01:15.575Z",
       "2700640": "2026-10-28T15:01:16.098Z",
       "2716120": "2026-11-24T21:01:16.703Z",
+      "2720120": "2026-12-07T18:01:11.413Z",
       "2772070": "2026-11-14T21:01:09.395Z",
       "2859480": "2026-12-07T06:01:09.953Z",
       "2865190": "2026-12-03T15:01:19.874Z",
