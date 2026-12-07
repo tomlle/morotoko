@@ -3582,6 +3582,18 @@
     "steam:2859480:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2859480:permanent_free:1"
+    },
+    "steam:5476310:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5476310:permanent_free:1"
+    },
+    "steam:5016990:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5016990:permanent_free:1"
+    },
+    "steam:3656280:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3656280:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29551,7 +29563,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-07T06:01:09.953Z",
+      "lastSeenAt": "2026-12-07T09:01:09.035Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29726,7 +29738,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-07T06:01:09.953Z",
+      "lastSeenAt": "2026-12-07T09:01:09.035Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29746,8 +29758,8 @@
         "アーケード",
         "戦争ゲーム",
         "シューティング",
-        "宇宙",
         "基地建設",
+        "宇宙",
         "クラス制",
         "アリーナシューティング",
         "3D",
@@ -31100,11 +31112,101 @@
       },
       "bufferPostId": "6b164ba885735df21399f843",
       "postedAt": "2026-12-07T06:01:13.343Z"
+    },
+    "steam:5476310:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5476310:permanent_free:1",
+      "store": "steam",
+      "productId": "5476310",
+      "generation": 1,
+      "title": "Clarity's Calling",
+      "storeUrl": "https://store.steampowered.com/app/5476310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T09:01:09.035Z",
+      "lastSeenAt": "2026-12-07T09:01:09.035Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Uncover your deepest ambitions in CLARITY'S CALLING, a narrative-driven puzzle game. Navigate dimly lit mazes and solve slide puzzles to lead Claire through her journey of self-discovery.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T09:01:09.035Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Clarity's Calling』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5476310/",
+        "attemptedAt": "2026-12-07T09:01:17.471Z",
+        "bufferPostId": "6b1675dd22221e0ef42c6aad",
+        "submittedAt": "2026-12-07T09:01:19.158Z",
+        "postedAt": "2026-12-07T09:01:19.158Z"
+      },
+      "bufferPostId": "6b1675dd22221e0ef42c6aad",
+      "postedAt": "2026-12-07T09:01:19.158Z"
+    },
+    "steam:5016990:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5016990:permanent_free:1",
+      "store": "steam",
+      "productId": "5016990",
+      "generation": 1,
+      "title": "ちいさな鍛冶工房",
+      "storeUrl": "https://store.steampowered.com/app/5016990/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T09:01:09.035Z",
+      "lastSeenAt": "2026-12-07T09:01:09.035Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "デスクトップの片隅に置く、小さな鍛冶工房。個性のある職人たちが勝手に素材を集め、剣を打つ。その一振りを冒険者へ託せば、剣の出来が彼らの生死を分ける。最強の剣を目指し、品評会で国一番を狙え。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T09:01:09.035Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ちいさな鍛冶工房』\n✨ いつでも無料でプレイ\n\nデスクトップの片隅に置く、小さな鍛冶工房。個性のある職人たちが勝手に素材を集め、剣を打つ。その一振りを冒険者へ託せば、剣の出来が彼らの生死を分ける。最強の剣を目指し、品評会で国一…\n\nhttps://store.steampowered.com/app/5016990/",
+        "attemptedAt": "2026-12-07T09:01:19.183Z",
+        "bufferPostId": "6b1675dfade8a48977cbdab4",
+        "submittedAt": "2026-12-07T09:01:20.901Z",
+        "postedAt": "2026-12-07T09:01:20.901Z"
+      },
+      "bufferPostId": "6b1675dfade8a48977cbdab4",
+      "postedAt": "2026-12-07T09:01:20.901Z"
+    },
+    "steam:3656280:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3656280:permanent_free:1",
+      "store": "steam",
+      "productId": "3656280",
+      "generation": 1,
+      "title": "天書：仙途",
+      "storeUrl": "https://store.steampowered.com/app/3656280/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T09:01:09.035Z",
+      "lastSeenAt": "2026-12-07T09:01:09.035Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A turn-based MMO that doesn't rush you. Short dailies, offline gains, free trading, and guild wars. Log in with something to do, log off without anxiety.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T09:01:09.035Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『天書：仙途』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3656280/",
+        "attemptedAt": "2026-12-07T09:01:20.915Z",
+        "bufferPostId": "6b1675e59fd0bff1fc86014d",
+        "submittedAt": "2026-12-07T09:01:30.522Z",
+        "postedAt": "2026-12-07T09:01:30.522Z"
+      },
+      "bufferPostId": "6b1675e59fd0bff1fc86014d",
+      "postedAt": "2026-12-07T09:01:30.522Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-07T06:01:09.953Z",
+    "lastSuccessfulScanAt": "2026-12-07T09:01:09.035Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31199,6 +31301,7 @@
       "3618810": "2026-11-14T18:01:03.320Z",
       "3620040": "2026-10-19T18:01:19.647Z",
       "3638270": "2026-11-03T12:01:08.952Z",
+      "3656280": "2026-12-07T09:01:09.035Z",
       "3662680": "2026-11-12T09:01:05.060Z",
       "3665700": "2026-10-21T18:01:08.108Z",
       "3681220": "2026-11-08T00:01:08.929Z",
@@ -31538,6 +31641,7 @@
       "5015050": "2026-11-26T18:01:03.997Z",
       "5015630": "2026-11-25T18:01:07.624Z",
       "5016240": "2026-11-18T21:01:08.756Z",
+      "5016990": "2026-12-07T09:01:09.035Z",
       "5017520": "2026-10-30T15:01:09.322Z",
       "5019180": "2026-10-29T09:01:05.116Z",
       "5021380": "2026-10-14T15:30:36.000Z",
@@ -32005,6 +32109,7 @@
       "5473320": "2026-11-14T18:01:03.320Z",
       "5475670": "2026-11-27T21:01:06.735Z",
       "5475820": "2026-12-02T09:01:07.153Z",
+      "5476310": "2026-12-07T09:01:09.035Z",
       "5476640": "2026-11-11T21:01:10.292Z",
       "5476940": "2026-12-04T03:01:12.493Z",
       "5478080": "2026-11-21T18:01:06.068Z",

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47785674497",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-07T09:01:03.973Z",
+    "finishedAt": "2026-12-07T09:01:30.550Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47785674497"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 17,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5476310",
+      "title": "Clarity's Calling",
+      "storeUrl": "https://store.steampowered.com/app/5476310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476310/040215ce815f648b9bb47415b9d3440409398642/header.jpg?t=1796632064",
+      "officialDescription": "Uncover your deepest ambitions in CLARITY'S CALLING, a narrative-driven puzzle game. Navigate dimly lit mazes and solve slide puzzles to lead Claire through her journey of self-discovery."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5016990",
+      "title": "ちいさな鍛冶工房",
+      "storeUrl": "https://store.steampowered.com/app/5016990/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5016990/4231e3d5ebd591eb1589e982198f0eeb648e5302/header_japanese.jpg?t=1796632351",
+      "officialDescription": "デスクトップの片隅に置く、小さな鍛冶工房。個性のある職人たちが勝手に素材を集め、剣を打つ。その一振りを冒険者へ託せば、剣の出来が彼らの生死を分ける。最強の剣を目指し、品評会で国一番を狙え。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3656280",
+      "title": "天書：仙途",
+      "storeUrl": "https://store.steampowered.com/app/3656280/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656280/1dc3e731beadc233174bec68361192b91a324239/header.jpg?t=1796628130",
+      "officialDescription": "A turn-based MMO that doesn't rush you. Short dailies, offline gains, free trading, and guild wars. Log in with something to do, log off without anxiety."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "PvE",
+        "エイリアン",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "基地建設",
+        "宇宙",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5476310:permanent_free:1",
+      "productId": "5476310",
+      "title": "Clarity's Calling",
+      "status": "sent",
+      "bufferPostId": "6b1675dd22221e0ef42c6aad"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5016990:permanent_free:1",
+      "productId": "5016990",
+      "title": "ちいさな鍛冶工房",
+      "status": "sent",
+      "bufferPostId": "6b1675dfade8a48977cbdab4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3656280:permanent_free:1",
+      "productId": "3656280",
+      "title": "天書：仙途",
+      "status": "sent",
+      "bufferPostId": "6b1675e59fd0bff1fc86014d"
+    }
+  ],
+  "errors": []
+}
