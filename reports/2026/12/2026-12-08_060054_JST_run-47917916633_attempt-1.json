@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47917916633",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-07T21:00:54.744Z",
+    "finishedAt": "2026-12-07T21:01:11.985Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47917916633"
+  },
+  "detection": {
+    "searched": 164,
+    "candidates": 18,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5562550",
+      "title": "Barnhold Acrelords",
+      "storeUrl": "https://store.steampowered.com/app/5562550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562550/b61724430f512259af64ebed7f2d803683a06cef/header.jpg?t=1796670165",
+      "officialDescription": "Raise a farm, work wood, stone and metal, and hold your barn against the wild — then take the fight to the dens. Campaign, 1v1 PvP, invasion, co-op and rush."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5481150",
+      "title": "Tiny Standup",
+      "storeUrl": "https://store.steampowered.com/app/5481150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5481150/e914d4445e5024e64b2a4e2439b9f35fda422c80/header.jpg?t=1796666982",
+      "officialDescription": "Has your standing desk been stuck in sitting mode for months? Tiny Standup is an idle game that sits at the bottom of your screen and reminds you to stand up. Watch your character stand, stretch, and hydrate alongside you, and earn cute cosmetics to show off to your friends."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5491260",
+      "title": "THE LAST DELIVERY",
+      "storeUrl": "https://store.steampowered.com/app/5491260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491260/5f96d58123aaa2395f6ae4731b0ff2a9bbf5ebae/header.jpg?t=1796631548",
+      "officialDescription": "The world ended. The orders didn't. Deliver food and parcels across a dark neon city in VR: drive your own car, climb balconies and radio towers, fight off zombies, and spend every hard-earned euro turning an empty flat into a home."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5562550:permanent_free:1",
+      "productId": "5562550",
+      "title": "Barnhold Acrelords",
+      "status": "sent",
+      "bufferPostId": "6b171e935e784f6756d4214d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5481150:permanent_free:1",
+      "productId": "5481150",
+      "title": "Tiny Standup",
+      "status": "sent",
+      "bufferPostId": "6b171e94bafd59d948ab5167"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5491260:permanent_free:1",
+      "productId": "5491260",
+      "title": "THE LAST DELIVERY",
+      "status": "sent",
+      "bufferPostId": "6b171e96c7bbb13d81dc27b8"
+    }
+  ],
+  "errors": []
+}

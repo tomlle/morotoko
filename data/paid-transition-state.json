@@ -178,6 +178,26 @@
         "submittedAt": "2026-12-06T06:02:02.383Z",
         "postedAt": "2026-12-06T06:02:02.383Z"
       }
+    },
+    "steam:1282110": {
+      "generation": 1,
+      "processedAnnouncementIds": [
+        "1851095567588868"
+      ],
+      "event": {
+        "id": "steam:1282110:paid-transition:1",
+        "status": "sent",
+        "active": true,
+        "announcementIds": [
+          "1851095567588868"
+        ],
+        "firstSeenAt": "2026-12-07T21:01:41.979Z",
+        "postText": "⚠️ 無料で入手できるのは今のうち！\n\n『Escape Initiative』\n💰 現在無料 → 近日中に有料化予定\n\n気軽に楽しめるインディーゲーム。\n\nhttps://store.steampowered.com/app/1282110/",
+        "attemptedAt": "2026-12-07T21:01:42.722Z",
+        "bufferPostId": "6b171eb6509b37cfc2827421",
+        "submittedAt": "2026-12-07T21:01:44.042Z",
+        "postedAt": "2026-12-07T21:01:44.042Z"
+      }
     }
   }
 }

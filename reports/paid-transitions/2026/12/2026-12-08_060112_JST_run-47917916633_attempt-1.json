@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 2,
+  "run": {
+    "startedAt": "2026-12-07T21:01:12.372Z",
+    "finishedAt": "2026-12-07T21:01:44.043Z",
+    "timezone": "Asia/Tokyo"
+  },
+  "detection": {
+    "searchedQueries": 7,
+    "candidates": 28,
+    "detectedAnnouncements": 3,
+    "detectedProducts": 3
+  },
+  "posting": {
+    "submitted": 0,
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "transitions": [
+    {
+      "productId": "4654770",
+      "title": "Tumble Type",
+      "storeUrl": "https://store.steampowered.com/app/4654770/",
+      "announcementId": "1851095567583552",
+      "announcementUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583552",
+      "announcedAt": "2026-12-06T05:19:56.000Z",
+      "officialDescription": "A fast word puzzle. Letter tiles float up, new rows drop in from the top, and you spell words to rescue the key tiles before they get pushed off the bottom. Eight worlds, sixteen languages, and orbs that blast the board open.",
+      "tags": [
+        "カジュアル",
+        "インディー",
+        "ストラテジー",
+        "無料プレイ"
+      ]
+    },
+    {
+      "productId": "1282110",
+      "title": "Escape Initiative",
+      "storeUrl": "https://store.steampowered.com/app/1282110/",
+      "announcementId": "1851095567588868",
+      "announcementUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588868",
+      "announcedAt": "2026-12-07T19:59:12.000Z",
+      "officialDescription": "Run, jump, and shoot lasers in this difficult and aesthetic action precision platformer. Built for fast play but not required, you will enjoy hand built levels with an immense variety of challenges. Customize your colors and realize your initiative. ESCAPE.",
+      "tags": [
+        "アクション",
+        "インディー"
+      ]
+    },
+    {
+      "productId": "2987320",
+      "title": "Animal Adventure: Rumble",
+      "storeUrl": "https://store.steampowered.com/app/2987320/",
+      "announcementId": "1848664643350650",
+      "announcementUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643350650",
+      "announcedAt": "2026-11-07T21:08:36.000Z",
+      "officialDescription": "『アニマルアドベンチャー』は、親しみやすい動物キャラクターとともに障害物を乗り越え、目的地を目指すパーティーゲームです。 シンプルな操作で幅広い年齢層が気軽にプレイでき、 多様な障害物によるPVE要素と、プレイヤー同士の競争によるPVP要素が組み合わさっています。",
+      "tags": [
+        "アクション",
+        "アドベンチャー",
+        "カジュアル",
+        "インディー",
+        "レース",
+        "スポーツ",
+        "無料プレイ",
+        "早期アクセス"
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "steam:1282110:paid-transition:1",
+      "title": "Escape Initiative",
+      "status": "sent",
+      "bufferPostId": "6b171eb6509b37cfc2827421"
+    }
+  ],
+  "errors": []
+}

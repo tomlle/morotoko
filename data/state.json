@@ -3404,8 +3404,7 @@
       "activeCampaignId": "steam:5394800:permanent_free:1"
     },
     "steam:1268750:temporary_play": {
-      "generation": 1,
-      "activeCampaignId": "steam:1268750:temporary_play:1"
+      "generation": 1
     },
     "steam:5476940:permanent_free": {
       "generation": 1,
@@ -3606,6 +3605,18 @@
     "steam:2720120:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2720120:permanent_free:1"
+    },
+    "steam:5562550:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5562550:permanent_free:1"
+    },
+    "steam:5481150:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5481150:permanent_free:1"
+    },
+    "steam:5491260:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5491260:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29577,7 +29588,7 @@
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
       "lastSeenAt": "2026-12-07T18:01:11.413Z",
       "active": true,
-      "consecutiveMisses": 0,
+      "consecutiveMisses": 1,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
@@ -29751,8 +29762,8 @@
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
       "lastSeenAt": "2026-12-07T15:01:11.930Z",
-      "active": true,
-      "consecutiveMisses": 1,
+      "active": false,
+      "consecutiveMisses": 2,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
@@ -31304,11 +31315,101 @@
       },
       "bufferPostId": "6b16f4725606304cbb0d7a66",
       "postedAt": "2026-12-07T18:01:24.318Z"
+    },
+    "steam:5562550:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5562550:permanent_free:1",
+      "store": "steam",
+      "productId": "5562550",
+      "generation": 1,
+      "title": "Barnhold Acrelords",
+      "storeUrl": "https://store.steampowered.com/app/5562550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T21:01:03.431Z",
+      "lastSeenAt": "2026-12-07T21:01:03.431Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Raise a farm, work wood, stone and metal, and hold your barn against the wild — then take the fight to the dens. Campaign, 1v1 PvP, invasion, co-op and rush.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T21:01:03.431Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Barnhold Acrelords』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5562550/",
+        "attemptedAt": "2026-12-07T21:01:07.090Z",
+        "bufferPostId": "6b171e935e784f6756d4214d",
+        "submittedAt": "2026-12-07T21:01:08.613Z",
+        "postedAt": "2026-12-07T21:01:08.613Z"
+      },
+      "bufferPostId": "6b171e935e784f6756d4214d",
+      "postedAt": "2026-12-07T21:01:08.613Z"
+    },
+    "steam:5481150:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5481150:permanent_free:1",
+      "store": "steam",
+      "productId": "5481150",
+      "generation": 1,
+      "title": "Tiny Standup",
+      "storeUrl": "https://store.steampowered.com/app/5481150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T21:01:03.431Z",
+      "lastSeenAt": "2026-12-07T21:01:03.431Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Has your standing desk been stuck in sitting mode for months? Tiny Standup is an idle game that sits at the bottom of your screen and reminds you to stand up. Watch your character stand, stretch, and hydrate alongside you, and earn cute cosmetics to show off to your friends.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T21:01:03.431Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Tiny Standup』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5481150/",
+        "attemptedAt": "2026-12-07T21:01:08.621Z",
+        "bufferPostId": "6b171e94bafd59d948ab5167",
+        "submittedAt": "2026-12-07T21:01:10.375Z",
+        "postedAt": "2026-12-07T21:01:10.376Z"
+      },
+      "bufferPostId": "6b171e94bafd59d948ab5167",
+      "postedAt": "2026-12-07T21:01:10.376Z"
+    },
+    "steam:5491260:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5491260:permanent_free:1",
+      "store": "steam",
+      "productId": "5491260",
+      "generation": 1,
+      "title": "THE LAST DELIVERY",
+      "storeUrl": "https://store.steampowered.com/app/5491260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T21:01:03.431Z",
+      "lastSeenAt": "2026-12-07T21:01:03.431Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The world ended. The orders didn't. Deliver food and parcels across a dark neon city in VR: drive your own car, climb balconies and radio towers, fight off zombies, and spend every hard-earned euro turning an empty flat into a home.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T21:01:03.431Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『THE LAST DELIVERY』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5491260/",
+        "attemptedAt": "2026-12-07T21:01:10.384Z",
+        "bufferPostId": "6b171e96c7bbb13d81dc27b8",
+        "submittedAt": "2026-12-07T21:01:11.958Z",
+        "postedAt": "2026-12-07T21:01:11.958Z"
+      },
+      "bufferPostId": "6b171e96c7bbb13d81dc27b8",
+      "postedAt": "2026-12-07T21:01:11.958Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-07T18:01:11.413Z",
+    "lastSuccessfulScanAt": "2026-12-07T21:01:03.431Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32221,6 +32322,7 @@
       "5478700": "2026-11-15T09:01:06.193Z",
       "5478710": "2026-12-02T15:01:19.995Z",
       "5479850": "2026-11-12T18:01:08.650Z",
+      "5481150": "2026-12-07T21:01:03.431Z",
       "5485060": "2026-11-13T15:01:22.449Z",
       "5485410": "2026-11-18T15:01:17.672Z",
       "5486310": "2026-11-06T12:01:14.375Z",
@@ -32234,6 +32336,7 @@
       "5489860": "2026-12-04T15:01:13.249Z",
       "5490450": "2026-11-15T00:01:05.244Z",
       "5490870": "2026-11-08T06:01:05.672Z",
+      "5491260": "2026-12-07T21:01:03.431Z",
       "5492650": "2026-11-30T21:01:10.495Z",
       "5494850": "2026-11-17T09:01:05.156Z",
       "5496510": "2026-11-13T00:01:07.533Z",
@@ -32278,6 +32381,7 @@
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",
+      "5562550": "2026-12-07T21:01:03.431Z",
       "5565060": "2026-12-01T12:01:15.999Z",
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
