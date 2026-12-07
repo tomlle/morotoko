@@ -3570,6 +3570,14 @@
     "steam:5587630:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5587630:permanent_free:1"
+    },
+    "steam:4491050:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4491050:permanent_free:1"
+    },
+    "steam:1440860:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:1440860:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29539,7 +29547,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-06T21:01:09.240Z",
+      "lastSeenAt": "2026-12-07T00:01:19.397Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29714,7 +29722,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-06T21:01:09.240Z",
+      "lastSeenAt": "2026-12-07T00:01:19.397Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -30986,11 +30994,71 @@
       },
       "bufferPostId": "6b1578baea578d0eb9a7f309",
       "postedAt": "2026-12-06T15:01:16.321Z"
+    },
+    "steam:4491050:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4491050:permanent_free:1",
+      "store": "steam",
+      "productId": "4491050",
+      "generation": 1,
+      "title": "The Comyths",
+      "storeUrl": "https://store.steampowered.com/app/4491050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T00:01:19.397Z",
+      "lastSeenAt": "2026-12-07T00:01:19.397Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『コミス（The Comyths）』は、固有の宇宙的な力を持つ6人の「スカラー」たちが織りなす、アーケードアクションとビジュアルノベルの融合です。交錯する物語の真相を解き明かし、それぞれの能力を極め、完璧なSランクを目指しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T00:01:19.397Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Comyths』\n✨ いつでも無料でプレイ\n\n『コミス（The Comyths）』は、固有の宇宙的な力を持つ6人の「スカラー」たちが織りなす、アーケードアクションとビジュアルノベルの融合です。交錯する物語の真相を解き明かし、それぞれの能力を…\n\nhttps://store.steampowered.com/app/4491050/",
+        "attemptedAt": "2026-12-07T00:01:23.545Z",
+        "bufferPostId": "6b15f753e73672f5f7d20efd",
+        "submittedAt": "2026-12-07T00:01:24.983Z",
+        "postedAt": "2026-12-07T00:01:24.983Z"
+      },
+      "bufferPostId": "6b15f753e73672f5f7d20efd",
+      "postedAt": "2026-12-07T00:01:24.983Z"
+    },
+    "steam:1440860:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:1440860:permanent_free:1",
+      "store": "steam",
+      "productId": "1440860",
+      "generation": 1,
+      "title": "Past Visiting Hours",
+      "storeUrl": "https://store.steampowered.com/app/1440860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T00:01:19.397Z",
+      "lastSeenAt": "2026-12-07T00:01:19.397Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Past Visiting Hours is a 1v3 asymmetrical multiplayer horror game. Diagnose cursed patients, survive the hospital's monstrous inhabitants, or take control as The Board and turn the hospital into a living nightmare. Your shift is about to get a whole lot worse.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T00:01:19.397Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Past Visiting Hours』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/1440860/",
+        "attemptedAt": "2026-12-07T00:01:24.993Z",
+        "bufferPostId": "6b15f755e64ea5ccb4f52eef",
+        "submittedAt": "2026-12-07T00:01:26.228Z",
+        "postedAt": "2026-12-07T00:01:26.228Z"
+      },
+      "bufferPostId": "6b15f755e64ea5ccb4f52eef",
+      "postedAt": "2026-12-07T00:01:26.228Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-06T21:01:09.240Z",
+    "lastSuccessfulScanAt": "2026-12-07T00:01:19.397Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31001,6 +31069,7 @@
       "1333410": "2026-10-14T15:30:36.000Z",
       "1358830": "2026-12-01T03:01:09.694Z",
       "1407560": "2026-10-26T18:01:07.648Z",
+      "1440860": "2026-12-07T00:01:19.397Z",
       "1545060": "2026-11-10T03:01:09.985Z",
       "1573870": "2026-11-16T12:06:11.307Z",
       "1593970": "2026-11-02T15:01:13.453Z",
@@ -31202,6 +31271,7 @@
       "4475300": "2026-11-16T06:01:09.607Z",
       "4475480": "2026-10-28T00:01:10.872Z",
       "4481760": "2026-10-29T09:01:05.116Z",
+      "4491050": "2026-12-07T00:01:19.397Z",
       "4491130": "2026-10-19T03:01:01.402Z",
       "4492040": "2026-10-30T15:01:09.322Z",
       "4492590": "2026-11-06T06:01:16.414Z",
