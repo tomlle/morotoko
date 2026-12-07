@@ -3578,6 +3578,10 @@
     "steam:1440860:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:1440860:permanent_free:1"
+    },
+    "steam:2859480:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2859480:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29547,7 +29551,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-07T03:01:05.743Z",
+      "lastSeenAt": "2026-12-07T06:01:09.953Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29722,7 +29726,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-07T03:01:05.743Z",
+      "lastSeenAt": "2026-12-07T06:01:09.953Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29763,7 +29767,19 @@
         "postedAt": "2026-12-03T21:01:26.833Z"
       },
       "bufferPostId": "6b11d8a598a563bcf18d8636",
-      "postedAt": "2026-12-03T21:01:26.833Z"
+      "postedAt": "2026-12-03T21:01:26.833Z",
+      "endingReminderAttempts": 1,
+      "endingReminderDelivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T06:01:13.358Z",
+        "postText": "⏰ 無料期間、まもなく終了！\n\n『Starship Troopers: Extermination』\n🎮 無料プレイは 12/8 03:00まで\n\n🚨 遊ぶなら今！\nhttps://store.steampowered.com/app/1268750/",
+        "attemptedAt": "2026-12-07T06:01:13.372Z",
+        "bufferPostId": "6b164ba934ef1bbed7015ea3",
+        "submittedAt": "2026-12-07T06:01:14.828Z",
+        "postedAt": "2026-12-07T06:01:14.828Z"
+      },
+      "endingReminderBufferPostId": "6b164ba934ef1bbed7015ea3",
+      "endingReminderPostedAt": "2026-12-07T06:01:14.828Z"
     },
     "steam:5476940:permanent_free:1": {
       "kind": "permanent_free",
@@ -31054,11 +31070,41 @@
       },
       "bufferPostId": "6b15f755e64ea5ccb4f52eef",
       "postedAt": "2026-12-07T00:01:26.228Z"
+    },
+    "steam:2859480:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2859480:permanent_free:1",
+      "store": "steam",
+      "productId": "2859480",
+      "generation": 1,
+      "title": "EasyAim Trainer",
+      "storeUrl": "https://store.steampowered.com/app/2859480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T06:01:09.953Z",
+      "lastSeenAt": "2026-12-07T06:01:09.953Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free, lightweight aim trainer. Practice clicking, tracking and target switching in fully customizable scenarios, build and share your own drills, and compete on the leaderboards.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T06:01:09.953Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『EasyAim Trainer』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2859480/",
+        "attemptedAt": "2026-12-07T06:01:11.899Z",
+        "bufferPostId": "6b164ba885735df21399f843",
+        "submittedAt": "2026-12-07T06:01:13.343Z",
+        "postedAt": "2026-12-07T06:01:13.343Z"
+      },
+      "bufferPostId": "6b164ba885735df21399f843",
+      "postedAt": "2026-12-07T06:01:13.343Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-07T03:01:05.743Z",
+    "lastSuccessfulScanAt": "2026-12-07T06:01:09.953Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31104,6 +31150,7 @@
       "2700640": "2026-10-28T15:01:16.098Z",
       "2716120": "2026-11-24T21:01:16.703Z",
       "2772070": "2026-11-14T21:01:09.395Z",
+      "2859480": "2026-12-07T06:01:09.953Z",
       "2865190": "2026-12-03T15:01:19.874Z",
       "2902720": "2026-10-14T15:30:36.000Z",
       "2906990": "2026-10-23T12:01:18.754Z",
