@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47848724569",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-07T15:01:04.568Z",
+    "finishedAt": "2026-12-07T15:01:29.018Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47848724569"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4993020",
+      "title": "The Edutainment Vortex Diner",
+      "storeUrl": "https://store.steampowered.com/app/4993020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4993020/9d1bf50d88c240303ea79ccd2a6f13f14a7bf995/header.jpg?t=1796649758",
+      "officialDescription": "It's time to make learning fun, with sandwiches and smalltalk at the Edutainment Vortex Diner, in retro PC game style! Meet ageless and immortal teachers. Get good grades or embrace your inner bratty problem child! Be not afraid. Let's inherit a terrible burden together. The vortex beckons..."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5609660",
+      "title": "我们不用很麻烦很累就可以变强！",
+      "storeUrl": "https://store.steampowered.com/app/5609660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609660/54837ee049ecfbe40386cc7632daa3b0e866af7b/header.jpg?t=1796562041",
+      "officialDescription": "After being cast out of your sect, you decide to grow stronger your own way. This idle cultivation game combines automatic combat, equipment progression, and combat skill builds. Train in twelve classes, refine it to higher tiers as you face hordes of monsters and powerful bosses."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1151340",
+      "title": "Fallout 76",
+      "storeUrl": "https://store.steampowered.com/app/1151340/",
+      "initialPrice": 480000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "officialDescription": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "tags": [
+        "オープンワールド",
+        "マルチプレイヤー",
+        "ポストアポカリプス",
+        "RPG",
+        "ダークコメディ",
+        "資本主義",
+        "サバイバル",
+        "基地建設",
+        "協力プレイ",
+        "シューティング",
+        "MMORPG",
+        "ホラー",
+        "シングルプレイヤー",
+        "探検",
+        "FPS",
+        "血",
+        "暴力",
+        "雰囲気",
+        "良質サントラ",
+        "キャラクターカスタマイズ",
+        "+"
+      ],
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "endsAt": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1268750",
+      "title": "Starship Troopers: Extermination",
+      "storeUrl": "https://store.steampowered.com/app/1268750/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 67,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1268750/header.jpg?t=1796324196",
+      "officialDescription": "Starship Troopers: Extermination is an up to 16-player co-op FPS that puts you on the far-off frontlines of an all-out battle against the Bugs! Squad up, grab your rifle, and do your part as an elite Deep Space Vanguard Trooper to take back planets from the Arachnid threat!",
+      "tags": [
+        "オンライン協力プレイ",
+        "アクション",
+        "SF",
+        "FPS",
+        "ファーストパーソン",
+        "協力プレイ",
+        "マルチプレイヤー",
+        "コンバット",
+        "PvE",
+        "エイリアン",
+        "アーケード",
+        "戦争ゲーム",
+        "シューティング",
+        "基地建設",
+        "宇宙",
+        "クラス制",
+        "アリーナシューティング",
+        "3D",
+        "リアル",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-03T18:00:00.000Z",
+      "endsAt": "2026-12-07T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4993020:permanent_free:1",
+      "productId": "4993020",
+      "title": "The Edutainment Vortex Diner",
+      "status": "sent",
+      "bufferPostId": "6b16ca4235ee36147d155411"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5609660:permanent_free:1",
+      "productId": "5609660",
+      "title": "我们不用很麻烦很累就可以变强！",
+      "status": "sent",
+      "bufferPostId": "6b16ca4761e966098b049797"
+    }
+  ],
+  "errors": []
+}

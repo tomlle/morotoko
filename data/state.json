@@ -3594,6 +3594,14 @@
     "steam:3656280:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3656280:permanent_free:1"
+    },
+    "steam:4993020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4993020:permanent_free:1"
+    },
+    "steam:5609660:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5609660:permanent_free:1"
     }
   },
   "campaigns": {
@@ -29563,7 +29571,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-03T18:01:07.912Z",
-      "lastSeenAt": "2026-12-07T12:01:03.957Z",
+      "lastSeenAt": "2026-12-07T15:01:11.930Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -29738,7 +29746,7 @@
       "currency": "JPY",
       "discountPercent": 67,
       "firstSeenAt": "2026-12-03T21:01:12.897Z",
-      "lastSeenAt": "2026-12-07T12:01:03.957Z",
+      "lastSeenAt": "2026-12-07T15:01:11.930Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -31202,11 +31210,71 @@
       },
       "bufferPostId": "6b1675e59fd0bff1fc86014d",
       "postedAt": "2026-12-07T09:01:30.522Z"
+    },
+    "steam:4993020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4993020:permanent_free:1",
+      "store": "steam",
+      "productId": "4993020",
+      "generation": 1,
+      "title": "The Edutainment Vortex Diner",
+      "storeUrl": "https://store.steampowered.com/app/4993020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T15:01:11.930Z",
+      "lastSeenAt": "2026-12-07T15:01:11.930Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "It's time to make learning fun, with sandwiches and smalltalk at the Edutainment Vortex Diner, in retro PC game style! Meet ageless and immortal teachers. Get good grades or embrace your inner bratty problem child! Be not afraid. Let's inherit a terrible burden together. The vortex beckons...",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T15:01:11.930Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Edutainment Vortex Diner』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4993020/",
+        "attemptedAt": "2026-12-07T15:01:20.369Z",
+        "bufferPostId": "6b16ca4235ee36147d155411",
+        "submittedAt": "2026-12-07T15:01:26.865Z",
+        "postedAt": "2026-12-07T15:01:26.865Z"
+      },
+      "bufferPostId": "6b16ca4235ee36147d155411",
+      "postedAt": "2026-12-07T15:01:26.865Z"
+    },
+    "steam:5609660:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5609660:permanent_free:1",
+      "store": "steam",
+      "productId": "5609660",
+      "generation": 1,
+      "title": "我们不用很麻烦很累就可以变强！",
+      "storeUrl": "https://store.steampowered.com/app/5609660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-07T15:01:11.930Z",
+      "lastSeenAt": "2026-12-07T15:01:11.930Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "After being cast out of your sect, you decide to grow stronger your own way. This idle cultivation game combines automatic combat, equipment progression, and combat skill builds. Train in twelve classes, refine it to higher tiers as you face hordes of monsters and powerful bosses.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-07T15:01:11.930Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『我们不用很麻烦很累就可以变强！』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5609660/",
+        "attemptedAt": "2026-12-07T15:01:26.877Z",
+        "bufferPostId": "6b16ca4761e966098b049797",
+        "submittedAt": "2026-12-07T15:01:28.948Z",
+        "postedAt": "2026-12-07T15:01:28.948Z"
+      },
+      "bufferPostId": "6b16ca4761e966098b049797",
+      "postedAt": "2026-12-07T15:01:28.948Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-07T12:01:03.957Z",
+    "lastSuccessfulScanAt": "2026-12-07T15:01:11.930Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31619,6 +31687,7 @@
       "4989520": "2026-11-07T12:38:12.800Z",
       "4989970": "2026-11-14T09:01:05.364Z",
       "4990890": "2026-11-07T12:38:12.800Z",
+      "4993020": "2026-12-07T15:01:11.930Z",
       "4993710": "2026-10-30T21:01:07.872Z",
       "4994410": "2026-10-14T15:30:36.000Z",
       "4997370": "2026-10-28T09:01:06.160Z",
@@ -32193,6 +32262,7 @@
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
       "5607090": "2026-12-05T15:01:09.249Z",
+      "5609660": "2026-12-07T15:01:11.930Z",
       "5620620": "2026-12-04T21:01:06.366Z"
     }
   }
