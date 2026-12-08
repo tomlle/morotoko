@@ -3640,6 +3640,10 @@
     "steam:5506880:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5506880:permanent_free:1"
+    },
+    "steam:2863700:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2863700:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31608,11 +31612,41 @@
       },
       "bufferPostId": "6b17c767cdd08555a8e125ce",
       "postedAt": "2026-12-08T09:01:29.206Z"
+    },
+    "steam:2863700:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2863700:permanent_free:1",
+      "store": "steam",
+      "productId": "2863700",
+      "generation": 1,
+      "title": "MegaMagnate",
+      "storeUrl": "https://store.steampowered.com/app/2863700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T12:01:10.405Z",
+      "lastSeenAt": "2026-12-08T12:01:10.405Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build your fortune, outsmart rivals and fight for power in a persistent online strategy and management game. Form a MegaCorporation, recruit leaders and reach for the stars. Free to play with optional purchases.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T12:01:10.405Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MegaMagnate』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2863700/",
+        "attemptedAt": "2026-12-08T12:01:13.371Z",
+        "bufferPostId": "6b17f1894c812eeceb36397e",
+        "submittedAt": "2026-12-08T12:01:14.920Z",
+        "postedAt": "2026-12-08T12:01:14.920Z"
+      },
+      "bufferPostId": "6b17f1894c812eeceb36397e",
+      "postedAt": "2026-12-08T12:01:14.920Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-08T09:01:20.123Z",
+    "lastSuccessfulScanAt": "2026-12-08T12:01:10.405Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31660,6 +31694,7 @@
       "2720120": "2026-12-07T18:01:11.413Z",
       "2772070": "2026-11-14T21:01:09.395Z",
       "2859480": "2026-12-07T06:01:09.953Z",
+      "2863700": "2026-12-08T12:01:10.405Z",
       "2865190": "2026-12-03T15:01:19.874Z",
       "2902720": "2026-10-14T15:30:36.000Z",
       "2906990": "2026-10-23T12:01:18.754Z",
