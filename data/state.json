@@ -3652,6 +3652,22 @@
     "steam:5479460:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5479460:permanent_free:1"
+    },
+    "steam:4914850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4914850:permanent_free:1"
+    },
+    "steam:3541100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3541100:permanent_free:1"
+    },
+    "steam:5165560:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5165560:permanent_free:1"
+    },
+    "steam:5536240:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5536240:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31710,11 +31726,131 @@
       },
       "bufferPostId": "6b181bbff4ed5f4a283224bb",
       "postedAt": "2026-12-08T15:01:20.659Z"
+    },
+    "steam:4914850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4914850:permanent_free:1",
+      "store": "steam",
+      "productId": "4914850",
+      "generation": 1,
+      "title": "Bonded in Darkness",
+      "storeUrl": "https://store.steampowered.com/app/4914850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T18:01:11.040Z",
+      "lastSeenAt": "2026-12-08T18:01:11.040Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Fall in love with your worst enemy in this gothic vampire romance BL visual novel about two men pushed to the edges of society learning to trust each other.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T18:01:11.040Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bonded in Darkness』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4914850/",
+        "attemptedAt": "2026-12-08T18:01:14.993Z",
+        "bufferPostId": "6b1845eb9f3cb7e0fdebb88b",
+        "submittedAt": "2026-12-08T18:01:17.093Z",
+        "postedAt": "2026-12-08T18:01:17.093Z"
+      },
+      "bufferPostId": "6b1845eb9f3cb7e0fdebb88b",
+      "postedAt": "2026-12-08T18:01:17.093Z"
+    },
+    "steam:3541100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3541100:permanent_free:1",
+      "store": "steam",
+      "productId": "3541100",
+      "generation": 1,
+      "title": "DigSite: Archeology in Egypt",
+      "storeUrl": "https://store.steampowered.com/app/3541100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T18:01:11.040Z",
+      "lastSeenAt": "2026-12-08T18:01:11.040Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "DigSiteは、エジプトを舞台にしたオープンワールド型の考古学サンドボックスゲームです。広大な砂漠を探索し、遺物を発掘・清掃・記録しながら、伝説の考古学者として名声を築き上げましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T18:01:11.040Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『DigSite: Archeology in Egypt』\n✨ いつでも無料でプレイ\n\nDigSiteは、エジプトを舞台にしたオープンワールド型の考古学サンドボックスゲームです。広大な砂漠を探索し、遺物を発掘・清掃・記録しながら、伝説の考古学者として名声を築き…\n\nhttps://store.steampowered.com/app/3541100/",
+        "attemptedAt": "2026-12-08T18:01:17.113Z",
+        "bufferPostId": "6b1845ed469aeabef77dd5ab",
+        "submittedAt": "2026-12-08T18:01:18.839Z",
+        "postedAt": "2026-12-08T18:01:18.839Z"
+      },
+      "bufferPostId": "6b1845ed469aeabef77dd5ab",
+      "postedAt": "2026-12-08T18:01:18.839Z"
+    },
+    "steam:5165560:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5165560:permanent_free:1",
+      "store": "steam",
+      "productId": "5165560",
+      "generation": 1,
+      "title": "Floating Paradise",
+      "storeUrl": "https://store.steampowered.com/app/5165560/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T18:01:11.040Z",
+      "lastSeenAt": "2026-12-08T18:01:11.040Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "手作りの3D浮島を回転させたり、ズームしたり、探索したりして、巧妙に隠されたアイテムを見つけ出しましょう。『Floating Paradise』は、スムーズな360°カメラ操作、時間制限なし、リラックスできるローファイサウンドトラックが特徴の、居心地の良い無料アイテム探しゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T18:01:11.040Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Floating Paradise』\n✨ いつでも無料でプレイ\n\n手作りの3D浮島を回転させたり、ズームしたり、探索したりして、巧妙に隠されたアイテムを見つけ出しましょう。『Floating Paradise』は、スムーズな360°カメラ操作、時間制限なし、リラック…\n\nhttps://store.steampowered.com/app/5165560/",
+        "attemptedAt": "2026-12-08T18:01:18.874Z",
+        "bufferPostId": "6b1845ef469aeabef77dd9e7",
+        "submittedAt": "2026-12-08T18:01:20.464Z",
+        "postedAt": "2026-12-08T18:01:20.464Z"
+      },
+      "bufferPostId": "6b1845ef469aeabef77dd9e7",
+      "postedAt": "2026-12-08T18:01:20.464Z"
+    },
+    "steam:5536240:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5536240:permanent_free:1",
+      "store": "steam",
+      "productId": "5536240",
+      "generation": 1,
+      "title": "Be Original",
+      "storeUrl": "https://store.steampowered.com/app/5536240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T18:01:11.040Z",
+      "lastSeenAt": "2026-12-08T18:01:11.040Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "In this game you have the one goal of making many original characters as you can. The two rules? you cant make a character you've already made and you cant make a popular character that already exist.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T18:01:11.040Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Be Original』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5536240/",
+        "attemptedAt": "2026-12-08T18:01:20.478Z",
+        "bufferPostId": "6b1845f01304fea60ba1ab75",
+        "submittedAt": "2026-12-08T18:01:21.780Z",
+        "postedAt": "2026-12-08T18:01:21.780Z"
+      },
+      "bufferPostId": "6b1845f01304fea60ba1ab75",
+      "postedAt": "2026-12-08T18:01:21.780Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-08T15:01:11.749Z",
+    "lastSuccessfulScanAt": "2026-12-08T18:01:11.040Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31801,6 +31937,7 @@
       "3513130": "2026-11-30T18:01:12.690Z",
       "3517360": "2026-11-20T12:01:11.705Z",
       "3522130": "2026-10-22T15:01:07.818Z",
+      "3541100": "2026-12-08T18:01:11.040Z",
       "3543960": "2026-11-06T06:01:16.414Z",
       "3558100": "2026-10-23T00:01:04.971Z",
       "3571980": "2026-10-31T21:01:15.957Z",
@@ -32085,6 +32222,7 @@
       "4913070": "2026-11-21T21:01:12.797Z",
       "4914650": "2026-11-10T18:01:39.865Z",
       "4914750": "2026-11-06T06:01:16.414Z",
+      "4914850": "2026-12-08T18:01:11.040Z",
       "4920640": "2026-11-23T03:01:11.455Z",
       "4921720": "2026-11-06T09:01:10.595Z",
       "4926310": "2026-10-26T18:01:07.648Z",
@@ -32266,6 +32404,7 @@
       "5162260": "2026-10-14T15:30:36.000Z",
       "5163890": "2026-12-04T18:01:12.815Z",
       "5164130": "2026-10-21T12:01:06.252Z",
+      "5165560": "2026-12-08T18:01:11.040Z",
       "5166830": "2026-12-03T12:01:19.727Z",
       "5168280": "2026-10-17T12:01:03.272Z",
       "5168340": "2026-10-27T06:01:12.023Z",
@@ -32683,6 +32822,7 @@
       "5533130": "2026-11-20T15:01:27.184Z",
       "5533560": "2026-11-24T03:01:13.098Z",
       "5535640": "2026-12-05T15:01:09.249Z",
+      "5536240": "2026-12-08T18:01:11.040Z",
       "5536390": "2026-11-30T18:01:12.690Z",
       "5540250": "2026-12-02T03:01:08.723Z",
       "5541800": "2026-11-17T09:01:05.156Z",
