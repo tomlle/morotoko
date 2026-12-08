@@ -3624,6 +3624,22 @@
     "steam:3753100:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3753100:permanent_free:1"
+    },
+    "steam:4416200:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4416200:permanent_free:1"
+    },
+    "steam:5603700:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5603700:permanent_free:1"
+    },
+    "steam:4770480:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4770480:permanent_free:1"
+    },
+    "steam:5506880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5506880:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31472,11 +31488,131 @@
       },
       "bufferPostId": "6b1772fb2b7208a7613cc9a1",
       "postedAt": "2026-12-08T03:01:16.574Z"
+    },
+    "steam:4416200:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4416200:permanent_free:1",
+      "store": "steam",
+      "productId": "4416200",
+      "generation": 1,
+      "title": "This is Our World",
+      "storeUrl": "https://store.steampowered.com/app/4416200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T09:01:20.123Z",
+      "lastSeenAt": "2026-12-08T09:01:20.123Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "This is Our World is a very short adventure game, lasting around 10 minutes, set in the ruins of a school. Use your arrow keys and mouse to walk through the quiet surroundings, and join Kate on a brief stroll through her daily life.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T09:01:20.123Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『This is Our World』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4416200/",
+        "attemptedAt": "2026-12-08T09:01:23.233Z",
+        "bufferPostId": "6b17c76366ab3ab2bf3e95d8",
+        "submittedAt": "2026-12-08T09:01:24.835Z",
+        "postedAt": "2026-12-08T09:01:24.835Z"
+      },
+      "bufferPostId": "6b17c76366ab3ab2bf3e95d8",
+      "postedAt": "2026-12-08T09:01:24.835Z"
+    },
+    "steam:5603700:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5603700:permanent_free:1",
+      "store": "steam",
+      "productId": "5603700",
+      "generation": 1,
+      "title": "Infinity Card Battle",
+      "storeUrl": "https://store.steampowered.com/app/5603700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T09:01:20.123Z",
+      "lastSeenAt": "2026-12-08T09:01:20.123Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "No deckbuilding upfront. Every turn you buy, scrap and charge cards on a living market. Free-to-play space card duels for 1v1, 3+ and campaign. Wishlist now – Early Access starts 8 December 2026.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T09:01:20.123Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Infinity Card Battle』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5603700/",
+        "attemptedAt": "2026-12-08T09:01:24.845Z",
+        "bufferPostId": "6b17c764ba8b7883dc9519b0",
+        "submittedAt": "2026-12-08T09:01:26.193Z",
+        "postedAt": "2026-12-08T09:01:26.193Z"
+      },
+      "bufferPostId": "6b17c764ba8b7883dc9519b0",
+      "postedAt": "2026-12-08T09:01:26.193Z"
+    },
+    "steam:4770480:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4770480:permanent_free:1",
+      "store": "steam",
+      "productId": "4770480",
+      "generation": 1,
+      "title": "Elemental Knights Online",
+      "storeUrl": "https://store.steampowered.com/app/4770480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T09:01:20.123Z",
+      "lastSeenAt": "2026-12-08T09:01:20.123Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "着せ替えが主役の、のんびり3D MMORPG。3万種類以上の衣装で、誰とも被らない自分に。オートもスタミナもなく、冒険はすべて自分の手で。2008年から続くシリーズの、にぎやかな世界に、基本無料で参加できます（ガチャを含むアプリ内課金あり）。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T09:01:20.123Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Elemental Knights Online』\n✨ いつでも無料でプレイ\n\n着せ替えが主役の、のんびり3D MMORPG。3万種類以上の衣装で、誰とも被らない自分に。オートもスタミナもなく、冒険はすべて自分の手で。2008年から続くシリーズの、にぎやかな世界に…\n\nhttps://store.steampowered.com/app/4770480/",
+        "attemptedAt": "2026-12-08T09:01:26.212Z",
+        "bufferPostId": "6b17c76666ab3ab2bf3e9bc7",
+        "submittedAt": "2026-12-08T09:01:27.659Z",
+        "postedAt": "2026-12-08T09:01:27.659Z"
+      },
+      "bufferPostId": "6b17c76666ab3ab2bf3e9bc7",
+      "postedAt": "2026-12-08T09:01:27.659Z"
+    },
+    "steam:5506880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5506880:permanent_free:1",
+      "store": "steam",
+      "productId": "5506880",
+      "generation": 1,
+      "title": "Starsunder",
+      "storeUrl": "https://store.steampowered.com/app/5506880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T09:01:20.123Z",
+      "lastSeenAt": "2026-12-08T09:01:20.123Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Master momentum in a top-down spaceship shooter. Battle in seven arenas, race for your personal best, or descend into generated caves in a solo campaign. Choose your ship and pilot, use offensive and defensive skills, and decide when to return with your salvage.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T09:01:20.123Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Starsunder』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5506880/",
+        "attemptedAt": "2026-12-08T09:01:27.670Z",
+        "bufferPostId": "6b17c767cdd08555a8e125ce",
+        "submittedAt": "2026-12-08T09:01:29.206Z",
+        "postedAt": "2026-12-08T09:01:29.206Z"
+      },
+      "bufferPostId": "6b17c767cdd08555a8e125ce",
+      "postedAt": "2026-12-08T09:01:29.206Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-08T06:01:16.204Z",
+    "lastSuccessfulScanAt": "2026-12-08T09:01:20.123Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31672,6 +31808,7 @@
       "4408850": "2026-11-18T06:01:05.627Z",
       "4410900": "2026-10-18T00:01:08.594Z",
       "4413220": "2026-12-01T09:01:16.360Z",
+      "4416200": "2026-12-08T09:01:20.123Z",
       "4416390": "2026-11-24T03:01:13.098Z",
       "4417600": "2026-11-28T21:01:07.888Z",
       "4424740": "2026-11-02T18:01:16.242Z",
@@ -31773,6 +31910,7 @@
       "4766670": "2026-11-06T09:01:10.595Z",
       "4769100": "2026-12-03T06:01:12.067Z",
       "4769150": "2026-10-19T18:01:19.647Z",
+      "4770480": "2026-12-08T09:01:20.123Z",
       "4770880": "2026-10-31T09:00:59.059Z",
       "4773320": "2026-11-30T15:01:10.385Z",
       "4773800": "2026-11-06T06:01:16.414Z",
@@ -32415,6 +32553,7 @@
       "5502850": "2026-11-11T15:01:08.794Z",
       "5504190": "2026-11-24T00:01:09.151Z",
       "5505310": "2026-11-19T18:01:18.855Z",
+      "5506880": "2026-12-08T09:01:20.123Z",
       "5507480": "2026-11-17T18:01:08.800Z",
       "5510590": "2026-11-30T15:01:10.385Z",
       "5510730": "2026-11-23T21:01:10.377Z",
@@ -32469,6 +32608,7 @@
       "5591420": "2026-11-27T18:01:15.297Z",
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
+      "5603700": "2026-12-08T09:01:20.123Z",
       "5607090": "2026-12-05T15:01:09.249Z",
       "5609660": "2026-12-07T15:01:11.930Z",
       "5620620": "2026-12-04T21:01:06.366Z"

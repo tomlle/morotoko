@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48025027078",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-08T09:01:07.203Z",
+    "finishedAt": "2026-12-08T09:01:29.226Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48025027078"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 18,
+    "verified": 4,
+    "newPromotions": 4,
+    "knownPromotions": 0,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4416200",
+      "title": "This is Our World",
+      "storeUrl": "https://store.steampowered.com/app/4416200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4416200/17ceb4c9b99b2fbba4cd7a6ffd88b2aae620a5bc/header.jpg?t=1796718544",
+      "officialDescription": "This is Our World is a very short adventure game, lasting around 10 minutes, set in the ruins of a school. Use your arrow keys and mouse to walk through the quiet surroundings, and join Kate on a brief stroll through her daily life."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5603700",
+      "title": "Infinity Card Battle",
+      "storeUrl": "https://store.steampowered.com/app/5603700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603700/4d7f974017679f26850af0ba99714e02d29b7a7f/header.jpg?t=1796717593",
+      "officialDescription": "No deckbuilding upfront. Every turn you buy, scrap and charge cards on a living market. Free-to-play space card duels for 1v1, 3+ and campaign. Wishlist now – Early Access starts 8 December 2026."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4770480",
+      "title": "Elemental Knights Online",
+      "storeUrl": "https://store.steampowered.com/app/4770480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4770480/b20e620abded8df9791bd062f08bb1cf68ea28ab/header_japanese.jpg?t=1796716837",
+      "officialDescription": "着せ替えが主役の、のんびり3D MMORPG。3万種類以上の衣装で、誰とも被らない自分に。オートもスタミナもなく、冒険はすべて自分の手で。2008年から続くシリーズの、にぎやかな世界に、基本無料で参加できます（ガチャを含むアプリ内課金あり）。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5506880",
+      "title": "Starsunder",
+      "storeUrl": "https://store.steampowered.com/app/5506880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5506880/ddac435f61e8aa23ec5269b5c7f5fd0d59792bea/header.jpg?t=1796715100",
+      "officialDescription": "Master momentum in a top-down spaceship shooter. Battle in seven arenas, race for your personal best, or descend into generated caves in a solo campaign. Choose your ship and pilot, use offensive and defensive skills, and decide when to return with your salvage."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4416200:permanent_free:1",
+      "productId": "4416200",
+      "title": "This is Our World",
+      "status": "sent",
+      "bufferPostId": "6b17c76366ab3ab2bf3e95d8"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5603700:permanent_free:1",
+      "productId": "5603700",
+      "title": "Infinity Card Battle",
+      "status": "sent",
+      "bufferPostId": "6b17c764ba8b7883dc9519b0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4770480:permanent_free:1",
+      "productId": "4770480",
+      "title": "Elemental Knights Online",
+      "status": "sent",
+      "bufferPostId": "6b17c76666ab3ab2bf3e9bc7"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5506880:permanent_free:1",
+      "productId": "5506880",
+      "title": "Starsunder",
+      "status": "sent",
+      "bufferPostId": "6b17c767cdd08555a8e125ce"
+    }
+  ],
+  "errors": []
+}
