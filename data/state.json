@@ -3668,6 +3668,14 @@
     "steam:5536240:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5536240:permanent_free:1"
+    },
+    "steam:3426640:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3426640:permanent_free:1"
+    },
+    "steam:4799050:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4799050:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31846,11 +31854,71 @@
       },
       "bufferPostId": "6b1845f01304fea60ba1ab75",
       "postedAt": "2026-12-08T18:01:21.780Z"
+    },
+    "steam:3426640:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3426640:permanent_free:1",
+      "store": "steam",
+      "productId": "3426640",
+      "generation": 1,
+      "title": "Snake Ultimate",
+      "storeUrl": "https://store.steampowered.com/app/3426640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T21:01:07.636Z",
+      "lastSeenAt": "2026-12-08T21:01:07.636Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Steer, eat and outgrow everyone in one big online world full of snakes, glowing orbs, power-ups and world events. Dethrone the king, or play classic grid Snake, the Daily Run and six timed challenges, and unlock new skins and wardrobe items.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T21:01:07.636Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Snake Ultimate』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3426640/",
+        "attemptedAt": "2026-12-08T21:01:12.211Z",
+        "bufferPostId": "6b187018f9df6c0f0aa47f3f",
+        "submittedAt": "2026-12-08T21:01:14.261Z",
+        "postedAt": "2026-12-08T21:01:14.261Z"
+      },
+      "bufferPostId": "6b187018f9df6c0f0aa47f3f",
+      "postedAt": "2026-12-08T21:01:14.261Z"
+    },
+    "steam:4799050:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4799050:permanent_free:1",
+      "store": "steam",
+      "productId": "4799050",
+      "generation": 1,
+      "title": "Slop Slop",
+      "storeUrl": "https://store.steampowered.com/app/4799050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T21:01:07.636Z",
+      "lastSeenAt": "2026-12-08T21:01:07.636Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "沼地は飢えている。小屋は供物を要求する。そして、お前は？ただ生き延びようとしているだけだ。 『Slop Slop』は、最大8人で遊べる協力型サバイバルゲームだ。沼地に佇む謎めいた小屋は、日ごとに新たな食料の供物を要求してくる。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T21:01:07.636Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Slop Slop』\n✨ いつでも無料でプレイ\n\n沼地は飢えている。小屋は供物を要求する。そして、お前は？ただ生き延びようとしているだけだ。 『Slop Slop』は、最大8人で遊べる協力型サバイバルゲームだ。沼地に佇む謎めいた小屋は、日ごとに新…\n\nhttps://store.steampowered.com/app/4799050/",
+        "attemptedAt": "2026-12-08T21:01:14.282Z",
+        "bufferPostId": "6b18701ae675fd7b1e573da2",
+        "submittedAt": "2026-12-08T21:01:16.033Z",
+        "postedAt": "2026-12-08T21:01:16.033Z"
+      },
+      "bufferPostId": "6b18701ae675fd7b1e573da2",
+      "postedAt": "2026-12-08T21:01:16.033Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-08T18:01:11.040Z",
+    "lastSuccessfulScanAt": "2026-12-08T21:01:07.636Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31929,6 +31997,7 @@
       "3354290": "2026-11-12T21:01:09.146Z",
       "3371490": "2026-10-14T15:30:36.000Z",
       "3411800": "2026-12-04T06:01:12.131Z",
+      "3426640": "2026-12-08T21:01:07.636Z",
       "3441590": "2026-11-24T03:01:13.098Z",
       "3456950": "2026-11-26T12:01:06.959Z",
       "3463440": "2026-11-28T12:01:05.137Z",
@@ -32165,6 +32234,7 @@
       "4790710": "2026-11-25T03:01:07.315Z",
       "4795350": "2026-10-18T15:01:01.771Z",
       "4795560": "2026-10-16T18:01:10.079Z",
+      "4799050": "2026-12-08T21:01:07.636Z",
       "4801520": "2026-10-15T15:01:06.493Z",
       "4802670": "2026-11-14T12:01:04.545Z",
       "4807880": "2026-10-16T09:01:06.129Z",

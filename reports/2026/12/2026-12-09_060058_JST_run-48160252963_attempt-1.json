@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48160252963",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-08T21:00:58.539Z",
+    "finishedAt": "2026-12-08T21:01:16.057Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48160252963"
+  },
+  "detection": {
+    "searched": 112,
+    "candidates": 15,
+    "verified": 2,
+    "newPromotions": 2,
+    "knownPromotions": 0,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3426640",
+      "title": "Snake Ultimate",
+      "storeUrl": "https://store.steampowered.com/app/3426640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426640/24c82b445243a93cb1f323fcfdd6b519954e2db3/header.jpg?t=1796761822",
+      "officialDescription": "Steer, eat and outgrow everyone in one big online world full of snakes, glowing orbs, power-ups and world events. Dethrone the king, or play classic grid Snake, the Daily Run and six timed challenges, and unlock new skins and wardrobe items."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4799050",
+      "title": "Slop Slop",
+      "storeUrl": "https://store.steampowered.com/app/4799050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799050/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1796753041",
+      "officialDescription": "沼地は飢えている。小屋は供物を要求する。そして、お前は？ただ生き延びようとしているだけだ。 『Slop Slop』は、最大8人で遊べる協力型サバイバルゲームだ。沼地に佇む謎めいた小屋は、日ごとに新たな食料の供物を要求してくる。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3426640:permanent_free:1",
+      "productId": "3426640",
+      "title": "Snake Ultimate",
+      "status": "sent",
+      "bufferPostId": "6b187018f9df6c0f0aa47f3f"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4799050:permanent_free:1",
+      "productId": "4799050",
+      "title": "Slop Slop",
+      "status": "sent",
+      "bufferPostId": "6b18701ae675fd7b1e573da2"
+    }
+  ],
+  "errors": []
+}
