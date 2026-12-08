@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48088255742",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-08T15:01:05.232Z",
+    "finishedAt": "2026-12-08T15:01:20.680Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48088255742"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 16,
+    "verified": 2,
+    "newPromotions": 2,
+    "knownPromotions": 0,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5606340",
+      "title": "ExoImperium: Space Tycoon",
+      "storeUrl": "https://store.steampowered.com/app/5606340/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606340/14a9cd9686be51ae422a55d3e2ad7c9c1ff918fb/header.jpg?t=1796734142",
+      "officialDescription": "ExoImperium: Space Tycoon is a sci-fi strategy and factory management game. Colonize 70+ planets, automate production with worker drones, manage real-time interstellar logistics, research advanced technologies, and command powerful battle fleets across the galaxy."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5479460",
+      "title": "跃向天空",
+      "storeUrl": "https://store.steampowered.com/app/5479460/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479460/d407c81e11cd4f13fabf5e9d2a52b400dafa6c96/header.jpg?t=1796731840",
+      "officialDescription": "Join Ella on a climb through ancient mechanical ruins. Ride rotating gears, time your jumps, and grapple across broken passages. Work with counterweights, water and wind as you find your route toward the sky."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5606340:permanent_free:1",
+      "productId": "5606340",
+      "title": "ExoImperium: Space Tycoon",
+      "status": "sent",
+      "bufferPostId": "6b181bbd3ae66cad9285b3c6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5479460:permanent_free:1",
+      "productId": "5479460",
+      "title": "跃向天空",
+      "status": "sent",
+      "bufferPostId": "6b181bbff4ed5f4a283224bb"
+    }
+  ],
+  "errors": []
+}
