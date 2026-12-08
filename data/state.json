@@ -3620,6 +3620,10 @@
     "steam:5514200:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5514200:permanent_free:1"
+    },
+    "steam:3753100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3753100:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31438,11 +31442,41 @@
       },
       "bufferPostId": "6b1748c4b97aa26dc908a9a2",
       "postedAt": "2026-12-08T00:01:10.384Z"
+    },
+    "steam:3753100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3753100:permanent_free:1",
+      "store": "steam",
+      "productId": "3753100",
+      "generation": 1,
+      "title": "Drift.Wav II",
+      "storeUrl": "https://store.steampowered.com/app/3753100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-08T03:01:11.858Z",
+      "lastSeenAt": "2026-12-08T03:01:11.858Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Drift.Wav II - a synth-wave inspired drifting game that does not attempt to emulate actual drifting mechanics. But more serve as a fun game to slide around in single-player or multiplayer with over 200 car options, work your way to the top of our many leader-board's.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-08T03:01:11.858Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Drift.Wav II』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3753100/",
+        "attemptedAt": "2026-12-08T03:01:15.044Z",
+        "bufferPostId": "6b1772fb2b7208a7613cc9a1",
+        "submittedAt": "2026-12-08T03:01:16.574Z",
+        "postedAt": "2026-12-08T03:01:16.574Z"
+      },
+      "bufferPostId": "6b1772fb2b7208a7613cc9a1",
+      "postedAt": "2026-12-08T03:01:16.574Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-08T00:01:06.659Z",
+    "lastSuccessfulScanAt": "2026-12-08T03:01:11.858Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -31547,6 +31581,7 @@
       "3701290": "2026-10-30T15:01:09.322Z",
       "3703550": "2026-10-17T15:01:03.979Z",
       "3703890": "2026-10-14T15:30:36.000Z",
+      "3753100": "2026-12-08T03:01:11.858Z",
       "3757940": "2026-11-23T18:01:14.768Z",
       "3775510": "2026-10-14T15:30:36.000Z",
       "3784840": "2026-11-30T12:01:11.173Z",

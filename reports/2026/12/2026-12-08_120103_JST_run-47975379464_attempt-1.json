@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "47975379464",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-08T03:01:03.038Z",
+    "finishedAt": "2026-12-08T03:01:16.595Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/47975379464"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 15,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3753100",
+      "title": "Drift.Wav II",
+      "storeUrl": "https://store.steampowered.com/app/3753100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753100/90b59c3b0c1434acb8e60302bf95cb2a977b32aa/header.jpg?t=1796695313",
+      "officialDescription": "Drift.Wav II - a synth-wave inspired drifting game that does not attempt to emulate actual drifting mechanics. But more serve as a fun game to slide around in single-player or multiplayer with over 200 car options, work your way to the top of our many leader-board's."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3753100:permanent_free:1",
+      "productId": "3753100",
+      "title": "Drift.Wav II",
+      "status": "sent",
+      "bufferPostId": "6b1772fb2b7208a7613cc9a1"
+    }
+  ],
+  "errors": []
+}
