@@ -3684,6 +3684,14 @@
     "steam:5367810:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5367810:permanent_free:1"
+    },
+    "steam:5167940:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5167940:permanent_free:1"
+    },
+    "steam:4762500:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4762500:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31982,11 +31990,71 @@
       },
       "bufferPostId": "6b18c47fee4647a4ea4f124a",
       "postedAt": "2026-12-09T03:01:20.877Z"
+    },
+    "steam:5167940:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5167940:permanent_free:1",
+      "store": "steam",
+      "productId": "5167940",
+      "generation": 1,
+      "title": "Mycelium Protocol: Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5167940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T12:01:14.244Z",
+      "lastSeenAt": "2026-12-09T12:01:14.244Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "あなたは最高位Mortimarchの見習いです。廃棄された文書がKudeshの歴史を揺るがします。答えを求めるほど、師の信頼を保ち、自分がどちら側に立つのかを見極めることは難しくなっていきます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T12:01:14.244Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Mycelium Protocol: Prologue』\n✨ いつでも無料でプレイ\n\nあなたは最高位Mortimarchの見習いです。廃棄された文書がKudeshの歴史を揺るがします。答えを求めるほど、師の信頼を保ち、自分がどちら側に立つのかを見極めることは難しくなっ…\n\nhttps://store.steampowered.com/app/5167940/",
+        "attemptedAt": "2026-12-09T12:01:21.651Z",
+        "bufferPostId": "6b194313feb2b80ed489f321",
+        "submittedAt": "2026-12-09T12:01:27.761Z",
+        "postedAt": "2026-12-09T12:01:27.761Z"
+      },
+      "bufferPostId": "6b194313feb2b80ed489f321",
+      "postedAt": "2026-12-09T12:01:27.761Z"
+    },
+    "steam:4762500:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4762500:permanent_free:1",
+      "store": "steam",
+      "productId": "4762500",
+      "generation": 1,
+      "title": "MSO FreeCell Arena",
+      "storeUrl": "https://store.steampowered.com/app/4762500/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T12:01:14.244Z",
+      "lastSeenAt": "2026-12-09T12:01:14.244Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Competitive multiplayer FreeCell. Same deal, real rivals: everyone gets the same shuffle and races to solve it, every race timed to the millisecond. Race Arena Hour, take the worldwide Daily Challenge, and try to beat the dev. Free to download and play. No microtransactions.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T12:01:14.244Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MSO FreeCell Arena』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4762500/",
+        "attemptedAt": "2026-12-09T12:01:27.773Z",
+        "bufferPostId": "6b194318f3e8b9b7ac0acd89",
+        "submittedAt": "2026-12-09T12:01:29.695Z",
+        "postedAt": "2026-12-09T12:01:29.695Z"
+      },
+      "bufferPostId": "6b194318f3e8b9b7ac0acd89",
+      "postedAt": "2026-12-09T12:01:29.695Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-09T09:01:11.889Z",
+    "lastSuccessfulScanAt": "2026-12-09T12:01:14.244Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32283,6 +32351,7 @@
       "4750950": "2026-11-27T06:01:05.348Z",
       "4756450": "2026-10-22T18:01:09.344Z",
       "4757880": "2026-11-15T15:01:07.240Z",
+      "4762500": "2026-12-09T12:01:14.244Z",
       "4763980": "2026-11-12T18:01:08.650Z",
       "4766670": "2026-11-06T09:01:10.595Z",
       "4769100": "2026-12-03T06:01:12.067Z",
@@ -32544,6 +32613,7 @@
       "5164130": "2026-10-21T12:01:06.252Z",
       "5165560": "2026-12-08T18:01:11.040Z",
       "5166830": "2026-12-03T12:01:19.727Z",
+      "5167940": "2026-12-09T12:01:14.244Z",
       "5168280": "2026-10-17T12:01:03.272Z",
       "5168340": "2026-10-27T06:01:12.023Z",
       "5168580": "2026-10-30T18:01:08.710Z",
