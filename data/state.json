@@ -3692,6 +3692,18 @@
     "steam:4762500:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4762500:permanent_free:1"
+    },
+    "steam:4407490:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4407490:permanent_free:1"
+    },
+    "steam:4540620:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4540620:permanent_free:1"
+    },
+    "steam:5328060:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5328060:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32050,11 +32062,101 @@
       },
       "bufferPostId": "6b194318f3e8b9b7ac0acd89",
       "postedAt": "2026-12-09T12:01:29.695Z"
+    },
+    "steam:4407490:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4407490:permanent_free:1",
+      "store": "steam",
+      "productId": "4407490",
+      "generation": 1,
+      "title": "Project Prison: Prologue",
+      "storeUrl": "https://store.steampowered.com/app/4407490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T15:01:07.029Z",
+      "lastSeenAt": "2026-12-09T15:01:07.029Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Start as a small-time dealer in a prison full of the world’s most ruthless inmates. Push pills, craft contraband, smuggle it past drones, dogs and cops, and hire a crew. Then the gangs come for you. Fight to survive and build a criminal empire from behind bars.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T15:01:07.029Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Project Prison: Prologue』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4407490/",
+        "attemptedAt": "2026-12-09T15:01:11.158Z",
+        "bufferPostId": "6b196d3aa925a3fa980f5f1a",
+        "submittedAt": "2026-12-09T15:01:19.101Z",
+        "postedAt": "2026-12-09T15:01:19.101Z"
+      },
+      "bufferPostId": "6b196d3aa925a3fa980f5f1a",
+      "postedAt": "2026-12-09T15:01:19.101Z"
+    },
+    "steam:4540620:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4540620:permanent_free:1",
+      "store": "steam",
+      "productId": "4540620",
+      "generation": 1,
+      "title": "Grandpa's Basement",
+      "storeUrl": "https://store.steampowered.com/app/4540620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T15:01:07.029Z",
+      "lastSeenAt": "2026-12-09T15:01:07.029Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Grandpa wants his watch. It's in the basement, and he can't manage the stairs any more. Take the flashlight, find the key, and go down. A short first-person horror game about an old man's house and what he keeps under it.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T15:01:07.029Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Grandpa's Basement』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4540620/",
+        "attemptedAt": "2026-12-09T15:01:19.110Z",
+        "bufferPostId": "6b196d3fa3d5994b458b05f9",
+        "submittedAt": "2026-12-09T15:01:20.766Z",
+        "postedAt": "2026-12-09T15:01:20.766Z"
+      },
+      "bufferPostId": "6b196d3fa3d5994b458b05f9",
+      "postedAt": "2026-12-09T15:01:20.766Z"
+    },
+    "steam:5328060:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5328060:permanent_free:1",
+      "store": "steam",
+      "productId": "5328060",
+      "generation": 1,
+      "title": "Tiny RTS",
+      "storeUrl": "https://store.steampowered.com/app/5328060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T15:01:07.029Z",
+      "lastSeenAt": "2026-12-09T15:01:07.029Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Tiny RTS is a Real-time strategy in crisp pixel art. Lead humans, orcs, elves or dwarves through three ages, raise heroes, clear monster camps for relics and fight online, with friends or against the computer. Build your own maps, scenarios and campaigns in the editor.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T15:01:07.029Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Tiny RTS』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5328060/",
+        "attemptedAt": "2026-12-09T15:01:20.775Z",
+        "bufferPostId": "6b196d41a925a3fa980f6724",
+        "submittedAt": "2026-12-09T15:01:24.939Z",
+        "postedAt": "2026-12-09T15:01:24.939Z"
+      },
+      "bufferPostId": "6b196d41a925a3fa980f6724",
+      "postedAt": "2026-12-09T15:01:24.939Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-09T12:01:14.244Z",
+    "lastSuccessfulScanAt": "2026-12-09T15:01:07.029Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32250,6 +32352,7 @@
       "4395610": "2026-11-23T18:01:14.768Z",
       "4398690": "2026-11-19T06:01:04.315Z",
       "4399360": "2026-11-11T03:01:13.820Z",
+      "4407490": "2026-12-09T15:01:07.029Z",
       "4408850": "2026-11-18T06:01:05.627Z",
       "4410900": "2026-10-18T00:01:08.594Z",
       "4413220": "2026-12-01T09:01:16.360Z",
@@ -32286,6 +32389,7 @@
       "4527880": "2026-10-22T18:01:09.344Z",
       "4528520": "2026-10-30T06:01:06.346Z",
       "4536570": "2026-10-14T15:30:36.000Z",
+      "4540620": "2026-12-09T15:01:07.029Z",
       "4542390": "2026-10-24T09:01:00.564Z",
       "4546060": "2026-10-14T15:30:36.000Z",
       "4546740": "2026-12-03T21:01:12.897Z",
@@ -32802,6 +32906,7 @@
       "5326340": "2026-10-31T15:01:00.614Z",
       "5327320": "2026-12-02T15:01:19.995Z",
       "5328020": "2026-11-04T03:01:08.084Z",
+      "5328060": "2026-12-09T15:01:07.029Z",
       "5328820": "2026-10-16T18:01:10.079Z",
       "5329550": "2026-10-23T06:01:01.508Z",
       "5329780": "2026-12-05T06:01:06.409Z",

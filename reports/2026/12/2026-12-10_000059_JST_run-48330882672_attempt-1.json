@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48330882672",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-09T15:00:59.157Z",
+    "finishedAt": "2026-12-09T15:01:24.966Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48330882672"
+  },
+  "detection": {
+    "searched": 112,
+    "candidates": 16,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4407490",
+      "title": "Project Prison: Prologue",
+      "storeUrl": "https://store.steampowered.com/app/4407490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407490/10f4ac39726d87524a024659cc66b7b6bae86f1d/header.jpg?t=1796824469",
+      "officialDescription": "Start as a small-time dealer in a prison full of the world’s most ruthless inmates. Push pills, craft contraband, smuggle it past drones, dogs and cops, and hire a crew. Then the gangs come for you. Fight to survive and build a criminal empire from behind bars."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4540620",
+      "title": "Grandpa's Basement",
+      "storeUrl": "https://store.steampowered.com/app/4540620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4540620/ce13d9c43891847d2c4baa8578af78683ce495a0/header.jpg?t=1796823297",
+      "officialDescription": "Grandpa wants his watch. It's in the basement, and he can't manage the stairs any more. Take the flashlight, find the key, and go down. A short first-person horror game about an old man's house and what he keeps under it."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5328060",
+      "title": "Tiny RTS",
+      "storeUrl": "https://store.steampowered.com/app/5328060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5328060/6dad96f16f453c5dfc2e049c256e8527e745b6ae/header.jpg?t=1796819652",
+      "officialDescription": "Tiny RTS is a Real-time strategy in crisp pixel art. Lead humans, orcs, elves or dwarves through three ages, raise heroes, clear monster camps for relics and fight online, with friends or against the computer. Build your own maps, scenarios and campaigns in the editor."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4407490:permanent_free:1",
+      "productId": "4407490",
+      "title": "Project Prison: Prologue",
+      "status": "sent",
+      "bufferPostId": "6b196d3aa925a3fa980f5f1a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4540620:permanent_free:1",
+      "productId": "4540620",
+      "title": "Grandpa's Basement",
+      "status": "sent",
+      "bufferPostId": "6b196d3fa3d5994b458b05f9"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5328060:permanent_free:1",
+      "productId": "5328060",
+      "title": "Tiny RTS",
+      "status": "sent",
+      "bufferPostId": "6b196d41a925a3fa980f6724"
+    }
+  ],
+  "errors": []
+}
