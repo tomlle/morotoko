@@ -3704,6 +3704,18 @@
     "steam:5328060:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5328060:permanent_free:1"
+    },
+    "steam:204450": {
+      "generation": 1,
+      "activeCampaignId": "steam:204450:1"
+    },
+    "steam:5629150:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5629150:permanent_free:1"
+    },
+    "steam:5259860:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5259860:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32152,11 +32164,125 @@
       },
       "bufferPostId": "6b196d41a925a3fa980f6724",
       "postedAt": "2026-12-09T15:01:24.939Z"
+    },
+    "steam:204450:1": {
+      "kind": "free_to_keep",
+      "id": "steam:204450:1",
+      "store": "steam",
+      "productId": "204450",
+      "generation": 1,
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "firstSeenAt": "2026-12-09T18:01:10.471Z",
+      "lastSeenAt": "2026-12-09T18:01:10.471Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Historical",
+        "Alternate History",
+        "Linear",
+        "Soundtrack",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T18:01:10.471Z",
+        "postText": "🎁 今だけ無料でもらえる！\n\n『Call of Juarez: Gunslinger』\n💰 ￥1,600 → 無料（100% OFF）\n⏰ 12/12 03:00まで\n\n作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部…\n\n✅ 期間内に入手すれば、終了後も遊べます\nhttps://store.steampowered.com/app/204450/",
+        "attemptedAt": "2026-12-09T18:01:15.146Z",
+        "bufferPostId": "6b19976b5232f4ddc2ade038",
+        "submittedAt": "2026-12-09T18:01:16.942Z",
+        "postedAt": "2026-12-09T18:01:16.942Z"
+      },
+      "bufferPostId": "6b19976b5232f4ddc2ade038",
+      "postedAt": "2026-12-09T18:01:16.942Z"
+    },
+    "steam:5629150:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5629150:permanent_free:1",
+      "store": "steam",
+      "productId": "5629150",
+      "generation": 1,
+      "title": "A Chat with Naila",
+      "storeUrl": "https://store.steampowered.com/app/5629150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T18:01:10.471Z",
+      "lastSeenAt": "2026-12-09T18:01:10.471Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A Chat with Naila is a psychological horror visual novel disguised as a casual encounter. Grab a warm cup of coffee, sit down, and enjoy a nice conversation. Sounds great, right? I mean, what could go wrong anyway...?",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T18:01:10.471Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『A Chat with Naila』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5629150/",
+        "attemptedAt": "2026-12-09T18:01:16.956Z",
+        "bufferPostId": "6b19976dc9f68c148ddd2a98",
+        "submittedAt": "2026-12-09T18:01:18.848Z",
+        "postedAt": "2026-12-09T18:01:18.848Z"
+      },
+      "bufferPostId": "6b19976dc9f68c148ddd2a98",
+      "postedAt": "2026-12-09T18:01:18.848Z"
+    },
+    "steam:5259860:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5259860:permanent_free:1",
+      "store": "steam",
+      "productId": "5259860",
+      "generation": 1,
+      "title": "Pickle & Biscuit",
+      "storeUrl": "https://store.steampowered.com/app/5259860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T18:01:10.471Z",
+      "lastSeenAt": "2026-12-09T18:01:10.471Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A high fantasy action RPG at the end of the world. Outrun an evil Fog that takes anyone too slow, with a fire-mad young mage and her sharp-tongued healer brother. Outthink the Taken and bandits that each fight their own way, and laugh through thousands of voiced lines.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T18:01:10.471Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Pickle & Biscuit』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5259860/",
+        "attemptedAt": "2026-12-09T18:01:18.863Z",
+        "bufferPostId": "6b19976fa80c7d6df667cc7f",
+        "submittedAt": "2026-12-09T18:01:20.254Z",
+        "postedAt": "2026-12-09T18:01:20.254Z"
+      },
+      "bufferPostId": "6b19976fa80c7d6df667cc7f",
+      "postedAt": "2026-12-09T18:01:20.254Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-09T15:01:07.029Z",
+    "lastSuccessfulScanAt": "2026-12-09T18:01:10.471Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32819,6 +32945,7 @@
       "5257930": "2026-10-16T00:01:03.084Z",
       "5258950": "2026-12-04T18:01:12.815Z",
       "5259270": "2026-10-29T09:01:05.116Z",
+      "5259860": "2026-12-09T18:01:10.471Z",
       "5261040": "2026-11-02T21:01:11.825Z",
       "5261400": "2026-11-02T06:01:05.538Z",
       "5261940": "2026-10-14T15:30:36.000Z",
@@ -33171,7 +33298,8 @@
       "5606340": "2026-12-08T15:01:11.749Z",
       "5607090": "2026-12-05T15:01:09.249Z",
       "5609660": "2026-12-07T15:01:11.930Z",
-      "5620620": "2026-12-04T21:01:06.366Z"
+      "5620620": "2026-12-04T21:01:06.366Z",
+      "5629150": "2026-12-09T18:01:10.471Z"
     }
   }
 }

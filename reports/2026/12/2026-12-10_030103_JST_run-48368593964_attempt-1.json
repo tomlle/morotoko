@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48368593964",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-09T18:01:03.151Z",
+    "finishedAt": "2026-12-09T18:01:20.284Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48368593964"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 17,
+    "verified": 3,
+    "newPromotions": 3,
+    "knownPromotions": 0,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Historical",
+        "Alternate History",
+        "Linear",
+        "Soundtrack",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5629150",
+      "title": "A Chat with Naila",
+      "storeUrl": "https://store.steampowered.com/app/5629150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629150/8304f99c6257aa477a55288a534fa20a11f098e8/header.jpg?t=1796831693",
+      "officialDescription": "A Chat with Naila is a psychological horror visual novel disguised as a casual encounter. Grab a warm cup of coffee, sit down, and enjoy a nice conversation. Sounds great, right? I mean, what could go wrong anyway...?"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5259860",
+      "title": "Pickle & Biscuit",
+      "storeUrl": "https://store.steampowered.com/app/5259860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5259860/20e70d7f05c6c76bec0688c7b81d802b333333f0/header.jpg?t=1796830914",
+      "officialDescription": "A high fantasy action RPG at the end of the world. Outrun an evil Fog that takes anyone too slow, with a fire-mad young mage and her sharp-tongued healer brother. Outthink the Taken and bandits that each fight their own way, and laugh through thousands of voiced lines."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:204450:1",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "status": "sent",
+      "bufferPostId": "6b19976b5232f4ddc2ade038"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5629150:permanent_free:1",
+      "productId": "5629150",
+      "title": "A Chat with Naila",
+      "status": "sent",
+      "bufferPostId": "6b19976dc9f68c148ddd2a98"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5259860:permanent_free:1",
+      "productId": "5259860",
+      "title": "Pickle & Biscuit",
+      "status": "sent",
+      "bufferPostId": "6b19976fa80c7d6df667cc7f"
+    }
+  ],
+  "errors": []
+}
