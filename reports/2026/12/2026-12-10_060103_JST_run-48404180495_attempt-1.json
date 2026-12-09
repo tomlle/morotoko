@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48404180495",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-09T21:01:03.015Z",
+    "finishedAt": "2026-12-09T21:01:19.354Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48404180495"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 18,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Historical",
+        "Alternate History",
+        "Linear",
+        "Soundtrack",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5607720",
+      "title": "Lobotomy Man",
+      "storeUrl": "https://store.steampowered.com/app/5607720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607720/e240d2de353d7d04b36b56b97c6e6ec8199093c8/header.jpg?t=1796849520",
+      "officialDescription": "Escape from a stressful test set in a creepy blue hospital filled with horrors from your conscious."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5571110",
+      "title": "Cry( ) Still",
+      "storeUrl": "https://store.steampowered.com/app/5571110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571110/34f21577b0f75d2229dfbf239c9b3a11fd8509a7/header.jpg?t=1796803912",
+      "officialDescription": "In Cry ( ) Still you explore frozen ruins where heat is a limited resource. You must find heat sources, avoid enemies that detect sound and suck the heat out of you, solve puzzles to unlock your path forwards. All in order to find your way out of the ancient temple."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5354100",
+      "title": "宗門で不老不死を目指して",
+      "storeUrl": "https://store.steampowered.com/app/5354100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5354100/0349fac8d7872f4cd93376b22bba8420ad88f1a4/header_japanese.jpg?t=1796725965",
+      "officialDescription": "シーズン制を採用した、マルチプレイ対応の仙道修行ゲーム。四大宗門から一門を選び、剣・火・雷・水・土・木の術法を学ぼう。心法・功法・装備を自由に組み合わせ、自分だけの戦闘流派を構築。ワールドボスに挑み、秘境を探索して天材地宝を集め、霊獣の育成や霊草の栽培、丹薬の精製も楽しめる。宗門任務や大会で仲間と協力し、資源を奪還しよう。新シーズンではレベルや装備などの成長要素がリセットされ、宗門と修行方針を改めて選択。一方、霊獣本体や称号、一部報酬は引き継がれる。輪廻のたびに新たなビルドを試し、自分だけの仙道を切り開こう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5607720:permanent_free:1",
+      "productId": "5607720",
+      "title": "Lobotomy Man",
+      "status": "sent",
+      "bufferPostId": "6b19c19aa7edc30928c4e210"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5571110:permanent_free:1",
+      "productId": "5571110",
+      "title": "Cry( ) Still",
+      "status": "sent",
+      "bufferPostId": "6b19c19c0fc1e806a479ba08"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5354100:permanent_free:1",
+      "productId": "5354100",
+      "title": "宗門で不老不死を目指して",
+      "status": "sent",
+      "bufferPostId": "6b19c19e0bc8ffd6c695cf56"
+    }
+  ],
+  "errors": []
+}

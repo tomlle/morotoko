@@ -3716,6 +3716,18 @@
     "steam:5259860:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5259860:permanent_free:1"
+    },
+    "steam:5607720:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5607720:permanent_free:1"
+    },
+    "steam:5571110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5571110:permanent_free:1"
+    },
+    "steam:5354100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5354100:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32177,7 +32189,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-09T18:01:10.471Z",
+      "lastSeenAt": "2026-12-09T21:01:11.290Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32278,11 +32290,101 @@
       },
       "bufferPostId": "6b19976fa80c7d6df667cc7f",
       "postedAt": "2026-12-09T18:01:20.254Z"
+    },
+    "steam:5607720:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5607720:permanent_free:1",
+      "store": "steam",
+      "productId": "5607720",
+      "generation": 1,
+      "title": "Lobotomy Man",
+      "storeUrl": "https://store.steampowered.com/app/5607720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T21:01:11.290Z",
+      "lastSeenAt": "2026-12-09T21:01:11.290Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Escape from a stressful test set in a creepy blue hospital filled with horrors from your conscious.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T21:01:11.290Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Lobotomy Man』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5607720/",
+        "attemptedAt": "2026-12-09T21:01:14.472Z",
+        "bufferPostId": "6b19c19aa7edc30928c4e210",
+        "submittedAt": "2026-12-09T21:01:16.233Z",
+        "postedAt": "2026-12-09T21:01:16.233Z"
+      },
+      "bufferPostId": "6b19c19aa7edc30928c4e210",
+      "postedAt": "2026-12-09T21:01:16.233Z"
+    },
+    "steam:5571110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5571110:permanent_free:1",
+      "store": "steam",
+      "productId": "5571110",
+      "generation": 1,
+      "title": "Cry( ) Still",
+      "storeUrl": "https://store.steampowered.com/app/5571110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T21:01:11.290Z",
+      "lastSeenAt": "2026-12-09T21:01:11.290Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "In Cry ( ) Still you explore frozen ruins where heat is a limited resource. You must find heat sources, avoid enemies that detect sound and suck the heat out of you, solve puzzles to unlock your path forwards. All in order to find your way out of the ancient temple.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T21:01:11.290Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cry( ) Still』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5571110/",
+        "attemptedAt": "2026-12-09T21:01:16.244Z",
+        "bufferPostId": "6b19c19c0fc1e806a479ba08",
+        "submittedAt": "2026-12-09T21:01:17.788Z",
+        "postedAt": "2026-12-09T21:01:17.788Z"
+      },
+      "bufferPostId": "6b19c19c0fc1e806a479ba08",
+      "postedAt": "2026-12-09T21:01:17.788Z"
+    },
+    "steam:5354100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5354100:permanent_free:1",
+      "store": "steam",
+      "productId": "5354100",
+      "generation": 1,
+      "title": "宗門で不老不死を目指して",
+      "storeUrl": "https://store.steampowered.com/app/5354100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T21:01:11.290Z",
+      "lastSeenAt": "2026-12-09T21:01:11.290Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "シーズン制を採用した、マルチプレイ対応の仙道修行ゲーム。四大宗門から一門を選び、剣・火・雷・水・土・木の術法を学ぼう。心法・功法・装備を自由に組み合わせ、自分だけの戦闘流派を構築。ワールドボスに挑み、秘境を探索して天材地宝を集め、霊獣の育成や霊草の栽培、丹薬の精製も楽しめる。宗門任務や大会で仲間と協力し、資源を奪還しよう。新シーズンではレベルや装備などの成長要素がリセットされ、宗門と修行方針を改めて選択。一方、霊獣本体や称号、一部報酬は引き継がれる。輪廻のたびに新たなビルドを試し、自分だけの仙道を切り開こう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T21:01:11.290Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『宗門で不老不死を目指して』\n✨ いつでも無料でプレイ\n\nシーズン制を採用した、マルチプレイ対応の仙道修行ゲーム。四大宗門から一門を選び、剣・火・雷・水・土・木の術法を学ぼう。心法・功法・装備を自由に組み合わせ、自分だけの戦闘流…\n\nhttps://store.steampowered.com/app/5354100/",
+        "attemptedAt": "2026-12-09T21:01:17.806Z",
+        "bufferPostId": "6b19c19e0bc8ffd6c695cf56",
+        "submittedAt": "2026-12-09T21:01:19.264Z",
+        "postedAt": "2026-12-09T21:01:19.264Z"
+      },
+      "bufferPostId": "6b19c19e0bc8ffd6c695cf56",
+      "postedAt": "2026-12-09T21:01:19.264Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-09T18:01:10.471Z",
+    "lastSuccessfulScanAt": "2026-12-09T21:01:11.290Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33061,6 +33163,7 @@
       "5352470": "2026-11-09T18:01:24.470Z",
       "5353310": "2026-10-26T21:01:09.019Z",
       "5354090": "2026-11-24T00:01:09.151Z",
+      "5354100": "2026-12-09T21:01:11.290Z",
       "5354880": "2026-10-22T15:01:07.818Z",
       "5354940": "2026-11-06T06:01:16.414Z",
       "5356470": "2026-10-26T15:01:10.225Z",
@@ -33279,6 +33382,7 @@
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
       "5570020": "2026-11-29T15:01:01.571Z",
+      "5571110": "2026-12-09T21:01:11.290Z",
       "5571370": "2026-12-01T21:01:10.270Z",
       "5572520": "2026-12-01T18:01:16.772Z",
       "5577110": "2026-11-27T03:01:10.348Z",
@@ -33297,6 +33401,7 @@
       "5604040": "2026-12-09T00:01:11.021Z",
       "5606340": "2026-12-08T15:01:11.749Z",
       "5607090": "2026-12-05T15:01:09.249Z",
+      "5607720": "2026-12-09T21:01:11.290Z",
       "5609660": "2026-12-07T15:01:11.930Z",
       "5620620": "2026-12-04T21:01:06.366Z",
       "5629150": "2026-12-09T18:01:10.471Z"
