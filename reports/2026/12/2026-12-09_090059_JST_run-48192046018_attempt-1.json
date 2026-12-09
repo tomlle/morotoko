@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48192046018",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-09T00:00:59.789Z",
+    "finishedAt": "2026-12-09T00:01:13.303Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48192046018"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 15,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5604040",
+      "title": "Hallbound Baseball Life",
+      "storeUrl": "https://store.steampowered.com/app/5604040/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604040/c6a5c294639a00c07ddb1a055e1d1a8fff7b6890/header.jpg?t=1796763769",
+      "officialDescription": "野球キャリアRPG×人生シミュレーションで、一人の選手の野球人生を丸ごと生きよう。ドラフト当日に名前を呼ばれ、マイナーリーグのバス移動を乗り越え、グランドリーグへの昇格をつかめ。打席もマウンドも自分の手でプレイし、オールスター、MVP、通算記録に挑み、恋をして家族を築き、野球殿堂を目指せ。引退後は監督、GM、全国中継の解説者としての第二の人生も待っている。キャリアはオフラインで遊べて、広告もなし。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5604040:permanent_free:1",
+      "productId": "5604040",
+      "title": "Hallbound Baseball Life",
+      "status": "sent",
+      "bufferPostId": "6b189a48b49ffbcc705ca9ac"
+    }
+  ],
+  "errors": []
+}

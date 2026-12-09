@@ -3676,6 +3676,10 @@
     "steam:4799050:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4799050:permanent_free:1"
+    },
+    "steam:5604040:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5604040:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31914,11 +31918,41 @@
       },
       "bufferPostId": "6b18701ae675fd7b1e573da2",
       "postedAt": "2026-12-08T21:01:16.033Z"
+    },
+    "steam:5604040:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5604040:permanent_free:1",
+      "store": "steam",
+      "productId": "5604040",
+      "generation": 1,
+      "title": "Hallbound Baseball Life",
+      "storeUrl": "https://store.steampowered.com/app/5604040/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T00:01:11.021Z",
+      "lastSeenAt": "2026-12-09T00:01:11.021Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "野球キャリアRPG×人生シミュレーションで、一人の選手の野球人生を丸ごと生きよう。ドラフト当日に名前を呼ばれ、マイナーリーグのバス移動を乗り越え、グランドリーグへの昇格をつかめ。打席もマウンドも自分の手でプレイし、オールスター、MVP、通算記録に挑み、恋をして家族を築き、野球殿堂を目指せ。引退後は監督、GM、全国中継の解説者としての第二の人生も待っている。キャリアはオフラインで遊べて、広告もなし。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T00:01:11.021Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hallbound Baseball Life』\n✨ いつでも無料でプレイ\n\n野球キャリアRPG×人生シミュレーションで、一人の選手の野球人生を丸ごと生きよう。ドラフト当日に名前を呼ばれ、マイナーリーグのバス移動を乗り越え、グランドリーグへの昇格をつか…\n\nhttps://store.steampowered.com/app/5604040/",
+        "attemptedAt": "2026-12-09T00:01:11.803Z",
+        "bufferPostId": "6b189a48b49ffbcc705ca9ac",
+        "submittedAt": "2026-12-09T00:01:13.280Z",
+        "postedAt": "2026-12-09T00:01:13.280Z"
+      },
+      "bufferPostId": "6b189a48b49ffbcc705ca9ac",
+      "postedAt": "2026-12-09T00:01:13.280Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-08T21:01:07.636Z",
+    "lastSuccessfulScanAt": "2026-12-09T00:01:11.021Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32923,6 +32957,7 @@
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
       "5603700": "2026-12-08T09:01:20.123Z",
+      "5604040": "2026-12-09T00:01:11.021Z",
       "5606340": "2026-12-08T15:01:11.749Z",
       "5607090": "2026-12-05T15:01:09.249Z",
       "5609660": "2026-12-07T15:01:11.930Z",
