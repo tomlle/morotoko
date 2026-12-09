@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48217558180",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-09T03:01:04.795Z",
+    "finishedAt": "2026-12-09T03:01:20.906Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48217558180"
+  },
+  "detection": {
+    "searched": 112,
+    "candidates": 14,
+    "verified": 1,
+    "newPromotions": 1,
+    "knownPromotions": 0,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5367810",
+      "title": "[BoS] 万剣帰宗 ~ IDLE ~",
+      "storeUrl": "https://store.steampowered.com/app/5367810/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5367810/823c82d269556c21c16e004cfcb8782f14dca35e/header_japanese.jpg?t=1796783432",
+      "officialDescription": "■ デスクトップの片隅に、自分だけの小さな鍛冶工房[BoS] 万剣帰宗 ~IDLE~は、デスクトップの片隅で楽しめる放置系育成RPGです。あなたが何をしていても、修行が止まることはありません。仕事をしている間も、動画を見ている間も、あなたのキャラクターはそばで黙々と修行を続け、強くなっていきます。小さな鍛冶工房から始めて、天下一の達人を目指しましょう！"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5367810:permanent_free:1",
+      "productId": "5367810",
+      "title": "[BoS] 万剣帰宗 ~ IDLE ~",
+      "status": "sent",
+      "bufferPostId": "6b18c47fee4647a4ea4f124a"
+    }
+  ],
+  "errors": []
+}

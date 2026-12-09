@@ -3680,6 +3680,10 @@
     "steam:5604040:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5604040:permanent_free:1"
+    },
+    "steam:5367810:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5367810:permanent_free:1"
     }
   },
   "campaigns": {
@@ -31948,11 +31952,41 @@
       },
       "bufferPostId": "6b189a48b49ffbcc705ca9ac",
       "postedAt": "2026-12-09T00:01:13.280Z"
+    },
+    "steam:5367810:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5367810:permanent_free:1",
+      "store": "steam",
+      "productId": "5367810",
+      "generation": 1,
+      "title": "[BoS] 万剣帰宗 ~ IDLE ~",
+      "storeUrl": "https://store.steampowered.com/app/5367810/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-09T03:01:14.791Z",
+      "lastSeenAt": "2026-12-09T03:01:14.791Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "■ デスクトップの片隅に、自分だけの小さな鍛冶工房[BoS] 万剣帰宗 ~IDLE~は、デスクトップの片隅で楽しめる放置系育成RPGです。あなたが何をしていても、修行が止まることはありません。仕事をしている間も、動画を見ている間も、あなたのキャラクターはそばで黙々と修行を続け、強くなっていきます。小さな鍛冶工房から始めて、天下一の達人を目指しましょう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-09T03:01:14.791Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『[BoS] 万剣帰宗 ~ IDLE ~』\n✨ いつでも無料でプレイ\n\n■ デスクトップの片隅に、自分だけの小さな鍛冶工房[BoS] 万剣帰宗 ~IDLE~は、デスクトップの片隅で楽しめる放置系育成RPGです。あなたが何をしていても、修行が止まることはありませ…\n\nhttps://store.steampowered.com/app/5367810/",
+        "attemptedAt": "2026-12-09T03:01:19.475Z",
+        "bufferPostId": "6b18c47fee4647a4ea4f124a",
+        "submittedAt": "2026-12-09T03:01:20.877Z",
+        "postedAt": "2026-12-09T03:01:20.877Z"
+      },
+      "bufferPostId": "6b18c47fee4647a4ea4f124a",
+      "postedAt": "2026-12-09T03:01:20.877Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-09T00:01:11.021Z",
+    "lastSuccessfulScanAt": "2026-12-09T03:01:14.791Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32743,6 +32777,7 @@
       "5367090": "2026-11-01T12:01:00.497Z",
       "5367650": "2026-10-27T09:01:03.509Z",
       "5367660": "2026-12-02T03:01:08.723Z",
+      "5367810": "2026-12-09T03:01:14.791Z",
       "5369820": "2026-11-09T18:01:24.470Z",
       "5371290": "2026-11-07T12:38:12.800Z",
       "5371940": "2026-10-23T00:01:04.971Z",
