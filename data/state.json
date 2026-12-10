@@ -3744,6 +3744,10 @@
     "steam:4532470:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4532470:permanent_free:1"
+    },
+    "steam:4868630:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4868630:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32205,7 +32209,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T06:01:05.819Z",
+      "lastSeenAt": "2026-12-10T09:01:14.469Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32516,11 +32520,41 @@
       },
       "bufferPostId": "6b1a4024263843d08b438db3",
       "postedAt": "2026-12-10T06:01:09.356Z"
+    },
+    "steam:4868630:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4868630:permanent_free:1",
+      "store": "steam",
+      "productId": "4868630",
+      "generation": 1,
+      "title": "DoNotOpenTheBox",
+      "storeUrl": "https://store.steampowered.com/app/4868630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T09:01:14.469Z",
+      "lastSeenAt": "2026-12-10T09:01:14.469Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Do Not Open This Box is a 3D first-person room escape game where players solve puzzles to escape after opening a forbidden box. Find, repair, and manipulate objects among antiques such as toys, books, and wine bottles. The space subtly changes as each puzzle is solved.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T09:01:14.469Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『DoNotOpenTheBox』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4868630/",
+        "attemptedAt": "2026-12-10T09:01:16.065Z",
+        "bufferPostId": "6b1a6a5c9e60d6d5f69229ed",
+        "submittedAt": "2026-12-10T09:01:17.530Z",
+        "postedAt": "2026-12-10T09:01:17.531Z"
+      },
+      "bufferPostId": "6b1a6a5c9e60d6d5f69229ed",
+      "postedAt": "2026-12-10T09:01:17.531Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T06:01:05.819Z",
+    "lastSuccessfulScanAt": "2026-12-10T09:01:14.469Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32867,6 +32901,7 @@
       "4859520": "2026-11-12T12:01:08.704Z",
       "4864070": "2026-11-06T12:01:14.375Z",
       "4866750": "2026-10-23T18:01:08.113Z",
+      "4868630": "2026-12-10T09:01:14.469Z",
       "4869940": "2026-11-12T09:01:05.060Z",
       "4870820": "2026-10-16T18:01:10.079Z",
       "4873510": "2026-10-28T03:01:23.689Z",
