@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48611044824",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-10T18:01:06.084Z",
+    "finishedAt": "2026-12-10T18:01:27.424Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48611044824"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 20,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Alternate History",
+        "Historical",
+        "Linear",
+        "Soundtrack",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4298110",
+      "title": "Harmony Of Tea",
+      "storeUrl": "https://store.steampowered.com/app/4298110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298110/fa8f6a828a9d1dcbb1d26fd616512cfea490b8c7/header_japanese.jpg?t=1796917894",
+      "officialDescription": "棚に並べられたお茶を正しい場所に配置していく、気軽に楽しめるパズルゲームです。お茶の配達人として雲南省から上海まで旅をし、魅力的な省を巡り、個性豊かなお茶の味を発見しましょう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5385710",
+      "title": "Following the Shadow",
+      "storeUrl": "https://store.steampowered.com/app/5385710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5385710/c477dd557e1d985381aed8cec2a6549b24a8c39b/header.jpg?t=1796915545",
+      "officialDescription": "«Following the Shadow» is a fantasy visual novel. Join Jacob, a young alchemist, and his screech-owl companion on a perilous journey through the realm of mists and will-o'-the-wisp!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4427540",
+      "title": "P2W : The Party Show",
+      "storeUrl": "https://store.steampowered.com/app/4427540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4427540/1824ee91c40a0803ade4e39268c05e27933eafff/header.jpg?t=1796916156",
+      "officialDescription": "最大8人で大騒ぎ！無料のパーティーFPS！爆弾を押し付け、友達を追いかけ、ロケットで吹き飛ばそう！7種類のミニゲームでゴールドを稼ぎ、ゲーム内のエイムボットなど反則級アイテムを買って大逆転！友達がいなくても大丈夫。AIボットがお待ちしています！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4122580",
+      "title": "Card Storm Idle HD",
+      "storeUrl": "https://store.steampowered.com/app/4122580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4122580/fb46f3fd637ea274b4da37ed1f4cbeeb4ab12091/header.jpg?t=1796914811",
+      "officialDescription": "Card Storm Idle HD is a Free to Play incremental game that blends idle and active play. Explore and build your card deck, master three attack modes to earn tons of resources! Summon Heroes to your aid, build up your power, and see how far you can go. Unleash a card storm on paper monsters!"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4298110:permanent_free:1",
+      "productId": "4298110",
+      "title": "Harmony Of Tea",
+      "status": "sent",
+      "bufferPostId": "6b1ae8f134b6bb48745c9b78"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5385710:permanent_free:1",
+      "productId": "5385710",
+      "title": "Following the Shadow",
+      "status": "sent",
+      "bufferPostId": "6b1ae8f3893872aee38ea229"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4427540:permanent_free:1",
+      "productId": "4427540",
+      "title": "P2W : The Party Show",
+      "status": "sent",
+      "bufferPostId": "6b1ae8f4ed3247398096f0a7"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4122580:permanent_free:1",
+      "productId": "4122580",
+      "title": "Card Storm Idle HD",
+      "status": "sent",
+      "bufferPostId": "6b1ae8f6893872aee38ea27f"
+    }
+  ],
+  "errors": []
+}

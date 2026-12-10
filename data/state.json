@@ -3772,6 +3772,22 @@
     "steam:5522720:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5522720:permanent_free:1"
+    },
+    "steam:4298110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4298110:permanent_free:1"
+    },
+    "steam:5385710:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5385710:permanent_free:1"
+    },
+    "steam:4427540:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4427540:permanent_free:1"
+    },
+    "steam:4122580:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4122580:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32233,7 +32249,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T15:01:18.086Z",
+      "lastSeenAt": "2026-12-10T18:01:17.270Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32754,11 +32770,131 @@
       },
       "bufferPostId": "6b1abec4a001f2f92d7c5159",
       "postedAt": "2026-12-10T15:01:25.867Z"
+    },
+    "steam:4298110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4298110:permanent_free:1",
+      "store": "steam",
+      "productId": "4298110",
+      "generation": 1,
+      "title": "Harmony Of Tea",
+      "storeUrl": "https://store.steampowered.com/app/4298110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T18:01:17.270Z",
+      "lastSeenAt": "2026-12-10T18:01:17.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "棚に並べられたお茶を正しい場所に配置していく、気軽に楽しめるパズルゲームです。お茶の配達人として雲南省から上海まで旅をし、魅力的な省を巡り、個性豊かなお茶の味を発見しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T18:01:17.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Harmony Of Tea』\n✨ いつでも無料でプレイ\n\n棚に並べられたお茶を正しい場所に配置していく、気軽に楽しめるパズルゲームです。お茶の配達人として雲南省から上海まで旅をし、魅力的な省を巡り、個性豊かなお茶の味を発見しましょう。\n\nhttps://store.steampowered.com/app/4298110/",
+        "attemptedAt": "2026-12-10T18:01:21.794Z",
+        "bufferPostId": "6b1ae8f134b6bb48745c9b78",
+        "submittedAt": "2026-12-10T18:01:23.124Z",
+        "postedAt": "2026-12-10T18:01:23.124Z"
+      },
+      "bufferPostId": "6b1ae8f134b6bb48745c9b78",
+      "postedAt": "2026-12-10T18:01:23.124Z"
+    },
+    "steam:5385710:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5385710:permanent_free:1",
+      "store": "steam",
+      "productId": "5385710",
+      "generation": 1,
+      "title": "Following the Shadow",
+      "storeUrl": "https://store.steampowered.com/app/5385710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T18:01:17.270Z",
+      "lastSeenAt": "2026-12-10T18:01:17.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "«Following the Shadow» is a fantasy visual novel. Join Jacob, a young alchemist, and his screech-owl companion on a perilous journey through the realm of mists and will-o'-the-wisp!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T18:01:17.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Following the Shadow』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5385710/",
+        "attemptedAt": "2026-12-10T18:01:23.138Z",
+        "bufferPostId": "6b1ae8f3893872aee38ea229",
+        "submittedAt": "2026-12-10T18:01:24.453Z",
+        "postedAt": "2026-12-10T18:01:24.453Z"
+      },
+      "bufferPostId": "6b1ae8f3893872aee38ea229",
+      "postedAt": "2026-12-10T18:01:24.453Z"
+    },
+    "steam:4427540:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4427540:permanent_free:1",
+      "store": "steam",
+      "productId": "4427540",
+      "generation": 1,
+      "title": "P2W : The Party Show",
+      "storeUrl": "https://store.steampowered.com/app/4427540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T18:01:17.270Z",
+      "lastSeenAt": "2026-12-10T18:01:17.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "最大8人で大騒ぎ！無料のパーティーFPS！爆弾を押し付け、友達を追いかけ、ロケットで吹き飛ばそう！7種類のミニゲームでゴールドを稼ぎ、ゲーム内のエイムボットなど反則級アイテムを買って大逆転！友達がいなくても大丈夫。AIボットがお待ちしています！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T18:01:17.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『P2W : The Party Show』\n✨ いつでも無料でプレイ\n\n最大8人で大騒ぎ！無料のパーティーFPS！爆弾を押し付け、友達を追いかけ、ロケットで吹き飛ばそう！7種類のミニゲームでゴールドを稼ぎ、ゲーム内のエイムボットなど反則級アイテムを買…\n\nhttps://store.steampowered.com/app/4427540/",
+        "attemptedAt": "2026-12-10T18:01:24.475Z",
+        "bufferPostId": "6b1ae8f4ed3247398096f0a7",
+        "submittedAt": "2026-12-10T18:01:25.955Z",
+        "postedAt": "2026-12-10T18:01:25.955Z"
+      },
+      "bufferPostId": "6b1ae8f4ed3247398096f0a7",
+      "postedAt": "2026-12-10T18:01:25.955Z"
+    },
+    "steam:4122580:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4122580:permanent_free:1",
+      "store": "steam",
+      "productId": "4122580",
+      "generation": 1,
+      "title": "Card Storm Idle HD",
+      "storeUrl": "https://store.steampowered.com/app/4122580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T18:01:17.270Z",
+      "lastSeenAt": "2026-12-10T18:01:17.270Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Card Storm Idle HD is a Free to Play incremental game that blends idle and active play. Explore and build your card deck, master three attack modes to earn tons of resources! Summon Heroes to your aid, build up your power, and see how far you can go. Unleash a card storm on paper monsters!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T18:01:17.270Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Card Storm Idle HD』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4122580/",
+        "attemptedAt": "2026-12-10T18:01:25.968Z",
+        "bufferPostId": "6b1ae8f6893872aee38ea27f",
+        "submittedAt": "2026-12-10T18:01:27.391Z",
+        "postedAt": "2026-12-10T18:01:27.391Z"
+      },
+      "bufferPostId": "6b1ae8f6893872aee38ea27f",
+      "postedAt": "2026-12-10T18:01:27.391Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T15:01:18.086Z",
+    "lastSuccessfulScanAt": "2026-12-10T18:01:17.270Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32907,6 +33043,7 @@
       "4096710": "2026-10-14T15:30:36.000Z",
       "4102830": "2026-11-16T12:06:11.307Z",
       "4112730": "2026-10-14T15:30:36.000Z",
+      "4122580": "2026-12-10T18:01:17.270Z",
       "4126400": "2026-11-13T18:01:06.687Z",
       "4127390": "2026-10-30T18:01:08.710Z",
       "4129970": "2026-12-04T18:01:12.815Z",
@@ -32938,6 +33075,7 @@
       "4280590": "2026-12-04T18:01:12.815Z",
       "4288780": "2026-11-02T12:01:08.821Z",
       "4293670": "2026-11-21T00:01:10.448Z",
+      "4298110": "2026-12-10T18:01:17.270Z",
       "4327800": "2026-12-01T09:01:16.360Z",
       "4338800": "2026-11-06T06:01:16.414Z",
       "4347270": "2026-10-14T15:30:36.000Z",
@@ -32962,6 +33100,7 @@
       "4416390": "2026-11-24T03:01:13.098Z",
       "4417600": "2026-11-28T21:01:07.888Z",
       "4424740": "2026-11-02T18:01:16.242Z",
+      "4427540": "2026-12-10T18:01:17.270Z",
       "4429430": "2026-10-27T18:01:06.530Z",
       "4430560": "2026-11-11T03:01:13.820Z",
       "4431370": "2026-10-31T21:01:15.957Z",
@@ -33585,6 +33724,7 @@
       "5382570": "2026-10-23T03:01:08.088Z",
       "5382620": "2026-11-06T06:01:16.414Z",
       "5384900": "2026-10-23T12:01:18.754Z",
+      "5385710": "2026-12-10T18:01:17.270Z",
       "5386090": "2026-11-30T09:01:06.492Z",
       "5386310": "2026-11-02T15:01:13.453Z",
       "5387790": "2026-10-30T21:01:07.872Z",
