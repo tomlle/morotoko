@@ -3748,6 +3748,18 @@
     "steam:4868630:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4868630:permanent_free:1"
+    },
+    "steam:5527850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5527850:permanent_free:1"
+    },
+    "steam:5370790:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5370790:permanent_free:1"
+    },
+    "steam:5553140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5553140:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32209,7 +32221,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T09:01:14.469Z",
+      "lastSeenAt": "2026-12-10T12:01:23.190Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32232,8 +32244,8 @@
         "Atmospheric",
         "Gore",
         "Arcade",
-        "Historical",
         "Alternate History",
+        "Historical",
         "Linear",
         "Soundtrack",
         "+"
@@ -32550,11 +32562,101 @@
       },
       "bufferPostId": "6b1a6a5c9e60d6d5f69229ed",
       "postedAt": "2026-12-10T09:01:17.531Z"
+    },
+    "steam:5527850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5527850:permanent_free:1",
+      "store": "steam",
+      "productId": "5527850",
+      "generation": 1,
+      "title": "PSYCHOTRIP",
+      "storeUrl": "https://store.steampowered.com/app/5527850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T12:01:23.190Z",
+      "lastSeenAt": "2026-12-10T12:01:23.190Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "新しい、忘れられない体験レベルへ ✨ 盛りだくさんのエフェクト、3Dサウンド。ぜひ試してみて 🤪",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T12:01:23.190Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『PSYCHOTRIP』\n✨ いつでも無料でプレイ\n\n新しい、忘れられない体験レベルへ ✨ 盛りだくさんのエフェクト、3Dサウンド。ぜひ試してみて 🤪\n\nhttps://store.steampowered.com/app/5527850/",
+        "attemptedAt": "2026-12-10T12:01:30.193Z",
+        "bufferPostId": "6b1a949ac8966e06c18d5f3c",
+        "submittedAt": "2026-12-10T12:01:31.712Z",
+        "postedAt": "2026-12-10T12:01:31.712Z"
+      },
+      "bufferPostId": "6b1a949ac8966e06c18d5f3c",
+      "postedAt": "2026-12-10T12:01:31.712Z"
+    },
+    "steam:5370790:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5370790:permanent_free:1",
+      "store": "steam",
+      "productId": "5370790",
+      "generation": 1,
+      "title": "Liar's Poker",
+      "storeUrl": "https://store.steampowered.com/app/5370790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T12:01:23.190Z",
+      "lastSeenAt": "2026-12-10T12:01:23.190Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A bluffing card game for four. Claim a hand that might be hiding in everyone's cards or call the last player a liar and turn the whole table over. Invite friends, practice against bots or an AI opponent, or climb the ranked ladder. About ten minutes a game.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T12:01:23.190Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Liar's Poker』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5370790/",
+        "attemptedAt": "2026-12-10T12:01:31.731Z",
+        "bufferPostId": "6b1a949b83233f9e2de827ea",
+        "submittedAt": "2026-12-10T12:01:33.452Z",
+        "postedAt": "2026-12-10T12:01:33.452Z"
+      },
+      "bufferPostId": "6b1a949b83233f9e2de827ea",
+      "postedAt": "2026-12-10T12:01:33.452Z"
+    },
+    "steam:5553140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5553140:permanent_free:1",
+      "store": "steam",
+      "productId": "5553140",
+      "generation": 1,
+      "title": "Sweetie's Motel",
+      "storeUrl": "https://store.steampowered.com/app/5553140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T12:01:23.190Z",
+      "lastSeenAt": "2026-12-10T12:01:23.190Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "1〜4人で遊べる無料の協力ホラーゲーム。終わりのないリミナルなモーテルを探索し、怖いものから逃げて、ルームサービスのトレイを集めよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T12:01:23.190Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Sweetie's Motel』\n✨ いつでも無料でプレイ\n\n1〜4人で遊べる無料の協力ホラーゲーム。終わりのないリミナルなモーテルを探索し、怖いものから逃げて、ルームサービスのトレイを集めよう。\n\nhttps://store.steampowered.com/app/5553140/",
+        "attemptedAt": "2026-12-10T12:01:33.472Z",
+        "bufferPostId": "6b1a949d722a9b915f20b609",
+        "submittedAt": "2026-12-10T12:01:34.894Z",
+        "postedAt": "2026-12-10T12:01:34.894Z"
+      },
+      "bufferPostId": "6b1a949d722a9b915f20b609",
+      "postedAt": "2026-12-10T12:01:34.894Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T09:01:14.469Z",
+    "lastSuccessfulScanAt": "2026-12-10T12:01:23.190Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33358,6 +33460,7 @@
       "5367660": "2026-12-02T03:01:08.723Z",
       "5367810": "2026-12-09T03:01:14.791Z",
       "5369820": "2026-11-09T18:01:24.470Z",
+      "5370790": "2026-12-10T12:01:23.190Z",
       "5371290": "2026-11-07T12:38:12.800Z",
       "5371940": "2026-10-23T00:01:04.971Z",
       "5372270": "2026-11-13T18:01:06.687Z",
@@ -33531,6 +33634,7 @@
       "5520310": "2026-11-18T03:01:11.268Z",
       "5520650": "2026-11-25T18:01:07.624Z",
       "5521040": "2026-11-24T12:01:05.527Z",
+      "5527850": "2026-12-10T12:01:23.190Z",
       "5529340": "2026-12-01T15:01:23.486Z",
       "5530970": "2026-11-20T15:01:27.184Z",
       "5531990": "2026-11-26T12:01:06.959Z",
@@ -33548,6 +33652,7 @@
       "5549620": "2026-12-01T09:01:16.360Z",
       "5552320": "2026-12-05T18:01:10.065Z",
       "5553130": "2026-12-10T03:01:14.607Z",
+      "5553140": "2026-12-10T12:01:23.190Z",
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
