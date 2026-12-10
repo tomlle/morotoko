@@ -3760,6 +3760,18 @@
     "steam:5553140:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5553140:permanent_free:1"
+    },
+    "steam:5561840:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5561840:permanent_free:1"
+    },
+    "steam:5573580:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5573580:permanent_free:1"
+    },
+    "steam:5522720:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5522720:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32221,7 +32233,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T12:01:23.190Z",
+      "lastSeenAt": "2026-12-10T15:01:18.086Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32652,11 +32664,101 @@
       },
       "bufferPostId": "6b1a949d722a9b915f20b609",
       "postedAt": "2026-12-10T12:01:34.894Z"
+    },
+    "steam:5561840:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5561840:permanent_free:1",
+      "store": "steam",
+      "productId": "5561840",
+      "generation": 1,
+      "title": "Not Alive Enough - Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5561840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T15:01:18.086Z",
+      "lastSeenAt": "2026-12-10T15:01:18.086Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A new wave of refugees is flooding the checkpoint. Inspect every survivor, identify the infected before they turn, and stop the outbreak from spreading to the outside world in this tense zombie apocalypse screening simulator.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T15:01:18.086Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Not Alive Enough - Prologue』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5561840/",
+        "attemptedAt": "2026-12-10T15:01:21.558Z",
+        "bufferPostId": "6b1abec1e968c730bc5b6b26",
+        "submittedAt": "2026-12-10T15:01:22.975Z",
+        "postedAt": "2026-12-10T15:01:22.975Z"
+      },
+      "bufferPostId": "6b1abec1e968c730bc5b6b26",
+      "postedAt": "2026-12-10T15:01:22.975Z"
+    },
+    "steam:5573580:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5573580:permanent_free:1",
+      "store": "steam",
+      "productId": "5573580",
+      "generation": 1,
+      "title": "Metal Melee",
+      "storeUrl": "https://store.steampowered.com/app/5573580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T15:01:18.086Z",
+      "lastSeenAt": "2026-12-10T15:01:18.086Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Command an army of hacked mechs in this free-to-play, turn-based card battler. Deploy Bots and Titans, manage your Power Plants, and combine card abilities to break enemy defenses. Harvest Circuit Cores or assemble an overwhelming force to win.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T15:01:18.086Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Metal Melee』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5573580/",
+        "attemptedAt": "2026-12-10T15:01:22.988Z",
+        "bufferPostId": "6b1abec3b7365a90c6bf17cd",
+        "submittedAt": "2026-12-10T15:01:24.451Z",
+        "postedAt": "2026-12-10T15:01:24.451Z"
+      },
+      "bufferPostId": "6b1abec3b7365a90c6bf17cd",
+      "postedAt": "2026-12-10T15:01:24.451Z"
+    },
+    "steam:5522720:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5522720:permanent_free:1",
+      "store": "steam",
+      "productId": "5522720",
+      "generation": 1,
+      "title": "Feathered Fortune: Medieval Post Simulator - Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5522720/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T15:01:18.086Z",
+      "lastSeenAt": "2026-12-10T15:01:18.086Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "中世の伝書鳩郵便を営み、鳩の群れを育て、戦争で荒廃したメルソリア王国の復興に向けて最初の一歩を踏み出しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T15:01:18.086Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Feathered Fortune: Medieval Post Simulator - Prologue』\n✨ いつでも無料でプレイ\n\n中世の伝書鳩郵便を営み、鳩の群れを育て、戦争で荒廃したメルソリア王国の復興に向けて最初の一歩を踏み出しましょう。\n\nhttps://store.steampowered.com/app/5522720/",
+        "attemptedAt": "2026-12-10T15:01:24.464Z",
+        "bufferPostId": "6b1abec4a001f2f92d7c5159",
+        "submittedAt": "2026-12-10T15:01:25.867Z",
+        "postedAt": "2026-12-10T15:01:25.867Z"
+      },
+      "bufferPostId": "6b1abec4a001f2f92d7c5159",
+      "postedAt": "2026-12-10T15:01:25.867Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T12:01:23.190Z",
+    "lastSuccessfulScanAt": "2026-12-10T15:01:18.086Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33634,6 +33736,7 @@
       "5520310": "2026-11-18T03:01:11.268Z",
       "5520650": "2026-11-25T18:01:07.624Z",
       "5521040": "2026-11-24T12:01:05.527Z",
+      "5522720": "2026-12-10T15:01:18.086Z",
       "5527850": "2026-12-10T12:01:23.190Z",
       "5529340": "2026-12-01T15:01:23.486Z",
       "5530970": "2026-11-20T15:01:27.184Z",
@@ -33657,6 +33760,7 @@
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",
+      "5561840": "2026-12-10T15:01:18.086Z",
       "5562550": "2026-12-07T21:01:03.431Z",
       "5565060": "2026-12-01T12:01:15.999Z",
       "5567360": "2026-11-27T18:01:15.297Z",
@@ -33665,6 +33769,7 @@
       "5571110": "2026-12-09T21:01:11.290Z",
       "5571370": "2026-12-01T21:01:10.270Z",
       "5572520": "2026-12-01T18:01:16.772Z",
+      "5573580": "2026-12-10T15:01:18.086Z",
       "5577110": "2026-11-27T03:01:10.348Z",
       "5577470": "2026-12-05T00:01:10.984Z",
       "5578650": "2026-11-28T03:01:15.269Z",
