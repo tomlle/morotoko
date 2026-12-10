@@ -3728,6 +3728,18 @@
     "steam:5354100:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5354100:permanent_free:1"
+    },
+    "steam:5201590:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5201590:permanent_free:1"
+    },
+    "steam:5144040:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5144040:permanent_free:1"
+    },
+    "steam:5553130:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5553130:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32189,7 +32201,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T00:01:12.403Z",
+      "lastSeenAt": "2026-12-10T03:01:14.607Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32380,11 +32392,101 @@
       },
       "bufferPostId": "6b19c19e0bc8ffd6c695cf56",
       "postedAt": "2026-12-09T21:01:19.264Z"
+    },
+    "steam:5201590:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5201590:permanent_free:1",
+      "store": "steam",
+      "productId": "5201590",
+      "generation": 1,
+      "title": "ガチャプレイファイト",
+      "storeUrl": "https://store.steampowered.com/app/5201590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T03:01:14.607Z",
+      "lastSeenAt": "2026-12-10T03:01:14.607Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ガチャプでガチャから技が出る！ 基本プレイ無料のドタバタ2D格闘ゲーム。どの技が出るかは運まかせで、N・R・SR・SSR とレア度つきで飛び出す。ごくまれに引ける UR は、一撃必殺。どんなに不利でも一発逆転！ 3つのモードとオンライン対戦で、友達と盛り上がったり世界ランキングに挑もう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T03:01:14.607Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ガチャプレイファイト』\n✨ いつでも無料でプレイ\n\nガチャプでガチャから技が出る！ 基本プレイ無料のドタバタ2D格闘ゲーム。どの技が出るかは運まかせで、N・R・SR・SSR とレア度つきで飛び出す。ごくまれに引ける UR は、一撃必殺。どん…\n\nhttps://store.steampowered.com/app/5201590/",
+        "attemptedAt": "2026-12-10T03:01:18.850Z",
+        "bufferPostId": "6b1a15fec9f3223d39c9cebf",
+        "submittedAt": "2026-12-10T03:01:20.364Z",
+        "postedAt": "2026-12-10T03:01:20.364Z"
+      },
+      "bufferPostId": "6b1a15fec9f3223d39c9cebf",
+      "postedAt": "2026-12-10T03:01:20.364Z"
+    },
+    "steam:5144040:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5144040:permanent_free:1",
+      "store": "steam",
+      "productId": "5144040",
+      "generation": 1,
+      "title": "露娜2：拾光之约",
+      "storeUrl": "https://store.steampowered.com/app/5144040/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T03:01:14.607Z",
+      "lastSeenAt": "2026-12-10T03:01:14.607Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "《露娜2：拾光之约》是七龙游戏运营的3D-MMORPG游戏。以Q萌画风、奇幻故事、三大种族设定、三大职业等多元化的游戏内容深受玩家喜爱。农场种菜、河边钓鱼、小屋装扮等等那些年最纯粹的玩法，如今悉数回归。最经典的版本，最原始的感动，让我们一起重返蓝色大地，开启这场奇幻的冒险之旅吧！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T03:01:14.607Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『露娜2：拾光之约』\n✨ いつでも無料でプレイ\n\n《露娜2：拾光之约》是七龙游戏运营的3D-MMORPG游戏。以Q萌画风、奇幻故事、三大种族设定、三大职业等多元化的游戏内容深受玩家喜爱。农场种菜、河边钓鱼、小屋装扮等等那些年最纯粹的玩法，如…\n\nhttps://store.steampowered.com/app/5144040/",
+        "attemptedAt": "2026-12-10T03:01:20.378Z",
+        "bufferPostId": "6b1a160040c646cba988b618",
+        "submittedAt": "2026-12-10T03:01:21.679Z",
+        "postedAt": "2026-12-10T03:01:21.679Z"
+      },
+      "bufferPostId": "6b1a160040c646cba988b618",
+      "postedAt": "2026-12-10T03:01:21.679Z"
+    },
+    "steam:5553130:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5553130:permanent_free:1",
+      "store": "steam",
+      "productId": "5553130",
+      "generation": 1,
+      "title": "Neuroflux",
+      "storeUrl": "https://store.steampowered.com/app/5553130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-10T03:01:14.607Z",
+      "lastSeenAt": "2026-12-10T03:01:14.607Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Neuroflux is a modern take on Nerts, the frantic real-time solitaire race. Everyone plays at once: flip through your deck, build on the shared center card stacks, empty your Flux pile and hit FLUX before anyone else. Up to 4 players online on dedicated servers, or practice solo. Free to play.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T03:01:14.607Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Neuroflux』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5553130/",
+        "attemptedAt": "2026-12-10T03:01:21.695Z",
+        "bufferPostId": "6b1a1601c5322e54eee0a12d",
+        "submittedAt": "2026-12-10T03:01:23.097Z",
+        "postedAt": "2026-12-10T03:01:23.097Z"
+      },
+      "bufferPostId": "6b1a1601c5322e54eee0a12d",
+      "postedAt": "2026-12-10T03:01:23.097Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T00:01:12.403Z",
+    "lastSuccessfulScanAt": "2026-12-10T03:01:14.607Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -32933,6 +33035,7 @@
       "5138180": "2026-10-14T15:30:36.000Z",
       "5142000": "2026-11-11T00:01:08.109Z",
       "5143140": "2026-12-02T03:01:08.723Z",
+      "5144040": "2026-12-10T03:01:14.607Z",
       "5144300": "2026-10-14T15:30:36.000Z",
       "5151020": "2026-11-17T15:01:11.620Z",
       "5156550": "2026-10-21T06:00:58.776Z",
@@ -32981,6 +33084,7 @@
       "5198690": "2026-10-25T18:01:03.590Z",
       "5198770": "2026-11-11T18:01:09.437Z",
       "5199830": "2026-10-16T15:01:11.993Z",
+      "5201590": "2026-12-10T03:01:14.607Z",
       "5203260": "2026-11-24T12:01:05.527Z",
       "5205880": "2026-11-13T06:01:03.560Z",
       "5206450": "2026-10-14T15:30:36.000Z",
@@ -33373,6 +33477,7 @@
       "5547370": "2026-11-30T09:01:06.492Z",
       "5549620": "2026-12-01T09:01:16.360Z",
       "5552320": "2026-12-05T18:01:10.065Z",
+      "5553130": "2026-12-10T03:01:14.607Z",
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
