@@ -3788,6 +3788,10 @@
     "steam:4122580:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4122580:permanent_free:1"
+    },
+    "steam:1623730:temporary_play": {
+      "generation": 1,
+      "activeCampaignId": "steam:1623730:temporary_play:1"
     }
   },
   "campaigns": {
@@ -32249,7 +32253,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T18:01:17.270Z",
+      "lastSeenAt": "2026-12-10T21:01:13.059Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32890,11 +32894,66 @@
       },
       "bufferPostId": "6b1ae8f6893872aee38ea27f",
       "postedAt": "2026-12-10T18:01:27.391Z"
+    },
+    "steam:1623730:temporary_play:1": {
+      "kind": "temporary_play",
+      "id": "steam:1623730:temporary_play:1",
+      "store": "steam",
+      "productId": "1623730",
+      "generation": 1,
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "firstSeenAt": "2026-12-10T21:01:13.059Z",
+      "lastSeenAt": "2026-12-10T21:01:13.059Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-10T21:01:13.059Z",
+        "postText": "🎮 今だけ無料で遊べる！\n\n『Palworld / パルワールド』\n🆓 期間限定の無料プレイ\n⏰ 12/11 03:00〜12/15 03:00\n\n広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマル…\n\n✨ 気になっていたなら、今がチャンス！\nhttps://store.steampowered.com/app/1623730/",
+        "attemptedAt": "2026-12-10T21:01:18.686Z",
+        "bufferPostId": "6b1b131e299f10b829eeb889",
+        "submittedAt": "2026-12-10T21:01:20.148Z",
+        "postedAt": "2026-12-10T21:01:20.148Z"
+      },
+      "bufferPostId": "6b1b131e299f10b829eeb889",
+      "postedAt": "2026-12-10T21:01:20.148Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T18:01:17.270Z",
+    "lastSuccessfulScanAt": "2026-12-10T21:01:13.059Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
