@@ -3848,6 +3848,18 @@
     "steam:5127540:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5127540:permanent_free:1"
+    },
+    "steam:5138850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5138850:permanent_free:1"
+    },
+    "steam:5583980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5583980:permanent_free:1"
+    },
+    "steam:5220120:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5220120:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32309,7 +32321,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T15:01:13.049Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32334,8 +32346,8 @@
         "Arcade",
         "Alternate History",
         "Historical",
-        "Linear",
         "Multiplayer",
+        "Linear",
         "+"
       ],
       "endsAt": "2026-12-11T18:00:00.000Z",
@@ -32975,7 +32987,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T15:01:13.049Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33437,11 +33449,101 @@
       },
       "bufferPostId": "6b1be617c4113a5b35928962",
       "postedAt": "2026-12-11T12:01:28.273Z"
+    },
+    "steam:5138850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5138850:permanent_free:1",
+      "store": "steam",
+      "productId": "5138850",
+      "generation": 1,
+      "title": "Hodrimeydan",
+      "storeUrl": "https://store.steampowered.com/app/5138850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T15:01:13.049Z",
+      "lastSeenAt": "2026-12-11T15:01:13.049Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "クラスを選び、森を探索し、パーティーで火山のボスに挑み、砂漠でライバルと戦おう。資源を集め、装備を強化して宝石を装着し、マーケットで取引しよう。ギルドに参加し、マウントに乗って冒険へ。レベル5までは無料。それ以上のレベルで遊ぶにはメンバーシップが必要です。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T15:01:13.049Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hodrimeydan』\n✨ いつでも無料でプレイ\n\nクラスを選び、森を探索し、パーティーで火山のボスに挑み、砂漠でライバルと戦おう。資源を集め、装備を強化して宝石を装着し、マーケットで取引しよう。ギルドに参加し、マウントに乗って冒険へ…\n\nhttps://store.steampowered.com/app/5138850/",
+        "attemptedAt": "2026-12-11T15:01:18.019Z",
+        "bufferPostId": "6b1c103e5bf857259f121a9e",
+        "submittedAt": "2026-12-11T15:01:19.431Z",
+        "postedAt": "2026-12-11T15:01:19.431Z"
+      },
+      "bufferPostId": "6b1c103e5bf857259f121a9e",
+      "postedAt": "2026-12-11T15:01:19.431Z"
+    },
+    "steam:5583980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5583980:permanent_free:1",
+      "store": "steam",
+      "productId": "5583980",
+      "generation": 1,
+      "title": "Six Kingdoms: Eternal War",
+      "storeUrl": "https://store.steampowered.com/app/5583980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T15:01:13.049Z",
+      "lastSeenAt": "2026-12-11T15:01:13.049Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Six Kingdoms: Eternal War is a fantasy card battler about six races at war: humans, undead, elves, dwarves, demons and elementals. Build your deck and lead your hero through a campaign of battles and bosses, or fight real players in the ranked online Arena and its tournaments.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T15:01:13.049Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Six Kingdoms: Eternal War』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5583980/",
+        "attemptedAt": "2026-12-11T15:01:19.445Z",
+        "bufferPostId": "6b1c103f9c37ae59d607bdd3",
+        "submittedAt": "2026-12-11T15:01:20.946Z",
+        "postedAt": "2026-12-11T15:01:20.946Z"
+      },
+      "bufferPostId": "6b1c103f9c37ae59d607bdd3",
+      "postedAt": "2026-12-11T15:01:20.946Z"
+    },
+    "steam:5220120:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5220120:permanent_free:1",
+      "store": "steam",
+      "productId": "5220120",
+      "generation": 1,
+      "title": "Auto Forge: Idle RPG Craft",
+      "storeUrl": "https://store.steampowered.com/app/5220120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T15:01:13.049Z",
+      "lastSeenAt": "2026-12-11T15:01:13.049Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Idle blacksmith RPG. Forge weapons from a wooden club to a plasma rifle across dozens of eras, gear up your hero and duel real players in the PvP arena. Your hero keeps battling while you're away — come back, collect the loot and forge something stronger.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T15:01:13.049Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Auto Forge: Idle RPG Craft』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5220120/",
+        "attemptedAt": "2026-12-11T15:01:20.962Z",
+        "bufferPostId": "6b1c10419c37ae59d607bdd6",
+        "submittedAt": "2026-12-11T15:01:22.985Z",
+        "postedAt": "2026-12-11T15:01:22.985Z"
+      },
+      "bufferPostId": "6b1c10419c37ae59d607bdd6",
+      "postedAt": "2026-12-11T15:01:22.985Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T12:01:15.400Z",
+    "lastSuccessfulScanAt": "2026-12-11T15:01:13.049Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33998,6 +34100,7 @@
       "5136630": "2026-10-14T15:30:36.000Z",
       "5138130": "2026-11-08T12:01:09.576Z",
       "5138180": "2026-10-14T15:30:36.000Z",
+      "5138850": "2026-12-11T15:01:13.049Z",
       "5142000": "2026-11-11T00:01:08.109Z",
       "5143140": "2026-12-02T03:01:08.723Z",
       "5144040": "2026-12-10T03:01:14.607Z",
@@ -34063,6 +34166,7 @@
       "5218360": "2026-11-20T09:01:08.183Z",
       "5219020": "2026-12-01T06:01:03.561Z",
       "5219930": "2026-11-06T09:01:10.595Z",
+      "5220120": "2026-12-11T15:01:13.049Z",
       "5220530": "2026-11-12T18:01:08.650Z",
       "5220670": "2026-11-30T06:01:03.557Z",
       "5220890": "2026-10-16T18:01:10.079Z",
@@ -34474,6 +34578,7 @@
       "5578700": "2026-12-02T12:01:09.252Z",
       "5579870": "2026-11-27T03:01:10.348Z",
       "5580360": "2026-12-11T12:01:15.400Z",
+      "5583980": "2026-12-11T15:01:13.049Z",
       "5584050": "2026-11-30T12:01:11.173Z",
       "5584920": "2026-11-28T00:01:07.706Z",
       "5587630": "2026-12-06T15:01:11.547Z",

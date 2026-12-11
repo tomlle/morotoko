@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48808625340",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-11T15:01:04.502Z",
+    "finishedAt": "2026-12-11T15:01:23.013Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48808625340"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 21,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Alternate History",
+        "Historical",
+        "Multiplayer",
+        "Linear",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5138850",
+      "title": "Hodrimeydan",
+      "storeUrl": "https://store.steampowered.com/app/5138850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138850/d11066f2b60869f46ea9725d9e21ad614a84d0b5/header.jpg?t=1797000369",
+      "officialDescription": "クラスを選び、森を探索し、パーティーで火山のボスに挑み、砂漠でライバルと戦おう。資源を集め、装備を強化して宝石を装着し、マーケットで取引しよう。ギルドに参加し、マウントに乗って冒険へ。レベル5までは無料。それ以上のレベルで遊ぶにはメンバーシップが必要です。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5583980",
+      "title": "Six Kingdoms: Eternal War",
+      "storeUrl": "https://store.steampowered.com/app/5583980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5583980/9a46b83e8d83724bc3c2323c25333c9cd3e56e87/header.jpg?t=1796996527",
+      "officialDescription": "Six Kingdoms: Eternal War is a fantasy card battler about six races at war: humans, undead, elves, dwarves, demons and elementals. Build your deck and lead your hero through a campaign of battles and bosses, or fight real players in the ranked online Arena and its tournaments."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5220120",
+      "title": "Auto Forge: Idle RPG Craft",
+      "storeUrl": "https://store.steampowered.com/app/5220120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220120/efda0c45a580b28822f79f25172f1423af978b64/header.jpg?t=1796901341",
+      "officialDescription": "Idle blacksmith RPG. Forge weapons from a wooden club to a plasma rifle across dozens of eras, gear up your hero and duel real players in the PvP arena. Your hero keeps battling while you're away — come back, collect the loot and forge something stronger."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5138850:permanent_free:1",
+      "productId": "5138850",
+      "title": "Hodrimeydan",
+      "status": "sent",
+      "bufferPostId": "6b1c103e5bf857259f121a9e"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5583980:permanent_free:1",
+      "productId": "5583980",
+      "title": "Six Kingdoms: Eternal War",
+      "status": "sent",
+      "bufferPostId": "6b1c103f9c37ae59d607bdd3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5220120:permanent_free:1",
+      "productId": "5220120",
+      "title": "Auto Forge: Idle RPG Craft",
+      "status": "sent",
+      "bufferPostId": "6b1c10419c37ae59d607bdd6"
+    }
+  ],
+  "errors": []
+}
