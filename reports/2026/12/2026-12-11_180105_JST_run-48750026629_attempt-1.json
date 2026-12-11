@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48750026629",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-11T09:01:05.804Z",
+    "finishedAt": "2026-12-11T09:01:15.664Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48750026629"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 19,
+    "verified": 3,
+    "newPromotions": 1,
+    "knownPromotions": 2,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Atmospheric",
+        "Violent",
+        "Gore",
+        "Arcade",
+        "Alternate History",
+        "Historical",
+        "Linear",
+        "Multiplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4657850",
+      "title": "ParelVR",
+      "storeUrl": "https://store.steampowered.com/app/4657850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4657850/3bd1010a5c8e702a9e9d74737780c2e4ca016a83/header.jpg?t=1796973790",
+      "officialDescription": "ParelVR is a social VR and desktop world platform where players can explore community-made spaces, customize avatars, meet friends, play together, and discover user-created experiences built for immersive online interaction."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4657850:permanent_free:1",
+      "productId": "4657850",
+      "title": "ParelVR",
+      "status": "sent",
+      "bufferPostId": "6b1bbbdac1057e0cdfeb54ab"
+    }
+  ],
+  "errors": []
+}

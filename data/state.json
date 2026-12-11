@@ -3820,6 +3820,10 @@
     "steam:5276630:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5276630:permanent_free:1"
+    },
+    "steam:4657850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4657850:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32281,7 +32285,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-11T06:01:12.924Z",
+      "lastSeenAt": "2026-12-11T09:01:11.213Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32307,7 +32311,7 @@
         "Alternate History",
         "Historical",
         "Linear",
-        "Soundtrack",
+        "Multiplayer",
         "+"
       ],
       "endsAt": "2026-12-11T18:00:00.000Z",
@@ -32947,7 +32951,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T06:01:12.924Z",
+      "lastSeenAt": "2026-12-11T09:01:11.213Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33199,11 +33203,41 @@
       },
       "bufferPostId": "6b1b91ae661563a3c2884347",
       "postedAt": "2026-12-11T06:01:19.800Z"
+    },
+    "steam:4657850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4657850:permanent_free:1",
+      "store": "steam",
+      "productId": "4657850",
+      "generation": 1,
+      "title": "ParelVR",
+      "storeUrl": "https://store.steampowered.com/app/4657850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T09:01:11.213Z",
+      "lastSeenAt": "2026-12-11T09:01:11.213Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ParelVR is a social VR and desktop world platform where players can explore community-made spaces, customize avatars, meet friends, play together, and discover user-created experiences built for immersive online interaction.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T09:01:11.213Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ParelVR』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4657850/",
+        "attemptedAt": "2026-12-11T09:01:14.140Z",
+        "bufferPostId": "6b1bbbdac1057e0cdfeb54ab",
+        "submittedAt": "2026-12-11T09:01:15.630Z",
+        "postedAt": "2026-12-11T09:01:15.630Z"
+      },
+      "bufferPostId": "6b1bbbdac1057e0cdfeb54ab",
+      "postedAt": "2026-12-11T09:01:15.630Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T06:01:12.924Z",
+    "lastSuccessfulScanAt": "2026-12-11T09:01:11.213Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33477,6 +33511,7 @@
       "4642040": "2026-11-16T12:06:11.307Z",
       "4643480": "2026-10-23T09:01:01.018Z",
       "4651700": "2026-10-27T21:01:04.552Z",
+      "4657850": "2026-12-11T09:01:11.213Z",
       "4666760": "2026-10-14T15:30:36.000Z",
       "4667790": "2026-10-15T15:01:06.493Z",
       "4671660": "2026-11-21T03:01:07.171Z",
