@@ -3706,8 +3706,7 @@
       "activeCampaignId": "steam:5328060:permanent_free:1"
     },
     "steam:204450": {
-      "generation": 1,
-      "activeCampaignId": "steam:204450:1"
+      "generation": 1
     },
     "steam:5629150:permanent_free": {
       "generation": 1,
@@ -3868,6 +3867,26 @@
     "steam:5098970:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5098970:permanent_free:1"
+    },
+    "steam:4522450:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4522450:permanent_free:1"
+    },
+    "steam:5083420:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5083420:permanent_free:1"
+    },
+    "steam:5551170:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5551170:permanent_free:1"
+    },
+    "steam:2694490:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2694490:permanent_free:1"
+    },
+    "steam:5591670:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5591670:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32330,8 +32349,8 @@
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
       "lastSeenAt": "2026-12-11T15:01:13.049Z",
-      "active": true,
-      "consecutiveMisses": 1,
+      "active": false,
+      "consecutiveMisses": 2,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
@@ -32995,7 +33014,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T18:01:16.184Z",
+      "lastSeenAt": "2026-12-11T21:01:12.494Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33607,11 +33626,161 @@
       },
       "bufferPostId": "6b1c3a73a005c256b60582e9",
       "postedAt": "2026-12-11T18:01:24.310Z"
+    },
+    "steam:4522450:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4522450:permanent_free:1",
+      "store": "steam",
+      "productId": "4522450",
+      "generation": 1,
+      "title": "Afterglow",
+      "storeUrl": "https://store.steampowered.com/app/4522450/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T21:01:12.494Z",
+      "lastSeenAt": "2026-12-11T21:01:12.494Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Afterglow is a neon light-bike arena battler. Ride at full speed, leave a glowing trail behind you and trap your rivals in it before they trap you. Battle AI riders, friends in split screen, or up to 10 players online over Steam.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T21:01:12.494Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Afterglow』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4522450/",
+        "attemptedAt": "2026-12-11T21:01:14.401Z",
+        "bufferPostId": "6b1c649a8f298016c66171fa",
+        "submittedAt": "2026-12-11T21:01:15.891Z",
+        "postedAt": "2026-12-11T21:01:15.891Z"
+      },
+      "bufferPostId": "6b1c649a8f298016c66171fa",
+      "postedAt": "2026-12-11T21:01:15.891Z"
+    },
+    "steam:5083420:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5083420:permanent_free:1",
+      "store": "steam",
+      "productId": "5083420",
+      "generation": 1,
+      "title": "Seed State",
+      "storeUrl": "https://store.steampowered.com/app/5083420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T21:01:12.494Z",
+      "lastSeenAt": "2026-12-11T21:01:12.494Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A delightful pixel art puzzle-platformer based on cellular automata.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T21:01:12.494Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Seed State』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5083420/",
+        "attemptedAt": "2026-12-11T21:01:15.903Z",
+        "bufferPostId": "6b1c649c493a6639d4961841",
+        "submittedAt": "2026-12-11T21:01:17.290Z",
+        "postedAt": "2026-12-11T21:01:17.290Z"
+      },
+      "bufferPostId": "6b1c649c493a6639d4961841",
+      "postedAt": "2026-12-11T21:01:17.290Z"
+    },
+    "steam:5551170:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5551170:permanent_free:1",
+      "store": "steam",
+      "productId": "5551170",
+      "generation": 1,
+      "title": "Shell Yeah!",
+      "storeUrl": "https://store.steampowered.com/app/5551170/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T21:01:12.494Z",
+      "lastSeenAt": "2026-12-11T21:01:12.494Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "あなたのデスクトップに住む小さな島。あなたが作業している間、シェリーはココナッツを収穫し、ビーチバーを切り盛りし、プールで水遊び。島をアップグレードして、おもちゃを投げて、新しい友だちに出会い、72枚のイラストカードを集めよう。基本無料、ゆったり癒やし、いつもそばに。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T21:01:12.494Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Shell Yeah!』\n✨ いつでも無料でプレイ\n\nあなたのデスクトップに住む小さな島。あなたが作業している間、シェリーはココナッツを収穫し、ビーチバーを切り盛りし、プールで水遊び。島をアップグレードして、おもちゃを投げて、新しい友だ…\n\nhttps://store.steampowered.com/app/5551170/",
+        "attemptedAt": "2026-12-11T21:01:17.310Z",
+        "bufferPostId": "6b1c649d493a6639d4961acb",
+        "submittedAt": "2026-12-11T21:01:18.793Z",
+        "postedAt": "2026-12-11T21:01:18.793Z"
+      },
+      "bufferPostId": "6b1c649d493a6639d4961acb",
+      "postedAt": "2026-12-11T21:01:18.793Z"
+    },
+    "steam:2694490:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2694490:permanent_free:1",
+      "store": "steam",
+      "productId": "2694490",
+      "generation": 1,
+      "title": "Path of Exile 2",
+      "storeUrl": "https://store.steampowered.com/app/2694490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T21:01:12.494Z",
+      "lastSeenAt": "2026-12-11T21:01:12.494Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Path of Exile 2はGrinding Gear Gamesによる最大6人までの協力プレイが可能な、しめる次世代のアクションRPGです。オリジナルのPath of Exileから数年後、あなたはダークなレイクラストの世界に戻り、蔓延する穢れを止める術を探すことになります。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T21:01:12.494Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Path of Exile 2』\n✨ いつでも無料でプレイ\n\nPath of Exile 2はGrinding Gear Gamesによる最大6人までの協力プレイが可能な、しめる次世代のアクションRPGです。オリジナルのPath of Exileから数年後、あなたはダークなレイクラストの世界…\n\nhttps://store.steampowered.com/app/2694490/",
+        "attemptedAt": "2026-12-11T21:01:18.806Z",
+        "bufferPostId": "6b1c649ef0acc85bade34b7d",
+        "submittedAt": "2026-12-11T21:01:20.204Z",
+        "postedAt": "2026-12-11T21:01:20.204Z"
+      },
+      "bufferPostId": "6b1c649ef0acc85bade34b7d",
+      "postedAt": "2026-12-11T21:01:20.204Z"
+    },
+    "steam:5591670:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5591670:permanent_free:1",
+      "store": "steam",
+      "productId": "5591670",
+      "generation": 1,
+      "title": "Valesong",
+      "storeUrl": "https://store.steampowered.com/app/5591670/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T21:01:12.494Z",
+      "lastSeenAt": "2026-12-11T21:01:12.494Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Valesong is a free-to-play fantasy CCG where every match is 4-players. Build your deck around a Hero from 7 different classes, battle against 3 other players using magical creatures, spells, powerful artifacts and enchantments.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T21:01:12.494Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Valesong』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5591670/",
+        "attemptedAt": "2026-12-11T21:01:20.237Z",
+        "bufferPostId": "6b1c64a0a005c256b611d2dc",
+        "submittedAt": "2026-12-11T21:01:21.573Z",
+        "postedAt": "2026-12-11T21:01:21.573Z"
+      },
+      "bufferPostId": "6b1c64a0a005c256b611d2dc",
+      "postedAt": "2026-12-11T21:01:21.573Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T18:01:16.184Z",
+    "lastSuccessfulScanAt": "2026-12-11T21:01:12.494Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33655,6 +33824,7 @@
       "2582880": "2026-10-21T12:01:06.252Z",
       "2622100": "2026-10-28T03:01:23.689Z",
       "2691250": "2026-12-03T15:01:19.874Z",
+      "2694490": "2026-12-11T21:01:12.494Z",
       "2698140": "2026-12-06T06:01:15.575Z",
       "2700640": "2026-10-28T15:01:16.098Z",
       "2716120": "2026-11-24T21:01:16.703Z",
@@ -33847,6 +34017,7 @@
       "4513210": "2026-11-20T15:01:27.184Z",
       "4513920": "2026-11-06T06:01:16.414Z",
       "4522380": "2026-10-24T06:01:02.274Z",
+      "4522450": "2026-12-11T21:01:12.494Z",
       "4527880": "2026-10-22T18:01:09.344Z",
       "4528520": "2026-10-30T06:01:06.346Z",
       "4532470": "2026-12-10T06:01:05.819Z",
@@ -34118,6 +34289,7 @@
       "5079490": "2026-11-14T09:01:05.364Z",
       "5079520": "2026-12-03T21:01:12.897Z",
       "5082910": "2026-11-10T00:01:13.317Z",
+      "5083420": "2026-12-11T21:01:12.494Z",
       "5083880": "2026-10-30T21:01:07.872Z",
       "5084200": "2026-10-25T12:01:01.232Z",
       "5087470": "2026-11-21T06:01:07.566Z",
@@ -34624,6 +34796,7 @@
       "5547370": "2026-11-30T09:01:06.492Z",
       "5549620": "2026-12-01T09:01:16.360Z",
       "5550900": "2026-12-11T12:01:15.400Z",
+      "5551170": "2026-12-11T21:01:12.494Z",
       "5552320": "2026-12-05T18:01:10.065Z",
       "5553130": "2026-12-10T03:01:14.607Z",
       "5553140": "2026-12-10T12:01:23.190Z",
@@ -34654,6 +34827,7 @@
       "5587630": "2026-12-06T15:01:11.547Z",
       "5590730": "2026-11-30T09:01:06.492Z",
       "5591420": "2026-11-27T18:01:15.297Z",
+      "5591670": "2026-12-11T21:01:12.494Z",
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
       "5603700": "2026-12-08T09:01:20.123Z",

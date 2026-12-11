@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48874735216",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-11T21:01:01.764Z",
+    "finishedAt": "2026-12-11T21:01:21.620Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48874735216"
+  },
+  "detection": {
+    "searched": 115,
+    "candidates": 22,
+    "verified": 6,
+    "newPromotions": 5,
+    "knownPromotions": 1,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4522450",
+      "title": "Afterglow",
+      "storeUrl": "https://store.steampowered.com/app/4522450/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522450/b184dcb68fd71b196290934de4ef60be06bed186/header.jpg?t=1797021557",
+      "officialDescription": "Afterglow is a neon light-bike arena battler. Ride at full speed, leave a glowing trail behind you and trap your rivals in it before they trap you. Battle AI riders, friends in split screen, or up to 10 players online over Steam."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5083420",
+      "title": "Seed State",
+      "storeUrl": "https://store.steampowered.com/app/5083420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083420/76a85f1c95f8c0079cf27e630396b2b66e7eb7b5/header.jpg?t=1797019686",
+      "officialDescription": "A delightful pixel art puzzle-platformer based on cellular automata."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5551170",
+      "title": "Shell Yeah!",
+      "storeUrl": "https://store.steampowered.com/app/5551170/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551170/8f709544c9bb7827d875b1dc0e28745e9877e213/header.jpg?t=1797012624",
+      "officialDescription": "あなたのデスクトップに住む小さな島。あなたが作業している間、シェリーはココナッツを収穫し、ビーチバーを切り盛りし、プールで水遊び。島をアップグレードして、おもちゃを投げて、新しい友だちに出会い、72枚のイラストカードを集めよう。基本無料、ゆったり癒やし、いつもそばに。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2694490",
+      "title": "Path of Exile 2",
+      "storeUrl": "https://store.steampowered.com/app/2694490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797012584",
+      "officialDescription": "Path of Exile 2はGrinding Gear Gamesによる最大6人までの協力プレイが可能な、しめる次世代のアクションRPGです。オリジナルのPath of Exileから数年後、あなたはダークなレイクラストの世界に戻り、蔓延する穢れを止める術を探すことになります。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5591670",
+      "title": "Valesong",
+      "storeUrl": "https://store.steampowered.com/app/5591670/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591670/8295f1bc24688d887316010e26d9a1590ba997f8/header.jpg?t=1797012283",
+      "officialDescription": "Valesong is a free-to-play fantasy CCG where every match is 4-players. Build your deck around a Hero from 7 different classes, battle against 3 other players using magical creatures, spells, powerful artifacts and enchantments."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4522450:permanent_free:1",
+      "productId": "4522450",
+      "title": "Afterglow",
+      "status": "sent",
+      "bufferPostId": "6b1c649a8f298016c66171fa"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5083420:permanent_free:1",
+      "productId": "5083420",
+      "title": "Seed State",
+      "status": "sent",
+      "bufferPostId": "6b1c649c493a6639d4961841"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5551170:permanent_free:1",
+      "productId": "5551170",
+      "title": "Shell Yeah!",
+      "status": "sent",
+      "bufferPostId": "6b1c649d493a6639d4961acb"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2694490:permanent_free:1",
+      "productId": "2694490",
+      "title": "Path of Exile 2",
+      "status": "sent",
+      "bufferPostId": "6b1c649ef0acc85bade34b7d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5591670:permanent_free:1",
+      "productId": "5591670",
+      "title": "Valesong",
+      "status": "sent",
+      "bufferPostId": "6b1c64a0a005c256b611d2dc"
+    }
+  ],
+  "errors": []
+}
