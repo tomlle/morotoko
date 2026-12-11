@@ -3800,6 +3800,14 @@
     "steam:5604850:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5604850:permanent_free:1"
+    },
+    "steam:5561280:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5561280:permanent_free:1"
+    },
+    "steam:4353380:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4353380:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32261,7 +32269,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-11T00:01:14.911Z",
+      "lastSeenAt": "2026-12-11T03:01:22.229Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32915,7 +32923,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T00:01:14.911Z",
+      "lastSeenAt": "2026-12-11T03:01:22.229Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33017,11 +33025,71 @@
       },
       "bufferPostId": "6b1b3d50fb84a69829f2fdf7",
       "postedAt": "2026-12-11T00:01:21.304Z"
+    },
+    "steam:5561280:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5561280:permanent_free:1",
+      "store": "steam",
+      "productId": "5561280",
+      "generation": 1,
+      "title": "시트리&차미 데스크탑펫",
+      "storeUrl": "https://store.steampowered.com/app/5561280/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T03:01:22.229Z",
+      "lastSeenAt": "2026-12-11T03:01:22.229Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Meet Sitry & Chami, your adorable hand-painted gouache desktop companions! Watch them climb active windows, dangle their legs from title bars, play bongo drums to your keyboard typing, and hilariously prank your screen with paint splatters and squeaky hammers.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T03:01:22.229Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『시트리&차미 데스크탑펫』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5561280/",
+        "attemptedAt": "2026-12-11T03:01:24.411Z",
+        "bufferPostId": "6b1b6784898034b4523009e5",
+        "submittedAt": "2026-12-11T03:01:26.092Z",
+        "postedAt": "2026-12-11T03:01:26.092Z"
+      },
+      "bufferPostId": "6b1b6784898034b4523009e5",
+      "postedAt": "2026-12-11T03:01:26.092Z"
+    },
+    "steam:4353380:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4353380:permanent_free:1",
+      "store": "steam",
+      "productId": "4353380",
+      "generation": 1,
+      "title": "Planet Jellham",
+      "storeUrl": "https://store.steampowered.com/app/4353380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T03:01:22.229Z",
+      "lastSeenAt": "2026-12-11T03:01:22.229Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Explore an alien world using the powers of your jelly hamster friends in this free metroidvania. Run, shoot, and bounce your way to victory as you uncover the source of the thorny growth threatening the planet.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T03:01:22.229Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Planet Jellham』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4353380/",
+        "attemptedAt": "2026-12-11T03:01:26.104Z",
+        "bufferPostId": "6b1b67869b8eb9c2dd0e416b",
+        "submittedAt": "2026-12-11T03:01:27.524Z",
+        "postedAt": "2026-12-11T03:01:27.524Z"
+      },
+      "bufferPostId": "6b1b67869b8eb9c2dd0e416b",
+      "postedAt": "2026-12-11T03:01:27.524Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T00:01:14.911Z",
+    "lastSuccessfulScanAt": "2026-12-11T03:01:22.229Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33208,6 +33276,7 @@
       "4347270": "2026-10-14T15:30:36.000Z",
       "4348500": "2026-10-23T15:01:04.807Z",
       "4350900": "2026-10-17T00:01:02.592Z",
+      "4353380": "2026-12-11T03:01:22.229Z",
       "4355200": "2026-10-16T06:01:00.623Z",
       "4360100": "2026-11-26T15:01:17.545Z",
       "4360980": "2026-10-17T03:01:07.080Z",
@@ -34028,6 +34097,7 @@
       "5553820": "2026-11-26T15:01:17.545Z",
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",
+      "5561280": "2026-12-11T03:01:22.229Z",
       "5561840": "2026-12-10T15:01:18.086Z",
       "5562550": "2026-12-07T21:01:03.431Z",
       "5565060": "2026-12-01T12:01:15.999Z",
