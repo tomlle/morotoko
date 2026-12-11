@@ -3808,6 +3808,18 @@
     "steam:4353380:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4353380:permanent_free:1"
+    },
+    "steam:2135880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2135880:permanent_free:1"
+    },
+    "steam:2023310:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2023310:permanent_free:1"
+    },
+    "steam:5276630:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5276630:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32269,7 +32281,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-11T03:01:22.229Z",
+      "lastSeenAt": "2026-12-11T06:01:12.924Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32288,8 +32300,8 @@
         "Adventure",
         "Dynamic Narration",
         "Funny",
-        "Violent",
         "Atmospheric",
+        "Violent",
         "Gore",
         "Arcade",
         "Alternate History",
@@ -32309,7 +32321,19 @@
         "postedAt": "2026-12-09T18:01:16.942Z"
       },
       "bufferPostId": "6b19976b5232f4ddc2ade038",
-      "postedAt": "2026-12-09T18:01:16.942Z"
+      "postedAt": "2026-12-09T18:01:16.942Z",
+      "endingReminderAttempts": 1,
+      "endingReminderDelivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T06:01:19.818Z",
+        "postText": "⏰ 無料期間、まもなく終了！\n\n『Call of Juarez: Gunslinger』\n🎁 無料配布は 12/12 03:00まで\n\n作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふ…\n\n🚨 ライブラリへの追加をお忘れなく！\nhttps://store.steampowered.com/app/204450/",
+        "attemptedAt": "2026-12-11T06:01:19.830Z",
+        "bufferPostId": "6b1b91afd26164b7b9ec3c1d",
+        "submittedAt": "2026-12-11T06:01:21.088Z",
+        "postedAt": "2026-12-11T06:01:21.088Z"
+      },
+      "endingReminderBufferPostId": "6b1b91afd26164b7b9ec3c1d",
+      "endingReminderPostedAt": "2026-12-11T06:01:21.088Z"
     },
     "steam:5629150:permanent_free:1": {
       "kind": "permanent_free",
@@ -32923,7 +32947,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T03:01:22.229Z",
+      "lastSeenAt": "2026-12-11T06:01:12.924Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33085,11 +33109,101 @@
       },
       "bufferPostId": "6b1b67869b8eb9c2dd0e416b",
       "postedAt": "2026-12-11T03:01:27.524Z"
+    },
+    "steam:2135880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2135880:permanent_free:1",
+      "store": "steam",
+      "productId": "2135880",
+      "generation": 1,
+      "title": "GOGO!! CIRNO",
+      "storeUrl": "https://store.steampowered.com/app/2135880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T06:01:12.924Z",
+      "lastSeenAt": "2026-12-11T06:01:12.924Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "草原のあちこちから妖精が飛んでくる！ チルノを走らせて、撃って、制限時間まで逃げ切ろう。囲まれたらアイスバリア。弾から弾へと氷をつないで、撃ってきた妖精までまとめて凍らせよう。1プレイ90〜180秒の見下ろし型シューティング。東方Projectの二次創作です。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T06:01:12.924Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『GOGO!! CIRNO』\n✨ いつでも無料でプレイ\n\n草原のあちこちから妖精が飛んでくる！ チルノを走らせて、撃って、制限時間まで逃げ切ろう。囲まれたらアイスバリア。弾から弾へと氷をつないで、撃ってきた妖精までまとめて凍らせよう。1プレイ…\n\nhttps://store.steampowered.com/app/2135880/",
+        "attemptedAt": "2026-12-11T06:01:15.977Z",
+        "bufferPostId": "6b1b91ac623bb285404d57a5",
+        "submittedAt": "2026-12-11T06:01:17.332Z",
+        "postedAt": "2026-12-11T06:01:17.332Z"
+      },
+      "bufferPostId": "6b1b91ac623bb285404d57a5",
+      "postedAt": "2026-12-11T06:01:17.332Z"
+    },
+    "steam:2023310:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2023310:permanent_free:1",
+      "store": "steam",
+      "productId": "2023310",
+      "generation": 1,
+      "title": "Unbelievaboom!",
+      "storeUrl": "https://store.steampowered.com/app/2023310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T06:01:12.924Z",
+      "lastSeenAt": "2026-12-11T06:01:12.924Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ボールも、敵も、ゴールポストすら吹っ飛ばせ！『アンビリーバブーン！』は3対3で戦うド派手なオンライン爆発サッカーTPS。好きなキャラ×武器×ボムで出撃し、自分を爆破する「ボムジャンプ」で空から華麗にシュート！さらに敵を場外へぶっ飛ばせば、相手チームのゴールが巨大化！？シュートを狙うか、敵を撃墜してゴールをデカくするか？仲間と連携してアンビリーバブルな勝利を掴み取れ！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T06:01:12.924Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Unbelievaboom!』\n✨ いつでも無料でプレイ\n\nボールも、敵も、ゴールポストすら吹っ飛ばせ！『アンビリーバブーン！』は3対3で戦うド派手なオンライン爆発サッカーTPS。好きなキャラ×武器×ボムで出撃し、自分を爆破する「ボムジャンプ」で…\n\nhttps://store.steampowered.com/app/2023310/",
+        "attemptedAt": "2026-12-11T06:01:17.356Z",
+        "bufferPostId": "6b1b91ad661563a3c2884344",
+        "submittedAt": "2026-12-11T06:01:18.592Z",
+        "postedAt": "2026-12-11T06:01:18.592Z"
+      },
+      "bufferPostId": "6b1b91ad661563a3c2884344",
+      "postedAt": "2026-12-11T06:01:18.592Z"
+    },
+    "steam:5276630:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5276630:permanent_free:1",
+      "store": "steam",
+      "productId": "5276630",
+      "generation": 1,
+      "title": "我是城主",
+      "storeUrl": "https://store.steampowered.com/app/5276630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T06:01:12.924Z",
+      "lastSeenAt": "2026-12-11T06:01:12.924Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Prefect of the Ancient City is an ancient East Asian life sim & management game. Manage your manor, recruit talents, decorate your mansion, explore downtown, meet confidantes, raise heirs, and build a village into a thriving metropolis and lasting clan legacy.Rule a city. Live a life.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T06:01:12.924Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『我是城主』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5276630/",
+        "attemptedAt": "2026-12-11T06:01:18.611Z",
+        "bufferPostId": "6b1b91ae661563a3c2884347",
+        "submittedAt": "2026-12-11T06:01:19.800Z",
+        "postedAt": "2026-12-11T06:01:19.800Z"
+      },
+      "bufferPostId": "6b1b91ae661563a3c2884347",
+      "postedAt": "2026-12-11T06:01:19.800Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T03:01:22.229Z",
+    "lastSuccessfulScanAt": "2026-12-11T06:01:12.924Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33115,6 +33229,8 @@
       "1965430": "2026-10-14T15:30:36.000Z",
       "1975300": "2026-11-16T00:01:12.496Z",
       "1979510": "2026-10-17T15:01:03.979Z",
+      "2023310": "2026-12-11T06:01:12.924Z",
+      "2135880": "2026-12-11T06:01:12.924Z",
       "2160130": "2026-10-31T21:01:15.957Z",
       "2176920": "2026-11-18T21:01:08.756Z",
       "2213580": "2026-10-28T15:01:16.098Z",
@@ -33779,6 +33895,7 @@
       "5272920": "2026-10-14T15:30:36.000Z",
       "5273460": "2026-10-22T18:01:09.344Z",
       "5276120": "2026-10-23T03:01:08.088Z",
+      "5276630": "2026-12-11T06:01:12.924Z",
       "5277750": "2026-10-14T15:30:36.000Z",
       "5278050": "2026-10-22T21:01:15.937Z",
       "5278650": "2026-10-15T18:01:01.152Z",

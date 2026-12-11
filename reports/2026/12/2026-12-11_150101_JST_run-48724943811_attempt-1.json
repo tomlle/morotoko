@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48724943811",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-11T06:01:01.629Z",
+    "finishedAt": "2026-12-11T06:01:21.122Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48724943811"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 21,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Atmospheric",
+        "Violent",
+        "Gore",
+        "Arcade",
+        "Alternate History",
+        "Historical",
+        "Linear",
+        "Soundtrack",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2135880",
+      "title": "GOGO!! CIRNO",
+      "storeUrl": "https://store.steampowered.com/app/2135880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2135880/e211d797e77975e1c70a2df8c6ac10ce1676340a/header.jpg?t=1796966252",
+      "officialDescription": "草原のあちこちから妖精が飛んでくる！ チルノを走らせて、撃って、制限時間まで逃げ切ろう。囲まれたらアイスバリア。弾から弾へと氷をつないで、撃ってきた妖精までまとめて凍らせよう。1プレイ90〜180秒の見下ろし型シューティング。東方Projectの二次創作です。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2023310",
+      "title": "Unbelievaboom!",
+      "storeUrl": "https://store.steampowered.com/app/2023310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023310/e01472b0ac2b2a267b34783874c56b93c4f2cd28/header.jpg?t=1796958126",
+      "officialDescription": "ボールも、敵も、ゴールポストすら吹っ飛ばせ！『アンビリーバブーン！』は3対3で戦うド派手なオンライン爆発サッカーTPS。好きなキャラ×武器×ボムで出撃し、自分を爆破する「ボムジャンプ」で空から華麗にシュート！さらに敵を場外へぶっ飛ばせば、相手チームのゴールが巨大化！？シュートを狙うか、敵を撃墜してゴールをデカくするか？仲間と連携してアンビリーバブルな勝利を掴み取れ！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5276630",
+      "title": "我是城主",
+      "storeUrl": "https://store.steampowered.com/app/5276630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276630/0fea44f378696708d696c416d6723541ede305ed/header.jpg?t=1796962322",
+      "officialDescription": "Prefect of the Ancient City is an ancient East Asian life sim & management game. Manage your manor, recruit talents, decorate your mansion, explore downtown, meet confidantes, raise heirs, and build a village into a thriving metropolis and lasting clan legacy.Rule a city. Live a life."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2135880:permanent_free:1",
+      "productId": "2135880",
+      "title": "GOGO!! CIRNO",
+      "status": "sent",
+      "bufferPostId": "6b1b91ac623bb285404d57a5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2023310:permanent_free:1",
+      "productId": "2023310",
+      "title": "Unbelievaboom!",
+      "status": "sent",
+      "bufferPostId": "6b1b91ad661563a3c2884344"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5276630:permanent_free:1",
+      "productId": "5276630",
+      "title": "我是城主",
+      "status": "sent",
+      "bufferPostId": "6b1b91ae661563a3c2884347"
+    },
+    {
+      "type": "ending_reminder",
+      "campaignId": "steam:204450:1",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "status": "sent",
+      "bufferPostId": "6b1b91afd26164b7b9ec3c1d"
+    }
+  ],
+  "errors": []
+}
