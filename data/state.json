@@ -3860,6 +3860,14 @@
     "steam:5220120:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5220120:permanent_free:1"
+    },
+    "steam:5538620:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5538620:permanent_free:1"
+    },
+    "steam:5098970:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5098970:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32323,7 +32331,7 @@
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
       "lastSeenAt": "2026-12-11T15:01:13.049Z",
       "active": true,
-      "consecutiveMisses": 0,
+      "consecutiveMisses": 1,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
@@ -32987,7 +32995,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T15:01:13.049Z",
+      "lastSeenAt": "2026-12-11T18:01:16.184Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33539,11 +33547,71 @@
       },
       "bufferPostId": "6b1c10419c37ae59d607bdd6",
       "postedAt": "2026-12-11T15:01:22.985Z"
+    },
+    "steam:5538620:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5538620:permanent_free:1",
+      "store": "steam",
+      "productId": "5538620",
+      "generation": 1,
+      "title": "Pigeon Agents",
+      "storeUrl": "https://store.steampowered.com/app/5538620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T18:01:16.184Z",
+      "lastSeenAt": "2026-12-11T18:01:16.184Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Online multiplayer game where you blend in, peck, shoot and win.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T18:01:16.184Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Pigeon Agents』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5538620/",
+        "attemptedAt": "2026-12-11T18:01:21.430Z",
+        "bufferPostId": "6b1c3a71a005c256b6057d7d",
+        "submittedAt": "2026-12-11T18:01:23.016Z",
+        "postedAt": "2026-12-11T18:01:23.016Z"
+      },
+      "bufferPostId": "6b1c3a71a005c256b6057d7d",
+      "postedAt": "2026-12-11T18:01:23.016Z"
+    },
+    "steam:5098970:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5098970:permanent_free:1",
+      "store": "steam",
+      "productId": "5098970",
+      "generation": 1,
+      "title": "身份乱斗",
+      "storeUrl": "https://store.steampowered.com/app/5098970/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T18:01:16.184Z",
+      "lastSeenAt": "2026-12-11T18:01:16.184Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "这是一款第三人称俯视角动作射击游戏。你将扮演孤胆英雄，在无尽的敌人浪潮中浴血求生。 游戏核心循环简单爽快：击败敌人获取经验，升级即可从海量技能中随机解锁强力武器与天赋。通过不同的搭配，构建出独一无二的战斗流派，体验割草的快感。 除了局内的策略组合，你还可以通过局外养成系统永久提升角色属性，挑战更强大的关卡与 Boss。 游戏特色： 独特的第三人称镜头，战斗沉浸感十足 超 20 种技能与被动天赋，自由组合策略流派 丰富的局外养成，打造无敌角色 5不同难度的生存挑战 准备好在怪物中杀出一条血路了吗？",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T18:01:16.184Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『身份乱斗』\n✨ いつでも無料でプレイ\n\n这是一款第三人称俯视角动作射击游戏。你将扮演孤胆英雄，在无尽的敌人浪潮中浴血求生。 游戏核心循环简单爽快：击败敌人获取经验，升级即可从海量技能中随机解锁强力武器与天赋。通过不同的搭配，构…\n\nhttps://store.steampowered.com/app/5098970/",
+        "attemptedAt": "2026-12-11T18:01:23.041Z",
+        "bufferPostId": "6b1c3a73a005c256b60582e9",
+        "submittedAt": "2026-12-11T18:01:24.310Z",
+        "postedAt": "2026-12-11T18:01:24.310Z"
+      },
+      "bufferPostId": "6b1c3a73a005c256b60582e9",
+      "postedAt": "2026-12-11T18:01:24.310Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T15:01:13.049Z",
+    "lastSuccessfulScanAt": "2026-12-11T18:01:16.184Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34063,6 +34131,7 @@
       "5095450": "2026-11-26T21:01:02.600Z",
       "5095690": "2026-10-29T18:01:09.856Z",
       "5096020": "2026-12-04T21:01:06.366Z",
+      "5098970": "2026-12-11T18:01:16.184Z",
       "5099900": "2026-11-30T18:01:12.690Z",
       "5099990": "2026-10-14T15:30:36.000Z",
       "5100440": "2026-10-14T18:01:12.359Z",
@@ -34549,6 +34618,7 @@
       "5535640": "2026-12-05T15:01:09.249Z",
       "5536240": "2026-12-08T18:01:11.040Z",
       "5536390": "2026-11-30T18:01:12.690Z",
+      "5538620": "2026-12-11T18:01:16.184Z",
       "5540250": "2026-12-02T03:01:08.723Z",
       "5541800": "2026-11-17T09:01:05.156Z",
       "5547370": "2026-11-30T09:01:06.492Z",
