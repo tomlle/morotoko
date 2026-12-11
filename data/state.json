@@ -3792,6 +3792,14 @@
     "steam:1623730:temporary_play": {
       "generation": 1,
       "activeCampaignId": "steam:1623730:temporary_play:1"
+    },
+    "steam:5482550:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5482550:permanent_free:1"
+    },
+    "steam:5604850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5604850:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32253,7 +32261,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-10T21:01:13.059Z",
+      "lastSeenAt": "2026-12-11T00:01:14.911Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32907,7 +32915,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-10T21:01:13.059Z",
+      "lastSeenAt": "2026-12-11T00:01:14.911Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32949,11 +32957,71 @@
       },
       "bufferPostId": "6b1b131e299f10b829eeb889",
       "postedAt": "2026-12-10T21:01:20.148Z"
+    },
+    "steam:5482550:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5482550:permanent_free:1",
+      "store": "steam",
+      "productId": "5482550",
+      "generation": 1,
+      "title": "ナツノカナタ ―PROLOGUE－",
+      "storeUrl": "https://store.steampowered.com/app/5482550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T00:01:14.911Z",
+      "lastSeenAt": "2026-12-11T00:01:14.911Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "小説『ナツノカナタ』の冒頭がビジュアルノベルゲームに！ 祖母の遺品のPCを立ち上げてみた栞は、謎の病が流行し荒廃した異世界と繋がる。そこで出会ったナツノたちと画面越しに交流しながら、彼女たちを救おうと奮闘する終末世界アドベンチャー。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T00:01:14.911Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ナツノカナタ ―PROLOGUE－』\n✨ いつでも無料でプレイ\n\n小説『ナツノカナタ』の冒頭がビジュアルノベルゲームに！ 祖母の遺品のPCを立ち上げてみた栞は、謎の病が流行し荒廃した異世界と繋がる。そこで出会ったナツノたちと画面越しに交流…\n\nhttps://store.steampowered.com/app/5482550/",
+        "attemptedAt": "2026-12-11T00:01:18.501Z",
+        "bufferPostId": "6b1b3d4e573182298185b873",
+        "submittedAt": "2026-12-11T00:01:19.970Z",
+        "postedAt": "2026-12-11T00:01:19.970Z"
+      },
+      "bufferPostId": "6b1b3d4e573182298185b873",
+      "postedAt": "2026-12-11T00:01:19.970Z"
+    },
+    "steam:5604850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5604850:permanent_free:1",
+      "store": "steam",
+      "productId": "5604850",
+      "generation": 1,
+      "title": "HOTDOGS: Kids War",
+      "storeUrl": "https://store.steampowered.com/app/5604850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T00:01:14.911Z",
+      "lastSeenAt": "2026-12-11T00:01:14.911Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "無料の5対5裏庭水かけバトル。一方のチームはソーセージとパンを焼いてテーブルを埋め、最高のホットドッグパーティーを開きます。招かれなかった近所の子どもたちは、水風船と水でっぽうといたずらでそれを台無しにしようと忍び込みます。お客さんが来る前に、焼いて、守って、濡らして、邪魔しよう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T00:01:14.911Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『HOTDOGS: Kids War』\n✨ いつでも無料でプレイ\n\n無料の5対5裏庭水かけバトル。一方のチームはソーセージとパンを焼いてテーブルを埋め、最高のホットドッグパーティーを開きます。招かれなかった近所の子どもたちは、水風船と水でっぽうと…\n\nhttps://store.steampowered.com/app/5604850/",
+        "attemptedAt": "2026-12-11T00:01:19.978Z",
+        "bufferPostId": "6b1b3d50fb84a69829f2fdf7",
+        "submittedAt": "2026-12-11T00:01:21.304Z",
+        "postedAt": "2026-12-11T00:01:21.304Z"
+      },
+      "bufferPostId": "6b1b3d50fb84a69829f2fdf7",
+      "postedAt": "2026-12-11T00:01:21.304Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-10T21:01:13.059Z",
+    "lastSuccessfulScanAt": "2026-12-11T00:01:14.911Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33894,6 +33962,7 @@
       "5479460": "2026-12-08T15:01:11.749Z",
       "5479850": "2026-11-12T18:01:08.650Z",
       "5481150": "2026-12-07T21:01:03.431Z",
+      "5482550": "2026-12-11T00:01:14.911Z",
       "5485060": "2026-11-13T15:01:22.449Z",
       "5485410": "2026-11-18T15:01:17.672Z",
       "5486310": "2026-11-06T12:01:14.375Z",
@@ -33983,6 +34052,7 @@
       "5598580": "2026-12-05T12:01:03.919Z",
       "5603700": "2026-12-08T09:01:20.123Z",
       "5604040": "2026-12-09T00:01:11.021Z",
+      "5604850": "2026-12-11T00:01:14.911Z",
       "5606340": "2026-12-08T15:01:11.749Z",
       "5607090": "2026-12-05T15:01:09.249Z",
       "5607720": "2026-12-09T21:01:11.290Z",

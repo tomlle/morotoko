@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48677684325",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-11T00:01:04.085Z",
+    "finishedAt": "2026-12-11T00:01:21.318Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48677684325"
+  },
+  "detection": {
+    "searched": 115,
+    "candidates": 19,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Alternate History",
+        "Historical",
+        "Linear",
+        "Soundtrack",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5482550",
+      "title": "ナツノカナタ ―PROLOGUE－",
+      "storeUrl": "https://store.steampowered.com/app/5482550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482550/3f770423a26fca67303e7829eb4f0d395f7b480e/header.jpg?t=1796947227",
+      "officialDescription": "小説『ナツノカナタ』の冒頭がビジュアルノベルゲームに！ 祖母の遺品のPCを立ち上げてみた栞は、謎の病が流行し荒廃した異世界と繋がる。そこで出会ったナツノたちと画面越しに交流しながら、彼女たちを救おうと奮闘する終末世界アドベンチャー。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5604850",
+      "title": "HOTDOGS: Kids War",
+      "storeUrl": "https://store.steampowered.com/app/5604850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604850/46177e3a12ca26e252344bc99542b57867c3cda7/header.jpg?t=1796865308",
+      "officialDescription": "無料の5対5裏庭水かけバトル。一方のチームはソーセージとパンを焼いてテーブルを埋め、最高のホットドッグパーティーを開きます。招かれなかった近所の子どもたちは、水風船と水でっぽうといたずらでそれを台無しにしようと忍び込みます。お客さんが来る前に、焼いて、守って、濡らして、邪魔しよう！"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796374668",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5482550:permanent_free:1",
+      "productId": "5482550",
+      "title": "ナツノカナタ ―PROLOGUE－",
+      "status": "sent",
+      "bufferPostId": "6b1b3d4e573182298185b873"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5604850:permanent_free:1",
+      "productId": "5604850",
+      "title": "HOTDOGS: Kids War",
+      "status": "sent",
+      "bufferPostId": "6b1b3d50fb84a69829f2fdf7"
+    }
+  ],
+  "errors": []
+}
