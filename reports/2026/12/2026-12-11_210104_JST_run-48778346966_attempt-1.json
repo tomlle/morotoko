@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "48778346966",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-11T12:01:04.594Z",
+    "finishedAt": "2026-12-11T12:01:28.294Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/48778346966"
+  },
+  "detection": {
+    "searched": 116,
+    "candidates": 24,
+    "verified": 8,
+    "newPromotions": 6,
+    "knownPromotions": 2,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "204450",
+      "title": "Call of Juarez: Gunslinger",
+      "storeUrl": "https://store.steampowered.com/app/204450/",
+      "initialPrice": 160000,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "1929633",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+      "officialDescription": "作品説明 埃漂う金鉱から寂れた酒場まで雰囲気満点の舞台で繰り広げられるCall of Juarez®:Gunslingerは、西部劇へのオマージュにあふれた作品です。西部開拓時代にその名を轟かせる無法者を追う賞金稼ぎとして、壮大で苛烈を極める旅路を無事に生き残ろう。史実と伝説が入り交じる冒険の中で、かの西部開拓時代に名を馳せた人物たちの隠されたストーリーが明らかにされます。",
+      "tags": [
+        "Western",
+        "FPS",
+        "Action",
+        "Singleplayer",
+        "Shooter",
+        "Story Rich",
+        "Bullet Time",
+        "Comedy",
+        "First-Person",
+        "Adventure",
+        "Dynamic Narration",
+        "Funny",
+        "Violent",
+        "Atmospheric",
+        "Gore",
+        "Arcade",
+        "Alternate History",
+        "Historical",
+        "Linear",
+        "Multiplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5524760",
+      "title": "Task Bar Deads",
+      "storeUrl": "https://store.steampowered.com/app/5524760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5524760/852f6c2eb9437ef3ff445d549420fe334af44b31/header.jpg?t=1796986730",
+      "officialDescription": "Windowsのタスクバーに住む、小さなゾンビサバイバルゲーム。あなたが作業している間も、ドット絵のサバイバーはアンデッドと戦い、戦利品を集めて強くなります。装備を鍛え、巨大なボスに挑もう！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5639130",
+      "title": "Dungekon Online",
+      "storeUrl": "https://store.steampowered.com/app/5639130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639130/c1ceb50ac60b988f80892a6a9f5e605393c25d71/header.jpg?t=1796986218",
+      "officialDescription": "画面の下に住みつく放置型アクションRPG。仕事中もほかのゲーム中も、ヒーローが自分で戦い、戦利品を拾い、レベルを上げていきます。6つのクラス、250以上のスキル、57体のペット、そしてSteamマーケットで取引できる戦利品。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5580360",
+      "title": "TaskBaron",
+      "storeUrl": "https://store.steampowered.com/app/5580360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580360/8ca72f629d21c3ccbadbe4bf0e4b6de8b14b5504/header.jpg?t=1796985084",
+      "officialDescription": "TaskBaron is a cozy idle farming and village management game that lives along the edge of your screen. Plant and harvest crops, assign villagers to cook and trade, and train soldiers to defend your walls. Your village keeps working while you get on with your day."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5433480",
+      "title": "となりの領主さま",
+      "storeUrl": "https://store.steampowered.com/app/5433480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433480/6fc19639adb03ed4dbdd3bc81b2a931e5c41489a/header_japanese.jpg?t=1796982246",
+      "officialDescription": "戦を終えた領主たちが、同じ谷で隠居暮らし。夜中の奇襲や略奪はなく、あるのは穏やかな毎日だけ。絵本のような町を築けば、オークやエルフ、アンデッド、ドラゴンたちが噂を聞きつけて住みついてくれます——ガチャなし、英雄の販売もなし。畑仕事や釣り、料理、本物のプレイヤーのお隣さんとのご近所付き合いを楽しみ、魔物が迫った時だけ谷みんなで剣を取ろう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5550900",
+      "title": "The Perfect Race",
+      "storeUrl": "https://store.steampowered.com/app/5550900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5550900/76c5f06ae4898a219a44b440cce42ff4b1e64464/header.jpg?t=1796981974",
+      "officialDescription": "A top-down racer built around competitive Time Attack. Learn a loose, catchable drift model, chase the perfect lap and race ghosts up a seasonal ladder where every time is re-simulated from its inputs before it counts."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5127540",
+      "title": "Pallas Prospect",
+      "storeUrl": "https://store.steampowered.com/app/5127540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127540/40d9abf8fec449c7d67dbb29284cfcd81863256b/header.jpg?t=1796980165",
+      "officialDescription": "Pallas Prospect is an indie 2D turn-based strategy game about building and growing an asteroid-mining company. Expand your base, balance energy, storage and shuttles, trade valuable resources, attract investors, increase your valuation, and prepare for a successful IPO."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5524760:permanent_free:1",
+      "productId": "5524760",
+      "title": "Task Bar Deads",
+      "status": "sent",
+      "bufferPostId": "6b1be610536eec105bc76556"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5639130:permanent_free:1",
+      "productId": "5639130",
+      "title": "Dungekon Online",
+      "status": "sent",
+      "bufferPostId": "6b1be611a2410f7c17058387"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5580360:permanent_free:1",
+      "productId": "5580360",
+      "title": "TaskBaron",
+      "status": "sent",
+      "bufferPostId": "6b1be613640e74ab1bc4b7ca"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5433480:permanent_free:1",
+      "productId": "5433480",
+      "title": "となりの領主さま",
+      "status": "sent",
+      "bufferPostId": "6b1be614640e74ab1bc4b8ef"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5550900:permanent_free:1",
+      "productId": "5550900",
+      "title": "The Perfect Race",
+      "status": "sent",
+      "bufferPostId": "6b1be615ab3ea399a044fd04"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5127540:permanent_free:1",
+      "productId": "5127540",
+      "title": "Pallas Prospect",
+      "status": "sent",
+      "bufferPostId": "6b1be617c4113a5b35928962"
+    }
+  ],
+  "errors": []
+}

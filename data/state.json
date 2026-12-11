@@ -3824,6 +3824,30 @@
     "steam:4657850:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4657850:permanent_free:1"
+    },
+    "steam:5524760:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5524760:permanent_free:1"
+    },
+    "steam:5639130:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5639130:permanent_free:1"
+    },
+    "steam:5580360:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5580360:permanent_free:1"
+    },
+    "steam:5433480:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5433480:permanent_free:1"
+    },
+    "steam:5550900:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5550900:permanent_free:1"
+    },
+    "steam:5127540:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5127540:permanent_free:1"
     }
   },
   "campaigns": {
@@ -32285,7 +32309,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-09T18:01:10.471Z",
-      "lastSeenAt": "2026-12-11T09:01:11.213Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -32304,8 +32328,8 @@
         "Adventure",
         "Dynamic Narration",
         "Funny",
-        "Atmospheric",
         "Violent",
+        "Atmospheric",
         "Gore",
         "Arcade",
         "Alternate History",
@@ -32951,7 +32975,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-11T09:01:11.213Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33233,11 +33257,191 @@
       },
       "bufferPostId": "6b1bbbdac1057e0cdfeb54ab",
       "postedAt": "2026-12-11T09:01:15.630Z"
+    },
+    "steam:5524760:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5524760:permanent_free:1",
+      "store": "steam",
+      "productId": "5524760",
+      "generation": 1,
+      "title": "Task Bar Deads",
+      "storeUrl": "https://store.steampowered.com/app/5524760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Windowsのタスクバーに住む、小さなゾンビサバイバルゲーム。あなたが作業している間も、ドット絵のサバイバーはアンデッドと戦い、戦利品を集めて強くなります。装備を鍛え、巨大なボスに挑もう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T12:01:15.400Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Task Bar Deads』\n✨ いつでも無料でプレイ\n\nWindowsのタスクバーに住む、小さなゾンビサバイバルゲーム。あなたが作業している間も、ドット絵のサバイバーはアンデッドと戦い、戦利品を集めて強くなります。装備を鍛え、巨大なボスに挑も…\n\nhttps://store.steampowered.com/app/5524760/",
+        "attemptedAt": "2026-12-11T12:01:20.128Z",
+        "bufferPostId": "6b1be610536eec105bc76556",
+        "submittedAt": "2026-12-11T12:01:21.700Z",
+        "postedAt": "2026-12-11T12:01:21.700Z"
+      },
+      "bufferPostId": "6b1be610536eec105bc76556",
+      "postedAt": "2026-12-11T12:01:21.700Z"
+    },
+    "steam:5639130:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5639130:permanent_free:1",
+      "store": "steam",
+      "productId": "5639130",
+      "generation": 1,
+      "title": "Dungekon Online",
+      "storeUrl": "https://store.steampowered.com/app/5639130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "画面の下に住みつく放置型アクションRPG。仕事中もほかのゲーム中も、ヒーローが自分で戦い、戦利品を拾い、レベルを上げていきます。6つのクラス、250以上のスキル、57体のペット、そしてSteamマーケットで取引できる戦利品。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T12:01:15.400Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dungekon Online』\n✨ いつでも無料でプレイ\n\n画面の下に住みつく放置型アクションRPG。仕事中もほかのゲーム中も、ヒーローが自分で戦い、戦利品を拾い、レベルを上げていきます。6つのクラス、250以上のスキル、57体のペット、そしてStea…\n\nhttps://store.steampowered.com/app/5639130/",
+        "attemptedAt": "2026-12-11T12:01:21.711Z",
+        "bufferPostId": "6b1be611a2410f7c17058387",
+        "submittedAt": "2026-12-11T12:01:22.932Z",
+        "postedAt": "2026-12-11T12:01:22.932Z"
+      },
+      "bufferPostId": "6b1be611a2410f7c17058387",
+      "postedAt": "2026-12-11T12:01:22.932Z"
+    },
+    "steam:5580360:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5580360:permanent_free:1",
+      "store": "steam",
+      "productId": "5580360",
+      "generation": 1,
+      "title": "TaskBaron",
+      "storeUrl": "https://store.steampowered.com/app/5580360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "TaskBaron is a cozy idle farming and village management game that lives along the edge of your screen. Plant and harvest crops, assign villagers to cook and trade, and train soldiers to defend your walls. Your village keeps working while you get on with your day.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T12:01:15.400Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『TaskBaron』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5580360/",
+        "attemptedAt": "2026-12-11T12:01:22.955Z",
+        "bufferPostId": "6b1be613640e74ab1bc4b7ca",
+        "submittedAt": "2026-12-11T12:01:24.329Z",
+        "postedAt": "2026-12-11T12:01:24.329Z"
+      },
+      "bufferPostId": "6b1be613640e74ab1bc4b7ca",
+      "postedAt": "2026-12-11T12:01:24.329Z"
+    },
+    "steam:5433480:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5433480:permanent_free:1",
+      "store": "steam",
+      "productId": "5433480",
+      "generation": 1,
+      "title": "となりの領主さま",
+      "storeUrl": "https://store.steampowered.com/app/5433480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "戦を終えた領主たちが、同じ谷で隠居暮らし。夜中の奇襲や略奪はなく、あるのは穏やかな毎日だけ。絵本のような町を築けば、オークやエルフ、アンデッド、ドラゴンたちが噂を聞きつけて住みついてくれます——ガチャなし、英雄の販売もなし。畑仕事や釣り、料理、本物のプレイヤーのお隣さんとのご近所付き合いを楽しみ、魔物が迫った時だけ谷みんなで剣を取ろう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T12:01:15.400Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『となりの領主さま』\n✨ いつでも無料でプレイ\n\n戦を終えた領主たちが、同じ谷で隠居暮らし。夜中の奇襲や略奪はなく、あるのは穏やかな毎日だけ。絵本のような町を築けば、オークやエルフ、アンデッド、ドラゴンたちが噂を聞きつけて住みつ…\n\nhttps://store.steampowered.com/app/5433480/",
+        "attemptedAt": "2026-12-11T12:01:24.349Z",
+        "bufferPostId": "6b1be614640e74ab1bc4b8ef",
+        "submittedAt": "2026-12-11T12:01:25.606Z",
+        "postedAt": "2026-12-11T12:01:25.606Z"
+      },
+      "bufferPostId": "6b1be614640e74ab1bc4b8ef",
+      "postedAt": "2026-12-11T12:01:25.606Z"
+    },
+    "steam:5550900:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5550900:permanent_free:1",
+      "store": "steam",
+      "productId": "5550900",
+      "generation": 1,
+      "title": "The Perfect Race",
+      "storeUrl": "https://store.steampowered.com/app/5550900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A top-down racer built around competitive Time Attack. Learn a loose, catchable drift model, chase the perfect lap and race ghosts up a seasonal ladder where every time is re-simulated from its inputs before it counts.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T12:01:15.400Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Perfect Race』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5550900/",
+        "attemptedAt": "2026-12-11T12:01:25.626Z",
+        "bufferPostId": "6b1be615ab3ea399a044fd04",
+        "submittedAt": "2026-12-11T12:01:26.956Z",
+        "postedAt": "2026-12-11T12:01:26.956Z"
+      },
+      "bufferPostId": "6b1be615ab3ea399a044fd04",
+      "postedAt": "2026-12-11T12:01:26.956Z"
+    },
+    "steam:5127540:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5127540:permanent_free:1",
+      "store": "steam",
+      "productId": "5127540",
+      "generation": 1,
+      "title": "Pallas Prospect",
+      "storeUrl": "https://store.steampowered.com/app/5127540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-11T12:01:15.400Z",
+      "lastSeenAt": "2026-12-11T12:01:15.400Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Pallas Prospect is an indie 2D turn-based strategy game about building and growing an asteroid-mining company. Expand your base, balance energy, storage and shuttles, trade valuable resources, attract investors, increase your valuation, and prepare for a successful IPO.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-11T12:01:15.400Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Pallas Prospect』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5127540/",
+        "attemptedAt": "2026-12-11T12:01:26.969Z",
+        "bufferPostId": "6b1be617c4113a5b35928962",
+        "submittedAt": "2026-12-11T12:01:28.273Z",
+        "postedAt": "2026-12-11T12:01:28.273Z"
+      },
+      "bufferPostId": "6b1be617c4113a5b35928962",
+      "postedAt": "2026-12-11T12:01:28.273Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-11T09:01:11.213Z",
+    "lastSuccessfulScanAt": "2026-12-11T12:01:15.400Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33784,6 +33988,7 @@
       "5125210": "2026-11-20T15:01:27.184Z",
       "5126160": "2026-10-19T15:01:14.718Z",
       "5126170": "2026-10-20T00:01:05.177Z",
+      "5127540": "2026-12-11T12:01:15.400Z",
       "5127780": "2026-10-22T09:00:56.350Z",
       "5128170": "2026-11-06T06:01:16.414Z",
       "5129250": "2026-10-14T15:30:36.000Z",
@@ -34126,6 +34331,7 @@
       "5431590": "2026-10-31T21:01:15.957Z",
       "5432770": "2026-11-11T15:01:08.794Z",
       "5433020": "2026-11-06T09:01:10.595Z",
+      "5433480": "2026-12-11T12:01:15.400Z",
       "5434000": "2026-11-13T18:01:06.687Z",
       "5434630": "2026-11-18T00:01:16.673Z",
       "5434650": "2026-11-13T18:01:06.687Z",
@@ -34226,6 +34432,7 @@
       "5520650": "2026-11-25T18:01:07.624Z",
       "5521040": "2026-11-24T12:01:05.527Z",
       "5522720": "2026-12-10T15:01:18.086Z",
+      "5524760": "2026-12-11T12:01:15.400Z",
       "5527850": "2026-12-10T12:01:23.190Z",
       "5529340": "2026-12-01T15:01:23.486Z",
       "5530970": "2026-11-20T15:01:27.184Z",
@@ -34242,6 +34449,7 @@
       "5541800": "2026-11-17T09:01:05.156Z",
       "5547370": "2026-11-30T09:01:06.492Z",
       "5549620": "2026-12-01T09:01:16.360Z",
+      "5550900": "2026-12-11T12:01:15.400Z",
       "5552320": "2026-12-05T18:01:10.065Z",
       "5553130": "2026-12-10T03:01:14.607Z",
       "5553140": "2026-12-10T12:01:23.190Z",
@@ -34265,6 +34473,7 @@
       "5578650": "2026-11-28T03:01:15.269Z",
       "5578700": "2026-12-02T12:01:09.252Z",
       "5579870": "2026-11-27T03:01:10.348Z",
+      "5580360": "2026-12-11T12:01:15.400Z",
       "5584050": "2026-11-30T12:01:11.173Z",
       "5584920": "2026-11-28T00:01:07.706Z",
       "5587630": "2026-12-06T15:01:11.547Z",
@@ -34280,7 +34489,8 @@
       "5607720": "2026-12-09T21:01:11.290Z",
       "5609660": "2026-12-07T15:01:11.930Z",
       "5620620": "2026-12-04T21:01:06.366Z",
-      "5629150": "2026-12-09T18:01:10.471Z"
+      "5629150": "2026-12-09T18:01:10.471Z",
+      "5639130": "2026-12-11T12:01:15.400Z"
     }
   }
 }
