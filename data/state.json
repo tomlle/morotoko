@@ -3907,6 +3907,10 @@
     "steam:4832340:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4832340:permanent_free:1"
+    },
+    "steam:4549240:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4549240:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33034,7 +33038,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T12:01:09.351Z",
+      "lastSeenAt": "2026-12-12T15:01:12.617Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33946,11 +33950,41 @@
       },
       "bufferPostId": "6b1d378af30f22d706c32154",
       "postedAt": "2026-12-12T12:01:15.588Z"
+    },
+    "steam:4549240:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4549240:permanent_free:1",
+      "store": "steam",
+      "productId": "4549240",
+      "generation": 1,
+      "title": "Rogue Merchant",
+      "storeUrl": "https://store.steampowered.com/app/4549240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T15:01:12.617Z",
+      "lastSeenAt": "2026-12-12T15:01:12.617Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Play as the merchant instead of the hero in this Shopkeeper Roguelite RPG! Run your shop, read your customers, and talk your way to riches in this cozy, quirky merchant roguelite! Haggle with fantasy characters of all different sorts from Gnomes to Ogres using charm, wit, or a well-placed insult!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T15:01:12.617Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Rogue Merchant』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4549240/",
+        "attemptedAt": "2026-12-12T15:01:15.720Z",
+        "bufferPostId": "6b1d61bb6424bceeb222ae78",
+        "submittedAt": "2026-12-12T15:01:17.369Z",
+        "postedAt": "2026-12-12T15:01:17.369Z"
+      },
+      "bufferPostId": "6b1d61bb6424bceeb222ae78",
+      "postedAt": "2026-12-12T15:01:17.369Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T12:01:09.351Z",
+    "lastSuccessfulScanAt": "2026-12-12T15:01:12.617Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34197,6 +34231,7 @@
       "4542390": "2026-10-24T09:01:00.564Z",
       "4546060": "2026-10-14T15:30:36.000Z",
       "4546740": "2026-12-03T21:01:12.897Z",
+      "4549240": "2026-12-12T15:01:12.617Z",
       "4550980": "2026-11-02T15:01:13.453Z",
       "4556050": "2026-11-06T06:01:16.414Z",
       "4561260": "2026-10-17T00:01:02.592Z",
