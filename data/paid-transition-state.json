@@ -198,6 +198,26 @@
         "submittedAt": "2026-12-07T21:01:44.042Z",
         "postedAt": "2026-12-07T21:01:44.042Z"
       }
+    },
+    "steam:2640720": {
+      "generation": 1,
+      "processedAnnouncementIds": [
+        "1851729137123005"
+      ],
+      "event": {
+        "id": "steam:2640720:paid-transition:1",
+        "status": "sent",
+        "active": true,
+        "announcementIds": [
+          "1851729137123005"
+        ],
+        "firstSeenAt": "2026-12-12T12:01:33.844Z",
+        "postText": "⚠️ 無料で入手できるのは今のうち！\n\n『HideNProp』\n💰 現在無料 → 近日中に有料化予定\n\n気軽に楽しめるインディーゲーム。\n\nhttps://store.steampowered.com/app/2640720/",
+        "attemptedAt": "2026-12-12T12:01:34.703Z",
+        "bufferPostId": "6b1d379e669944ad5fcf87d6",
+        "submittedAt": "2026-12-12T12:01:36.039Z",
+        "postedAt": "2026-12-12T12:01:36.039Z"
+      }
     }
   }
 }

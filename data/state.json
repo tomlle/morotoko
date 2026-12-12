@@ -3903,6 +3903,10 @@
     "steam:5574810:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5574810:permanent_free:1"
+    },
+    "steam:4832340:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4832340:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33030,7 +33034,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T09:01:14.336Z",
+      "lastSeenAt": "2026-12-12T12:01:09.351Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33912,11 +33916,41 @@
       },
       "bufferPostId": "6b1d0d5e6424bceeb208d3f0",
       "postedAt": "2026-12-12T09:01:19.827Z"
+    },
+    "steam:4832340:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4832340:permanent_free:1",
+      "store": "steam",
+      "productId": "4832340",
+      "generation": 1,
+      "title": "Batur",
+      "storeUrl": "https://store.steampowered.com/app/4832340/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T12:01:09.351Z",
+      "lastSeenAt": "2026-12-12T12:01:09.351Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Win your opponent's cards in a tense card battle of planets, then turn those same planets into weapons in a real-time space fight. Orbit planets around your star, launch homing comets and drop black holes in this strategic sci-fi duel.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T12:01:09.351Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Batur』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4832340/",
+        "attemptedAt": "2026-12-12T12:01:13.477Z",
+        "bufferPostId": "6b1d378af30f22d706c32154",
+        "submittedAt": "2026-12-12T12:01:15.588Z",
+        "postedAt": "2026-12-12T12:01:15.588Z"
+      },
+      "bufferPostId": "6b1d378af30f22d706c32154",
+      "postedAt": "2026-12-12T12:01:15.588Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T09:01:14.336Z",
+    "lastSuccessfulScanAt": "2026-12-12T12:01:09.351Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34257,6 +34291,7 @@
       "4821590": "2026-11-13T03:01:05.989Z",
       "4823850": "2026-10-14T15:30:36.000Z",
       "4824200": "2026-11-29T18:01:07.108Z",
+      "4832340": "2026-12-12T12:01:09.351Z",
       "4833750": "2026-11-13T09:01:08.396Z",
       "4836460": "2026-10-28T15:01:16.098Z",
       "4838950": "2026-11-12T15:01:10.708Z",
