@@ -3899,6 +3899,10 @@
     "steam:5266510:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5266510:permanent_free:1"
+    },
+    "steam:5574810:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5574810:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33026,7 +33030,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T06:01:11.867Z",
+      "lastSeenAt": "2026-12-12T09:01:14.336Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33878,11 +33882,41 @@
       },
       "bufferPostId": "6b1ce32d6424bceeb2fdaf80",
       "postedAt": "2026-12-12T06:01:19.032Z"
+    },
+    "steam:5574810:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5574810:permanent_free:1",
+      "store": "steam",
+      "productId": "5574810",
+      "generation": 1,
+      "title": "Retruco! Truco Uruguayo",
+      "storeUrl": "https://store.steampowered.com/app/5574810/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T09:01:14.336Z",
+      "lastSeenAt": "2026-12-12T09:01:14.336Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Uruguayan truco at a Montevideo bar table: muestra, piezas, flor, envido and truco, with voices calling every play. Play one-on-one, 2v2 or 3v3, against the AI offline or against people on PC and Android. The game is in Spanish.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T09:01:14.336Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Retruco! Truco Uruguayo』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5574810/",
+        "attemptedAt": "2026-12-12T09:01:18.234Z",
+        "bufferPostId": "6b1d0d5e6424bceeb208d3f0",
+        "submittedAt": "2026-12-12T09:01:19.827Z",
+        "postedAt": "2026-12-12T09:01:19.827Z"
+      },
+      "bufferPostId": "6b1d0d5e6424bceeb208d3f0",
+      "postedAt": "2026-12-12T09:01:19.827Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T06:01:11.867Z",
+    "lastSuccessfulScanAt": "2026-12-12T09:01:14.336Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34920,6 +34954,7 @@
       "5571370": "2026-12-01T21:01:10.270Z",
       "5572520": "2026-12-01T18:01:16.772Z",
       "5573580": "2026-12-10T15:01:18.086Z",
+      "5574810": "2026-12-12T09:01:14.336Z",
       "5577110": "2026-11-27T03:01:10.348Z",
       "5577470": "2026-12-05T00:01:10.984Z",
       "5578650": "2026-11-28T03:01:15.269Z",
