@@ -3895,6 +3895,10 @@
     "steam:5458530:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5458530:permanent_free:1"
+    },
+    "steam:5266510:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5266510:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33022,7 +33026,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T03:01:20.660Z",
+      "lastSeenAt": "2026-12-12T06:01:11.867Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33034,8 +33038,8 @@
         "クリーチャーコレクター",
         "マルチプレイヤー",
         "オープンワールドサバイバルクラフト",
-        "オンライン協力プレイ",
         "クラフト",
+        "オンライン協力プレイ",
         "インディー",
         "協力プレイ",
         "アドベンチャー",
@@ -33844,11 +33848,41 @@
       },
       "bufferPostId": "6b1cb904e4127730e139cdfe",
       "postedAt": "2026-12-12T03:01:25.533Z"
+    },
+    "steam:5266510:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5266510:permanent_free:1",
+      "store": "steam",
+      "productId": "5266510",
+      "generation": 1,
+      "title": "Fishpals",
+      "storeUrl": "https://store.steampowered.com/app/5266510/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T06:01:11.867Z",
+      "lastSeenAt": "2026-12-12T06:01:11.867Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Fishpals is a cozy multiplayer fishing adventure. Explore colorful worlds with up to 16 players at once, including friends. Reel in unusual catches, hatch companion pals, decorate your home, and take on party dungeons with up to 4 players. Cast a line and unwind.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T06:01:11.867Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Fishpals』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5266510/",
+        "attemptedAt": "2026-12-12T06:01:17.233Z",
+        "bufferPostId": "6b1ce32d6424bceeb2fdaf80",
+        "submittedAt": "2026-12-12T06:01:19.032Z",
+        "postedAt": "2026-12-12T06:01:19.032Z"
+      },
+      "bufferPostId": "6b1ce32d6424bceeb2fdaf80",
+      "postedAt": "2026-12-12T06:01:19.032Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T03:01:20.660Z",
+    "lastSuccessfulScanAt": "2026-12-12T06:01:11.867Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34538,6 +34572,7 @@
       "5262490": "2026-10-14T21:01:00.572Z",
       "5264330": "2026-11-14T03:01:11.349Z",
       "5265570": "2026-11-07T15:01:11.737Z",
+      "5266510": "2026-12-12T06:01:11.867Z",
       "5266600": "2026-10-15T15:01:06.493Z",
       "5266980": "2026-11-01T00:01:08.629Z",
       "5268650": "2026-11-25T03:01:07.315Z",
