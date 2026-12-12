@@ -3911,6 +3911,10 @@
     "steam:4549240:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4549240:permanent_free:1"
+    },
+    "steam:5187960:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5187960:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33038,7 +33042,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T18:01:09.354Z",
+      "lastSeenAt": "2026-12-12T21:01:08.103Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33980,11 +33984,41 @@
       },
       "bufferPostId": "6b1d61bb6424bceeb222ae78",
       "postedAt": "2026-12-12T15:01:17.369Z"
+    },
+    "steam:5187960:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5187960:permanent_free:1",
+      "store": "steam",
+      "productId": "5187960",
+      "generation": 1,
+      "title": "Touchline: Football Management",
+      "storeUrl": "https://store.steampowered.com/app/5187960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T21:01:08.103Z",
+      "lastSeenAt": "2026-12-12T21:01:08.103Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ロッカールームからスタンドまで、サッカークラブのすべてを率いよう。戦術を決め、選手を鍛え、スタッフを雇い、自分だけのスタジアムを建てる。そして全試合をフル3Dでライブ観戦。基本プレイ無料のサッカークラブ経営シミュレーション。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T21:01:08.103Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Touchline: Football Management』\n✨ いつでも無料でプレイ\n\nロッカールームからスタンドまで、サッカークラブのすべてを率いよう。戦術を決め、選手を鍛え、スタッフを雇い、自分だけのスタジアムを建てる。そして全試合をフル3Dでライブ…\n\nhttps://store.steampowered.com/app/5187960/",
+        "attemptedAt": "2026-12-12T21:01:15.078Z",
+        "bufferPostId": "6b1db61b6424bceeb23a884f",
+        "submittedAt": "2026-12-12T21:01:16.945Z",
+        "postedAt": "2026-12-12T21:01:16.945Z"
+      },
+      "bufferPostId": "6b1db61b6424bceeb23a884f",
+      "postedAt": "2026-12-12T21:01:16.945Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T18:01:09.354Z",
+    "lastSuccessfulScanAt": "2026-12-12T21:01:08.103Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34587,6 +34621,7 @@
       "5186260": "2026-10-29T15:01:15.623Z",
       "5186400": "2026-11-12T15:01:10.708Z",
       "5186550": "2026-10-14T15:30:36.000Z",
+      "5187960": "2026-12-12T21:01:08.103Z",
       "5188570": "2026-11-01T03:01:08.471Z",
       "5188720": "2026-10-28T12:01:11.239Z",
       "5190580": "2026-10-29T21:01:08.062Z",

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49025688034",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-12T21:00:57.172Z",
+    "finishedAt": "2026-12-12T21:01:16.962Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49025688034"
+  },
+  "detection": {
+    "searched": 115,
+    "candidates": 18,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5187960",
+      "title": "Touchline: Football Management",
+      "storeUrl": "https://store.steampowered.com/app/5187960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187960/e31c181f700ea13e6fb6d5f8cec57256e247c726/header.jpg?t=1797105120",
+      "officialDescription": "ロッカールームからスタンドまで、サッカークラブのすべてを率いよう。戦術を決め、選手を鍛え、スタッフを雇い、自分だけのスタジアムを建てる。そして全試合をフル3Dでライブ観戦。基本プレイ無料のサッカークラブ経営シミュレーション。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "クラフト",
+        "オンライン協力プレイ",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5187960:permanent_free:1",
+      "productId": "5187960",
+      "title": "Touchline: Football Management",
+      "status": "sent",
+      "bufferPostId": "6b1db61b6424bceeb23a884f"
+    }
+  ],
+  "errors": []
+}
