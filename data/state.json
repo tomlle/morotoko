@@ -3887,6 +3887,14 @@
     "steam:5591670:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5591670:permanent_free:1"
+    },
+    "steam:1959420:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:1959420:permanent_free:1"
+    },
+    "steam:5458530:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5458530:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33014,7 +33022,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T00:01:12.946Z",
+      "lastSeenAt": "2026-12-12T03:01:20.660Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33776,11 +33784,71 @@
       },
       "bufferPostId": "6b1c64a0a005c256b611d2dc",
       "postedAt": "2026-12-11T21:01:21.573Z"
+    },
+    "steam:1959420:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:1959420:permanent_free:1",
+      "store": "steam",
+      "productId": "1959420",
+      "generation": 1,
+      "title": "Tugboat's Boneventure",
+      "storeUrl": "https://store.steampowered.com/app/1959420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T03:01:20.660Z",
+      "lastSeenAt": "2026-12-12T03:01:20.660Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Help Tugboat recover his beloved bone collection and find out who's taking them! Platform, fight, find all your bones scattered around a MeatCanyon world.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T03:01:20.660Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Tugboat's Boneventure』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/1959420/",
+        "attemptedAt": "2026-12-12T03:01:22.732Z",
+        "bufferPostId": "6b1cb902e4127730e139cd0a",
+        "submittedAt": "2026-12-12T03:01:24.191Z",
+        "postedAt": "2026-12-12T03:01:24.191Z"
+      },
+      "bufferPostId": "6b1cb902e4127730e139cd0a",
+      "postedAt": "2026-12-12T03:01:24.191Z"
+    },
+    "steam:5458530:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5458530:permanent_free:1",
+      "store": "steam",
+      "productId": "5458530",
+      "generation": 1,
+      "title": "Flightless",
+      "storeUrl": "https://store.steampowered.com/app/5458530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-12T03:01:20.660Z",
+      "lastSeenAt": "2026-12-12T03:01:20.660Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Emerge from an egg as a baby penguin, learning to waddle, slide, and live life as a penguin should in a dreamy post-apocalyptic Antarctica. Find your way in a wordless story of meetings and separations.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-12T03:01:20.660Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Flightless』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5458530/",
+        "attemptedAt": "2026-12-12T03:01:24.206Z",
+        "bufferPostId": "6b1cb904e4127730e139cdfe",
+        "submittedAt": "2026-12-12T03:01:25.533Z",
+        "postedAt": "2026-12-12T03:01:25.533Z"
+      },
+      "bufferPostId": "6b1cb904e4127730e139cdfe",
+      "postedAt": "2026-12-12T03:01:25.533Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T00:01:12.946Z",
+    "lastSuccessfulScanAt": "2026-12-12T03:01:20.660Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -33803,6 +33871,7 @@
       "1868410": "2026-11-06T06:01:16.414Z",
       "1930320": "2026-10-25T00:01:08.164Z",
       "1936110": "2026-11-16T21:01:09.959Z",
+      "1959420": "2026-12-12T03:01:20.660Z",
       "1965430": "2026-10-14T15:30:36.000Z",
       "1975300": "2026-11-16T00:01:12.496Z",
       "1979510": "2026-10-17T15:01:03.979Z",
@@ -34702,6 +34771,7 @@
       "5454740": "2026-11-15T18:01:15.376Z",
       "5455560": "2026-11-08T12:01:09.576Z",
       "5456600": "2026-11-08T03:01:05.662Z",
+      "5458530": "2026-12-12T03:01:20.660Z",
       "5459270": "2026-11-11T21:01:10.292Z",
       "5462800": "2026-11-06T09:01:10.595Z",
       "5463830": "2026-11-13T15:01:22.449Z",
