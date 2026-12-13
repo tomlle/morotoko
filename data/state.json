@@ -3915,6 +3915,14 @@
     "steam:5187960:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5187960:permanent_free:1"
+    },
+    "steam:4833230:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4833230:permanent_free:1"
+    },
+    "steam:5094090:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5094090:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33042,7 +33050,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-12T21:01:08.103Z",
+      "lastSeenAt": "2026-12-13T00:01:12.856Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34014,11 +34022,71 @@
       },
       "bufferPostId": "6b1db61b6424bceeb23a884f",
       "postedAt": "2026-12-12T21:01:16.945Z"
+    },
+    "steam:4833230:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4833230:permanent_free:1",
+      "store": "steam",
+      "productId": "4833230",
+      "generation": 1,
+      "title": "Roomy",
+      "storeUrl": "https://store.steampowered.com/app/4833230/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T00:01:12.856Z",
+      "lastSeenAt": "2026-12-13T00:01:12.856Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Make a tiny 3D room that is your link in bio. Fill it with furniture, put a link on anything in it, like your YouTube on the TV, and share it anywhere. Visits, knocks and tips show up as they happen, and new things turn up while it's open. Free.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T00:01:12.856Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Roomy』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4833230/",
+        "attemptedAt": "2026-12-13T00:01:13.574Z",
+        "bufferPostId": "6b1de0495764005428470569",
+        "submittedAt": "2026-12-13T00:01:14.832Z",
+        "postedAt": "2026-12-13T00:01:14.832Z"
+      },
+      "bufferPostId": "6b1de0495764005428470569",
+      "postedAt": "2026-12-13T00:01:14.832Z"
+    },
+    "steam:5094090:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5094090:permanent_free:1",
+      "store": "steam",
+      "productId": "5094090",
+      "generation": 1,
+      "title": "Swarmkeeper",
+      "storeUrl": "https://store.steampowered.com/app/5094090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T00:01:12.856Z",
+      "lastSeenAt": "2026-12-13T00:01:12.856Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Exploit an abomination of bees to destroy your adversaries. Swarmkeeper is a 2D linear Zelda-like, with a twist of Cult of the Lamb, that follows a tale as old as time: Your former business partners have dropped your services and you must seek revenge. You’ll never forget your first sting.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T00:01:12.856Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Swarmkeeper』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5094090/",
+        "attemptedAt": "2026-12-13T00:01:14.844Z",
+        "bufferPostId": "6b1de04a2efac0defce66cd2",
+        "submittedAt": "2026-12-13T00:01:16.040Z",
+        "postedAt": "2026-12-13T00:01:16.040Z"
+      },
+      "bufferPostId": "6b1de04a2efac0defce66cd2",
+      "postedAt": "2026-12-13T00:01:16.040Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-12T21:01:08.103Z",
+    "lastSuccessfulScanAt": "2026-12-13T00:01:12.856Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34361,6 +34429,7 @@
       "4823850": "2026-10-14T15:30:36.000Z",
       "4824200": "2026-11-29T18:01:07.108Z",
       "4832340": "2026-12-12T12:01:09.351Z",
+      "4833230": "2026-12-13T00:01:12.856Z",
       "4833750": "2026-11-13T09:01:08.396Z",
       "4836460": "2026-10-28T15:01:16.098Z",
       "4838950": "2026-11-12T15:01:10.708Z",
@@ -34540,6 +34609,7 @@
       "5089680": "2026-11-09T21:01:13.739Z",
       "5090350": "2026-10-14T18:01:12.359Z",
       "5093040": "2026-11-13T12:01:06.895Z",
+      "5094090": "2026-12-13T00:01:12.856Z",
       "5094790": "2026-11-13T09:01:08.396Z",
       "5095450": "2026-11-26T21:01:02.600Z",
       "5095690": "2026-10-29T18:01:09.856Z",
