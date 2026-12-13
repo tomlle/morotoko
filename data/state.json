@@ -3923,6 +3923,10 @@
     "steam:5094090:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5094090:permanent_free:1"
+    },
+    "steam:4882620:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4882620:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33050,7 +33054,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-13T09:01:14.102Z",
+      "lastSeenAt": "2026-12-13T12:01:11.988Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34082,11 +34086,41 @@
       },
       "bufferPostId": "6b1de04a2efac0defce66cd2",
       "postedAt": "2026-12-13T00:01:16.040Z"
+    },
+    "steam:4882620:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4882620:permanent_free:1",
+      "store": "steam",
+      "productId": "4882620",
+      "generation": 1,
+      "title": "InfiniteConflict",
+      "storeUrl": "https://store.steampowered.com/app/4882620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T12:01:11.988Z",
+      "lastSeenAt": "2026-12-13T12:01:11.988Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free, tick-based strategy MMO where the clock never stops. Expand from one planet across hundreds of systems, command mega-fleets, and forge alliances. One turn every hour - a war that never sleeps.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T12:01:11.988Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『InfiniteConflict』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4882620/",
+        "attemptedAt": "2026-12-13T12:01:18.320Z",
+        "bufferPostId": "6b1e890e2efac0defc14109c",
+        "submittedAt": "2026-12-13T12:01:19.696Z",
+        "postedAt": "2026-12-13T12:01:19.696Z"
+      },
+      "bufferPostId": "6b1e890e2efac0defc14109c",
+      "postedAt": "2026-12-13T12:01:19.696Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-13T09:01:14.102Z",
+    "lastSuccessfulScanAt": "2026-12-13T12:01:11.988Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34453,6 +34487,7 @@
       "4873720": "2026-12-04T06:01:12.131Z",
       "4877750": "2026-11-07T12:38:12.800Z",
       "4878590": "2026-12-01T12:01:15.999Z",
+      "4882620": "2026-12-13T12:01:11.988Z",
       "4882810": "2026-12-04T18:01:12.815Z",
       "4885100": "2026-10-14T15:30:36.000Z",
       "4889160": "2026-11-20T00:01:08.709Z",
