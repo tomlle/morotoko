@@ -3927,6 +3927,18 @@
     "steam:4882620:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4882620:permanent_free:1"
+    },
+    "steam:4975010:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4975010:permanent_free:1"
+    },
+    "steam:5590270:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5590270:permanent_free:1"
+    },
+    "steam:5587250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5587250:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33054,7 +33066,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-13T15:01:03.345Z",
+      "lastSeenAt": "2026-12-13T18:01:13.181Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34116,11 +34128,101 @@
       },
       "bufferPostId": "6b1e890e2efac0defc14109c",
       "postedAt": "2026-12-13T12:01:19.696Z"
+    },
+    "steam:4975010:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4975010:permanent_free:1",
+      "store": "steam",
+      "productId": "4975010",
+      "generation": 1,
+      "title": "Chess Pit",
+      "storeUrl": "https://store.steampowered.com/app/4975010/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T18:01:13.181Z",
+      "lastSeenAt": "2026-12-13T18:01:13.181Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Two teams. One giant chessboard. Every kill earns your team a move, then you climb inside a hundred-foot chess piece and drive it across the arena, crushing anyone where it lands. Real-time chess with no turns, no waiting, and a whole lot of gunfire. Take the enemy king to win.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T18:01:13.181Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Chess Pit』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4975010/",
+        "attemptedAt": "2026-12-13T18:01:19.550Z",
+        "bufferPostId": "6b1edd6fcc218f1d97bdf0a5",
+        "submittedAt": "2026-12-13T18:01:20.968Z",
+        "postedAt": "2026-12-13T18:01:20.968Z"
+      },
+      "bufferPostId": "6b1edd6fcc218f1d97bdf0a5",
+      "postedAt": "2026-12-13T18:01:20.968Z"
+    },
+    "steam:5590270:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5590270:permanent_free:1",
+      "store": "steam",
+      "productId": "5590270",
+      "generation": 1,
+      "title": "Rummyero",
+      "storeUrl": "https://store.steampowered.com/app/5590270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T18:01:13.181Z",
+      "lastSeenAt": "2026-12-13T18:01:13.181Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Rummyero is a cozy 3D table for every kind of rummy: tiles and cards, Romanian, Okey 101, Gin, Scala 40 and more. Play solo, or invite friends with a link, no account needed. Change any rule with over 140 settings and make it play exactly the way your family does.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T18:01:13.181Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Rummyero』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5590270/",
+        "attemptedAt": "2026-12-13T18:01:20.982Z",
+        "bufferPostId": "6b1edd71bee0e9daaef684f8",
+        "submittedAt": "2026-12-13T18:01:22.302Z",
+        "postedAt": "2026-12-13T18:01:22.302Z"
+      },
+      "bufferPostId": "6b1edd71bee0e9daaef684f8",
+      "postedAt": "2026-12-13T18:01:22.302Z"
+    },
+    "steam:5587250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5587250:permanent_free:1",
+      "store": "steam",
+      "productId": "5587250",
+      "generation": 1,
+      "title": "Deepest Maze",
+      "storeUrl": "https://store.steampowered.com/app/5587250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T18:01:13.181Z",
+      "lastSeenAt": "2026-12-13T18:01:13.181Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Deepest Maze ― 最深部の迷宮 ジャンル：ローグライク・ダークファンタジー 光さえ届かぬ深淵に広がる、呪われし迷宮。 探索するたびに姿を変える迷宮には、異形の魔物や強大な敵、未知なる財宝が待ち受ける。 敵を討伐して経験値を獲得し、レベルアップで能力を強化せよ。多彩な攻撃・防御スキルを習得し、武器や防具を集め、自分だけの戦闘スタイルを築き上げろ。 迷宮で出会うNPCを仲間に加え、共に強敵へ立ち向かえ。 己の力と仲間を信じ、幾多の死線を越え、迷宮の最深部を目指せ！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T18:01:13.181Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Deepest Maze』\n✨ いつでも無料でプレイ\n\nDeepest Maze ― 最深部の迷宮 ジャンル：ローグライク・ダークファンタジー 光さえ届かぬ深淵に広がる、呪われし迷宮。 探索するたびに姿を変える迷宮には、異形の魔物や強大な敵、未知なる財宝…\n\nhttps://store.steampowered.com/app/5587250/",
+        "attemptedAt": "2026-12-13T18:01:22.326Z",
+        "bufferPostId": "6b1edd725764005428919b19",
+        "submittedAt": "2026-12-13T18:01:23.651Z",
+        "postedAt": "2026-12-13T18:01:23.651Z"
+      },
+      "bufferPostId": "6b1edd725764005428919b19",
+      "postedAt": "2026-12-13T18:01:23.651Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-13T15:01:03.345Z",
+    "lastSuccessfulScanAt": "2026-12-13T18:01:13.181Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34550,6 +34652,7 @@
       "4972450": "2026-12-01T15:01:23.486Z",
       "4973650": "2026-11-12T18:01:08.650Z",
       "4974600": "2026-10-31T12:01:05.079Z",
+      "4975010": "2026-12-13T18:01:13.181Z",
       "4975050": "2026-11-11T18:01:09.437Z",
       "4976270": "2026-11-07T12:38:12.800Z",
       "4977070": "2026-11-13T18:01:06.687Z",
@@ -35174,7 +35277,9 @@
       "5583980": "2026-12-11T15:01:13.049Z",
       "5584050": "2026-11-30T12:01:11.173Z",
       "5584920": "2026-11-28T00:01:07.706Z",
+      "5587250": "2026-12-13T18:01:13.181Z",
       "5587630": "2026-12-06T15:01:11.547Z",
+      "5590270": "2026-12-13T18:01:13.181Z",
       "5590730": "2026-11-30T09:01:06.492Z",
       "5591420": "2026-11-27T18:01:15.297Z",
       "5591670": "2026-12-11T21:01:12.494Z",

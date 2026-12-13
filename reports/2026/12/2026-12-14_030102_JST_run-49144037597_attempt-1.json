@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49144037597",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-13T18:01:02.651Z",
+    "finishedAt": "2026-12-13T18:01:23.679Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49144037597"
+  },
+  "detection": {
+    "searched": 115,
+    "candidates": 20,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 16,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4975010",
+      "title": "Chess Pit",
+      "storeUrl": "https://store.steampowered.com/app/4975010/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975010/80db60df76cc0797d13df274520bfdc9121162c0/header.jpg?t=1797183665",
+      "officialDescription": "Two teams. One giant chessboard. Every kill earns your team a move, then you climb inside a hundred-foot chess piece and drive it across the arena, crushing anyone where it lands. Real-time chess with no turns, no waiting, and a whole lot of gunfire. Take the enemy king to win."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5590270",
+      "title": "Rummyero",
+      "storeUrl": "https://store.steampowered.com/app/5590270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590270/efd004d334b9026763f9d8b278c91018b4192805/header.jpg?t=1797182410",
+      "officialDescription": "Rummyero is a cozy 3D table for every kind of rummy: tiles and cards, Romanian, Okey 101, Gin, Scala 40 and more. Play solo, or invite friends with a link, no account needed. Change any rule with over 140 settings and make it play exactly the way your family does."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5587250",
+      "title": "Deepest Maze",
+      "storeUrl": "https://store.steampowered.com/app/5587250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5587250/02c9fee37d3655c7a6f759e99e55f0ae716280b9/header_japanese.jpg?t=1797175866",
+      "officialDescription": "Deepest Maze ― 最深部の迷宮 ジャンル：ローグライク・ダークファンタジー 光さえ届かぬ深淵に広がる、呪われし迷宮。 探索するたびに姿を変える迷宮には、異形の魔物や強大な敵、未知なる財宝が待ち受ける。 敵を討伐して経験値を獲得し、レベルアップで能力を強化せよ。多彩な攻撃・防御スキルを習得し、武器や防具を集め、自分だけの戦闘スタイルを築き上げろ。 迷宮で出会うNPCを仲間に加え、共に強敵へ立ち向かえ。 己の力と仲間を信じ、幾多の死線を越え、迷宮の最深部を目指せ！"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "クラフト",
+        "オンライン協力プレイ",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4975010:permanent_free:1",
+      "productId": "4975010",
+      "title": "Chess Pit",
+      "status": "sent",
+      "bufferPostId": "6b1edd6fcc218f1d97bdf0a5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5590270:permanent_free:1",
+      "productId": "5590270",
+      "title": "Rummyero",
+      "status": "sent",
+      "bufferPostId": "6b1edd71bee0e9daaef684f8"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5587250:permanent_free:1",
+      "productId": "5587250",
+      "title": "Deepest Maze",
+      "status": "sent",
+      "bufferPostId": "6b1edd725764005428919b19"
+    }
+  ],
+  "errors": []
+}
