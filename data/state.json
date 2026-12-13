@@ -3939,6 +3939,10 @@
     "steam:5587250:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5587250:permanent_free:1"
+    },
+    "steam:5625200:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5625200:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33066,7 +33070,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-13T18:01:13.181Z",
+      "lastSeenAt": "2026-12-13T21:01:10.672Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34218,11 +34222,41 @@
       },
       "bufferPostId": "6b1edd725764005428919b19",
       "postedAt": "2026-12-13T18:01:23.651Z"
+    },
+    "steam:5625200:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5625200:permanent_free:1",
+      "store": "steam",
+      "productId": "5625200",
+      "generation": 1,
+      "title": "Billard Masters Legacy",
+      "storeUrl": "https://store.steampowered.com/app/5625200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-13T21:01:10.672Z",
+      "lastSeenAt": "2026-12-13T21:01:10.672Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Precision cue sports powered by deterministic 1,000 Hz physics! Play 8-Ball, 9-Ball, Snooker, 3-Cushion & Carom in the Online Club or vs PC. Conquer 30 Master Challenges, build custom layouts, and collect 84 cues with live match chronicles across 15 atmospheric 3D venues.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-13T21:01:10.672Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Billard Masters Legacy』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5625200/",
+        "attemptedAt": "2026-12-13T21:01:16.234Z",
+        "bufferPostId": "6b1f079cbee0e9daae031c84",
+        "submittedAt": "2026-12-13T21:01:17.581Z",
+        "postedAt": "2026-12-13T21:01:17.581Z"
+      },
+      "bufferPostId": "6b1f079cbee0e9daae031c84",
+      "postedAt": "2026-12-13T21:01:17.581Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-13T18:01:13.181Z",
+    "lastSuccessfulScanAt": "2026-12-13T21:01:10.672Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35293,6 +35327,7 @@
       "5607720": "2026-12-09T21:01:11.290Z",
       "5609660": "2026-12-07T15:01:11.930Z",
       "5620620": "2026-12-04T21:01:06.366Z",
+      "5625200": "2026-12-13T21:01:10.672Z",
       "5629150": "2026-12-09T18:01:10.471Z",
       "5639130": "2026-12-11T12:01:15.400Z"
     }
