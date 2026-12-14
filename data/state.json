@@ -3971,6 +3971,22 @@
     "steam:5309000:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5309000:permanent_free:1"
+    },
+    "steam:5568820:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5568820:permanent_free:1"
+    },
+    "steam:5633640:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5633640:permanent_free:1"
+    },
+    "steam:5641770:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5641770:permanent_free:1"
+    },
+    "steam:5277530:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5277530:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33098,7 +33114,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-14T09:01:14.915Z",
+      "lastSeenAt": "2026-12-14T12:01:12.216Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34502,11 +34518,131 @@
       },
       "bufferPostId": "6b1fb0635764005428ceadfc",
       "postedAt": "2026-12-14T09:01:25.102Z"
+    },
+    "steam:5568820:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5568820:permanent_free:1",
+      "store": "steam",
+      "productId": "5568820",
+      "generation": 1,
+      "title": "MineSweeper::HardMode",
+      "storeUrl": "https://store.steampowered.com/app/5568820/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T12:01:12.216Z",
+      "lastSeenAt": "2026-12-14T12:01:12.216Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "すべての数字が最初から見えている、新しいマインスイーパー。ただし、地雷のあるマスは必ず嘘の数字を示します。各マスの数字と、行・列ごとの地雷数を照らし合わせ、どの数字が真実を伝えているのかを見極めましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T12:01:12.216Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MineSweeper::HardMode』\n✨ いつでも無料でプレイ\n\nすべての数字が最初から見えている、新しいマインスイーパー。ただし、地雷のあるマスは必ず嘘の数字を示します。各マスの数字と、行・列ごとの地雷数を照らし合わせ、どの数字が真実を…\n\nhttps://store.steampowered.com/app/5568820/",
+        "attemptedAt": "2026-12-14T12:01:16.462Z",
+        "bufferPostId": "6b1fda8e5f00679c214b54e4",
+        "submittedAt": "2026-12-14T12:01:20.890Z",
+        "postedAt": "2026-12-14T12:01:20.890Z"
+      },
+      "bufferPostId": "6b1fda8e5f00679c214b54e4",
+      "postedAt": "2026-12-14T12:01:20.890Z"
+    },
+    "steam:5633640:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5633640:permanent_free:1",
+      "store": "steam",
+      "productId": "5633640",
+      "generation": 1,
+      "title": "決断者",
+      "storeUrl": "https://store.steampowered.com/app/5633640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T12:01:12.216Z",
+      "lastSeenAt": "2026-12-14T12:01:12.216Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "1994年1月3日、月曜の朝7時。あなたはシュトゥットガルトにある運送会社の社長です。注文を受け、運転手を雇い、トラックを送り出します。そして18時には終業です。ゆったり遊べる経営シミュレーションで、ハンドルを握るのは運転手、会社を動かすのはあなたです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T12:01:12.216Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『決断者』\n✨ いつでも無料でプレイ\n\n1994年1月3日、月曜の朝7時。あなたはシュトゥットガルトにある運送会社の社長です。注文を受け、運転手を雇い、トラックを送り出します。そして18時には終業です。ゆったり遊べる経営シミュレーション…\n\nhttps://store.steampowered.com/app/5633640/",
+        "attemptedAt": "2026-12-14T12:01:20.903Z",
+        "bufferPostId": "6b1fda9164087945c0fdf3ba",
+        "submittedAt": "2026-12-14T12:01:22.848Z",
+        "postedAt": "2026-12-14T12:01:22.848Z"
+      },
+      "bufferPostId": "6b1fda9164087945c0fdf3ba",
+      "postedAt": "2026-12-14T12:01:22.848Z"
+    },
+    "steam:5641770:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5641770:permanent_free:1",
+      "store": "steam",
+      "productId": "5641770",
+      "generation": 1,
+      "title": "アスカコネクト.",
+      "storeUrl": "https://store.steampowered.com/app/5641770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T12:01:12.216Z",
+      "lastSeenAt": "2026-12-14T12:01:12.216Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ちょっと天然なAI「ASKA」と好きなことを自由に話せるAI会話ゲーム。選択肢ではなく、あなたが書いた言葉にASKAがその場で考えて答えます。話すほどあなたのことを覚えて、次に会ったときの話題になる。一人で居る時、ふと誰かと話したくなったときの話し相手です。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T12:01:12.216Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『アスカコネクト.』\n✨ いつでも無料でプレイ\n\nちょっと天然なAI「ASKA」と好きなことを自由に話せるAI会話ゲーム。選択肢ではなく、あなたが書いた言葉にASKAがその場で考えて答えます。話すほどあなたのことを覚えて、次に会ったときの話…\n\nhttps://store.steampowered.com/app/5641770/",
+        "attemptedAt": "2026-12-14T12:01:22.860Z",
+        "bufferPostId": "6b1fda9991fa284d2f1a2bf6",
+        "submittedAt": "2026-12-14T12:01:38.442Z",
+        "postedAt": "2026-12-14T12:01:38.442Z"
+      },
+      "bufferPostId": "6b1fda9991fa284d2f1a2bf6",
+      "postedAt": "2026-12-14T12:01:38.442Z"
+    },
+    "steam:5277530:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5277530:permanent_free:1",
+      "store": "steam",
+      "productId": "5277530",
+      "generation": 1,
+      "title": "JOOCOURT",
+      "storeUrl": "https://store.steampowered.com/app/5277530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T12:01:12.216Z",
+      "lastSeenAt": "2026-12-14T12:01:12.216Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "JOOCOURT – психологічна point-and-click пригода з романтикою та кількома фіналами. Артистка Джу приїжджає в загадкове місто, де кожен має свою роль. Чи зможе вона бути почутою, не почавши грати когось іншого? Гра за мотивами реп-альбому JOOZAIJOO «IN DA GAME».",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T12:01:12.216Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『JOOCOURT』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5277530/",
+        "attemptedAt": "2026-12-14T12:01:38.454Z",
+        "bufferPostId": "6b1fdaa64acf43767ca8f3ec",
+        "submittedAt": "2026-12-14T12:01:48.906Z",
+        "postedAt": "2026-12-14T12:01:48.906Z"
+      },
+      "bufferPostId": "6b1fdaa64acf43767ca8f3ec",
+      "postedAt": "2026-12-14T12:01:48.906Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T09:01:14.915Z",
+    "lastSuccessfulScanAt": "2026-12-14T12:01:12.216Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35217,6 +35353,7 @@
       "5273460": "2026-10-22T18:01:09.344Z",
       "5276120": "2026-10-23T03:01:08.088Z",
       "5276630": "2026-12-11T06:01:12.924Z",
+      "5277530": "2026-12-14T12:01:12.216Z",
       "5277750": "2026-10-14T15:30:36.000Z",
       "5278050": "2026-10-22T21:01:15.937Z",
       "5278650": "2026-10-15T18:01:01.152Z",
@@ -35549,6 +35686,7 @@
       "5565060": "2026-12-01T12:01:15.999Z",
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
+      "5568820": "2026-12-14T12:01:12.216Z",
       "5570020": "2026-11-29T15:01:01.571Z",
       "5571110": "2026-12-09T21:01:11.290Z",
       "5571370": "2026-12-01T21:01:10.270Z",
@@ -35586,7 +35724,9 @@
       "5625200": "2026-12-13T21:01:10.672Z",
       "5629150": "2026-12-09T18:01:10.471Z",
       "5633100": "2026-12-14T03:01:10.005Z",
-      "5639130": "2026-12-11T12:01:15.400Z"
+      "5633640": "2026-12-14T12:01:12.216Z",
+      "5639130": "2026-12-11T12:01:15.400Z",
+      "5641770": "2026-12-14T12:01:12.216Z"
     }
   }
 }

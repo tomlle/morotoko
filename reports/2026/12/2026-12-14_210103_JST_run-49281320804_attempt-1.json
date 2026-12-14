@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49281320804",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T12:01:03.869Z",
+    "finishedAt": "2026-12-14T12:01:48.931Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49281320804"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 19,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5568820",
+      "title": "MineSweeper::HardMode",
+      "storeUrl": "https://store.steampowered.com/app/5568820/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568820/7591fa48409cc1fb454f989b9158610c7d8e7b64/header.jpg?t=1797247963",
+      "officialDescription": "すべての数字が最初から見えている、新しいマインスイーパー。ただし、地雷のあるマスは必ず嘘の数字を示します。各マスの数字と、行・列ごとの地雷数を照らし合わせ、どの数字が真実を伝えているのかを見極めましょう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5633640",
+      "title": "決断者",
+      "storeUrl": "https://store.steampowered.com/app/5633640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633640/ed8243ea505e5f1a4946dc62eb332a794bcce483/header_japanese.jpg?t=1797246408",
+      "officialDescription": "1994年1月3日、月曜の朝7時。あなたはシュトゥットガルトにある運送会社の社長です。注文を受け、運転手を雇い、トラックを送り出します。そして18時には終業です。ゆったり遊べる経営シミュレーションで、ハンドルを握るのは運転手、会社を動かすのはあなたです。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5641770",
+      "title": "アスカコネクト.",
+      "storeUrl": "https://store.steampowered.com/app/5641770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641770/d38fe782d3d265ccc800c10e5a5eb4b9228d7e33/header_japanese.jpg?t=1797245997",
+      "officialDescription": "ちょっと天然なAI「ASKA」と好きなことを自由に話せるAI会話ゲーム。選択肢ではなく、あなたが書いた言葉にASKAがその場で考えて答えます。話すほどあなたのことを覚えて、次に会ったときの話題になる。一人で居る時、ふと誰かと話したくなったときの話し相手です。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5277530",
+      "title": "JOOCOURT",
+      "storeUrl": "https://store.steampowered.com/app/5277530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5277530/6a18000e6c39725a7ef499f12c1bc018151721ff/header.jpg?t=1797245341",
+      "officialDescription": "JOOCOURT – психологічна point-and-click пригода з романтикою та кількома фіналами. Артистка Джу приїжджає в загадкове місто, де кожен має свою роль. Чи зможе вона бути почутою, не почавши грати когось іншого? Гра за мотивами реп-альбому JOOZAIJOO «IN DA GAME»."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5568820:permanent_free:1",
+      "productId": "5568820",
+      "title": "MineSweeper::HardMode",
+      "status": "sent",
+      "bufferPostId": "6b1fda8e5f00679c214b54e4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5633640:permanent_free:1",
+      "productId": "5633640",
+      "title": "決断者",
+      "status": "sent",
+      "bufferPostId": "6b1fda9164087945c0fdf3ba"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5641770:permanent_free:1",
+      "productId": "5641770",
+      "title": "アスカコネクト.",
+      "status": "sent",
+      "bufferPostId": "6b1fda9991fa284d2f1a2bf6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5277530:permanent_free:1",
+      "productId": "5277530",
+      "title": "JOOCOURT",
+      "status": "sent",
+      "bufferPostId": "6b1fdaa64acf43767ca8f3ec"
+    }
+  ],
+  "errors": []
+}
