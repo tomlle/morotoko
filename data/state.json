@@ -3943,6 +3943,10 @@
     "steam:5625200:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5625200:permanent_free:1"
+    },
+    "steam:2960140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2960140:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33070,7 +33074,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-13T21:01:10.672Z",
+      "lastSeenAt": "2026-12-14T00:01:17.938Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34252,11 +34256,41 @@
       },
       "bufferPostId": "6b1f079cbee0e9daae031c84",
       "postedAt": "2026-12-13T21:01:17.581Z"
+    },
+    "steam:2960140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2960140:permanent_free:1",
+      "store": "steam",
+      "productId": "2960140",
+      "generation": 1,
+      "title": "Lock Loop",
+      "storeUrl": "https://store.steampowered.com/app/2960140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T00:01:17.938Z",
+      "lastSeenAt": "2026-12-14T00:01:17.938Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Trapped beyond space and time, defy death, embrace the ultimate challenge, and fight your way out of the Necromancer's endless prison.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T00:01:17.938Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Lock Loop』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2960140/",
+        "attemptedAt": "2026-12-14T00:01:18.628Z",
+        "bufferPostId": "6b1f31ce4e5641fbccf1fb09",
+        "submittedAt": "2026-12-14T00:01:19.902Z",
+        "postedAt": "2026-12-14T00:01:19.902Z"
+      },
+      "bufferPostId": "6b1f31ce4e5641fbccf1fb09",
+      "postedAt": "2026-12-14T00:01:19.902Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-13T21:01:10.672Z",
+    "lastSuccessfulScanAt": "2026-12-14T00:01:17.938Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34315,6 +34349,7 @@
       "2919410": "2026-11-20T21:01:15.221Z",
       "2920710": "2026-11-16T03:01:14.549Z",
       "2928640": "2026-11-23T21:01:10.377Z",
+      "2960140": "2026-12-14T00:01:17.938Z",
       "2967590": "2026-11-07T15:01:11.737Z",
       "2982680": "2026-10-27T00:01:18.126Z",
       "2986590": "2026-10-31T09:00:59.059Z",
