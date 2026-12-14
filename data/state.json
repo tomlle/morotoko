@@ -3789,8 +3789,7 @@
       "activeCampaignId": "steam:4122580:permanent_free:1"
     },
     "steam:1623730:temporary_play": {
-      "generation": 1,
-      "activeCampaignId": "steam:1623730:temporary_play:1"
+      "generation": 1
     },
     "steam:5482550:permanent_free": {
       "generation": 1,
@@ -3999,6 +3998,30 @@
     "steam:5169310:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5169310:permanent_free:1"
+    },
+    "steam:5641980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5641980:permanent_free:1"
+    },
+    "steam:2658840:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2658840:permanent_free:1"
+    },
+    "steam:4303800:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4303800:permanent_free:1"
+    },
+    "steam:5403900:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5403900:permanent_free:1"
+    },
+    "steam:5411880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5411880:permanent_free:1"
+    },
+    "steam:3450310:temporary_play": {
+      "generation": 1,
+      "activeCampaignId": "steam:3450310:temporary_play:1"
     }
   },
   "campaigns": {
@@ -33127,8 +33150,8 @@
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
       "lastSeenAt": "2026-12-14T15:01:12.454Z",
-      "active": true,
-      "consecutiveMisses": 1,
+      "active": false,
+      "consecutiveMisses": 2,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
@@ -34740,11 +34763,216 @@
       },
       "bufferPostId": "6b202ef20e7abff5fdd6261c",
       "postedAt": "2026-12-14T18:01:23.273Z"
+    },
+    "steam:5641980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5641980:permanent_free:1",
+      "store": "steam",
+      "productId": "5641980",
+      "generation": 1,
+      "title": "Star Harvester",
+      "storeUrl": "https://store.steampowered.com/app/5641980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T21:01:22.143Z",
+      "lastSeenAt": "2026-12-14T21:01:22.143Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Hustle & Treachery. Rent a ship from the A.P.E.S.™ megacorp, blast into the asteroid fields and strike it rich harvesting the stars: breach the rocks, haul the loot home and work every angle against a ruthless rival. Free to play.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T21:01:22.143Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Star Harvester』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5641980/",
+        "attemptedAt": "2026-12-14T21:01:28.282Z",
+        "bufferPostId": "6b205928716257528b9f8677",
+        "submittedAt": "2026-12-14T21:01:29.835Z",
+        "postedAt": "2026-12-14T21:01:29.835Z"
+      },
+      "bufferPostId": "6b205928716257528b9f8677",
+      "postedAt": "2026-12-14T21:01:29.835Z"
+    },
+    "steam:2658840:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2658840:permanent_free:1",
+      "store": "steam",
+      "productId": "2658840",
+      "generation": 1,
+      "title": "Carsick Carventure",
+      "storeUrl": "https://store.steampowered.com/app/2658840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T21:01:22.143Z",
+      "lastSeenAt": "2026-12-14T21:01:22.143Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Carsick Carventure is a hyper-casual game where you drive your cute 2D car as far as possible. Discover new places, set new records, and beat your friends! Enjoy infinite levels and different game modes!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T21:01:22.143Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Carsick Carventure』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2658840/",
+        "attemptedAt": "2026-12-14T21:01:29.849Z",
+        "bufferPostId": "6b20592a93f8a271d9381504",
+        "submittedAt": "2026-12-14T21:01:31.426Z",
+        "postedAt": "2026-12-14T21:01:31.426Z"
+      },
+      "bufferPostId": "6b20592a93f8a271d9381504",
+      "postedAt": "2026-12-14T21:01:31.426Z"
+    },
+    "steam:4303800:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4303800:permanent_free:1",
+      "store": "steam",
+      "productId": "4303800",
+      "generation": 1,
+      "title": "Spider Monkey",
+      "storeUrl": "https://store.steampowered.com/app/4303800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T21:01:22.143Z",
+      "lastSeenAt": "2026-12-14T21:01:22.143Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "もちろんです 👍 こちらが **日本語・短文版（Steam用ショートディスクリプション）**です： 日本語（短文） リアルな物理演算で動くアクション・ローグライク。 ウェブスイングと射撃を極め、シンプルながら奥深い操作で混沌のステージを生き残れ。 もしもっと攻めたいなら： さらに短い1文版 高難度・死にゲー強調版 Steam Deck特化版 もすぐ出せます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T21:01:22.143Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Spider Monkey』\n✨ いつでも無料でプレイ\n\nもちろんです 👍 こちらが **日本語・短文版（Steam用ショートディスクリプション）**です： 日本語（短文） リアルな物理演算で動くアクション・ローグライク。 ウェブスイングと射撃を極め、シ…\n\nhttps://store.steampowered.com/app/4303800/",
+        "attemptedAt": "2026-12-14T21:01:31.450Z",
+        "bufferPostId": "6b20592b8e94aac05a3b1f1c",
+        "submittedAt": "2026-12-14T21:01:33.616Z",
+        "postedAt": "2026-12-14T21:01:33.616Z"
+      },
+      "bufferPostId": "6b20592b8e94aac05a3b1f1c",
+      "postedAt": "2026-12-14T21:01:33.616Z"
+    },
+    "steam:5403900:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5403900:permanent_free:1",
+      "store": "steam",
+      "productId": "5403900",
+      "generation": 1,
+      "title": "Purrmission Denied",
+      "storeUrl": "https://store.steampowered.com/app/5403900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T21:01:22.143Z",
+      "lastSeenAt": "2026-12-14T21:01:22.143Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Truly, how hard could moderating be? This short, narrative moderation simulator tests your memory and reading skills to keep THEMOUSER's chat peaceful. Just make sure to hit the daily quota!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T21:01:22.143Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Purrmission Denied』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5403900/",
+        "attemptedAt": "2026-12-14T21:01:33.630Z",
+        "bufferPostId": "6b20592d93f8a271d9381536",
+        "submittedAt": "2026-12-14T21:01:35.131Z",
+        "postedAt": "2026-12-14T21:01:35.131Z"
+      },
+      "bufferPostId": "6b20592d93f8a271d9381536",
+      "postedAt": "2026-12-14T21:01:35.131Z"
+    },
+    "steam:5411880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5411880:permanent_free:1",
+      "store": "steam",
+      "productId": "5411880",
+      "generation": 1,
+      "title": "Regentie",
+      "storeUrl": "https://store.steampowered.com/app/5411880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T21:01:22.143Z",
+      "lastSeenAt": "2026-12-14T21:01:22.143Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "存在するはずのない部屋の暗いテーブルで繰り広げる、王冠をかけたリアルタイムストラテジーの戦争。3人の王を打ち負かしたら、周りを見回してみよう。ここでいちばん奇妙なゲームは、盤上にはない。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T21:01:22.143Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Regentie』\n✨ いつでも無料でプレイ\n\n存在するはずのない部屋の暗いテーブルで繰り広げる、王冠をかけたリアルタイムストラテジーの戦争。3人の王を打ち負かしたら、周りを見回してみよう。ここでいちばん奇妙なゲームは、盤上にはない。\n\nhttps://store.steampowered.com/app/5411880/",
+        "attemptedAt": "2026-12-14T21:01:35.146Z",
+        "bufferPostId": "6b20592ff889dc38eb81d506",
+        "submittedAt": "2026-12-14T21:01:36.447Z",
+        "postedAt": "2026-12-14T21:01:36.447Z"
+      },
+      "bufferPostId": "6b20592ff889dc38eb81d506",
+      "postedAt": "2026-12-14T21:01:36.447Z"
+    },
+    "steam:3450310:temporary_play:1": {
+      "kind": "temporary_play",
+      "id": "steam:3450310:temporary_play:1",
+      "store": "steam",
+      "productId": "3450310",
+      "generation": 1,
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "firstSeenAt": "2026-12-14T21:01:22.143Z",
+      "lastSeenAt": "2026-12-14T21:01:22.143Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T21:01:22.143Z",
+        "postText": "🎮 今だけ無料で遊べる！\n\n『Europa Universalis V』\n🆓 期間限定の無料プレイ\n⏰ 12/15 03:00〜12/18 03:00\n\nParadox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争…\n\n✨ 気になっていたなら、今がチャンス！\nhttps://store.steampowered.com/app/3450310/",
+        "attemptedAt": "2026-12-14T21:01:36.476Z",
+        "bufferPostId": "6b20593095f1294aacda9185",
+        "submittedAt": "2026-12-14T21:01:38.149Z",
+        "postedAt": "2026-12-14T21:01:38.149Z"
+      },
+      "bufferPostId": "6b20593095f1294aacda9185",
+      "postedAt": "2026-12-14T21:01:38.149Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T18:01:12.904Z",
+    "lastSuccessfulScanAt": "2026-12-14T21:01:22.143Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34788,6 +35016,7 @@
       "2551970": "2026-10-26T18:01:07.648Z",
       "2582880": "2026-10-21T12:01:06.252Z",
       "2622100": "2026-10-28T03:01:23.689Z",
+      "2658840": "2026-12-14T21:01:22.143Z",
       "2691250": "2026-12-03T15:01:19.874Z",
       "2694490": "2026-12-11T21:01:12.494Z",
       "2698140": "2026-12-06T06:01:15.575Z",
@@ -34932,6 +35161,7 @@
       "4288780": "2026-11-02T12:01:08.821Z",
       "4293670": "2026-11-21T00:01:10.448Z",
       "4298110": "2026-12-10T18:01:17.270Z",
+      "4303800": "2026-12-14T21:01:22.143Z",
       "4327800": "2026-12-01T09:01:16.360Z",
       "4338800": "2026-11-06T06:01:16.414Z",
       "4347270": "2026-10-14T15:30:36.000Z",
@@ -35624,6 +35854,7 @@
       "5402310": "2026-11-16T21:01:09.959Z",
       "5402790": "2026-11-04T03:01:08.084Z",
       "5403440": "2026-11-14T09:01:05.364Z",
+      "5403900": "2026-12-14T21:01:22.143Z",
       "5405810": "2026-10-29T12:01:05.996Z",
       "5406780": "2026-11-28T15:01:05.698Z",
       "5407690": "2026-11-20T09:01:08.183Z",
@@ -35634,6 +35865,7 @@
       "5408400": "2026-12-05T18:01:10.065Z",
       "5409660": "2026-11-06T06:01:16.414Z",
       "5411640": "2026-10-29T15:01:15.623Z",
+      "5411880": "2026-12-14T21:01:22.143Z",
       "5412000": "2026-11-13T03:01:05.989Z",
       "5412430": "2026-11-01T03:01:08.471Z",
       "5412730": "2026-12-04T18:01:12.815Z",
@@ -35831,7 +36063,8 @@
       "5633100": "2026-12-14T03:01:10.005Z",
       "5633640": "2026-12-14T12:01:12.216Z",
       "5639130": "2026-12-11T12:01:15.400Z",
-      "5641770": "2026-12-14T12:01:12.216Z"
+      "5641770": "2026-12-14T12:01:12.216Z",
+      "5641980": "2026-12-14T21:01:22.143Z"
     }
   }
 }

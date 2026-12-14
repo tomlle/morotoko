@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49391654573",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T21:01:10.991Z",
+    "finishedAt": "2026-12-14T21:01:38.177Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49391654573"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 19,
+    "verified": 6,
+    "newPromotions": 6,
+    "knownPromotions": 0,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5641980",
+      "title": "Star Harvester",
+      "storeUrl": "https://store.steampowered.com/app/5641980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641980/14f6a1cfbac753e9ced247fe0af06dc2dd4a6823/header.jpg?t=1797278734",
+      "officialDescription": "Hustle & Treachery. Rent a ship from the A.P.E.S.™ megacorp, blast into the asteroid fields and strike it rich harvesting the stars: breach the rocks, haul the loot home and work every angle against a ruthless rival. Free to play."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2658840",
+      "title": "Carsick Carventure",
+      "storeUrl": "https://store.steampowered.com/app/2658840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2658840/header.jpg?t=1797277459",
+      "officialDescription": "Carsick Carventure is a hyper-casual game where you drive your cute 2D car as far as possible. Discover new places, set new records, and beat your friends! Enjoy infinite levels and different game modes!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4303800",
+      "title": "Spider Monkey",
+      "storeUrl": "https://store.steampowered.com/app/4303800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303800/ebc7e9036d9a5e08d9cbb68f7ddcd965d85b837d/header.jpg?t=1797272930",
+      "officialDescription": "もちろんです 👍 こちらが **日本語・短文版（Steam用ショートディスクリプション）**です： 日本語（短文） リアルな物理演算で動くアクション・ローグライク。 ウェブスイングと射撃を極め、シンプルながら奥深い操作で混沌のステージを生き残れ。 もしもっと攻めたいなら： さらに短い1文版 高難度・死にゲー強調版 Steam Deck特化版 もすぐ出せます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5403900",
+      "title": "Purrmission Denied",
+      "storeUrl": "https://store.steampowered.com/app/5403900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403900/13bd31cd03d333c3f8a03a294e4ab77777dfd450/header.jpg?t=1797271228",
+      "officialDescription": "Truly, how hard could moderating be? This short, narrative moderation simulator tests your memory and reading skills to keep THEMOUSER's chat peaceful. Just make sure to hit the daily quota!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5411880",
+      "title": "Regentie",
+      "storeUrl": "https://store.steampowered.com/app/5411880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411880/ff989ebd3a07d8cee21982e65c01196a80718fed/header.jpg?t=1797190758",
+      "officialDescription": "存在するはずのない部屋の暗いテーブルで繰り広げる、王冠をかけたリアルタイムストラテジーの戦争。3人の王を打ち負かしたら、周りを見回してみよう。ここでいちばん奇妙なゲームは、盤上にはない。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5641980:permanent_free:1",
+      "productId": "5641980",
+      "title": "Star Harvester",
+      "status": "sent",
+      "bufferPostId": "6b205928716257528b9f8677"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2658840:permanent_free:1",
+      "productId": "2658840",
+      "title": "Carsick Carventure",
+      "status": "sent",
+      "bufferPostId": "6b20592a93f8a271d9381504"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4303800:permanent_free:1",
+      "productId": "4303800",
+      "title": "Spider Monkey",
+      "status": "sent",
+      "bufferPostId": "6b20592b8e94aac05a3b1f1c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5403900:permanent_free:1",
+      "productId": "5403900",
+      "title": "Purrmission Denied",
+      "status": "sent",
+      "bufferPostId": "6b20592d93f8a271d9381536"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5411880:permanent_free:1",
+      "productId": "5411880",
+      "title": "Regentie",
+      "status": "sent",
+      "bufferPostId": "6b20592ff889dc38eb81d506"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3450310:temporary_play:1",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "status": "sent",
+      "bufferPostId": "6b20593095f1294aacda9185"
+    }
+  ],
+  "errors": []
+}
