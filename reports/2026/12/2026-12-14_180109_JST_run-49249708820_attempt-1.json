@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49249708820",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T09:01:09.150Z",
+    "finishedAt": "2026-12-14T09:01:25.135Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49249708820"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 17,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5623830",
+      "title": "烽火年代：山河不屈",
+      "storeUrl": "https://store.steampowered.com/app/5623830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623830/6c2b93d391c71ad1f441a2d3be82aa6dff9df1e4/header.jpg?t=1797236263",
+      "officialDescription": "Play a single-player historical RTS during China’s War of Resistance against Japan. The Early Access version includes two full campaigns, Jiangqiao and Shanghai 1932, plus skirmishes, tutorials, local saves, and archives. It is free during Early Access; we plan to make the full release paid."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5309000",
+      "title": "MERVARYN 2900",
+      "storeUrl": "https://store.steampowered.com/app/5309000/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309000/3d57004a14270771e4fc29aad36b208abfb754bc/header.jpg?t=1797148104",
+      "officialDescription": "小型貨物船から始め、星間交易企業を築き上げよう。商品の売買、交易ルートの開拓、船団の拡大、交易の自動化、生産施設の建設。レトロなSF世界を探索し、ディープスペースと新たな銀河へ進出しよう。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5623830:permanent_free:1",
+      "productId": "5623830",
+      "title": "烽火年代：山河不屈",
+      "status": "sent",
+      "bufferPostId": "6b1fb0615f81751efe5d6690"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5309000:permanent_free:1",
+      "productId": "5309000",
+      "title": "MERVARYN 2900",
+      "status": "sent",
+      "bufferPostId": "6b1fb0635764005428ceadfc"
+    }
+  ],
+  "errors": []
+}

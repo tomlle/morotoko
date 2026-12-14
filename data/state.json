@@ -3963,6 +3963,14 @@
     "steam:5620460:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5620460:permanent_free:1"
+    },
+    "steam:5623830:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5623830:permanent_free:1"
+    },
+    "steam:5309000:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5309000:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33090,7 +33098,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-14T06:01:11.766Z",
+      "lastSeenAt": "2026-12-14T09:01:14.915Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34434,11 +34442,71 @@
       },
       "bufferPostId": "6b1f862c4e5641fbcc0849d8",
       "postedAt": "2026-12-14T06:01:17.389Z"
+    },
+    "steam:5623830:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5623830:permanent_free:1",
+      "store": "steam",
+      "productId": "5623830",
+      "generation": 1,
+      "title": "烽火年代：山河不屈",
+      "storeUrl": "https://store.steampowered.com/app/5623830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T09:01:14.915Z",
+      "lastSeenAt": "2026-12-14T09:01:14.915Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Play a single-player historical RTS during China’s War of Resistance against Japan. The Early Access version includes two full campaigns, Jiangqiao and Shanghai 1932, plus skirmishes, tutorials, local saves, and archives. It is free during Early Access; we plan to make the full release paid.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T09:01:14.915Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『烽火年代：山河不屈』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5623830/",
+        "attemptedAt": "2026-12-14T09:01:21.708Z",
+        "bufferPostId": "6b1fb0615f81751efe5d6690",
+        "submittedAt": "2026-12-14T09:01:23.396Z",
+        "postedAt": "2026-12-14T09:01:23.396Z"
+      },
+      "bufferPostId": "6b1fb0615f81751efe5d6690",
+      "postedAt": "2026-12-14T09:01:23.396Z"
+    },
+    "steam:5309000:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5309000:permanent_free:1",
+      "store": "steam",
+      "productId": "5309000",
+      "generation": 1,
+      "title": "MERVARYN 2900",
+      "storeUrl": "https://store.steampowered.com/app/5309000/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T09:01:14.915Z",
+      "lastSeenAt": "2026-12-14T09:01:14.915Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "小型貨物船から始め、星間交易企業を築き上げよう。商品の売買、交易ルートの開拓、船団の拡大、交易の自動化、生産施設の建設。レトロなSF世界を探索し、ディープスペースと新たな銀河へ進出しよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T09:01:14.915Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MERVARYN 2900』\n✨ いつでも無料でプレイ\n\n小型貨物船から始め、星間交易企業を築き上げよう。商品の売買、交易ルートの開拓、船団の拡大、交易の自動化、生産施設の建設。レトロなSF世界を探索し、ディープスペースと新たな銀河へ進出し…\n\nhttps://store.steampowered.com/app/5309000/",
+        "attemptedAt": "2026-12-14T09:01:23.423Z",
+        "bufferPostId": "6b1fb0635764005428ceadfc",
+        "submittedAt": "2026-12-14T09:01:25.102Z",
+        "postedAt": "2026-12-14T09:01:25.102Z"
+      },
+      "bufferPostId": "6b1fb0635764005428ceadfc",
+      "postedAt": "2026-12-14T09:01:25.102Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T06:01:11.766Z",
+    "lastSuccessfulScanAt": "2026-12-14T09:01:14.915Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35196,6 +35264,7 @@
       "5306270": "2026-10-14T15:30:36.000Z",
       "5306710": "2026-11-21T03:01:07.171Z",
       "5308110": "2026-10-27T09:01:03.509Z",
+      "5309000": "2026-12-14T09:01:14.915Z",
       "5309680": "2026-10-14T15:30:36.000Z",
       "5310070": "2026-10-22T00:00:57.495Z",
       "5311120": "2026-11-10T03:01:09.985Z",
@@ -35513,6 +35582,7 @@
       "5609660": "2026-12-07T15:01:11.930Z",
       "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
+      "5623830": "2026-12-14T09:01:14.915Z",
       "5625200": "2026-12-13T21:01:10.672Z",
       "5629150": "2026-12-09T18:01:10.471Z",
       "5633100": "2026-12-14T03:01:10.005Z",
