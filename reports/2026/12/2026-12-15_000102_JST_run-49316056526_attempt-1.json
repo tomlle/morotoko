@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49316056526",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T15:01:02.675Z",
+    "finishedAt": "2026-12-14T15:01:29.603Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49316056526"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 16,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 14,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5326090",
+      "title": "Demidoff Corp Pico",
+      "storeUrl": "https://store.steampowered.com/app/5326090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326090/18f516424fe623c2ffd90c33749ec5b69f3ac27f/header.jpg?t=1797249636",
+      "officialDescription": "『Demidoff Corp Pico』は、ウラルを舞台にしたメトロイドヴァニア『Demidoff Corp』の無料のレトロ風プロローグ作品で、Pico-8形式で制作されています。本編の出来事の前に、ふわふわのエージェントに何が起きたのかを探りましょう。鉱山を探索し、マラカイトを集め、さまざまな敵と戦ってください。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5326090:permanent_free:1",
+      "productId": "5326090",
+      "title": "Demidoff Corp Pico",
+      "status": "sent",
+      "bufferPostId": "6b2004c619a737144a65eb81"
+    }
+  ],
+  "errors": []
+}

@@ -3987,6 +3987,10 @@
     "steam:5277530:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5277530:permanent_free:1"
+    },
+    "steam:5326090:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5326090:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33114,7 +33118,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-14T12:01:12.216Z",
+      "lastSeenAt": "2026-12-14T15:01:12.454Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34638,11 +34642,41 @@
       },
       "bufferPostId": "6b1fdaa64acf43767ca8f3ec",
       "postedAt": "2026-12-14T12:01:48.906Z"
+    },
+    "steam:5326090:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5326090:permanent_free:1",
+      "store": "steam",
+      "productId": "5326090",
+      "generation": 1,
+      "title": "Demidoff Corp Pico",
+      "storeUrl": "https://store.steampowered.com/app/5326090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T15:01:12.454Z",
+      "lastSeenAt": "2026-12-14T15:01:12.454Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『Demidoff Corp Pico』は、ウラルを舞台にしたメトロイドヴァニア『Demidoff Corp』の無料のレトロ風プロローグ作品で、Pico-8形式で制作されています。本編の出来事の前に、ふわふわのエージェントに何が起きたのかを探りましょう。鉱山を探索し、マラカイトを集め、さまざまな敵と戦ってください。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T15:01:12.454Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Demidoff Corp Pico』\n✨ いつでも無料でプレイ\n\n『Demidoff Corp Pico』は、ウラルを舞台にしたメトロイドヴァニア『Demidoff Corp』の無料のレトロ風プロローグ作品で、Pico-8形式で制作されています。本編の出来事の前に、ふわふわのエ…\n\nhttps://store.steampowered.com/app/5326090/",
+        "attemptedAt": "2026-12-14T15:01:26.057Z",
+        "bufferPostId": "6b2004c619a737144a65eb81",
+        "submittedAt": "2026-12-14T15:01:29.584Z",
+        "postedAt": "2026-12-14T15:01:29.584Z"
+      },
+      "bufferPostId": "6b2004c619a737144a65eb81",
+      "postedAt": "2026-12-14T15:01:29.584Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T12:01:12.216Z",
+    "lastSuccessfulScanAt": "2026-12-14T15:01:12.454Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35421,6 +35455,7 @@
       "5324320": "2026-10-26T00:01:03.264Z",
       "5324400": "2026-11-20T06:01:06.206Z",
       "5325220": "2026-11-07T15:01:11.737Z",
+      "5326090": "2026-12-14T15:01:12.454Z",
       "5326340": "2026-10-31T15:01:00.614Z",
       "5327320": "2026-12-02T15:01:19.995Z",
       "5328020": "2026-11-04T03:01:08.084Z",
