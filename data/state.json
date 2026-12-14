@@ -3991,6 +3991,14 @@
     "steam:5326090:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5326090:permanent_free:1"
+    },
+    "steam:4103180:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4103180:permanent_free:1"
+    },
+    "steam:5169310:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5169310:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33120,7 +33128,7 @@
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
       "lastSeenAt": "2026-12-14T15:01:12.454Z",
       "active": true,
-      "consecutiveMisses": 0,
+      "consecutiveMisses": 1,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
@@ -34672,11 +34680,71 @@
       },
       "bufferPostId": "6b2004c619a737144a65eb81",
       "postedAt": "2026-12-14T15:01:29.584Z"
+    },
+    "steam:4103180:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4103180:permanent_free:1",
+      "store": "steam",
+      "productId": "4103180",
+      "generation": 1,
+      "title": "Kugle",
+      "storeUrl": "https://store.steampowered.com/app/4103180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T18:01:12.904Z",
+      "lastSeenAt": "2026-12-14T18:01:12.904Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "クーグルを育て、オープンワールドを探索し、重力に限界のないミニゲームで友達と対戦しよう。基本プレイ無料、PCとモバイルのクロスプラットフォーム対応。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T18:01:12.904Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Kugle』\n✨ いつでも無料でプレイ\n\nクーグルを育て、オープンワールドを探索し、重力に限界のないミニゲームで友達と対戦しよう。基本プレイ無料、PCとモバイルのクロスプラットフォーム対応。\n\nhttps://store.steampowered.com/app/4103180/",
+        "attemptedAt": "2026-12-14T18:01:20.032Z",
+        "bufferPostId": "6b202ef00e7abff5fdd6256d",
+        "submittedAt": "2026-12-14T18:01:21.684Z",
+        "postedAt": "2026-12-14T18:01:21.684Z"
+      },
+      "bufferPostId": "6b202ef00e7abff5fdd6256d",
+      "postedAt": "2026-12-14T18:01:21.684Z"
+    },
+    "steam:5169310:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5169310:permanent_free:1",
+      "store": "steam",
+      "productId": "5169310",
+      "generation": 1,
+      "title": "Shadows of Hollow Creek",
+      "storeUrl": "https://store.steampowered.com/app/5169310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T18:01:12.904Z",
+      "lastSeenAt": "2026-12-14T18:01:12.904Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Uncover the truth. Survive the night. Hollow Creek is a narrative-driven psychological thriller game where investigative journalism leads Clara Pierce to an isolated town plagued by disappearances, buried secrets, and whispers of a witch. Some stories are better left untold.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T18:01:12.904Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Shadows of Hollow Creek』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5169310/",
+        "attemptedAt": "2026-12-14T18:01:21.699Z",
+        "bufferPostId": "6b202ef20e7abff5fdd6261c",
+        "submittedAt": "2026-12-14T18:01:23.273Z",
+        "postedAt": "2026-12-14T18:01:23.273Z"
+      },
+      "bufferPostId": "6b202ef20e7abff5fdd6261c",
+      "postedAt": "2026-12-14T18:01:23.273Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T15:01:12.454Z",
+    "lastSuccessfulScanAt": "2026-12-14T18:01:12.904Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -34829,6 +34897,7 @@
       "4087210": "2026-10-25T18:01:03.590Z",
       "4096710": "2026-10-14T15:30:36.000Z",
       "4102830": "2026-11-16T12:06:11.307Z",
+      "4103180": "2026-12-14T18:01:12.904Z",
       "4112730": "2026-10-14T15:30:36.000Z",
       "4122580": "2026-12-10T18:01:17.270Z",
       "4126400": "2026-11-13T18:01:06.687Z",
@@ -35265,6 +35334,7 @@
       "5168280": "2026-10-17T12:01:03.272Z",
       "5168340": "2026-10-27T06:01:12.023Z",
       "5168580": "2026-10-30T18:01:08.710Z",
+      "5169310": "2026-12-14T18:01:12.904Z",
       "5170050": "2026-10-14T15:30:36.000Z",
       "5172820": "2026-10-31T12:01:05.079Z",
       "5173530": "2026-11-10T21:01:09.176Z",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49354814722",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T18:01:03.652Z",
+    "finishedAt": "2026-12-14T18:01:23.302Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49354814722"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 17,
+    "verified": 2,
+    "newPromotions": 2,
+    "knownPromotions": 0,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4103180",
+      "title": "Kugle",
+      "storeUrl": "https://store.steampowered.com/app/4103180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103180/64471a278c79f4c866c5c2b17ec196f4c5490c83/header.jpg?t=1797267784",
+      "officialDescription": "クーグルを育て、オープンワールドを探索し、重力に限界のないミニゲームで友達と対戦しよう。基本プレイ無料、PCとモバイルのクロスプラットフォーム対応。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5169310",
+      "title": "Shadows of Hollow Creek",
+      "storeUrl": "https://store.steampowered.com/app/5169310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169310/f6208df9fe10401554068d909ec2c04754ecf476/header.jpg?t=1797263302",
+      "officialDescription": "Uncover the truth. Survive the night. Hollow Creek is a narrative-driven psychological thriller game where investigative journalism leads Clara Pierce to an isolated town plagued by disappearances, buried secrets, and whispers of a witch. Some stories are better left untold."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4103180:permanent_free:1",
+      "productId": "4103180",
+      "title": "Kugle",
+      "status": "sent",
+      "bufferPostId": "6b202ef00e7abff5fdd6256d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5169310:permanent_free:1",
+      "productId": "5169310",
+      "title": "Shadows of Hollow Creek",
+      "status": "sent",
+      "bufferPostId": "6b202ef20e7abff5fdd6261c"
+    }
+  ],
+  "errors": []
+}
