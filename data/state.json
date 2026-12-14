@@ -3955,6 +3955,14 @@
     "steam:5633100:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5633100:permanent_free:1"
+    },
+    "steam:5606100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5606100:permanent_free:1"
+    },
+    "steam:5620460:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5620460:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33082,7 +33090,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-14T03:01:10.005Z",
+      "lastSeenAt": "2026-12-14T06:01:11.766Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33123,7 +33131,19 @@
         "postedAt": "2026-12-10T21:01:20.148Z"
       },
       "bufferPostId": "6b1b131e299f10b829eeb889",
-      "postedAt": "2026-12-10T21:01:20.148Z"
+      "postedAt": "2026-12-10T21:01:20.148Z",
+      "endingReminderAttempts": 1,
+      "endingReminderDelivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T06:01:17.403Z",
+        "postText": "⏰ 無料期間、まもなく終了！\n\n『Palworld / パルワールド』\n🎮 無料プレイは 12/15 03:00まで\n\n広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラ…\n\n🚨 遊ぶなら今！\nhttps://store.steampowered.com/app/1623730/",
+        "attemptedAt": "2026-12-14T06:01:17.425Z",
+        "bufferPostId": "6b1f862d4e5641fbcc084a04",
+        "submittedAt": "2026-12-14T06:01:18.844Z",
+        "postedAt": "2026-12-14T06:01:18.844Z"
+      },
+      "endingReminderBufferPostId": "6b1f862d4e5641fbcc084a04",
+      "endingReminderPostedAt": "2026-12-14T06:01:18.844Z"
     },
     "steam:5482550:permanent_free:1": {
       "kind": "permanent_free",
@@ -34354,11 +34374,71 @@
       },
       "bufferPostId": "6b1f5bfc4e5641fbccfdb113",
       "postedAt": "2026-12-14T03:01:17.972Z"
+    },
+    "steam:5606100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5606100:permanent_free:1",
+      "store": "steam",
+      "productId": "5606100",
+      "generation": 1,
+      "title": "shooter",
+      "storeUrl": "https://store.steampowered.com/app/5606100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T06:01:11.766Z",
+      "lastSeenAt": "2026-12-14T06:01:11.766Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "SHOOTER is a pixel-art Wild West quick-draw duel. Play solo, local two-player, or online. Free download for Windows, macOS, and Linux.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T06:01:11.766Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『shooter』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5606100/",
+        "attemptedAt": "2026-12-14T06:01:14.691Z",
+        "bufferPostId": "6b1f862a4e5641fbcc084934",
+        "submittedAt": "2026-12-14T06:01:16.052Z",
+        "postedAt": "2026-12-14T06:01:16.052Z"
+      },
+      "bufferPostId": "6b1f862a4e5641fbcc084934",
+      "postedAt": "2026-12-14T06:01:16.052Z"
+    },
+    "steam:5620460:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5620460:permanent_free:1",
+      "store": "steam",
+      "productId": "5620460",
+      "generation": 1,
+      "title": "The Ludic Wound",
+      "storeUrl": "https://store.steampowered.com/app/5620460/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T06:01:11.766Z",
+      "lastSeenAt": "2026-12-14T06:01:11.766Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Beneath the wallpaper, a cursor blinks in a language older than sleep. The apartment remembers you. The machine dreams of the one dreaming it. Somewhere between the pixel and the void, a wound is opened.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T06:01:11.766Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Ludic Wound』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5620460/",
+        "attemptedAt": "2026-12-14T06:01:16.067Z",
+        "bufferPostId": "6b1f862c4e5641fbcc0849d8",
+        "submittedAt": "2026-12-14T06:01:17.389Z",
+        "postedAt": "2026-12-14T06:01:17.389Z"
+      },
+      "bufferPostId": "6b1f862c4e5641fbcc0849d8",
+      "postedAt": "2026-12-14T06:01:17.389Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T03:01:10.005Z",
+    "lastSuccessfulScanAt": "2026-12-14T06:01:11.766Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35426,10 +35506,12 @@
       "5603700": "2026-12-08T09:01:20.123Z",
       "5604040": "2026-12-09T00:01:11.021Z",
       "5604850": "2026-12-11T00:01:14.911Z",
+      "5606100": "2026-12-14T06:01:11.766Z",
       "5606340": "2026-12-08T15:01:11.749Z",
       "5607090": "2026-12-05T15:01:09.249Z",
       "5607720": "2026-12-09T21:01:11.290Z",
       "5609660": "2026-12-07T15:01:11.930Z",
+      "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
       "5625200": "2026-12-13T21:01:10.672Z",
       "5629150": "2026-12-09T18:01:10.471Z",
