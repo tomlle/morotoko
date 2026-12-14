@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49202309079",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T03:01:00.167Z",
+    "finishedAt": "2026-12-14T03:01:17.995Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49202309079"
+  },
+  "detection": {
+    "searched": 114,
+    "candidates": 18,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 15,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5519910",
+      "title": "Just Up",
+      "storeUrl": "https://store.steampowered.com/app/5519910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519910/d0ec64bbdf09bc966f0413e5d69a4d548e974587/header.jpg?t=1797211797",
+      "officialDescription": "Get ready to jump, climb, and test your limits in Just Up! a challenging platforming adventure where every step takes you higher, and every mistake can send you falling back down. Explore an absurd world filled with unexpected obstacles, tricky jumps, and unpredictable challenges."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5633100",
+      "title": "Homicidy",
+      "storeUrl": "https://store.steampowered.com/app/5633100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633100/013417778ea4f96cddd5c8c44aee6d3cd6745ebf/header.jpg?t=1797209353",
+      "officialDescription": "Somebody had a very bad night. Now it's your shift. Scrub 280+ crime scenes spotless in this cozy-macabre pixel-art cleaning game: mop, foam, vacuum and luminol your way to three stars, then spend the pay on a nicer mop. You do the crime. We do the grime."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "1623730",
+      "title": "Palworld / パルワールド",
+      "storeUrl": "https://store.steampowered.com/app/1623730/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 30,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+      "officialDescription": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "tags": [
+        "オープンワールド",
+        "サバイバル",
+        "クリーチャーコレクター",
+        "マルチプレイヤー",
+        "オープンワールドサバイバルクラフト",
+        "オンライン協力プレイ",
+        "クラフト",
+        "インディー",
+        "協力プレイ",
+        "アドベンチャー",
+        "基地建設",
+        "サンドボックス",
+        "自動化",
+        "建設",
+        "RPG",
+        "サードパーソンシューティング",
+        "アクション",
+        "アニメ",
+        "探検",
+        "シングルプレイヤー",
+        "+"
+      ],
+      "startsAt": "2026-12-10T18:00:00.000Z",
+      "endsAt": "2026-12-14T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5519910:permanent_free:1",
+      "productId": "5519910",
+      "title": "Just Up",
+      "status": "sent",
+      "bufferPostId": "6b1f5bfb4e5641fbccfdb111"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5633100:permanent_free:1",
+      "productId": "5633100",
+      "title": "Homicidy",
+      "status": "sent",
+      "bufferPostId": "6b1f5bfc4e5641fbccfdb113"
+    }
+  ],
+  "errors": []
+}

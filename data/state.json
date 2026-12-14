@@ -3947,6 +3947,14 @@
     "steam:2960140:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2960140:permanent_free:1"
+    },
+    "steam:5519910:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5519910:permanent_free:1"
+    },
+    "steam:5633100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5633100:permanent_free:1"
     }
   },
   "campaigns": {
@@ -33074,7 +33082,7 @@
       "currency": "JPY",
       "discountPercent": 30,
       "firstSeenAt": "2026-12-10T21:01:13.059Z",
-      "lastSeenAt": "2026-12-14T00:01:17.938Z",
+      "lastSeenAt": "2026-12-14T03:01:10.005Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -33086,8 +33094,8 @@
         "クリーチャーコレクター",
         "マルチプレイヤー",
         "オープンワールドサバイバルクラフト",
-        "クラフト",
         "オンライン協力プレイ",
+        "クラフト",
         "インディー",
         "協力プレイ",
         "アドベンチャー",
@@ -34286,11 +34294,71 @@
       },
       "bufferPostId": "6b1f31ce4e5641fbccf1fb09",
       "postedAt": "2026-12-14T00:01:19.902Z"
+    },
+    "steam:5519910:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5519910:permanent_free:1",
+      "store": "steam",
+      "productId": "5519910",
+      "generation": 1,
+      "title": "Just Up",
+      "storeUrl": "https://store.steampowered.com/app/5519910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T03:01:10.005Z",
+      "lastSeenAt": "2026-12-14T03:01:10.005Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Get ready to jump, climb, and test your limits in Just Up! a challenging platforming adventure where every step takes you higher, and every mistake can send you falling back down. Explore an absurd world filled with unexpected obstacles, tricky jumps, and unpredictable challenges.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T03:01:10.005Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Just Up』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5519910/",
+        "attemptedAt": "2026-12-14T03:01:15.194Z",
+        "bufferPostId": "6b1f5bfb4e5641fbccfdb111",
+        "submittedAt": "2026-12-14T03:01:16.649Z",
+        "postedAt": "2026-12-14T03:01:16.649Z"
+      },
+      "bufferPostId": "6b1f5bfb4e5641fbccfdb111",
+      "postedAt": "2026-12-14T03:01:16.649Z"
+    },
+    "steam:5633100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5633100:permanent_free:1",
+      "store": "steam",
+      "productId": "5633100",
+      "generation": 1,
+      "title": "Homicidy",
+      "storeUrl": "https://store.steampowered.com/app/5633100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-14T03:01:10.005Z",
+      "lastSeenAt": "2026-12-14T03:01:10.005Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Somebody had a very bad night. Now it's your shift. Scrub 280+ crime scenes spotless in this cozy-macabre pixel-art cleaning game: mop, foam, vacuum and luminol your way to three stars, then spend the pay on a nicer mop. You do the crime. We do the grime.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-14T03:01:10.005Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Homicidy』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5633100/",
+        "attemptedAt": "2026-12-14T03:01:16.660Z",
+        "bufferPostId": "6b1f5bfc4e5641fbccfdb113",
+        "submittedAt": "2026-12-14T03:01:17.972Z",
+        "postedAt": "2026-12-14T03:01:17.972Z"
+      },
+      "bufferPostId": "6b1f5bfc4e5641fbccfdb113",
+      "postedAt": "2026-12-14T03:01:17.972Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-14T00:01:17.938Z",
+    "lastSuccessfulScanAt": "2026-12-14T03:01:10.005Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35294,6 +35362,7 @@
       "5517900": "2026-11-23T21:01:10.377Z",
       "5518020": "2026-11-18T03:01:11.268Z",
       "5518570": "2026-11-26T21:01:02.600Z",
+      "5519910": "2026-12-14T03:01:10.005Z",
       "5520310": "2026-11-18T03:01:11.268Z",
       "5520650": "2026-11-25T18:01:07.624Z",
       "5521040": "2026-11-24T12:01:05.527Z",
@@ -35364,6 +35433,7 @@
       "5620620": "2026-12-04T21:01:06.366Z",
       "5625200": "2026-12-13T21:01:10.672Z",
       "5629150": "2026-12-09T18:01:10.471Z",
+      "5633100": "2026-12-14T03:01:10.005Z",
       "5639130": "2026-12-11T12:01:15.400Z"
     }
   }
