@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49535098184",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T12:01:09.163Z",
+    "finishedAt": "2026-12-15T12:01:32.605Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49535098184"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 18,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5584290",
+      "title": "CARD SOULS: THE DREAMING ABYSS",
+      "storeUrl": "https://store.steampowered.com/app/5584290/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584290/43c5228ef969ade13c3cfae8f377d1e4c3ff2e2b/header.jpg?t=1797336011",
+      "officialDescription": "『CARD SOULS: THE DREAMING ABYSS』は、紙芝居のような悪夢世界に挑む、リアルタイムのローグライクデッキ構築ゲーム。異形の一撃を見切り、防御から反撃へ。カードのコンボで怪物を追い詰め、恐怖をねじ伏せろ。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5561290",
+      "title": "Above Water, Below Hell - Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5561290/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561290/4805f2abbdec8bc0bc5107374f9cc16d3847aa09/header.jpg?t=1797331450",
+      "officialDescription": "Fight your way through four zombie‑infested floors of a high‑rise in flooded Chicago. Inspect survivors, track their symptoms, and lead them to safety in this first-person horror shooter. Fortify your route and protect your group. One missed infection can turn a rescue into a massacre."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2703140",
+      "title": "Whispers of the sands",
+      "storeUrl": "https://store.steampowered.com/app/2703140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2703140/21fcbdbd52d62b1c1ff411ddd5b48bafc18e19f5/header.jpg?t=1797328926",
+      "officialDescription": "Listen to the whispers of the sands in this meditative journey. Seek the light of the desert and confront its shadow in meditation. Uncover echoes of lost souls as you survive a boundless sea of dunes."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5652260",
+      "title": "田园牧歌",
+      "storeUrl": "https://store.steampowered.com/app/5652260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652260/1c0d0e9be86f6e682b9fcb393c67076f151958f8/header.jpg?t=1797333015",
+      "officialDescription": "This is a medieval strategy game. You will rule your land as a medieval lord, develop your territory, recruit knights, and protect the villagers, all of which are your responsibilities"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5584290:permanent_free:1",
+      "productId": "5584290",
+      "title": "CARD SOULS: THE DREAMING ABYSS",
+      "status": "sent",
+      "bufferPostId": "6b212c16c4522cd6ff050561"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5561290:permanent_free:1",
+      "productId": "5561290",
+      "title": "Above Water, Below Hell - Prologue",
+      "status": "sent",
+      "bufferPostId": "6b212c181c9f688625a6a1f6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2703140:permanent_free:1",
+      "productId": "2703140",
+      "title": "Whispers of the sands",
+      "status": "sent",
+      "bufferPostId": "6b212c1a1c9f688625a6a22e"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5652260:permanent_free:1",
+      "productId": "5652260",
+      "title": "田园牧歌",
+      "status": "sent",
+      "bufferPostId": "6b212c1bc4522cd6ff050675"
+    }
+  ],
+  "errors": []
+}

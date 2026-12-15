@@ -4046,6 +4046,22 @@
     "steam:4942830:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4942830:permanent_free:1"
+    },
+    "steam:5584290:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5584290:permanent_free:1"
+    },
+    "steam:5561290:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5561290:permanent_free:1"
+    },
+    "steam:2703140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2703140:permanent_free:1"
+    },
+    "steam:5652260:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5652260:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34950,7 +34966,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T09:01:29.478Z",
+      "lastSeenAt": "2026-12-15T12:01:18.785Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35172,11 +35188,131 @@
       },
       "bufferPostId": "6b2101f1f522ee6c21c651d0",
       "postedAt": "2026-12-15T09:01:39.055Z"
+    },
+    "steam:5584290:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5584290:permanent_free:1",
+      "store": "steam",
+      "productId": "5584290",
+      "generation": 1,
+      "title": "CARD SOULS: THE DREAMING ABYSS",
+      "storeUrl": "https://store.steampowered.com/app/5584290/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T12:01:18.785Z",
+      "lastSeenAt": "2026-12-15T12:01:18.785Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『CARD SOULS: THE DREAMING ABYSS』は、紙芝居のような悪夢世界に挑む、リアルタイムのローグライクデッキ構築ゲーム。異形の一撃を見切り、防御から反撃へ。カードのコンボで怪物を追い詰め、恐怖をねじ伏せろ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T12:01:18.785Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『CARD SOULS: THE DREAMING ABYSS』\n✨ いつでも無料でプレイ\n\n『CARD SOULS: THE DREAMING ABYSS』は、紙芝居のような悪夢世界に挑む、リアルタイムのローグライクデッキ構築ゲーム。異形の一撃を見切り、防御から反撃へ。カードのコンボで…\n\nhttps://store.steampowered.com/app/5584290/",
+        "attemptedAt": "2026-12-15T12:01:26.630Z",
+        "bufferPostId": "6b212c16c4522cd6ff050561",
+        "submittedAt": "2026-12-15T12:01:28.219Z",
+        "postedAt": "2026-12-15T12:01:28.219Z"
+      },
+      "bufferPostId": "6b212c16c4522cd6ff050561",
+      "postedAt": "2026-12-15T12:01:28.219Z"
+    },
+    "steam:5561290:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5561290:permanent_free:1",
+      "store": "steam",
+      "productId": "5561290",
+      "generation": 1,
+      "title": "Above Water, Below Hell - Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5561290/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T12:01:18.785Z",
+      "lastSeenAt": "2026-12-15T12:01:18.785Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Fight your way through four zombie‑infested floors of a high‑rise in flooded Chicago. Inspect survivors, track their symptoms, and lead them to safety in this first-person horror shooter. Fortify your route and protect your group. One missed infection can turn a rescue into a massacre.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T12:01:18.785Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Above Water, Below Hell - Prologue』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5561290/",
+        "attemptedAt": "2026-12-15T12:01:28.245Z",
+        "bufferPostId": "6b212c181c9f688625a6a1f6",
+        "submittedAt": "2026-12-15T12:01:29.884Z",
+        "postedAt": "2026-12-15T12:01:29.884Z"
+      },
+      "bufferPostId": "6b212c181c9f688625a6a1f6",
+      "postedAt": "2026-12-15T12:01:29.884Z"
+    },
+    "steam:2703140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2703140:permanent_free:1",
+      "store": "steam",
+      "productId": "2703140",
+      "generation": 1,
+      "title": "Whispers of the sands",
+      "storeUrl": "https://store.steampowered.com/app/2703140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T12:01:18.785Z",
+      "lastSeenAt": "2026-12-15T12:01:18.785Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Listen to the whispers of the sands in this meditative journey. Seek the light of the desert and confront its shadow in meditation. Uncover echoes of lost souls as you survive a boundless sea of dunes.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T12:01:18.785Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Whispers of the sands』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2703140/",
+        "attemptedAt": "2026-12-15T12:01:29.900Z",
+        "bufferPostId": "6b212c1a1c9f688625a6a22e",
+        "submittedAt": "2026-12-15T12:01:31.191Z",
+        "postedAt": "2026-12-15T12:01:31.191Z"
+      },
+      "bufferPostId": "6b212c1a1c9f688625a6a22e",
+      "postedAt": "2026-12-15T12:01:31.191Z"
+    },
+    "steam:5652260:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5652260:permanent_free:1",
+      "store": "steam",
+      "productId": "5652260",
+      "generation": 1,
+      "title": "田园牧歌",
+      "storeUrl": "https://store.steampowered.com/app/5652260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T12:01:18.785Z",
+      "lastSeenAt": "2026-12-15T12:01:18.785Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "This is a medieval strategy game. You will rule your land as a medieval lord, develop your territory, recruit knights, and protect the villagers, all of which are your responsibilities",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T12:01:18.785Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『田园牧歌』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5652260/",
+        "attemptedAt": "2026-12-15T12:01:31.207Z",
+        "bufferPostId": "6b212c1bc4522cd6ff050675",
+        "submittedAt": "2026-12-15T12:01:32.574Z",
+        "postedAt": "2026-12-15T12:01:32.574Z"
+      },
+      "bufferPostId": "6b212c1bc4522cd6ff050675",
+      "postedAt": "2026-12-15T12:01:32.574Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T09:01:29.478Z",
+    "lastSuccessfulScanAt": "2026-12-15T12:01:18.785Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35225,6 +35361,7 @@
       "2694490": "2026-12-11T21:01:12.494Z",
       "2698140": "2026-12-06T06:01:15.575Z",
       "2700640": "2026-10-28T15:01:16.098Z",
+      "2703140": "2026-12-15T12:01:18.785Z",
       "2716120": "2026-11-24T21:01:16.703Z",
       "2720120": "2026-12-07T18:01:11.413Z",
       "2772070": "2026-11-14T21:01:09.395Z",
@@ -36226,6 +36363,7 @@
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",
       "5561280": "2026-12-11T03:01:22.229Z",
+      "5561290": "2026-12-15T12:01:18.785Z",
       "5561840": "2026-12-10T15:01:18.086Z",
       "5562550": "2026-12-07T21:01:03.431Z",
       "5565060": "2026-12-01T12:01:15.999Z",
@@ -36246,6 +36384,7 @@
       "5580360": "2026-12-11T12:01:15.400Z",
       "5583980": "2026-12-11T15:01:13.049Z",
       "5584050": "2026-11-30T12:01:11.173Z",
+      "5584290": "2026-12-15T12:01:18.785Z",
       "5584920": "2026-11-28T00:01:07.706Z",
       "5587250": "2026-12-13T18:01:13.181Z",
       "5587630": "2026-12-06T15:01:11.547Z",
@@ -36274,6 +36413,7 @@
       "5639130": "2026-12-11T12:01:15.400Z",
       "5641770": "2026-12-14T12:01:12.216Z",
       "5641980": "2026-12-14T21:01:22.143Z",
+      "5652260": "2026-12-15T12:01:18.785Z",
       "5694330": "2026-12-15T06:01:19.492Z"
     }
   }
