@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49646261877",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T21:01:04.225Z",
+    "finishedAt": "2026-12-15T21:01:20.629Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49646261877"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 16,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4271470",
+      "title": "Cosmo Leap",
+      "storeUrl": "https://store.steampowered.com/app/4271470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4271470/dfeede9e7e7a49904d79ed6497595c8659f9ea08/header.jpg?t=1797365281",
+      "officialDescription": "A free endless runner through a magical forest that glows at night. Jump, duck and strike as the speed rises, chain combos up to ×3, cross five biomes with their own music, beat daily challenges and climb the leaderboards."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4465520",
+      "title": "Gloom Hunters",
+      "storeUrl": "https://store.steampowered.com/app/4465520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465520/0fec980eda8d11e97ffbbcf85958927bab3d1945/header.jpg?t=1797362858",
+      "officialDescription": "Raid other players' bases in fast top-down action. Blast through walls, dodge mortars and traps, and smash the Core statue. Then build your own trap-filled base, join a clan for Clan Wars and unlock new weapons and skins from loot chests."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4271470:permanent_free:1",
+      "productId": "4271470",
+      "title": "Cosmo Leap",
+      "status": "sent",
+      "bufferPostId": "6b21aa9d18d2555c38257864"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4465520:permanent_free:1",
+      "productId": "4465520",
+      "title": "Gloom Hunters",
+      "status": "sent",
+      "bufferPostId": "6b21aa9f1392dd0f2a7e03eb"
+    }
+  ],
+  "errors": []
+}

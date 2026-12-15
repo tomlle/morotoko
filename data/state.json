@@ -4082,6 +4082,14 @@
     "steam:5256110:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5256110:permanent_free:1"
+    },
+    "steam:4271470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4271470:permanent_free:1"
+    },
+    "steam:4465520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4465520:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34986,7 +34994,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T18:01:19.598Z",
+      "lastSeenAt": "2026-12-15T21:01:13.553Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35478,11 +35486,71 @@
       },
       "bufferPostId": "6b21807f0adf51207b529896",
       "postedAt": "2026-12-15T18:01:37.950Z"
+    },
+    "steam:4271470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4271470:permanent_free:1",
+      "store": "steam",
+      "productId": "4271470",
+      "generation": 1,
+      "title": "Cosmo Leap",
+      "storeUrl": "https://store.steampowered.com/app/4271470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T21:01:13.553Z",
+      "lastSeenAt": "2026-12-15T21:01:13.553Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free endless runner through a magical forest that glows at night. Jump, duck and strike as the speed rises, chain combos up to ×3, cross five biomes with their own music, beat daily challenges and climb the leaderboards.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T21:01:13.553Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cosmo Leap』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4271470/",
+        "attemptedAt": "2026-12-15T21:01:17.816Z",
+        "bufferPostId": "6b21aa9d18d2555c38257864",
+        "submittedAt": "2026-12-15T21:01:19.295Z",
+        "postedAt": "2026-12-15T21:01:19.295Z"
+      },
+      "bufferPostId": "6b21aa9d18d2555c38257864",
+      "postedAt": "2026-12-15T21:01:19.295Z"
+    },
+    "steam:4465520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4465520:permanent_free:1",
+      "store": "steam",
+      "productId": "4465520",
+      "generation": 1,
+      "title": "Gloom Hunters",
+      "storeUrl": "https://store.steampowered.com/app/4465520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T21:01:13.553Z",
+      "lastSeenAt": "2026-12-15T21:01:13.553Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Raid other players' bases in fast top-down action. Blast through walls, dodge mortars and traps, and smash the Core statue. Then build your own trap-filled base, join a clan for Clan Wars and unlock new weapons and skins from loot chests.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T21:01:13.553Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Gloom Hunters』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4465520/",
+        "attemptedAt": "2026-12-15T21:01:19.310Z",
+        "bufferPostId": "6b21aa9f1392dd0f2a7e03eb",
+        "submittedAt": "2026-12-15T21:01:20.584Z",
+        "postedAt": "2026-12-15T21:01:20.584Z"
+      },
+      "bufferPostId": "6b21aa9f1392dd0f2a7e03eb",
+      "postedAt": "2026-12-15T21:01:20.584Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T18:01:19.598Z",
+    "lastSuccessfulScanAt": "2026-12-15T21:01:13.553Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35669,6 +35737,7 @@
       "4256040": "2026-10-14T15:30:36.000Z",
       "4262460": "2026-11-06T06:01:16.414Z",
       "4268170": "2026-11-23T18:01:14.768Z",
+      "4271470": "2026-12-15T21:01:13.553Z",
       "4280590": "2026-12-04T18:01:12.815Z",
       "4288780": "2026-11-02T12:01:08.821Z",
       "4293670": "2026-11-21T00:01:10.448Z",
@@ -35715,6 +35784,7 @@
       "4450900": "2026-11-03T21:01:10.649Z",
       "4452480": "2026-11-03T06:01:07.148Z",
       "4463860": "2026-10-30T12:01:07.408Z",
+      "4465520": "2026-12-15T21:01:13.553Z",
       "4475300": "2026-11-16T06:01:09.607Z",
       "4475480": "2026-10-28T00:01:10.872Z",
       "4481760": "2026-10-29T09:01:05.116Z",
