@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49451498616",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T03:01:00.589Z",
+    "finishedAt": "2026-12-15T03:01:18.378Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49451498616"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 16,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5420420",
+      "title": "Indie Game Dev Handbook",
+      "storeUrl": "https://store.steampowered.com/app/5420420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420420/9c01d75a48e3da11bf48fabf4e7d63dddace9f8b/header.jpg?t=1797299972",
+      "officialDescription": "Want to make games or join the industry? Indie Game Dev Handbook by IndieLoop tests your knowledge with 3,000+ practical questions across 7 subjects, from programming and design to publishing and production. Find your blind spots and see how close you are to becoming a well-rounded game producer."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5595690",
+      "title": "万仙",
+      "storeUrl": "https://store.steampowered.com/app/5595690/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595690/fe83953ee927539b48754e364fdf3aa772c64de9/header.jpg?t=1797301859",
+      "officialDescription": "开局即挂机，招募弟子、炼丹炼器、闯秘境占世界——一款桌面修仙放置网游。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5420420:permanent_free:1",
+      "productId": "5420420",
+      "title": "Indie Game Dev Handbook",
+      "status": "sent",
+      "bufferPostId": "6b20ad7bde170f7913c6417c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5595690:permanent_free:1",
+      "productId": "5595690",
+      "title": "万仙",
+      "status": "sent",
+      "bufferPostId": "6b20ad7d48a3319c55132ccf"
+    }
+  ],
+  "errors": []
+}

@@ -4022,6 +4022,14 @@
     "steam:3450310:temporary_play": {
       "generation": 1,
       "activeCampaignId": "steam:3450310:temporary_play:1"
+    },
+    "steam:5420420:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5420420:permanent_free:1"
+    },
+    "steam:5595690:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5595690:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34926,7 +34934,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T00:01:15.356Z",
+      "lastSeenAt": "2026-12-15T03:01:09.713Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -34968,11 +34976,71 @@
       },
       "bufferPostId": "6b20593095f1294aacda9185",
       "postedAt": "2026-12-14T21:01:38.149Z"
+    },
+    "steam:5420420:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5420420:permanent_free:1",
+      "store": "steam",
+      "productId": "5420420",
+      "generation": 1,
+      "title": "Indie Game Dev Handbook",
+      "storeUrl": "https://store.steampowered.com/app/5420420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T03:01:09.713Z",
+      "lastSeenAt": "2026-12-15T03:01:09.713Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Want to make games or join the industry? Indie Game Dev Handbook by IndieLoop tests your knowledge with 3,000+ practical questions across 7 subjects, from programming and design to publishing and production. Find your blind spots and see how close you are to becoming a well-rounded game producer.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T03:01:09.713Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Indie Game Dev Handbook』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5420420/",
+        "attemptedAt": "2026-12-15T03:01:15.650Z",
+        "bufferPostId": "6b20ad7bde170f7913c6417c",
+        "submittedAt": "2026-12-15T03:01:17.044Z",
+        "postedAt": "2026-12-15T03:01:17.044Z"
+      },
+      "bufferPostId": "6b20ad7bde170f7913c6417c",
+      "postedAt": "2026-12-15T03:01:17.044Z"
+    },
+    "steam:5595690:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5595690:permanent_free:1",
+      "store": "steam",
+      "productId": "5595690",
+      "generation": 1,
+      "title": "万仙",
+      "storeUrl": "https://store.steampowered.com/app/5595690/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T03:01:09.713Z",
+      "lastSeenAt": "2026-12-15T03:01:09.713Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "开局即挂机，招募弟子、炼丹炼器、闯秘境占世界——一款桌面修仙放置网游。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T03:01:09.713Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『万仙』\n✨ いつでも無料でプレイ\n\n开局即挂机，招募弟子、炼丹炼器、闯秘境占世界——一款桌面修仙放置网游。\n\nhttps://store.steampowered.com/app/5595690/",
+        "attemptedAt": "2026-12-15T03:01:17.054Z",
+        "bufferPostId": "6b20ad7d48a3319c55132ccf",
+        "submittedAt": "2026-12-15T03:01:18.359Z",
+        "postedAt": "2026-12-15T03:01:18.360Z"
+      },
+      "bufferPostId": "6b20ad7d48a3319c55132ccf",
+      "postedAt": "2026-12-15T03:01:18.360Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T00:01:15.356Z",
+    "lastSuccessfulScanAt": "2026-12-15T03:01:09.713Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35875,6 +35943,7 @@
       "5416440": "2026-11-04T03:01:08.084Z",
       "5418360": "2026-11-13T18:01:06.687Z",
       "5420230": "2026-11-28T03:01:15.269Z",
+      "5420420": "2026-12-15T03:01:09.713Z",
       "5421960": "2026-11-14T12:01:04.545Z",
       "5422900": "2026-11-20T15:01:27.184Z",
       "5423320": "2026-11-14T03:01:11.349Z",
@@ -36045,6 +36114,7 @@
       "5590730": "2026-11-30T09:01:06.492Z",
       "5591420": "2026-11-27T18:01:15.297Z",
       "5591670": "2026-12-11T21:01:12.494Z",
+      "5595690": "2026-12-15T03:01:09.713Z",
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
       "5603700": "2026-12-08T09:01:20.123Z",
