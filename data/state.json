@@ -4038,6 +4038,14 @@
     "steam:5694330:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5694330:permanent_free:1"
+    },
+    "steam:3163460:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3163460:permanent_free:1"
+    },
+    "steam:4942830:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4942830:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34942,7 +34950,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T06:01:19.492Z",
+      "lastSeenAt": "2026-12-15T09:01:29.478Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35104,11 +35112,71 @@
       },
       "bufferPostId": "6b20d7b6dc6fd2a39f3ea300",
       "postedAt": "2026-12-15T06:01:27.492Z"
+    },
+    "steam:3163460:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3163460:permanent_free:1",
+      "store": "steam",
+      "productId": "3163460",
+      "generation": 1,
+      "title": "The Waiting Game",
+      "storeUrl": "https://store.steampowered.com/app/3163460/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T09:01:29.478Z",
+      "lastSeenAt": "2026-12-15T09:01:29.478Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "With This Game, You Can Wait!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T09:01:29.478Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Waiting Game』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3163460/",
+        "attemptedAt": "2026-12-15T09:01:36.321Z",
+        "bufferPostId": "6b2101f0f522ee6c21c651ce",
+        "submittedAt": "2026-12-15T09:01:37.692Z",
+        "postedAt": "2026-12-15T09:01:37.692Z"
+      },
+      "bufferPostId": "6b2101f0f522ee6c21c651ce",
+      "postedAt": "2026-12-15T09:01:37.692Z"
+    },
+    "steam:4942830:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4942830:permanent_free:1",
+      "store": "steam",
+      "productId": "4942830",
+      "generation": 1,
+      "title": "Golfever",
+      "storeUrl": "https://store.steampowered.com/app/4942830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T09:01:29.478Z",
+      "lastSeenAt": "2026-12-15T09:01:29.478Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "コースを自分で作れるピクセルアートのミニゴルフ。エディターでホールを作り、ワンクリックでテストして共有し、最大8人の友達とオンラインでプレイ。毎日新しいデイリーレベルにも挑戦できます。基本プレイ無料。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T09:01:29.478Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Golfever』\n✨ いつでも無料でプレイ\n\nコースを自分で作れるピクセルアートのミニゴルフ。エディターでホールを作り、ワンクリックでテストして共有し、最大8人の友達とオンラインでプレイ。毎日新しいデイリーレベルにも挑戦できます。基…\n\nhttps://store.steampowered.com/app/4942830/",
+        "attemptedAt": "2026-12-15T09:01:37.713Z",
+        "bufferPostId": "6b2101f1f522ee6c21c651d0",
+        "submittedAt": "2026-12-15T09:01:39.055Z",
+        "postedAt": "2026-12-15T09:01:39.055Z"
+      },
+      "bufferPostId": "6b2101f1f522ee6c21c651d0",
+      "postedAt": "2026-12-15T09:01:39.055Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T06:01:19.492Z",
+    "lastSuccessfulScanAt": "2026-12-15T09:01:29.478Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35181,6 +35249,7 @@
       "3120010": "2026-10-30T03:01:09.846Z",
       "3138080": "2026-10-25T09:01:01.104Z",
       "3148090": "2026-11-24T12:01:05.527Z",
+      "3163460": "2026-12-15T09:01:29.478Z",
       "3199110": "2026-10-30T21:01:07.872Z",
       "3242050": "2026-11-27T21:01:06.735Z",
       "3249730": "2026-11-18T00:01:16.673Z",
@@ -35520,6 +35589,7 @@
       "4938300": "2026-11-06T06:01:16.414Z",
       "4940260": "2026-11-16T06:01:09.607Z",
       "4941580": "2026-10-14T15:30:36.000Z",
+      "4942830": "2026-12-15T09:01:29.478Z",
       "4944360": "2026-10-14T15:30:36.000Z",
       "4946250": "2026-11-02T21:01:11.825Z",
       "4946530": "2026-11-21T12:01:09.209Z",
