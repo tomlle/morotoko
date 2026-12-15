@@ -4062,6 +4062,14 @@
     "steam:5652260:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5652260:permanent_free:1"
+    },
+    "steam:5484380:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5484380:permanent_free:1"
+    },
+    "steam:5472740:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5472740:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34966,7 +34974,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T12:01:18.785Z",
+      "lastSeenAt": "2026-12-15T15:01:32.841Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35308,11 +35316,71 @@
       },
       "bufferPostId": "6b212c1bc4522cd6ff050675",
       "postedAt": "2026-12-15T12:01:32.574Z"
+    },
+    "steam:5484380:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5484380:permanent_free:1",
+      "store": "steam",
+      "productId": "5484380",
+      "generation": 1,
+      "title": "The Park Keeper - First Days",
+      "storeUrl": "https://store.steampowered.com/app/5484380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T15:01:32.841Z",
+      "lastSeenAt": "2026-12-15T15:01:32.841Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "人々のそっくりさんが現れる国立公園で、レンジャーとして働こう。来園者をチェックし、森を探索し、奇妙な住人たちを助けよう。コピーはオリジナルより優れているかもしれない。だが、それだけで本人に取って代わる権利があるのだろうか？",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T15:01:32.841Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Park Keeper - First Days』\n✨ いつでも無料でプレイ\n\n人々のそっくりさんが現れる国立公園で、レンジャーとして働こう。来園者をチェックし、森を探索し、奇妙な住人たちを助けよう。コピーはオリジナルより優れているかもしれない。…\n\nhttps://store.steampowered.com/app/5484380/",
+        "attemptedAt": "2026-12-15T15:01:44.977Z",
+        "bufferPostId": "6b21565d78173da2d33c6f87",
+        "submittedAt": "2026-12-15T15:01:54.150Z",
+        "postedAt": "2026-12-15T15:01:54.150Z"
+      },
+      "bufferPostId": "6b21565d78173da2d33c6f87",
+      "postedAt": "2026-12-15T15:01:54.150Z"
+    },
+    "steam:5472740:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5472740:permanent_free:1",
+      "store": "steam",
+      "productId": "5472740",
+      "generation": 1,
+      "title": "Me vs. You",
+      "storeUrl": "https://store.steampowered.com/app/5472740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T15:01:32.841Z",
+      "lastSeenAt": "2026-12-15T15:01:32.841Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A classic Match3 reworked into a 1v1 PVP RPG Battlegame",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T15:01:32.841Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Me vs. You』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5472740/",
+        "attemptedAt": "2026-12-15T15:01:54.164Z",
+        "bufferPostId": "6b215662505406223655a844",
+        "submittedAt": "2026-12-15T15:01:55.973Z",
+        "postedAt": "2026-12-15T15:01:55.973Z"
+      },
+      "bufferPostId": "6b215662505406223655a844",
+      "postedAt": "2026-12-15T15:01:55.973Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T12:01:18.785Z",
+    "lastSuccessfulScanAt": "2026-12-15T15:01:32.841Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36275,6 +36343,7 @@
       "5469630": "2026-12-05T00:01:10.984Z",
       "5470510": "2026-12-03T06:01:12.067Z",
       "5471210": "2026-11-20T06:01:06.206Z",
+      "5472740": "2026-12-15T15:01:32.841Z",
       "5472990": "2026-11-19T18:01:18.855Z",
       "5473010": "2026-11-06T06:01:16.414Z",
       "5473030": "2026-12-03T15:01:19.874Z",
@@ -36292,6 +36361,7 @@
       "5479850": "2026-11-12T18:01:08.650Z",
       "5481150": "2026-12-07T21:01:03.431Z",
       "5482550": "2026-12-11T00:01:14.911Z",
+      "5484380": "2026-12-15T15:01:32.841Z",
       "5485060": "2026-11-13T15:01:22.449Z",
       "5485410": "2026-11-18T15:01:17.672Z",
       "5486310": "2026-11-06T12:01:14.375Z",
