@@ -4030,6 +4030,14 @@
     "steam:5595690:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5595690:permanent_free:1"
+    },
+    "steam:5031770:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5031770:permanent_free:1"
+    },
+    "steam:5694330:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5694330:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34934,7 +34942,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T03:01:09.713Z",
+      "lastSeenAt": "2026-12-15T06:01:19.492Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35036,11 +35044,71 @@
       },
       "bufferPostId": "6b20ad7d48a3319c55132ccf",
       "postedAt": "2026-12-15T03:01:18.360Z"
+    },
+    "steam:5031770:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5031770:permanent_free:1",
+      "store": "steam",
+      "productId": "5031770",
+      "generation": 1,
+      "title": "Project: Deimos",
+      "storeUrl": "https://store.steampowered.com/app/5031770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T06:01:19.492Z",
+      "lastSeenAt": "2026-12-15T06:01:19.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Crash landing on an alien planet, you must use your knowledge as a Biologist to navigate the strange fauna and evade dangerous predators. Salvage whatever you can and find your way out in this First Person Survival Horror game. Be wary: you may not be the only thing that survived the crash...",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T06:01:19.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Project: Deimos』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5031770/",
+        "attemptedAt": "2026-12-15T06:01:24.182Z",
+        "bufferPostId": "6b20d7b4a5cb3e7f610800f0",
+        "submittedAt": "2026-12-15T06:01:26.042Z",
+        "postedAt": "2026-12-15T06:01:26.042Z"
+      },
+      "bufferPostId": "6b20d7b4a5cb3e7f610800f0",
+      "postedAt": "2026-12-15T06:01:26.042Z"
+    },
+    "steam:5694330:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5694330:permanent_free:1",
+      "store": "steam",
+      "productId": "5694330",
+      "generation": 1,
+      "title": "Gensokyo Desktop Parade",
+      "storeUrl": "https://store.steampowered.com/app/5694330/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T06:01:19.492Z",
+      "lastSeenAt": "2026-12-15T06:01:19.492Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "タスクバーのすぐ上に透明に浮かべておく、デスクトップ常駐型の放置RPG。幻想郷の少女たちが画面の下を飛びながら妖精の編隊と弾幕を交わし、博麗神社の賽銭箱スロットは自動で回り続けます。ステージのボスを倒すと、その少女が仲間に！お仕事中も、動画を見ている間も、ほかのゲームで遊んでいる間も、小さなパレードは続きます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T06:01:19.492Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Gensokyo Desktop Parade』\n✨ いつでも無料でプレイ\n\nタスクバーのすぐ上に透明に浮かべておく、デスクトップ常駐型の放置RPG。幻想郷の少女たちが画面の下を飛びながら妖精の編隊と弾幕を交わし、博麗神社の賽銭箱スロットは自動で回り続…\n\nhttps://store.steampowered.com/app/5694330/",
+        "attemptedAt": "2026-12-15T06:01:26.063Z",
+        "bufferPostId": "6b20d7b6dc6fd2a39f3ea300",
+        "submittedAt": "2026-12-15T06:01:27.492Z",
+        "postedAt": "2026-12-15T06:01:27.492Z"
+      },
+      "bufferPostId": "6b20d7b6dc6fd2a39f3ea300",
+      "postedAt": "2026-12-15T06:01:27.492Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T03:01:09.713Z",
+    "lastSuccessfulScanAt": "2026-12-15T06:01:19.492Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35518,6 +35586,7 @@
       "5022160": "2026-12-03T15:01:19.874Z",
       "5023780": "2026-10-14T15:30:36.000Z",
       "5027890": "2026-11-18T00:01:16.673Z",
+      "5031770": "2026-12-15T06:01:19.492Z",
       "5032040": "2026-11-21T06:01:07.566Z",
       "5033020": "2026-11-19T06:01:04.315Z",
       "5033230": "2026-11-06T06:01:16.414Z",
@@ -36134,7 +36203,8 @@
       "5633640": "2026-12-14T12:01:12.216Z",
       "5639130": "2026-12-11T12:01:15.400Z",
       "5641770": "2026-12-14T12:01:12.216Z",
-      "5641980": "2026-12-14T21:01:22.143Z"
+      "5641980": "2026-12-14T21:01:22.143Z",
+      "5694330": "2026-12-15T06:01:19.492Z"
     }
   }
 }

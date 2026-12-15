@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49475632679",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T06:01:11.279Z",
+    "finishedAt": "2026-12-15T06:01:27.515Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49475632679"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 16,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5031770",
+      "title": "Project: Deimos",
+      "storeUrl": "https://store.steampowered.com/app/5031770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5031770/97ccf3ef62a4aadd80f2dd3929cd412f3185eb1a/header.jpg?t=1797304765",
+      "officialDescription": "Crash landing on an alien planet, you must use your knowledge as a Biologist to navigate the strange fauna and evade dangerous predators. Salvage whatever you can and find your way out in this First Person Survival Horror game. Be wary: you may not be the only thing that survived the crash..."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5694330",
+      "title": "Gensokyo Desktop Parade",
+      "storeUrl": "https://store.steampowered.com/app/5694330/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5694330/730dc3f480b4cac3047931cda403f4e0758d38e4/header_japanese.jpg?t=1797305028",
+      "officialDescription": "タスクバーのすぐ上に透明に浮かべておく、デスクトップ常駐型の放置RPG。幻想郷の少女たちが画面の下を飛びながら妖精の編隊と弾幕を交わし、博麗神社の賽銭箱スロットは自動で回り続けます。ステージのボスを倒すと、その少女が仲間に！お仕事中も、動画を見ている間も、ほかのゲームで遊んでいる間も、小さなパレードは続きます。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5031770:permanent_free:1",
+      "productId": "5031770",
+      "title": "Project: Deimos",
+      "status": "sent",
+      "bufferPostId": "6b20d7b4a5cb3e7f610800f0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5694330:permanent_free:1",
+      "productId": "5694330",
+      "title": "Gensokyo Desktop Parade",
+      "status": "sent",
+      "bufferPostId": "6b20d7b6dc6fd2a39f3ea300"
+    }
+  ],
+  "errors": []
+}
