@@ -4070,6 +4070,18 @@
     "steam:5472740:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5472740:permanent_free:1"
+    },
+    "steam:5628690:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5628690:permanent_free:1"
+    },
+    "steam:5439210:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5439210:permanent_free:1"
+    },
+    "steam:5256110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5256110:permanent_free:1"
     }
   },
   "campaigns": {
@@ -34974,7 +34986,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-15T15:01:32.841Z",
+      "lastSeenAt": "2026-12-15T18:01:19.598Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35376,11 +35388,101 @@
       },
       "bufferPostId": "6b215662505406223655a844",
       "postedAt": "2026-12-15T15:01:55.973Z"
+    },
+    "steam:5628690:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5628690:permanent_free:1",
+      "store": "steam",
+      "productId": "5628690",
+      "generation": 1,
+      "title": "SHARDFALL",
+      "storeUrl": "https://store.steampowered.com/app/5628690/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T18:01:19.598Z",
+      "lastSeenAt": "2026-12-15T18:01:19.598Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "SHARDFALL is a real base-building real-time strategy game. Build your base, harvest Shard crystals, and lead the Aegis Coalition or the Veil to victory. Campaign and skirmish are free, run offline and show no ads. Play ranked online duels, join clans and climb the leagues.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T18:01:19.598Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『SHARDFALL』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5628690/",
+        "attemptedAt": "2026-12-15T18:01:27.533Z",
+        "bufferPostId": "6b2180790adf51207b528ecf",
+        "submittedAt": "2026-12-15T18:01:31.208Z",
+        "postedAt": "2026-12-15T18:01:31.208Z"
+      },
+      "bufferPostId": "6b2180790adf51207b528ecf",
+      "postedAt": "2026-12-15T18:01:31.208Z"
+    },
+    "steam:5439210:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5439210:permanent_free:1",
+      "store": "steam",
+      "productId": "5439210",
+      "generation": 1,
+      "title": "Awesome Captcha",
+      "storeUrl": "https://store.steampowered.com/app/5439210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T18:01:19.598Z",
+      "lastSeenAt": "2026-12-15T18:01:19.598Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "An incremental roguelike about a captcha operator. 25 captcha types, a story told in corporate chat, bots, cookies and a security service that counts every mistake.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T18:01:19.598Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Awesome Captcha』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5439210/",
+        "attemptedAt": "2026-12-15T18:01:31.220Z",
+        "bufferPostId": "6b21807c3630d3a886e20a73",
+        "submittedAt": "2026-12-15T18:01:33.940Z",
+        "postedAt": "2026-12-15T18:01:33.940Z"
+      },
+      "bufferPostId": "6b21807c3630d3a886e20a73",
+      "postedAt": "2026-12-15T18:01:33.940Z"
+    },
+    "steam:5256110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5256110:permanent_free:1",
+      "store": "steam",
+      "productId": "5256110",
+      "generation": 1,
+      "title": "Shepherd's Keep",
+      "storeUrl": "https://store.steampowered.com/app/5256110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-15T18:01:19.598Z",
+      "lastSeenAt": "2026-12-15T18:01:19.598Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "This is an action-survival based 2D video game in which the Shepherd (the player) has to defend the sheep (the npc) from the wolves (the enemies).",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-15T18:01:19.598Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Shepherd's Keep』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5256110/",
+        "attemptedAt": "2026-12-15T18:01:33.952Z",
+        "bufferPostId": "6b21807f0adf51207b529896",
+        "submittedAt": "2026-12-15T18:01:37.950Z",
+        "postedAt": "2026-12-15T18:01:37.950Z"
+      },
+      "bufferPostId": "6b21807f0adf51207b529896",
+      "postedAt": "2026-12-15T18:01:37.950Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-15T15:01:32.841Z",
+    "lastSuccessfulScanAt": "2026-12-15T18:01:19.598Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36071,6 +36173,7 @@
       "5254090": "2026-10-23T18:01:08.113Z",
       "5255210": "2026-11-17T06:01:08.190Z",
       "5255280": "2026-10-14T15:30:36.000Z",
+      "5256110": "2026-12-15T18:01:19.598Z",
       "5256250": "2026-10-28T18:01:10.127Z",
       "5256600": "2026-11-21T12:01:09.209Z",
       "5256770": "2026-10-16T15:01:11.993Z",
@@ -36309,6 +36412,7 @@
       "5437650": "2026-11-10T18:01:39.865Z",
       "5437770": "2026-11-28T09:01:08.784Z",
       "5438380": "2026-11-22T09:01:12.161Z",
+      "5439210": "2026-12-15T18:01:19.598Z",
       "5442520": "2026-11-03T21:01:10.649Z",
       "5442940": "2026-11-24T00:01:09.151Z",
       "5444230": "2026-12-01T03:01:09.694Z",
@@ -36477,6 +36581,7 @@
       "5620620": "2026-12-04T21:01:06.366Z",
       "5623830": "2026-12-14T09:01:14.915Z",
       "5625200": "2026-12-13T21:01:10.672Z",
+      "5628690": "2026-12-15T18:01:19.598Z",
       "5629150": "2026-12-09T18:01:10.471Z",
       "5633100": "2026-12-14T03:01:10.005Z",
       "5633640": "2026-12-14T12:01:12.216Z",
