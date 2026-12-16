@@ -4162,6 +4162,18 @@
     "steam:5649750:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5649750:permanent_free:1"
+    },
+    "steam:5711870:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5711870:permanent_free:1"
+    },
+    "steam:5601240:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5601240:permanent_free:1"
+    },
+    "steam:2453200:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2453200:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35066,7 +35078,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-16T15:01:11.616Z",
+      "lastSeenAt": "2026-12-16T18:01:23.096Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -36158,11 +36170,101 @@
       },
       "bufferPostId": "6b22a7cd744d71b5eb872536",
       "postedAt": "2026-12-16T15:01:34.522Z"
+    },
+    "steam:5711870:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5711870:permanent_free:1",
+      "store": "steam",
+      "productId": "5711870",
+      "generation": 1,
+      "title": "Fear Not: Christmas Night",
+      "storeUrl": "https://store.steampowered.com/app/5711870/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T18:01:23.096Z",
+      "lastSeenAt": "2026-12-16T18:01:23.096Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Someone watched you all through the last day of school. Then a stranger knocked on your door. Then a black car pulled up beside you on the road. A short first-person horror game about a boy who wonders what Christmas is really about. Every choice can be your last.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T18:01:23.096Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Fear Not: Christmas Night』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5711870/",
+        "attemptedAt": "2026-12-16T18:01:31.431Z",
+        "bufferPostId": "6b22d1fb83c7d51021076028",
+        "submittedAt": "2026-12-16T18:01:33.193Z",
+        "postedAt": "2026-12-16T18:01:33.193Z"
+      },
+      "bufferPostId": "6b22d1fb83c7d51021076028",
+      "postedAt": "2026-12-16T18:01:33.193Z"
+    },
+    "steam:5601240:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5601240:permanent_free:1",
+      "store": "steam",
+      "productId": "5601240",
+      "generation": 1,
+      "title": "OVERSPRAY",
+      "storeUrl": "https://store.steampowered.com/app/5601240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T18:01:23.096Z",
+      "lastSeenAt": "2026-12-16T18:01:23.096Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "OVERSPRAY は基本プレイ無料の 4 対 4 タクティカルペイントボールシューター。毎ラウンド装備を買い、マップ中央のひとつのフラッグを奪い合おう。誰も死なない――全員びしょ濡れになるだけ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T18:01:23.096Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『OVERSPRAY』\n✨ いつでも無料でプレイ\n\nOVERSPRAY は基本プレイ無料の 4 対 4 タクティカルペイントボールシューター。毎ラウンド装備を買い、マップ中央のひとつのフラッグを奪い合おう。誰も死なない――全員びしょ濡れになるだけ。\n\nhttps://store.steampowered.com/app/5601240/",
+        "attemptedAt": "2026-12-16T18:01:33.205Z",
+        "bufferPostId": "6b22d200d90576e0312cc6ec",
+        "submittedAt": "2026-12-16T18:01:39.492Z",
+        "postedAt": "2026-12-16T18:01:39.492Z"
+      },
+      "bufferPostId": "6b22d200d90576e0312cc6ec",
+      "postedAt": "2026-12-16T18:01:39.492Z"
+    },
+    "steam:2453200:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2453200:permanent_free:1",
+      "store": "steam",
+      "productId": "2453200",
+      "generation": 1,
+      "title": "Metalstorm",
+      "storeUrl": "https://store.steampowered.com/app/2453200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T18:01:23.096Z",
+      "lastSeenAt": "2026-12-16T18:01:23.096Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "究極のチーム参加型マルチプレイヤー空戦ゲーム『Metalstorm』へようこそ！今すぐ完全無料ゲームに飛び込もう。友だちとチームを組んで世界中のプレイヤーと5対5の空中戦に参戦しよう。世界で最も先進的で伝説的なジェット機を収集しアップグレードして、大空を支配せよ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T18:01:23.096Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Metalstorm』\n✨ いつでも無料でプレイ\n\n究極のチーム参加型マルチプレイヤー空戦ゲーム『Metalstorm』へようこそ！今すぐ完全無料ゲームに飛び込もう。友だちとチームを組んで世界中のプレイヤーと5対5の空中戦に参戦しよう。世界で最も先…\n\nhttps://store.steampowered.com/app/2453200/",
+        "attemptedAt": "2026-12-16T18:01:39.515Z",
+        "bufferPostId": "6b22d20383c7d510210764a8",
+        "submittedAt": "2026-12-16T18:01:40.886Z",
+        "postedAt": "2026-12-16T18:01:40.886Z"
+      },
+      "bufferPostId": "6b22d20383c7d510210764a8",
+      "postedAt": "2026-12-16T18:01:40.886Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-16T15:01:11.616Z",
+    "lastSuccessfulScanAt": "2026-12-16T18:01:23.096Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36201,6 +36303,7 @@
       "2365370": "2026-11-14T12:01:04.545Z",
       "2415210": "2026-11-16T18:01:09.149Z",
       "2415710": "2026-10-30T12:01:07.408Z",
+      "2453200": "2026-12-16T18:01:23.096Z",
       "2460020": "2026-11-06T06:01:16.414Z",
       "2488560": "2026-10-22T21:01:15.937Z",
       "2551970": "2026-10-26T18:01:07.648Z",
@@ -37266,6 +37369,7 @@
       "5595690": "2026-12-15T03:01:09.713Z",
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
+      "5601240": "2026-12-16T18:01:23.096Z",
       "5603700": "2026-12-08T09:01:20.123Z",
       "5604040": "2026-12-09T00:01:11.021Z",
       "5604850": "2026-12-11T00:01:14.911Z",
@@ -37289,7 +37393,8 @@
       "5644150": "2026-12-16T12:01:22.403Z",
       "5649750": "2026-12-16T15:01:11.616Z",
       "5652260": "2026-12-15T12:01:18.785Z",
-      "5694330": "2026-12-15T06:01:19.492Z"
+      "5694330": "2026-12-15T06:01:19.492Z",
+      "5711870": "2026-12-16T18:01:23.096Z"
     }
   }
 }

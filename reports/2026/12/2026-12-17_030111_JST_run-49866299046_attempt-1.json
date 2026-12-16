@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49866299046",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T18:01:11.143Z",
+    "finishedAt": "2026-12-16T18:01:40.916Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49866299046"
+  },
+  "detection": {
+    "searched": 163,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5711870",
+      "title": "Fear Not: Christmas Night",
+      "storeUrl": "https://store.steampowered.com/app/5711870/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711870/bc48f6586d83398501831b8c70e6e434f708a837/header.jpg?t=1797440431",
+      "officialDescription": "Someone watched you all through the last day of school. Then a stranger knocked on your door. Then a black car pulled up beside you on the road. A short first-person horror game about a boy who wonders what Christmas is really about. Every choice can be your last."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5601240",
+      "title": "OVERSPRAY",
+      "storeUrl": "https://store.steampowered.com/app/5601240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601240/39e24a672442ba4908eb7ddb063d81c9b2700558/header.jpg?t=1797437861",
+      "officialDescription": "OVERSPRAY は基本プレイ無料の 4 対 4 タクティカルペイントボールシューター。毎ラウンド装備を買い、マップ中央のひとつのフラッグを奪い合おう。誰も死なない――全員びしょ濡れになるだけ。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2453200",
+      "title": "Metalstorm",
+      "storeUrl": "https://store.steampowered.com/app/2453200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2453200/96277d314a4fe2f2a0cb65d9c7790ba5bfe24a99/header.jpg?t=1797437414",
+      "officialDescription": "究極のチーム参加型マルチプレイヤー空戦ゲーム『Metalstorm』へようこそ！今すぐ完全無料ゲームに飛び込もう。友だちとチームを組んで世界中のプレイヤーと5対5の空中戦に参戦しよう。世界で最も先進的で伝説的なジェット機を収集しアップグレードして、大空を支配せよ。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5711870:permanent_free:1",
+      "productId": "5711870",
+      "title": "Fear Not: Christmas Night",
+      "status": "sent",
+      "bufferPostId": "6b22d1fb83c7d51021076028"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5601240:permanent_free:1",
+      "productId": "5601240",
+      "title": "OVERSPRAY",
+      "status": "sent",
+      "bufferPostId": "6b22d200d90576e0312cc6ec"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2453200:permanent_free:1",
+      "productId": "2453200",
+      "title": "Metalstorm",
+      "status": "sent",
+      "bufferPostId": "6b22d20383c7d510210764a8"
+    }
+  ],
+  "errors": []
+}
