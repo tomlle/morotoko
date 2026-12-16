@@ -4174,6 +4174,10 @@
     "steam:2453200:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2453200:permanent_free:1"
+    },
+    "steam:5538800:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5538800:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35078,7 +35082,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-16T18:01:23.096Z",
+      "lastSeenAt": "2026-12-16T21:01:20.459Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -36260,11 +36264,41 @@
       },
       "bufferPostId": "6b22d20383c7d510210764a8",
       "postedAt": "2026-12-16T18:01:40.886Z"
+    },
+    "steam:5538800:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5538800:permanent_free:1",
+      "store": "steam",
+      "productId": "5538800",
+      "generation": 1,
+      "title": "Sword Finger R",
+      "storeUrl": "https://store.steampowered.com/app/5538800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T21:01:20.459Z",
+      "lastSeenAt": "2026-12-16T21:01:20.459Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "初心者から上級者まで楽しめるタイピングRPG！！練習ソフトにあらず！！打鍵が攻撃・防御・報酬につながる！！（マニュアル不要。プレイ時間：1時間程度）対応キーボード配列：日本語（JIS）配列・英語（US）配列のみ。[F11]フルスクリーン",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T21:01:20.459Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Sword Finger R』\n✨ いつでも無料でプレイ\n\n初心者から上級者まで楽しめるタイピングRPG！！練習ソフトにあらず！！打鍵が攻撃・防御・報酬につながる！！（マニュアル不要。プレイ時間：1時間程度）対応キーボード配列：日本語（JIS）配…\n\nhttps://store.steampowered.com/app/5538800/",
+        "attemptedAt": "2026-12-16T21:01:26.548Z",
+        "bufferPostId": "6b22fc27b96b6459f8752bb4",
+        "submittedAt": "2026-12-16T21:01:29.172Z",
+        "postedAt": "2026-12-16T21:01:29.172Z"
+      },
+      "bufferPostId": "6b22fc27b96b6459f8752bb4",
+      "postedAt": "2026-12-16T21:01:29.172Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-16T18:01:23.096Z",
+    "lastSuccessfulScanAt": "2026-12-16T21:01:20.459Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -37321,6 +37355,7 @@
       "5536390": "2026-11-30T18:01:12.690Z",
       "5538030": "2026-12-16T09:01:14.778Z",
       "5538620": "2026-12-11T18:01:16.184Z",
+      "5538800": "2026-12-16T21:01:20.459Z",
       "5540250": "2026-12-02T03:01:08.723Z",
       "5541800": "2026-11-17T09:01:05.156Z",
       "5546650": "2026-12-16T06:01:13.817Z",
