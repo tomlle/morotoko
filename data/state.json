@@ -4142,6 +4142,18 @@
     "steam:5538030:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5538030:permanent_free:1"
+    },
+    "steam:5644150:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5644150:permanent_free:1"
+    },
+    "steam:5515410:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5515410:permanent_free:1"
+    },
+    "steam:3466250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3466250:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35046,7 +35058,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-16T09:01:14.778Z",
+      "lastSeenAt": "2026-12-16T12:01:22.403Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35988,11 +36000,101 @@
       },
       "bufferPostId": "6b22535f3f3ab6712131c8a3",
       "postedAt": "2026-12-16T09:01:20.743Z"
+    },
+    "steam:5644150:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5644150:permanent_free:1",
+      "store": "steam",
+      "productId": "5644150",
+      "generation": 1,
+      "title": "Silent Incursion",
+      "storeUrl": "https://store.steampowered.com/app/5644150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T12:01:22.403Z",
+      "lastSeenAt": "2026-12-16T12:01:22.403Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Take command of up to four snipers in an extensive campaign to dismantle a hostile drone network. Analyze enemy defenses, prioritize targets, and time your strikes — careful planning and quick reactions determine each mission's outcome.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T12:01:22.403Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Silent Incursion』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5644150/",
+        "attemptedAt": "2026-12-16T12:01:30.598Z",
+        "bufferPostId": "6b227d9fb0e87a7d3af876eb",
+        "submittedAt": "2026-12-16T12:01:41.857Z",
+        "postedAt": "2026-12-16T12:01:41.857Z"
+      },
+      "bufferPostId": "6b227d9fb0e87a7d3af876eb",
+      "postedAt": "2026-12-16T12:01:41.857Z"
+    },
+    "steam:5515410:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5515410:permanent_free:1",
+      "store": "steam",
+      "productId": "5515410",
+      "generation": 1,
+      "title": "Untorra",
+      "storeUrl": "https://store.steampowered.com/app/5515410/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T12:01:22.403Z",
+      "lastSeenAt": "2026-12-16T12:01:22.403Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Can you traverse the sands of time and remain intact?",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T12:01:22.403Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Untorra』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5515410/",
+        "attemptedAt": "2026-12-16T12:01:41.869Z",
+        "bufferPostId": "6b227da641a6a8b0dcff3c88",
+        "submittedAt": "2026-12-16T12:01:43.800Z",
+        "postedAt": "2026-12-16T12:01:43.800Z"
+      },
+      "bufferPostId": "6b227da641a6a8b0dcff3c88",
+      "postedAt": "2026-12-16T12:01:43.800Z"
+    },
+    "steam:3466250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3466250:permanent_free:1",
+      "store": "steam",
+      "productId": "3466250",
+      "generation": 1,
+      "title": "Kings Of Gold",
+      "storeUrl": "https://store.steampowered.com/app/3466250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T12:01:22.403Z",
+      "lastSeenAt": "2026-12-16T12:01:22.403Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A turn-based card game where players drag and drop cards to combine them in alternating colors and descending order. Features online multiplayer and leaderboards. Two additional game Kings of Air and Kings Of Fish",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T12:01:22.403Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Kings Of Gold』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3466250/",
+        "attemptedAt": "2026-12-16T12:01:43.814Z",
+        "bufferPostId": "6b227da849baafa0cb89ea90",
+        "submittedAt": "2026-12-16T12:01:45.488Z",
+        "postedAt": "2026-12-16T12:01:45.488Z"
+      },
+      "bufferPostId": "6b227da849baafa0cb89ea90",
+      "postedAt": "2026-12-16T12:01:45.488Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-16T09:01:14.778Z",
+    "lastSuccessfulScanAt": "2026-12-16T12:01:22.403Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36086,6 +36188,7 @@
       "3456950": "2026-11-26T12:01:06.959Z",
       "3463440": "2026-11-28T12:01:05.137Z",
       "3466220": "2026-10-29T09:01:05.116Z",
+      "3466250": "2026-12-16T12:01:22.403Z",
       "3484110": "2026-11-03T06:01:07.148Z",
       "3513130": "2026-11-30T18:01:12.690Z",
       "3517360": "2026-11-20T12:01:11.705Z",
@@ -37020,6 +37123,7 @@
       "5514130": "2026-11-26T18:01:03.997Z",
       "5514200": "2026-12-08T00:01:06.659Z",
       "5515070": "2026-11-24T12:01:05.527Z",
+      "5515410": "2026-12-16T12:01:22.403Z",
       "5515850": "2026-11-16T18:01:09.149Z",
       "5516180": "2026-11-18T00:01:16.673Z",
       "5517900": "2026-11-23T21:01:10.377Z",
@@ -37113,6 +37217,7 @@
       "5639130": "2026-12-11T12:01:15.400Z",
       "5641770": "2026-12-14T12:01:12.216Z",
       "5641980": "2026-12-14T21:01:22.143Z",
+      "5644150": "2026-12-16T12:01:22.403Z",
       "5652260": "2026-12-15T12:01:18.785Z",
       "5694330": "2026-12-15T06:01:19.492Z"
     }

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49791599455",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T12:01:13.880Z",
+    "finishedAt": "2026-12-16T12:01:45.519Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49791599455"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 16,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5644150",
+      "title": "Silent Incursion",
+      "storeUrl": "https://store.steampowered.com/app/5644150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644150/da936caf088f5a06ed931fbe137fdea512fead23/header.jpg?t=1797417039",
+      "officialDescription": "Take command of up to four snipers in an extensive campaign to dismantle a hostile drone network. Analyze enemy defenses, prioritize targets, and time your strikes — careful planning and quick reactions determine each mission's outcome."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5515410",
+      "title": "Untorra",
+      "storeUrl": "https://store.steampowered.com/app/5515410/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515410/4dd6d2078acb1f0ada04fbb306674d98ec615fb9/header.jpg?t=1797417921",
+      "officialDescription": "Can you traverse the sands of time and remain intact?"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3466250",
+      "title": "Kings Of Gold",
+      "storeUrl": "https://store.steampowered.com/app/3466250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3466250/030ac3502e2ceac90513d6c754d3a8e4b7ba13d4/header.jpg?t=1797326774",
+      "officialDescription": "A turn-based card game where players drag and drop cards to combine them in alternating colors and descending order. Features online multiplayer and leaderboards. Two additional game Kings of Air and Kings Of Fish"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5644150:permanent_free:1",
+      "productId": "5644150",
+      "title": "Silent Incursion",
+      "status": "sent",
+      "bufferPostId": "6b227d9fb0e87a7d3af876eb"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5515410:permanent_free:1",
+      "productId": "5515410",
+      "title": "Untorra",
+      "status": "sent",
+      "bufferPostId": "6b227da641a6a8b0dcff3c88"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3466250:permanent_free:1",
+      "productId": "3466250",
+      "title": "Kings Of Gold",
+      "status": "sent",
+      "bufferPostId": "6b227da849baafa0cb89ea90"
+    }
+  ],
+  "errors": []
+}
