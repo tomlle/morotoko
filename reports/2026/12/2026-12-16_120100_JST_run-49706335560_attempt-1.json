@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49706335560",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T03:01:00.185Z",
+    "finishedAt": "2026-12-16T03:01:18.088Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49706335560"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 17,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2876020",
+      "title": "The Rite",
+      "storeUrl": "https://store.steampowered.com/app/2876020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2876020/7383e4238659e8bd468be2dc12871874620d1aef/header.jpg?t=1797387142",
+      "officialDescription": "The Rite is a first-person psychological horror experience where you must navigate a corrupted house, solving puzzles and shifting between reality and memories to uncover the truth behind a tragic death."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5366310",
+      "title": "Spoilage",
+      "storeUrl": "https://store.steampowered.com/app/5366310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5366310/b862db9f06d43997e676debeebedc9db01c1bcee/header.jpg?t=1797380645",
+      "officialDescription": "Spend the end of days serving a bizarre cast of customers and investigating which of your patrons are infected with spoilage in this apocalyptic cooking simulator. Dish up meals, upgrade your kitchen, and maintain one of the last standing restaurants in the city of Verehn."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5450820",
+      "title": "だんご軍団",
+      "storeUrl": "https://store.steampowered.com/app/5450820/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450820/3c7f905f9019ba41eb93a650bd6207adea56c0c1/header_japanese.jpg?t=1797341140",
+      "officialDescription": "『だんご軍団』は、8つの部隊で最後の1隊を競うオートバトラー。毎回変わる顔ぶれから団子を仲間に迎え、装備と配置を工夫して戦いに挑みます。"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2876020:permanent_free:1",
+      "productId": "2876020",
+      "title": "The Rite",
+      "status": "sent",
+      "bufferPostId": "6b21fefaff6a692064660dab"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5366310:permanent_free:1",
+      "productId": "5366310",
+      "title": "Spoilage",
+      "status": "sent",
+      "bufferPostId": "6b21fefb3926306790399cf9"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5450820:permanent_free:1",
+      "productId": "5450820",
+      "title": "だんご軍団",
+      "status": "sent",
+      "bufferPostId": "6b21fefcff6a6920646611b5"
+    }
+  ],
+  "errors": []
+}

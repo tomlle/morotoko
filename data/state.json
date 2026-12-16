@@ -4110,6 +4110,18 @@
     "steam:3566470:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3566470:permanent_free:1"
+    },
+    "steam:2876020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2876020:permanent_free:1"
+    },
+    "steam:5366310:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5366310:permanent_free:1"
+    },
+    "steam:5450820:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5450820:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35014,7 +35026,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-16T00:01:15.201Z",
+      "lastSeenAt": "2026-12-16T03:01:09.916Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35716,11 +35728,101 @@
       },
       "bufferPostId": "6b21d4d696e59724dcbd5b74",
       "postedAt": "2026-12-16T00:01:28.158Z"
+    },
+    "steam:2876020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2876020:permanent_free:1",
+      "store": "steam",
+      "productId": "2876020",
+      "generation": 1,
+      "title": "The Rite",
+      "storeUrl": "https://store.steampowered.com/app/2876020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T03:01:09.916Z",
+      "lastSeenAt": "2026-12-16T03:01:09.916Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The Rite is a first-person psychological horror experience where you must navigate a corrupted house, solving puzzles and shifting between reality and memories to uncover the truth behind a tragic death.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T03:01:09.916Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Rite』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2876020/",
+        "attemptedAt": "2026-12-16T03:01:14.076Z",
+        "bufferPostId": "6b21fefaff6a692064660dab",
+        "submittedAt": "2026-12-16T03:01:15.454Z",
+        "postedAt": "2026-12-16T03:01:15.454Z"
+      },
+      "bufferPostId": "6b21fefaff6a692064660dab",
+      "postedAt": "2026-12-16T03:01:15.454Z"
+    },
+    "steam:5366310:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5366310:permanent_free:1",
+      "store": "steam",
+      "productId": "5366310",
+      "generation": 1,
+      "title": "Spoilage",
+      "storeUrl": "https://store.steampowered.com/app/5366310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T03:01:09.916Z",
+      "lastSeenAt": "2026-12-16T03:01:09.916Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Spend the end of days serving a bizarre cast of customers and investigating which of your patrons are infected with spoilage in this apocalyptic cooking simulator. Dish up meals, upgrade your kitchen, and maintain one of the last standing restaurants in the city of Verehn.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T03:01:09.916Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Spoilage』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5366310/",
+        "attemptedAt": "2026-12-16T03:01:15.464Z",
+        "bufferPostId": "6b21fefb3926306790399cf9",
+        "submittedAt": "2026-12-16T03:01:16.751Z",
+        "postedAt": "2026-12-16T03:01:16.751Z"
+      },
+      "bufferPostId": "6b21fefb3926306790399cf9",
+      "postedAt": "2026-12-16T03:01:16.751Z"
+    },
+    "steam:5450820:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5450820:permanent_free:1",
+      "store": "steam",
+      "productId": "5450820",
+      "generation": 1,
+      "title": "だんご軍団",
+      "storeUrl": "https://store.steampowered.com/app/5450820/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T03:01:09.916Z",
+      "lastSeenAt": "2026-12-16T03:01:09.916Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『だんご軍団』は、8つの部隊で最後の1隊を競うオートバトラー。毎回変わる顔ぶれから団子を仲間に迎え、装備と配置を工夫して戦いに挑みます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T03:01:09.916Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『だんご軍団』\n✨ いつでも無料でプレイ\n\n『だんご軍団』は、8つの部隊で最後の1隊を競うオートバトラー。毎回変わる顔ぶれから団子を仲間に迎え、装備と配置を工夫して戦いに挑みます。\n\nhttps://store.steampowered.com/app/5450820/",
+        "attemptedAt": "2026-12-16T03:01:16.760Z",
+        "bufferPostId": "6b21fefcff6a6920646611b5",
+        "submittedAt": "2026-12-16T03:01:18.070Z",
+        "postedAt": "2026-12-16T03:01:18.070Z"
+      },
+      "bufferPostId": "6b21fefcff6a6920646611b5",
+      "postedAt": "2026-12-16T03:01:18.070Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-16T00:01:15.201Z",
+    "lastSuccessfulScanAt": "2026-12-16T03:01:09.916Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -35776,6 +35878,7 @@
       "2859480": "2026-12-07T06:01:09.953Z",
       "2863700": "2026-12-08T12:01:10.405Z",
       "2865190": "2026-12-03T15:01:19.874Z",
+      "2876020": "2026-12-16T03:01:09.916Z",
       "2902720": "2026-10-14T15:30:36.000Z",
       "2906990": "2026-10-23T12:01:18.754Z",
       "2919410": "2026-11-20T21:01:15.221Z",
@@ -36559,6 +36662,7 @@
       "5365450": "2026-10-24T03:00:59.931Z",
       "5365780": "2026-10-23T00:01:04.971Z",
       "5366290": "2026-11-18T12:01:09.615Z",
+      "5366310": "2026-12-16T03:01:09.916Z",
       "5366850": "2026-11-19T21:01:06.896Z",
       "5367090": "2026-11-01T12:01:00.497Z",
       "5367650": "2026-10-27T09:01:03.509Z",
@@ -36668,6 +36772,7 @@
       "5448310": "2026-11-27T18:01:15.297Z",
       "5449680": "2026-11-18T15:01:17.672Z",
       "5450430": "2026-11-12T00:01:14.122Z",
+      "5450820": "2026-12-16T03:01:09.916Z",
       "5451420": "2026-11-17T06:01:08.190Z",
       "5454640": "2026-11-20T18:01:12.152Z",
       "5454740": "2026-11-15T18:01:15.376Z",
