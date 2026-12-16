@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49731097535",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T06:01:08.117Z",
+    "finishedAt": "2026-12-16T06:01:24.135Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49731097535"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 17,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5067810",
+      "title": "FrogPop",
+      "storeUrl": "https://store.steampowered.com/app/5067810/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067810/c3de6565d449130db62773c00b34abb72edf9c44/header.jpg?t=1797395549",
+      "officialDescription": "FrogPopは、割るほどバブルが小さく分裂していく、テンポの速いピクセルアートのアーケード・ローグライト。舌でバブルを割り、コンボをつなぎ、パワーバグとレリックで毎回違う戦い方を楽しもう。激しさを増す全20ウェーブを突破し、個性豊かなボスに挑め！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5476160",
+      "title": "Kitty Killshot",
+      "storeUrl": "https://store.steampowered.com/app/5476160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476160/9e67551677651a0882628f49b5971bb870e31d2b/header.jpg?t=1797391566",
+      "officialDescription": "A Survival FPS where you scavenge broken pottery fragments to craft new pots while fending off kitties determined to smash your fragile pots. Once crafted, your precious pots need to be extracted out of the warehouse and safely delivered."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5546650",
+      "title": "Battles of Helaman",
+      "storeUrl": "https://store.steampowered.com/app/5546650/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546650/e63f17d2fd2a11bdc60753d5566ed50ce8236c66/header.jpg?t=1797392577",
+      "officialDescription": "Command the Nephites or Lamanites in Battles of Helaman, a turn-based strategy wargame inspired by the Book of Mormon. Fight across hex-based battlefields using tactical cards, terrain, and distinctive Faith or Wickedness abilities to gain the advantage."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5067810:permanent_free:1",
+      "productId": "5067810",
+      "title": "FrogPop",
+      "status": "sent",
+      "bufferPostId": "6b2229301052e0dcc41e5056"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5476160:permanent_free:1",
+      "productId": "5476160",
+      "title": "Kitty Killshot",
+      "status": "sent",
+      "bufferPostId": "6b22293115fab30c3c5ca21b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5546650:permanent_free:1",
+      "productId": "5546650",
+      "title": "Battles of Helaman",
+      "status": "sent",
+      "bufferPostId": "6b222932ff6a69206471ed3f"
+    }
+  ],
+  "errors": []
+}

@@ -4122,6 +4122,18 @@
     "steam:5450820:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5450820:permanent_free:1"
+    },
+    "steam:5067810:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5067810:permanent_free:1"
+    },
+    "steam:5476160:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5476160:permanent_free:1"
+    },
+    "steam:5546650:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5546650:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35026,7 +35038,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-16T03:01:09.916Z",
+      "lastSeenAt": "2026-12-16T06:01:13.817Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35818,11 +35830,101 @@
       },
       "bufferPostId": "6b21fefcff6a6920646611b5",
       "postedAt": "2026-12-16T03:01:18.070Z"
+    },
+    "steam:5067810:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5067810:permanent_free:1",
+      "store": "steam",
+      "productId": "5067810",
+      "generation": 1,
+      "title": "FrogPop",
+      "storeUrl": "https://store.steampowered.com/app/5067810/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T06:01:13.817Z",
+      "lastSeenAt": "2026-12-16T06:01:13.817Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "FrogPopは、割るほどバブルが小さく分裂していく、テンポの速いピクセルアートのアーケード・ローグライト。舌でバブルを割り、コンボをつなぎ、パワーバグとレリックで毎回違う戦い方を楽しもう。激しさを増す全20ウェーブを突破し、個性豊かなボスに挑め！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T06:01:13.817Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『FrogPop』\n✨ いつでも無料でプレイ\n\nFrogPopは、割るほどバブルが小さく分裂していく、テンポの速いピクセルアートのアーケード・ローグライト。舌でバブルを割り、コンボをつなぎ、パワーバグとレリックで毎回違う戦い方を楽しもう。激し…\n\nhttps://store.steampowered.com/app/5067810/",
+        "attemptedAt": "2026-12-16T06:01:20.018Z",
+        "bufferPostId": "6b2229301052e0dcc41e5056",
+        "submittedAt": "2026-12-16T06:01:21.517Z",
+        "postedAt": "2026-12-16T06:01:21.517Z"
+      },
+      "bufferPostId": "6b2229301052e0dcc41e5056",
+      "postedAt": "2026-12-16T06:01:21.517Z"
+    },
+    "steam:5476160:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5476160:permanent_free:1",
+      "store": "steam",
+      "productId": "5476160",
+      "generation": 1,
+      "title": "Kitty Killshot",
+      "storeUrl": "https://store.steampowered.com/app/5476160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T06:01:13.817Z",
+      "lastSeenAt": "2026-12-16T06:01:13.817Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A Survival FPS where you scavenge broken pottery fragments to craft new pots while fending off kitties determined to smash your fragile pots. Once crafted, your precious pots need to be extracted out of the warehouse and safely delivered.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T06:01:13.817Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Kitty Killshot』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5476160/",
+        "attemptedAt": "2026-12-16T06:01:21.532Z",
+        "bufferPostId": "6b22293115fab30c3c5ca21b",
+        "submittedAt": "2026-12-16T06:01:22.796Z",
+        "postedAt": "2026-12-16T06:01:22.796Z"
+      },
+      "bufferPostId": "6b22293115fab30c3c5ca21b",
+      "postedAt": "2026-12-16T06:01:22.796Z"
+    },
+    "steam:5546650:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5546650:permanent_free:1",
+      "store": "steam",
+      "productId": "5546650",
+      "generation": 1,
+      "title": "Battles of Helaman",
+      "storeUrl": "https://store.steampowered.com/app/5546650/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T06:01:13.817Z",
+      "lastSeenAt": "2026-12-16T06:01:13.817Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Command the Nephites or Lamanites in Battles of Helaman, a turn-based strategy wargame inspired by the Book of Mormon. Fight across hex-based battlefields using tactical cards, terrain, and distinctive Faith or Wickedness abilities to gain the advantage.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T06:01:13.817Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Battles of Helaman』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5546650/",
+        "attemptedAt": "2026-12-16T06:01:22.811Z",
+        "bufferPostId": "6b222932ff6a69206471ed3f",
+        "submittedAt": "2026-12-16T06:01:24.104Z",
+        "postedAt": "2026-12-16T06:01:24.104Z"
+      },
+      "bufferPostId": "6b222932ff6a69206471ed3f",
+      "postedAt": "2026-12-16T06:01:24.104Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-16T03:01:09.916Z",
+    "lastSuccessfulScanAt": "2026-12-16T06:01:13.817Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36339,6 +36441,7 @@
       "5062730": "2026-11-03T09:01:07.048Z",
       "5064010": "2026-11-03T12:01:08.952Z",
       "5065190": "2026-11-06T06:01:16.414Z",
+      "5067810": "2026-12-16T06:01:13.817Z",
       "5068630": "2026-11-20T09:01:08.183Z",
       "5069620": "2026-12-05T12:01:03.919Z",
       "5070720": "2026-11-26T00:01:11.247Z",
@@ -36802,6 +36905,7 @@
       "5473320": "2026-11-14T18:01:03.320Z",
       "5475670": "2026-11-27T21:01:06.735Z",
       "5475820": "2026-12-02T09:01:07.153Z",
+      "5476160": "2026-12-16T06:01:13.817Z",
       "5476310": "2026-12-07T09:01:09.035Z",
       "5476640": "2026-11-11T21:01:10.292Z",
       "5476940": "2026-12-04T03:01:12.493Z",
@@ -36873,6 +36977,7 @@
       "5538620": "2026-12-11T18:01:16.184Z",
       "5540250": "2026-12-02T03:01:08.723Z",
       "5541800": "2026-11-17T09:01:05.156Z",
+      "5546650": "2026-12-16T06:01:13.817Z",
       "5547370": "2026-11-30T09:01:06.492Z",
       "5549620": "2026-12-01T09:01:16.360Z",
       "5550900": "2026-12-11T12:01:15.400Z",
