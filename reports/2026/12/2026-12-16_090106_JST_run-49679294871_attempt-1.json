@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49679294871",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T00:01:06.281Z",
+    "finishedAt": "2026-12-16T00:01:28.205Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49679294871"
+  },
+  "detection": {
+    "searched": 163,
+    "candidates": 19,
+    "verified": 6,
+    "newPromotions": 5,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5589330",
+      "title": "Dokimon Frontier",
+      "storeUrl": "https://store.steampowered.com/app/5589330/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589330/1b41431f9dfa6e9ee483b5b9ef694a2e2e6e50cf/header.jpg?t=1797378359",
+      "officialDescription": "初めての無料Dokimon体験：モンスターテイミング・ローグライク！最大100体のDokimonを発見し、レアアイテムを見つけ、レンジャースキルツリーからキャラクタークラスをアンロックしよう。レベルアップして、心ゆくまでバトルしよう！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5639120",
+      "title": "Kuzark Online",
+      "storeUrl": "https://store.steampowered.com/app/5639120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5639120/f1c2ddada04042a839e927bcd4372e71430c27d6/header.jpg?t=1797357693",
+      "officialDescription": "Human or Monster? Kuzark Online is a free-to-play 3D PvP MMORPG about the ancient war of two races. Pick one of four classes, upgrade your gear to +8, hunt with parties of up to eight and fight for your race on the Kirgin Plain."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3330230",
+      "title": "AI Learning Simulator",
+      "storeUrl": "https://store.steampowered.com/app/3330230/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3330230/1380a848f999a667415019661b6412e91aa344a8/header.jpg?t=1797295304",
+      "officialDescription": "無料のAI学習実験室。動物の身体を設計し、ニューラルネットワークが世代を重ねて動き方を探す過程を観察しましょう。入力・制御・評価が行動をどう形づくるのかを体験し、学習結果を保存・比較・共有できます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5405620",
+      "title": "Terminal Outbreak",
+      "storeUrl": "https://store.steampowered.com/app/5405620/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405620/0bf26f447f4139f9a9488dd393200398775d58b2/header.jpg?t=1797262543",
+      "officialDescription": "Fight escalating zombie hordes in a brutal top-down survival shooter. Restore power, build defenses, unlock devastating weapons, and battle mutated bosses. Push for one more round or call for extraction—and survive long enough to get out."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3566470",
+      "title": "better.game",
+      "storeUrl": "https://store.steampowered.com/app/3566470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3566470/de287304ef80e2f81c2fed3cd50fc46f168ba052/header.jpg?t=1797265232",
+      "officialDescription": "A game without lag, ping advantage, or cheaters. Client-side customizable, see and hear whatever you like. Moving spherical zone. Build, fight, or just go to zone. Jetpack, glide, grapple, ascend, teleport or drive across the map. Lose, view an instant replay, then reboot and get back in the fight."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5589330:permanent_free:1",
+      "productId": "5589330",
+      "title": "Dokimon Frontier",
+      "status": "sent",
+      "bufferPostId": "6b21d4d0cb7ccd9377a0e63b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5639120:permanent_free:1",
+      "productId": "5639120",
+      "title": "Kuzark Online",
+      "status": "sent",
+      "bufferPostId": "6b21d4d2cb7ccd9377a0e63c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3330230:permanent_free:1",
+      "productId": "3330230",
+      "title": "AI Learning Simulator",
+      "status": "sent",
+      "bufferPostId": "6b21d4d3fd8f7c921cd9141e"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5405620:permanent_free:1",
+      "productId": "5405620",
+      "title": "Terminal Outbreak",
+      "status": "sent",
+      "bufferPostId": "6b21d4d547f497f3276241ba"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3566470:permanent_free:1",
+      "productId": "3566470",
+      "title": "better.game",
+      "status": "sent",
+      "bufferPostId": "6b21d4d696e59724dcbd5b74"
+    }
+  ],
+  "errors": []
+}
