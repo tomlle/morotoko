@@ -4154,6 +4154,14 @@
     "steam:3466250:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3466250:permanent_free:1"
+    },
+    "steam:2560840:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2560840:permanent_free:1"
+    },
+    "steam:5649750:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5649750:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35058,7 +35066,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-16T12:01:22.403Z",
+      "lastSeenAt": "2026-12-16T15:01:11.616Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -36090,11 +36098,71 @@
       },
       "bufferPostId": "6b227da849baafa0cb89ea90",
       "postedAt": "2026-12-16T12:01:45.488Z"
+    },
+    "steam:2560840:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2560840:permanent_free:1",
+      "store": "steam",
+      "productId": "2560840",
+      "generation": 1,
+      "title": "Steel Aces",
+      "storeUrl": "https://store.steampowered.com/app/2560840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T15:01:11.616Z",
+      "lastSeenAt": "2026-12-16T15:01:11.616Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The free-to-play tank MMO where skill wins, not spending. Fight battles with historically authentic vehicles, realistic line-of-sight combat and component-based damage. No pay-to-win.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T15:01:11.616Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Steel Aces』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2560840/",
+        "attemptedAt": "2026-12-16T15:01:28.438Z",
+        "bufferPostId": "6b22a7c9e832d417b82b1ff3",
+        "submittedAt": "2026-12-16T15:01:32.730Z",
+        "postedAt": "2026-12-16T15:01:32.730Z"
+      },
+      "bufferPostId": "6b22a7c9e832d417b82b1ff3",
+      "postedAt": "2026-12-16T15:01:32.730Z"
+    },
+    "steam:5649750:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5649750:permanent_free:1",
+      "store": "steam",
+      "productId": "5649750",
+      "generation": 1,
+      "title": "Necropolis",
+      "storeUrl": "https://store.steampowered.com/app/5649750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-16T15:01:11.616Z",
+      "lastSeenAt": "2026-12-16T15:01:11.616Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The dead do not rest beneath the camp. Choose one of five heroes, descend a dungeon with no bottom floor, and take what you can from what lies down there. A free dark fantasy action RPG, alone or online with friends.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-16T15:01:11.616Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Necropolis』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5649750/",
+        "attemptedAt": "2026-12-16T15:01:32.740Z",
+        "bufferPostId": "6b22a7cd744d71b5eb872536",
+        "submittedAt": "2026-12-16T15:01:34.522Z",
+        "postedAt": "2026-12-16T15:01:34.522Z"
+      },
+      "bufferPostId": "6b22a7cd744d71b5eb872536",
+      "postedAt": "2026-12-16T15:01:34.522Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-16T12:01:22.403Z",
+    "lastSuccessfulScanAt": "2026-12-16T15:01:11.616Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36136,6 +36204,7 @@
       "2460020": "2026-11-06T06:01:16.414Z",
       "2488560": "2026-10-22T21:01:15.937Z",
       "2551970": "2026-10-26T18:01:07.648Z",
+      "2560840": "2026-12-16T15:01:11.616Z",
       "2582880": "2026-10-21T12:01:06.252Z",
       "2622100": "2026-10-28T03:01:23.689Z",
       "2658840": "2026-12-14T21:01:22.143Z",
@@ -37218,6 +37287,7 @@
       "5641770": "2026-12-14T12:01:12.216Z",
       "5641980": "2026-12-14T21:01:22.143Z",
       "5644150": "2026-12-16T12:01:22.403Z",
+      "5649750": "2026-12-16T15:01:11.616Z",
       "5652260": "2026-12-15T12:01:18.785Z",
       "5694330": "2026-12-15T06:01:19.492Z"
     }

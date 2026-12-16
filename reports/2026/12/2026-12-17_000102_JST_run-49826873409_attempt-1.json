@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49826873409",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T15:01:02.468Z",
+    "finishedAt": "2026-12-16T15:01:34.541Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49826873409"
+  },
+  "detection": {
+    "searched": 163,
+    "candidates": 16,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2560840",
+      "title": "Steel Aces",
+      "storeUrl": "https://store.steampowered.com/app/2560840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2560840/header.jpg?t=1797433193",
+      "officialDescription": "The free-to-play tank MMO where skill wins, not spending. Fight battles with historically authentic vehicles, realistic line-of-sight combat and component-based damage. No pay-to-win."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5649750",
+      "title": "Necropolis",
+      "storeUrl": "https://store.steampowered.com/app/5649750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649750/f8d26cb030e422ec2261daecced3c41d0ebf5bd2/header.jpg?t=1797426681",
+      "officialDescription": "The dead do not rest beneath the camp. Choose one of five heroes, descend a dungeon with no bottom floor, and take what you can from what lies down there. A free dark fantasy action RPG, alone or online with friends."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2560840:permanent_free:1",
+      "productId": "2560840",
+      "title": "Steel Aces",
+      "status": "sent",
+      "bufferPostId": "6b22a7c9e832d417b82b1ff3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5649750:permanent_free:1",
+      "productId": "5649750",
+      "title": "Necropolis",
+      "status": "sent",
+      "bufferPostId": "6b22a7cd744d71b5eb872536"
+    }
+  ],
+  "errors": []
+}
