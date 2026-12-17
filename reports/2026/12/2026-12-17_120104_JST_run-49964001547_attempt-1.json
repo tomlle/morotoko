@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49964001547",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-17T03:01:04.455Z",
+    "finishedAt": "2026-12-17T03:01:24.688Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49964001547"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 17,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5461490",
+      "title": "Grey Staithe",
+      "storeUrl": "https://store.steampowered.com/app/5461490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5461490/7ff1399bb5ad7982a8a93b32ecadb7bf5f75aa62/header.jpg?t=1797467517",
+      "officialDescription": "Grey Staithe is a retro point-and-click puzzle game with cult-themed flair. Explore the environments, use the items you find, uncover the secrets buried here, and complete the commissioned task."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2903610",
+      "title": "BloxFun",
+      "storeUrl": "https://store.steampowered.com/app/2903610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2903610/5f050076975f8a206d282024c9ea07b5fb090122/header.jpg?t=1797465983",
+      "officialDescription": "In Lightus, you are a traveler with no \"past,\" embarking on an adventure across a vast world. Collect various magical creatures, challenge powerful enemies, and collaborate with other players to craft, cook, farm, rebuild the world, and create your own home to enjoy your dream life."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2864660",
+      "title": "CoreVR",
+      "storeUrl": "https://store.steampowered.com/app/2864660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2864660/ea7da8ed9dbf699120b99535e1a8a724c5b53307/header.jpg?t=1797413567",
+      "officialDescription": "Welcome to CoreVR! The new Social VR experience for you and your friends. Explore community-created worlds, use custom avatars, and create your own content with Unity. Enjoy VR and desktop mode and endless fun."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5518110",
+      "title": "신체 미용사의 기이한 일상",
+      "storeUrl": "https://store.steampowered.com/app/5518110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518110/9f11dc97af0571c493d69556b6f6e4b9ffb6bc48/header.jpg?t=1797383991",
+      "officialDescription": "Bizarre and brutal events unfold at a secluded hair salon. Experience a story-driven blend of gore, black comedy, and crime across 12 chapters, with approximately 4 hours of playtime. Available in Korean only."
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5461490:permanent_free:1",
+      "productId": "5461490",
+      "title": "Grey Staithe",
+      "status": "sent",
+      "bufferPostId": "6b23507edf101201b0cb419d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2903610:permanent_free:1",
+      "productId": "2903610",
+      "title": "BloxFun",
+      "status": "sent",
+      "bufferPostId": "6b2350804de1011d29f16dda"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2864660:permanent_free:1",
+      "productId": "2864660",
+      "title": "CoreVR",
+      "status": "sent",
+      "bufferPostId": "6b235081f2e4ce8c6e56e114"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5518110:permanent_free:1",
+      "productId": "5518110",
+      "title": "신체 미용사의 기이한 일상",
+      "status": "sent",
+      "bufferPostId": "6b2350837f34d5a51fcf48ca"
+    }
+  ],
+  "errors": []
+}

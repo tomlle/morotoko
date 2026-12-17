@@ -4182,6 +4182,22 @@
     "steam:2613480:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2613480:permanent_free:1"
+    },
+    "steam:5461490:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5461490:permanent_free:1"
+    },
+    "steam:2903610:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2903610:permanent_free:1"
+    },
+    "steam:2864660:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2864660:permanent_free:1"
+    },
+    "steam:5518110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5518110:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35086,7 +35102,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-17T00:01:20.419Z",
+      "lastSeenAt": "2026-12-17T03:01:12.649Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -36328,11 +36344,131 @@
       },
       "bufferPostId": "6b232655ee13432a3399b7ae",
       "postedAt": "2026-12-17T00:01:26.692Z"
+    },
+    "steam:5461490:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5461490:permanent_free:1",
+      "store": "steam",
+      "productId": "5461490",
+      "generation": 1,
+      "title": "Grey Staithe",
+      "storeUrl": "https://store.steampowered.com/app/5461490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T03:01:12.649Z",
+      "lastSeenAt": "2026-12-17T03:01:12.649Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Grey Staithe is a retro point-and-click puzzle game with cult-themed flair. Explore the environments, use the items you find, uncover the secrets buried here, and complete the commissioned task.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T03:01:12.649Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Grey Staithe』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5461490/",
+        "attemptedAt": "2026-12-17T03:01:17.968Z",
+        "bufferPostId": "6b23507edf101201b0cb419d",
+        "submittedAt": "2026-12-17T03:01:20.098Z",
+        "postedAt": "2026-12-17T03:01:20.098Z"
+      },
+      "bufferPostId": "6b23507edf101201b0cb419d",
+      "postedAt": "2026-12-17T03:01:20.098Z"
+    },
+    "steam:2903610:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2903610:permanent_free:1",
+      "store": "steam",
+      "productId": "2903610",
+      "generation": 1,
+      "title": "BloxFun",
+      "storeUrl": "https://store.steampowered.com/app/2903610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T03:01:12.649Z",
+      "lastSeenAt": "2026-12-17T03:01:12.649Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "In Lightus, you are a traveler with no \"past,\" embarking on an adventure across a vast world. Collect various magical creatures, challenge powerful enemies, and collaborate with other players to craft, cook, farm, rebuild the world, and create your own home to enjoy your dream life.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T03:01:12.649Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『BloxFun』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2903610/",
+        "attemptedAt": "2026-12-17T03:01:20.111Z",
+        "bufferPostId": "6b2350804de1011d29f16dda",
+        "submittedAt": "2026-12-17T03:01:21.629Z",
+        "postedAt": "2026-12-17T03:01:21.629Z"
+      },
+      "bufferPostId": "6b2350804de1011d29f16dda",
+      "postedAt": "2026-12-17T03:01:21.629Z"
+    },
+    "steam:2864660:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2864660:permanent_free:1",
+      "store": "steam",
+      "productId": "2864660",
+      "generation": 1,
+      "title": "CoreVR",
+      "storeUrl": "https://store.steampowered.com/app/2864660/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T03:01:12.649Z",
+      "lastSeenAt": "2026-12-17T03:01:12.649Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Welcome to CoreVR! The new Social VR experience for you and your friends. Explore community-created worlds, use custom avatars, and create your own content with Unity. Enjoy VR and desktop mode and endless fun.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T03:01:12.649Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『CoreVR』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2864660/",
+        "attemptedAt": "2026-12-17T03:01:21.641Z",
+        "bufferPostId": "6b235081f2e4ce8c6e56e114",
+        "submittedAt": "2026-12-17T03:01:23.192Z",
+        "postedAt": "2026-12-17T03:01:23.192Z"
+      },
+      "bufferPostId": "6b235081f2e4ce8c6e56e114",
+      "postedAt": "2026-12-17T03:01:23.192Z"
+    },
+    "steam:5518110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5518110:permanent_free:1",
+      "store": "steam",
+      "productId": "5518110",
+      "generation": 1,
+      "title": "신체 미용사의 기이한 일상",
+      "storeUrl": "https://store.steampowered.com/app/5518110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T03:01:12.649Z",
+      "lastSeenAt": "2026-12-17T03:01:12.649Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Bizarre and brutal events unfold at a secluded hair salon. Experience a story-driven blend of gore, black comedy, and crime across 12 chapters, with approximately 4 hours of playtime. Available in Korean only.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T03:01:12.649Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『신체 미용사의 기이한 일상』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5518110/",
+        "attemptedAt": "2026-12-17T03:01:23.205Z",
+        "bufferPostId": "6b2350837f34d5a51fcf48ca",
+        "submittedAt": "2026-12-17T03:01:24.663Z",
+        "postedAt": "2026-12-17T03:01:24.663Z"
+      },
+      "bufferPostId": "6b2350837f34d5a51fcf48ca",
+      "postedAt": "2026-12-17T03:01:24.663Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T00:01:20.419Z",
+    "lastSuccessfulScanAt": "2026-12-17T03:01:12.649Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36390,9 +36526,11 @@
       "2772070": "2026-11-14T21:01:09.395Z",
       "2859480": "2026-12-07T06:01:09.953Z",
       "2863700": "2026-12-08T12:01:10.405Z",
+      "2864660": "2026-12-17T03:01:12.649Z",
       "2865190": "2026-12-03T15:01:19.874Z",
       "2876020": "2026-12-16T03:01:09.916Z",
       "2902720": "2026-10-14T15:30:36.000Z",
+      "2903610": "2026-12-17T03:01:12.649Z",
       "2906990": "2026-10-23T12:01:18.754Z",
       "2919410": "2026-11-20T21:01:15.221Z",
       "2920710": "2026-11-16T03:01:14.549Z",
@@ -37296,6 +37434,7 @@
       "5456600": "2026-11-08T03:01:05.662Z",
       "5458530": "2026-12-12T03:01:20.660Z",
       "5459270": "2026-11-11T21:01:10.292Z",
+      "5461490": "2026-12-17T03:01:12.649Z",
       "5462800": "2026-11-06T09:01:10.595Z",
       "5463830": "2026-11-13T15:01:22.449Z",
       "5464210": "2026-11-11T12:01:11.916Z",
@@ -37369,6 +37508,7 @@
       "5516180": "2026-11-18T00:01:16.673Z",
       "5517900": "2026-11-23T21:01:10.377Z",
       "5518020": "2026-11-18T03:01:11.268Z",
+      "5518110": "2026-12-17T03:01:12.649Z",
       "5518570": "2026-11-26T21:01:02.600Z",
       "5519910": "2026-12-14T03:01:10.005Z",
       "5520310": "2026-11-18T03:01:11.268Z",
