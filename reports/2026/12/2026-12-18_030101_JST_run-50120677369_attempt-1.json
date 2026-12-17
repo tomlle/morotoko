@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50120677369",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-17T18:01:01.312Z",
+    "finishedAt": "2026-12-17T18:01:29.525Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50120677369"
+  },
+  "detection": {
+    "searched": 113,
+    "candidates": 17,
+    "verified": 4,
+    "newPromotions": 4,
+    "knownPromotions": 0,
+    "excluded": 13,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3393780",
+      "title": "Paintball Madness",
+      "storeUrl": "https://store.steampowered.com/app/3393780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393780/f69207ec0c4432483e1c0ba18a7c08a5225da193/header.jpg?t=1797525566",
+      "officialDescription": "Open Beta. Fast paintball with friends: Free-for-All, Capture the Flag, or Team Deathmatch. Unfinished public beta — features and matchmaking may change."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4014180",
+      "title": "Car Rental Simulator: Prologue - Early Days",
+      "storeUrl": "https://store.steampowered.com/app/4014180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4014180/24173df3ca508566aa54e9e63ab13dd3985fcdc5/header.jpg?t=1797523913",
+      "officialDescription": "Free introduction to the full Car Rental Simulator game puts you behind the desk of a small-town rental office in Winston Springs. Manage customers, grow your fleet, and deal with surprises along the way"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5562740",
+      "title": "lexiclix",
+      "storeUrl": "https://store.steampowered.com/app/5562740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562740/64dfff61d303c14487e5d43f568e2ab7595952ef/header.jpg?t=1797520528",
+      "officialDescription": "mouse based word puzzle game"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5441470",
+      "title": "Tapatoki",
+      "storeUrl": "https://store.steampowered.com/app/5441470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441470/87995bd0264b5d32866a9207691e7d34c1a9241f/header.jpg?t=1797448368",
+      "officialDescription": "A blind multiplayer arena. Your rivals are invisible - you hunt them by sound: a heartbeat that quickens as they close in, placed around you in binaural 3D. Moving keeps you hidden, aiming exposes you. One shot: a hit kills, a miss gives you away."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3393780:permanent_free:1",
+      "productId": "3393780",
+      "title": "Paintball Madness",
+      "status": "sent",
+      "bufferPostId": "6b242371937afc8f808f2ac3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4014180:permanent_free:1",
+      "productId": "4014180",
+      "title": "Car Rental Simulator: Prologue - Early Days",
+      "status": "sent",
+      "bufferPostId": "6b2423735a85e6ebc5a1928e"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5562740:permanent_free:1",
+      "productId": "5562740",
+      "title": "lexiclix",
+      "status": "sent",
+      "bufferPostId": "6b24237632d659f7249efa97"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5441470:permanent_free:1",
+      "productId": "5441470",
+      "title": "Tapatoki",
+      "status": "sent",
+      "bufferPostId": "6b242378b39652c37ae447e7"
+    }
+  ],
+  "errors": []
+}

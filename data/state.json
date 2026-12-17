@@ -4210,6 +4210,22 @@
     "steam:5063020:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5063020:permanent_free:1"
+    },
+    "steam:3393780:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3393780:permanent_free:1"
+    },
+    "steam:4014180:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4014180:permanent_free:1"
+    },
+    "steam:5562740:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5562740:permanent_free:1"
+    },
+    "steam:5441470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5441470:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35116,7 +35132,7 @@
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
       "lastSeenAt": "2026-12-17T15:01:13.589Z",
       "active": true,
-      "consecutiveMisses": 0,
+      "consecutiveMisses": 1,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
@@ -36578,11 +36594,131 @@
       },
       "bufferPostId": "6b23a4e355f1532d230a539d",
       "postedAt": "2026-12-17T09:01:24.923Z"
+    },
+    "steam:3393780:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3393780:permanent_free:1",
+      "store": "steam",
+      "productId": "3393780",
+      "generation": 1,
+      "title": "Paintball Madness",
+      "storeUrl": "https://store.steampowered.com/app/3393780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T18:01:11.257Z",
+      "lastSeenAt": "2026-12-17T18:01:11.257Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Open Beta. Fast paintball with friends: Free-for-All, Capture the Flag, or Team Deathmatch. Unfinished public beta — features and matchmaking may change.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T18:01:11.257Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Paintball Madness』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3393780/",
+        "attemptedAt": "2026-12-17T18:01:21.488Z",
+        "bufferPostId": "6b242371937afc8f808f2ac3",
+        "submittedAt": "2026-12-17T18:01:23.386Z",
+        "postedAt": "2026-12-17T18:01:23.386Z"
+      },
+      "bufferPostId": "6b242371937afc8f808f2ac3",
+      "postedAt": "2026-12-17T18:01:23.386Z"
+    },
+    "steam:4014180:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4014180:permanent_free:1",
+      "store": "steam",
+      "productId": "4014180",
+      "generation": 1,
+      "title": "Car Rental Simulator: Prologue - Early Days",
+      "storeUrl": "https://store.steampowered.com/app/4014180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T18:01:11.257Z",
+      "lastSeenAt": "2026-12-17T18:01:11.257Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Free introduction to the full Car Rental Simulator game puts you behind the desk of a small-town rental office in Winston Springs. Manage customers, grow your fleet, and deal with surprises along the way",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T18:01:11.257Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Car Rental Simulator: Prologue - Early Days』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4014180/",
+        "attemptedAt": "2026-12-17T18:01:23.401Z",
+        "bufferPostId": "6b2423735a85e6ebc5a1928e",
+        "submittedAt": "2026-12-17T18:01:25.460Z",
+        "postedAt": "2026-12-17T18:01:25.460Z"
+      },
+      "bufferPostId": "6b2423735a85e6ebc5a1928e",
+      "postedAt": "2026-12-17T18:01:25.460Z"
+    },
+    "steam:5562740:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5562740:permanent_free:1",
+      "store": "steam",
+      "productId": "5562740",
+      "generation": 1,
+      "title": "lexiclix",
+      "storeUrl": "https://store.steampowered.com/app/5562740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T18:01:11.257Z",
+      "lastSeenAt": "2026-12-17T18:01:11.257Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "mouse based word puzzle game",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T18:01:11.257Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『lexiclix』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5562740/",
+        "attemptedAt": "2026-12-17T18:01:25.474Z",
+        "bufferPostId": "6b24237632d659f7249efa97",
+        "submittedAt": "2026-12-17T18:01:27.771Z",
+        "postedAt": "2026-12-17T18:01:27.771Z"
+      },
+      "bufferPostId": "6b24237632d659f7249efa97",
+      "postedAt": "2026-12-17T18:01:27.771Z"
+    },
+    "steam:5441470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5441470:permanent_free:1",
+      "store": "steam",
+      "productId": "5441470",
+      "generation": 1,
+      "title": "Tapatoki",
+      "storeUrl": "https://store.steampowered.com/app/5441470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T18:01:11.257Z",
+      "lastSeenAt": "2026-12-17T18:01:11.257Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A blind multiplayer arena. Your rivals are invisible - you hunt them by sound: a heartbeat that quickens as they close in, placed around you in binaural 3D. Moving keeps you hidden, aiming exposes you. One shot: a hit kills, a miss gives you away.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T18:01:11.257Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Tapatoki』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5441470/",
+        "attemptedAt": "2026-12-17T18:01:27.785Z",
+        "bufferPostId": "6b242378b39652c37ae447e7",
+        "submittedAt": "2026-12-17T18:01:29.497Z",
+        "postedAt": "2026-12-17T18:01:29.497Z"
+      },
+      "bufferPostId": "6b242378b39652c37ae447e7",
+      "postedAt": "2026-12-17T18:01:29.497Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T15:01:13.589Z",
+    "lastSuccessfulScanAt": "2026-12-17T18:01:11.257Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -36675,6 +36811,7 @@
       "3353060": "2026-12-06T06:01:15.575Z",
       "3354290": "2026-11-12T21:01:09.146Z",
       "3371490": "2026-10-14T15:30:36.000Z",
+      "3393780": "2026-12-17T18:01:11.257Z",
       "3411800": "2026-12-04T06:01:12.131Z",
       "3426640": "2026-12-08T21:01:07.636Z",
       "3441590": "2026-11-24T03:01:13.098Z",
@@ -36734,6 +36871,7 @@
       "3990350": "2026-11-21T21:01:12.797Z",
       "3999990": "2026-11-02T15:01:13.453Z",
       "4010820": "2026-11-10T00:01:13.317Z",
+      "4014180": "2026-12-17T18:01:11.257Z",
       "4020220": "2026-10-31T00:01:08.172Z",
       "4022530": "2026-10-15T21:00:58.160Z",
       "4026430": "2026-11-23T06:01:07.559Z",
@@ -37530,6 +37668,7 @@
       "5437770": "2026-11-28T09:01:08.784Z",
       "5438380": "2026-11-22T09:01:12.161Z",
       "5439210": "2026-12-15T18:01:19.598Z",
+      "5441470": "2026-12-17T18:01:11.257Z",
       "5442520": "2026-11-03T21:01:10.649Z",
       "5442940": "2026-11-24T00:01:09.151Z",
       "5444230": "2026-12-01T03:01:09.694Z",
@@ -37666,6 +37805,7 @@
       "5561290": "2026-12-15T12:01:18.785Z",
       "5561840": "2026-12-10T15:01:18.086Z",
       "5562550": "2026-12-07T21:01:03.431Z",
+      "5562740": "2026-12-17T18:01:11.257Z",
       "5565060": "2026-12-01T12:01:15.999Z",
       "5567360": "2026-11-27T18:01:15.297Z",
       "5567470": "2026-11-24T21:01:16.703Z",
