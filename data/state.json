@@ -4202,6 +4202,14 @@
     "steam:5474080:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5474080:permanent_free:1"
+    },
+    "steam:5403540:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5403540:permanent_free:1"
+    },
+    "steam:5063020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5063020:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35106,7 +35114,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-17T06:01:09.580Z",
+      "lastSeenAt": "2026-12-17T09:01:18.580Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -36510,11 +36518,71 @@
       },
       "bufferPostId": "6b237aae7f34d5a51fdc0db1",
       "postedAt": "2026-12-17T06:01:20.111Z"
+    },
+    "steam:5403540:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5403540:permanent_free:1",
+      "store": "steam",
+      "productId": "5403540",
+      "generation": 1,
+      "title": "DULL ACHE",
+      "storeUrl": "https://store.steampowered.com/app/5403540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T09:01:18.580Z",
+      "lastSeenAt": "2026-12-17T09:01:18.580Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A horrifying JRPG-inspired adventure follows a sequence of events that multiple people experience after one fateful day... Find their wills to live throughout a multi-chapter story.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T09:01:18.580Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『DULL ACHE』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5403540/",
+        "attemptedAt": "2026-12-17T09:01:21.731Z",
+        "bufferPostId": "6b23a4e2965f1ed12f21b0d2",
+        "submittedAt": "2026-12-17T09:01:23.389Z",
+        "postedAt": "2026-12-17T09:01:23.389Z"
+      },
+      "bufferPostId": "6b23a4e2965f1ed12f21b0d2",
+      "postedAt": "2026-12-17T09:01:23.389Z"
+    },
+    "steam:5063020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5063020:permanent_free:1",
+      "store": "steam",
+      "productId": "5063020",
+      "generation": 1,
+      "title": "散人大极品",
+      "storeUrl": "https://store.steampowered.com/app/5063020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T09:01:18.580Z",
+      "lastSeenAt": "2026-12-17T09:01:18.580Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "一款自由打装备免氪金的传奇对战游戏，以其独特的游戏玩法和丰富多样的内容，吸引了众多玩家的关注。在游戏中，你将进入一个充满挑战和竞争的世界，与其他玩家展开激烈的对战，争夺珍贵的装备和资源，成为传奇战士的最终王者。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T09:01:18.580Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『散人大极品』\n✨ いつでも無料でプレイ\n\n一款自由打装备免氪金的传奇对战游戏，以其独特的游戏玩法和丰富多样的内容，吸引了众多玩家的关注。在游戏中，你将进入一个充满挑战和竞争的世界，与其他玩家展开激烈的对战，争夺珍贵的装备和资源…\n\nhttps://store.steampowered.com/app/5063020/",
+        "attemptedAt": "2026-12-17T09:01:23.410Z",
+        "bufferPostId": "6b23a4e355f1532d230a539d",
+        "submittedAt": "2026-12-17T09:01:24.923Z",
+        "postedAt": "2026-12-17T09:01:24.923Z"
+      },
+      "bufferPostId": "6b23a4e355f1532d230a539d",
+      "postedAt": "2026-12-17T09:01:24.923Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T06:01:09.580Z",
+    "lastSuccessfulScanAt": "2026-12-17T09:01:18.580Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -37036,6 +37104,7 @@
       "5059250": "2026-11-19T12:01:09.406Z",
       "5060070": "2026-12-05T03:01:12.405Z",
       "5062730": "2026-11-03T09:01:07.048Z",
+      "5063020": "2026-12-17T09:01:18.580Z",
       "5064010": "2026-11-03T12:01:08.952Z",
       "5065190": "2026-11-06T06:01:16.414Z",
       "5067810": "2026-12-16T06:01:13.817Z",
@@ -37415,6 +37484,7 @@
       "5402310": "2026-11-16T21:01:09.959Z",
       "5402790": "2026-11-04T03:01:08.084Z",
       "5403440": "2026-11-14T09:01:05.364Z",
+      "5403540": "2026-12-17T09:01:18.580Z",
       "5403900": "2026-12-14T21:01:22.143Z",
       "5405620": "2026-12-16T00:01:15.201Z",
       "5405810": "2026-10-29T12:01:05.996Z",
