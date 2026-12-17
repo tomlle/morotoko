@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "49937131683",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-17T00:01:11.663Z",
+    "finishedAt": "2026-12-17T00:01:26.718Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/49937131683"
+  },
+  "detection": {
+    "searched": 163,
+    "candidates": 14,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 12,
+    "sourceHealthy": true,
+    "emptyResultValidated": true
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2613480",
+      "title": "HANGOUT",
+      "storeUrl": "https://store.steampowered.com/app/2613480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2613480/f41b102abbc1fb03f165f5721d8cbb4f9205b1e3/header.jpg?t=1797463820",
+      "officialDescription": "HANGOUT is the customizable virtual clubhouse where you and your crew stream games, host synced watch parties, import custom 3D avatars, and build anything from a 90s gaming basement to a live DJ stage. Your space. Your crew. Can you hang?"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "3450310",
+      "title": "Europa Universalis V",
+      "storeUrl": "https://store.steampowered.com/app/3450310/",
+      "initialPrice": 799000,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+      "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
+      "tags": [
+        "大戦略",
+        "歴史",
+        "ストラテジー",
+        "4X",
+        "外交",
+        "中世",
+        "シミュレーション",
+        "戦争",
+        "経済",
+        "トレード",
+        "海軍",
+        "探検",
+        "セーリング",
+        "資源管理",
+        "ポーズありのリアルタイム",
+        "サンドボックス",
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "戦争ゲーム",
+        "歴史改変",
+        "+"
+      ],
+      "startsAt": "2026-12-14T18:00:00.000Z",
+      "endsAt": "2026-12-17T18:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2613480:permanent_free:1",
+      "productId": "2613480",
+      "title": "HANGOUT",
+      "status": "sent",
+      "bufferPostId": "6b232655ee13432a3399b7ae"
+    }
+  ],
+  "errors": []
+}
