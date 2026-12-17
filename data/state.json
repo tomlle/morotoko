@@ -35114,7 +35114,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-17T12:01:06.877Z",
+      "lastSeenAt": "2026-12-17T15:01:13.589Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35124,8 +35124,8 @@
         "大戦略",
         "歴史",
         "ストラテジー",
-        "4X",
         "外交",
+        "4X",
         "中世",
         "シミュレーション",
         "戦争",
@@ -36582,7 +36582,7 @@
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T12:01:06.877Z",
+    "lastSuccessfulScanAt": "2026-12-17T15:01:13.589Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
