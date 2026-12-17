@@ -4198,6 +4198,10 @@
     "steam:5518110:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5518110:permanent_free:1"
+    },
+    "steam:5474080:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5474080:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35102,7 +35106,7 @@
       "currency": "JPY",
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
-      "lastSeenAt": "2026-12-17T03:01:12.649Z",
+      "lastSeenAt": "2026-12-17T06:01:09.580Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -35143,7 +35147,19 @@
         "postedAt": "2026-12-14T21:01:38.149Z"
       },
       "bufferPostId": "6b20593095f1294aacda9185",
-      "postedAt": "2026-12-14T21:01:38.149Z"
+      "postedAt": "2026-12-14T21:01:38.149Z",
+      "endingReminderAttempts": 1,
+      "endingReminderDelivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T06:01:20.120Z",
+        "postText": "⏰ 無料期間、まもなく終了！\n\n『Europa Universalis V』\n🎮 無料プレイは 12/18 03:00まで\n\nParadox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し…\n\n🚨 遊ぶなら今！\nhttps://store.steampowered.com/app/3450310/",
+        "attemptedAt": "2026-12-17T06:01:20.133Z",
+        "bufferPostId": "6b237ab04de1011d29feb0a9",
+        "submittedAt": "2026-12-17T06:01:21.502Z",
+        "postedAt": "2026-12-17T06:01:21.502Z"
+      },
+      "endingReminderBufferPostId": "6b237ab04de1011d29feb0a9",
+      "endingReminderPostedAt": "2026-12-17T06:01:21.502Z"
     },
     "steam:5420420:permanent_free:1": {
       "kind": "permanent_free",
@@ -36464,11 +36480,41 @@
       },
       "bufferPostId": "6b2350837f34d5a51fcf48ca",
       "postedAt": "2026-12-17T03:01:24.663Z"
+    },
+    "steam:5474080:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5474080:permanent_free:1",
+      "store": "steam",
+      "productId": "5474080",
+      "generation": 1,
+      "title": "Gridlock Groove",
+      "storeUrl": "https://store.steampowered.com/app/5474080/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T06:01:09.580Z",
+      "lastSeenAt": "2026-12-17T06:01:09.580Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A grid rhythm game for any song you own. Drop in an MP3 or an osu! map and GRIDLOCK GROOVE builds a chart that follows the beat: tap blocks, ride snakes, click circles, whatever you call it. With themes and leaderboards.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T06:01:09.580Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Gridlock Groove』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5474080/",
+        "attemptedAt": "2026-12-17T06:01:18.262Z",
+        "bufferPostId": "6b237aae7f34d5a51fdc0db1",
+        "submittedAt": "2026-12-17T06:01:20.111Z",
+        "postedAt": "2026-12-17T06:01:20.111Z"
+      },
+      "bufferPostId": "6b237aae7f34d5a51fdc0db1",
+      "postedAt": "2026-12-17T06:01:20.111Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T03:01:12.649Z",
+    "lastSuccessfulScanAt": "2026-12-17T06:01:09.580Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -37455,6 +37501,7 @@
       "5473010": "2026-11-06T06:01:16.414Z",
       "5473030": "2026-12-03T15:01:19.874Z",
       "5473320": "2026-11-14T18:01:03.320Z",
+      "5474080": "2026-12-17T06:01:09.580Z",
       "5475670": "2026-11-27T21:01:06.735Z",
       "5475820": "2026-12-02T09:01:07.153Z",
       "5476160": "2026-12-16T06:01:13.817Z",
