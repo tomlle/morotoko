@@ -4020,8 +4020,7 @@
       "activeCampaignId": "steam:5411880:permanent_free:1"
     },
     "steam:3450310:temporary_play": {
-      "generation": 1,
-      "activeCampaignId": "steam:3450310:temporary_play:1"
+      "generation": 1
     },
     "steam:5420420:permanent_free": {
       "generation": 1,
@@ -4226,6 +4225,14 @@
     "steam:5441470:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5441470:permanent_free:1"
+    },
+    "steam:24010:temporary_play": {
+      "generation": 1,
+      "activeCampaignId": "steam:24010:temporary_play:1"
+    },
+    "steam:5066440:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5066440:permanent_free:1"
     }
   },
   "campaigns": {
@@ -35131,8 +35138,8 @@
       "discountPercent": 20,
       "firstSeenAt": "2026-12-14T21:01:22.143Z",
       "lastSeenAt": "2026-12-17T15:01:13.589Z",
-      "active": true,
-      "consecutiveMisses": 1,
+      "active": false,
+      "consecutiveMisses": 2,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "Paradox Interactiveの主力製品である歴史グランドストラテジーゲーム、 Europa Universalis の最新バージョンで、戦争や交易、外交を駆使して己の野心を実現し、500年に渡る歴史を制しましょう。",
@@ -36714,11 +36721,92 @@
       },
       "bufferPostId": "6b242378b39652c37ae447e7",
       "postedAt": "2026-12-17T18:01:29.497Z"
+    },
+    "steam:24010:temporary_play:1": {
+      "kind": "temporary_play",
+      "id": "steam:24010:temporary_play:1",
+      "store": "steam",
+      "productId": "24010",
+      "generation": 1,
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "firstSeenAt": "2026-12-17T21:01:17.845Z",
+      "lastSeenAt": "2026-12-17T21:01:17.845Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "submitted",
+      "postAttempts": 1,
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ],
+      "delivery": {
+        "status": "submitted",
+        "firstSeenAt": "2026-12-17T21:01:17.845Z",
+        "postText": "🎮 今だけ無料で遊べる！\n\n『Train Simulator Classic』\n🆓 期間限定の無料プレイ\n\n穏やかな雰囲気が特徴のシミュレーションゲーム。\n\n✨ 気になっていたなら、今がチャンス！\nhttps://store.steampowered.com/app/24010/",
+        "attemptedAt": "2026-12-17T21:01:22.391Z",
+        "bufferPostId": "6b244da2ff6fe2967a5c53a3",
+        "submittedAt": "2026-12-17T21:01:33.070Z"
+      },
+      "bufferPostId": "6b244da2ff6fe2967a5c53a3"
+    },
+    "steam:5066440:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5066440:permanent_free:1",
+      "store": "steam",
+      "productId": "5066440",
+      "generation": 1,
+      "title": "The Moth and the Moon",
+      "storeUrl": "https://store.steampowered.com/app/5066440/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-17T21:01:17.845Z",
+      "lastSeenAt": "2026-12-17T21:01:17.845Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The Moth and the Moon is a rhythm platformer where each precise jump advances Clair de Lune. Guide a tiny moth across a forest lake, combining platforming skill with musical timing to complete the performance. You may even make new a friend along the way...",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-17T21:01:17.845Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Moth and the Moon』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5066440/",
+        "attemptedAt": "2026-12-17T21:01:33.085Z",
+        "bufferPostId": "6b244dad7d760e3e98631fdc",
+        "submittedAt": "2026-12-17T21:01:35.810Z",
+        "postedAt": "2026-12-17T21:01:35.810Z"
+      },
+      "bufferPostId": "6b244dad7d760e3e98631fdc",
+      "postedAt": "2026-12-17T21:01:35.810Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T18:01:11.257Z",
+    "lastSuccessfulScanAt": "2026-12-17T21:01:17.845Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -37245,6 +37333,7 @@
       "5063020": "2026-12-17T09:01:18.580Z",
       "5064010": "2026-11-03T12:01:08.952Z",
       "5065190": "2026-11-06T06:01:16.414Z",
+      "5066440": "2026-12-17T21:01:17.845Z",
       "5067810": "2026-12-16T06:01:13.817Z",
       "5068630": "2026-11-20T09:01:08.183Z",
       "5069620": "2026-12-05T12:01:03.919Z",
