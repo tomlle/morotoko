@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50321517735",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-18T15:01:07.533Z",
+    "finishedAt": "2026-12-18T15:01:38.494Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50321517735"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 18,
+    "verified": 8,
+    "newPromotions": 7,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5591850",
+      "title": "PitchMates 3D",
+      "storeUrl": "https://store.steampowered.com/app/5591850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591850/d804de5096d1834da24f7ba4df7a3cde8df1088d/header.jpg?t=1797603579",
+      "officialDescription": "Top-down online football with your mates. Up to 3v3 with real physics: thread a pass, bump a defender off the ball, or put your laces through it. Play casual rooms, run your own leagues and cups, and earn crates full of cosmetics just by playing. Free to play, and you can't buy an advantage."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5522410",
+      "title": "Downhill Dummies",
+      "storeUrl": "https://store.steampowered.com/app/5522410/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522410/e72b51a90568f21fe534dae66b884124d3242601/header.jpg?t=1797603267",
+      "officialDescription": "Hop in a bathtub, ride a frying pan, or use your friend as a snowboard. Launch off ramps, chain tricks for points, and stay ahead of the avalanche.See what ridiculous tricks you can land for points. Just keep an eye on the avalanche."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5053190",
+      "title": "Warpscape",
+      "storeUrl": "https://store.steampowered.com/app/5053190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053190/f514645e2361c638609dc5e410f36579cc9faccd/header.jpg?t=1797600261",
+      "officialDescription": "ノンターゲット戦闘のオープンワールド宇宙MMORPG。艦船を自分で操縦し、自分で狙う。セクターを渡り歩き、仲間とボスやダンジョンに挑み、アリーナで戦い、クランの基地を築こう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5299850",
+      "title": "Novus Deus",
+      "storeUrl": "https://store.steampowered.com/app/5299850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5299850/48312eb849cb1f36444fcd300ba976dc97cd707a/header.jpg?t=1797599886",
+      "officialDescription": "In a city controlled by a rising techno-religious cult called \"The Church of Convergence\", Kara fights her way through the corrupted districts to find her sister and save her from becoming a part of the mindless followers of Novus Deus."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3960500",
+      "title": "Death & Taxes Multiplayer RPG",
+      "storeUrl": "https://store.steampowered.com/app/3960500/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3960500/7544091d73f34337d77a0a2648137ef7709a070e/header.jpg?t=1797598781",
+      "officialDescription": "Become a trader, a hero, a legend...even a god. In Death & Taxes you can pursue anything...but only two things are certain."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5577510",
+      "title": "Lyran Defense",
+      "storeUrl": "https://store.steampowered.com/app/5577510/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577510/d654d8c1c98ed16904a7140287c4bba9e75847af/header.jpg?t=1797598605",
+      "officialDescription": "The Lyran homeworld is falling and the last arks are still loading. Hold the road. A painted tower defense campaign across a dying world: 21 story levels, elite towers that force a choice, an endless last stand and an orchestral score that rises with every wave. Free. No ads."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5518770",
+      "title": "Souls of Avelor",
+      "storeUrl": "https://store.steampowered.com/app/5518770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518770/fe66811c69a078da068588e75fcda16a061a2650/header.jpg?t=1797597092",
+      "officialDescription": "魔物の群れを狩り、その魂を力に変えるダークファンタジー放置系RPG。ジャンプのタイミングを読み、装備を鍛え、前の冒険で敗れたボスに再戦を挑もう。ゲームを閉じている間も、英雄はゴールドを稼ぎ続ける。PC版は広告なし。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5591850:permanent_free:1",
+      "productId": "5591850",
+      "title": "PitchMates 3D",
+      "status": "sent",
+      "bufferPostId": "6b254ac25b3076075f73622a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5522410:permanent_free:1",
+      "productId": "5522410",
+      "title": "Downhill Dummies",
+      "status": "sent",
+      "bufferPostId": "6b254ac35b3076075f736314"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5053190:permanent_free:1",
+      "productId": "5053190",
+      "title": "Warpscape",
+      "status": "sent",
+      "bufferPostId": "6b254ac55b3076075f7366db"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5299850:permanent_free:1",
+      "productId": "5299850",
+      "title": "Novus Deus",
+      "status": "sent",
+      "bufferPostId": "6b254ac8cfbb9784f4bcb3ac"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3960500:permanent_free:1",
+      "productId": "3960500",
+      "title": "Death & Taxes Multiplayer RPG",
+      "status": "sent",
+      "bufferPostId": "6b254acd72db92fcbb913a20"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5577510:permanent_free:1",
+      "productId": "5577510",
+      "title": "Lyran Defense",
+      "status": "sent",
+      "bufferPostId": "6b254acfcfbb9784f4bcba70"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5518770:permanent_free:1",
+      "productId": "5518770",
+      "title": "Souls of Avelor",
+      "status": "sent",
+      "bufferPostId": "6b254ad0e49f51e588e80e2e"
+    }
+  ],
+  "errors": []
+}
