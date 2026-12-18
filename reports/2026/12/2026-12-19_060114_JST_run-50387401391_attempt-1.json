@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50387401391",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-18T21:01:14.189Z",
+    "finishedAt": "2026-12-18T21:01:30.044Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50387401391"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "Action",
+        "3D",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "Stylized",
+        "4 Player Local",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5676670",
+      "title": "Questwing",
+      "storeUrl": "https://store.steampowered.com/app/5676670/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676670/18261899d4d6ac0fb4ce8a07efdeef9032026b74/header.jpg?t=1797622303",
+      "officialDescription": "あなたが働いている間に戦う放置系RPG。現実のタスクをクエストボードに書き、こなすほど戦闘時間を獲得。手描きのヒーローたちが華麗なスキル、翼、戦利品とともに10の美しい大地を駆け抜け、レベル100を目指します。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5187830",
+      "title": "Con-Man",
+      "storeUrl": "https://store.steampowered.com/app/5187830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187830/4988f648536b17341f23abac807aaef2ac781212/header.jpg?t=1797620128",
+      "officialDescription": "The imposter word game, finally online: everyone knows the secret word except one player. Take turns writing clues and work out who's bluffing, even when your friends aren't in the same room. A free social deduction party game for 3 to 12 players."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5365310",
+      "title": "Punk Dog Wars MOBA 2D",
+      "storeUrl": "https://store.steampowered.com/app/5365310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365310/f370d1be8b33de1739cb3e6f9b60185ccec88106/header.jpg?t=1797530983",
+      "officialDescription": "Three teams. One surviving Core. Pick from 20 punk dogs with unique abilities, choose your talents and battle through the streets of Véspera. Practice against bots, fight 1v1v1 or team up for 2v2v2 in this free Windows MOBA."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5676670:permanent_free:1",
+      "productId": "5676670",
+      "title": "Questwing",
+      "status": "sent",
+      "bufferPostId": "6b259f261b94594abeb38070"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5187830:permanent_free:1",
+      "productId": "5187830",
+      "title": "Con-Man",
+      "status": "sent",
+      "bufferPostId": "6b259f271b94594abeb38072"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5365310:permanent_free:1",
+      "productId": "5365310",
+      "title": "Punk Dog Wars MOBA 2D",
+      "status": "sent",
+      "bufferPostId": "6b259f28025ce1998cb7ca10"
+    }
+  ],
+  "errors": []
+}
