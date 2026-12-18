@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50213812882",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-18T03:01:25.746Z",
+    "finishedAt": "2026-12-18T03:01:40.373Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50213812882"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "804280",
+      "title": "Starwake",
+      "storeUrl": "https://store.steampowered.com/app/804280/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/804280/48af11017b4c5bb0d204ed3947fb85405de1ec79/header.jpg?t=1797555590",
+      "officialDescription": "Starwake is a free-to-play sci-fi MMO! Crew ships, battle enemies, mine asteroids, craft goods, run businesses, climb navy ranks, and conquer territory in a persistent universe with 75 star systems!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5507520",
+      "title": "27 Photos",
+      "storeUrl": "https://store.steampowered.com/app/5507520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5507520/fa46ddb0e0bc2d59df8e29db68f50933ddabb628/header.jpg?t=1797553717",
+      "officialDescription": "27 Photos is a 3D narrative puzzle game with a PS1 aesthetic. Armed with a camera and only 27 shots, you explore a mysterious, ruined building, solving puzzles through photography and uncovering the story hidden within it. What secrets lie within?"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:804280:permanent_free:1",
+      "productId": "804280",
+      "title": "Starwake",
+      "status": "sent",
+      "bufferPostId": "6b24a2114487d8c9691a2e74"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5507520:permanent_free:1",
+      "productId": "5507520",
+      "title": "27 Photos",
+      "status": "sent",
+      "bufferPostId": "6b24a213c0c7ba1de171c856"
+    }
+  ],
+  "errors": []
+}
