@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50355655702",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-18T18:01:17.125Z",
+    "finishedAt": "2026-12-18T18:01:37.957Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50355655702"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797614179",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Action",
+        "Party Game",
+        "Casual",
+        "3D",
+        "Surreal",
+        "Controller",
+        "Stylized",
+        "Vampires",
+        "Comedy",
+        "Retro",
+        "Combat",
+        "4 Player Local",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4145150",
+      "title": "Crown Clash",
+      "storeUrl": "https://store.steampowered.com/app/4145150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4145150/521f4ec67d575a8069f5ed2662352d695166e5cd/header.jpg?t=1797533290",
+      "officialDescription": "Crown Clash（クラウン・クラッシュ）はリアルタイムストラテジーゲームです。カードを選び、攻撃し、防御し、運を味方につけて戦況を逆転させよう！素早いバトルで相手を出し抜き、勝利をつかめ。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3256100",
+      "title": "EdNoKa",
+      "storeUrl": "https://store.steampowered.com/app/3256100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3256100/0cb07013968d283345d1e06995debdb8246f6994/header.jpg?t=1797529874",
+      "officialDescription": "Five mini-games where correct answers power the play. Pick one of 36 quizzes (3,600 questions in math, science, social studies and language, ages 8 to 11), then farm, golf, fly or fight your way through it. Built by a family of three."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5166390",
+      "title": "Do Not Merge",
+      "storeUrl": "https://store.steampowered.com/app/5166390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166390/792fccc1fbbe38dff6536ff96cc1ab4e6b432a15/header.jpg?t=1797528335",
+      "officialDescription": "A short workplace-horror visual novel. You play as John, a fresh grad on his first day in IT ops. The office looks completely normal—your predecessor’s ThinkPad does not. Read the notes, analyze the logs, and decide who to trust. It all ends today."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5711280:1",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "status": "sent",
+      "bufferPostId": "6b2574fb582f23ac1bf9a766"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4145150:permanent_free:1",
+      "productId": "4145150",
+      "title": "Crown Clash",
+      "status": "sent",
+      "bufferPostId": "6b2574fd2b182f5020b9dfbc"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3256100:permanent_free:1",
+      "productId": "3256100",
+      "title": "EdNoKa",
+      "status": "sent",
+      "bufferPostId": "6b2574ff582f23ac1bf9aad4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5166390:permanent_free:1",
+      "productId": "5166390",
+      "title": "Do Not Merge",
+      "status": "sent",
+      "bufferPostId": "6b257500e7c97fdf6b267a0d"
+    }
+  ],
+  "errors": []
+}
