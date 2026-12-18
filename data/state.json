@@ -4269,6 +4269,18 @@
     "steam:5485250:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5485250:permanent_free:1"
+    },
+    "steam:5140080:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5140080:permanent_free:1"
+    },
+    "steam:2196920:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2196920:permanent_free:1"
+    },
+    "steam:5679430:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5679430:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36770,7 +36782,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-18T09:01:09.599Z",
+      "lastSeenAt": "2026-12-18T12:01:16.525Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37110,11 +37122,101 @@
       },
       "bufferPostId": "6b24f65f93eccca857c51130",
       "postedAt": "2026-12-18T09:01:20.899Z"
+    },
+    "steam:5140080:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5140080:permanent_free:1",
+      "store": "steam",
+      "productId": "5140080",
+      "generation": 1,
+      "title": "Bike Friendzy",
+      "storeUrl": "https://store.steampowered.com/app/5140080/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T12:01:16.525Z",
+      "lastSeenAt": "2026-12-18T12:01:16.525Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "From now until the end of the year, gain OG status and get three bike colors that will never be available again. Take on the world in this all out bicycle royal, and see if you have what it takes to become a top rider.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T12:01:16.525Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bike Friendzy』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5140080/",
+        "attemptedAt": "2026-12-18T12:01:21.820Z",
+        "bufferPostId": "6b252092860507697de3e8dd",
+        "submittedAt": "2026-12-18T12:01:23.518Z",
+        "postedAt": "2026-12-18T12:01:23.518Z"
+      },
+      "bufferPostId": "6b252092860507697de3e8dd",
+      "postedAt": "2026-12-18T12:01:23.518Z"
+    },
+    "steam:2196920:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2196920:permanent_free:1",
+      "store": "steam",
+      "productId": "2196920",
+      "generation": 1,
+      "title": "究極大富豪",
+      "storeUrl": "https://store.steampowered.com/app/2196920/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T12:01:16.525Z",
+      "lastSeenAt": "2026-12-18T12:01:16.525Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "8切りや革命から、ネロやゾンビまで。おなじみのルールも珍しいルールも組み合わせて遊べる、2〜4人のオンライン大富豪です。CPU対戦とフリーマッチは合計10回まで無料で体験可能。有料DLC「フルアクセス」で回数制限を解除できます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T12:01:16.525Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『究極大富豪』\n✨ いつでも無料でプレイ\n\n8切りや革命から、ネロやゾンビまで。おなじみのルールも珍しいルールも組み合わせて遊べる、2〜4人のオンライン大富豪です。CPU対戦とフリーマッチは合計10回まで無料で体験可能。有料DLC「フルア…\n\nhttps://store.steampowered.com/app/2196920/",
+        "attemptedAt": "2026-12-18T12:01:23.540Z",
+        "bufferPostId": "6b2520933eb12fc3b6ee093b",
+        "submittedAt": "2026-12-18T12:01:25.107Z",
+        "postedAt": "2026-12-18T12:01:25.107Z"
+      },
+      "bufferPostId": "6b2520933eb12fc3b6ee093b",
+      "postedAt": "2026-12-18T12:01:25.107Z"
+    },
+    "steam:5679430:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5679430:permanent_free:1",
+      "store": "steam",
+      "productId": "5679430",
+      "generation": 1,
+      "title": "Butcher's Delight!",
+      "storeUrl": "https://store.steampowered.com/app/5679430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T12:01:16.525Z",
+      "lastSeenAt": "2026-12-18T12:01:16.525Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "'Murder has never been so sweet!'",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T12:01:16.525Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Butcher's Delight!』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5679430/",
+        "attemptedAt": "2026-12-18T12:01:25.121Z",
+        "bufferPostId": "6b2520953eb12fc3b6ee0964",
+        "submittedAt": "2026-12-18T12:01:26.762Z",
+        "postedAt": "2026-12-18T12:01:26.762Z"
+      },
+      "bufferPostId": "6b2520953eb12fc3b6ee0964",
+      "postedAt": "2026-12-18T12:01:26.762Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-18T09:01:09.599Z",
+    "lastSuccessfulScanAt": "2026-12-18T12:01:16.525Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -37146,6 +37248,7 @@
       "2135880": "2026-12-11T06:01:12.924Z",
       "2160130": "2026-10-31T21:01:15.957Z",
       "2176920": "2026-11-18T21:01:08.756Z",
+      "2196920": "2026-12-18T12:01:16.525Z",
       "2213580": "2026-10-28T15:01:16.098Z",
       "2269500": "2026-11-23T18:01:14.768Z",
       "2331730": "2026-10-14T15:30:36.000Z",
@@ -37712,6 +37815,7 @@
       "5138130": "2026-11-08T12:01:09.576Z",
       "5138180": "2026-10-14T15:30:36.000Z",
       "5138850": "2026-12-11T15:01:13.049Z",
+      "5140080": "2026-12-18T12:01:16.525Z",
       "5142000": "2026-11-11T00:01:08.109Z",
       "5143140": "2026-12-02T03:01:08.723Z",
       "5144040": "2026-12-10T03:01:14.607Z",
@@ -38266,6 +38370,7 @@
       "5644150": "2026-12-16T12:01:22.403Z",
       "5649750": "2026-12-16T15:01:11.616Z",
       "5652260": "2026-12-15T12:01:18.785Z",
+      "5679430": "2026-12-18T12:01:16.525Z",
       "5694330": "2026-12-15T06:01:19.492Z",
       "5711870": "2026-12-16T18:01:23.096Z"
     }

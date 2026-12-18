@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50290882816",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-18T12:01:11.555Z",
+    "finishedAt": "2026-12-18T12:01:26.823Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50290882816"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5140080",
+      "title": "Bike Friendzy",
+      "storeUrl": "https://store.steampowered.com/app/5140080/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140080/99f562e7dbf1033c004e3ef7f975a75f2eea2705/header.jpg?t=1797593026",
+      "officialDescription": "From now until the end of the year, gain OG status and get three bike colors that will never be available again. Take on the world in this all out bicycle royal, and see if you have what it takes to become a top rider."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2196920",
+      "title": "究極大富豪",
+      "storeUrl": "https://store.steampowered.com/app/2196920/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2196920/21915725ef0138872399fff53044961714869166/header_japanese.jpg?t=1797591174",
+      "officialDescription": "8切りや革命から、ネロやゾンビまで。おなじみのルールも珍しいルールも組み合わせて遊べる、2〜4人のオンライン大富豪です。CPU対戦とフリーマッチは合計10回まで無料で体験可能。有料DLC「フルアクセス」で回数制限を解除できます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5679430",
+      "title": "Butcher's Delight!",
+      "storeUrl": "https://store.steampowered.com/app/5679430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679430/b8cc1ff21948512f18411d443f533cf4115e363d/header.jpg?t=1797588272",
+      "officialDescription": "'Murder has never been so sweet!'"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5140080:permanent_free:1",
+      "productId": "5140080",
+      "title": "Bike Friendzy",
+      "status": "sent",
+      "bufferPostId": "6b252092860507697de3e8dd"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2196920:permanent_free:1",
+      "productId": "2196920",
+      "title": "究極大富豪",
+      "status": "sent",
+      "bufferPostId": "6b2520933eb12fc3b6ee093b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5679430:permanent_free:1",
+      "productId": "5679430",
+      "title": "Butcher's Delight!",
+      "status": "sent",
+      "bufferPostId": "6b2520953eb12fc3b6ee0964"
+    }
+  ],
+  "errors": []
+}
