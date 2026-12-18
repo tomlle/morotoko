@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50261986312",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-18T09:01:02.770Z",
+    "finishedAt": "2026-12-18T09:01:20.929Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50261986312"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5421860",
+      "title": "お絵描きユートピア",
+      "storeUrl": "https://store.steampowered.com/app/5421860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5421860/7962ac387754043a9c46d9d99e156dcc02b588e9/header_japanese.jpg?t=1797582664",
+      "officialDescription": "世界中のアーティストやお絵描き好きとリアルタイムでつながろう。国境を越えたお絵描きチャット。遊んで、学んで、お絵描きを楽しもう。新しい友達や先生と出会えるかもしれない。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4383440",
+      "title": "Not Yet",
+      "storeUrl": "https://store.steampowered.com/app/4383440/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383440/b199dcf67f8d977bd9f8fef22f8635f21dac6df7/header.jpg?t=1797581751",
+      "officialDescription": "You are in an interrogation room. On the table lies the evidence, one disc for every night that went wrong. Pick one up and play it. Not Yet is a growing collection of short PS1 style horror games, each one a self contained story you can finish in one sitting."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4303170",
+      "title": "El Gato Que Corre",
+      "storeUrl": "https://store.steampowered.com/app/4303170/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4303170/8dc4518d3eac1b5853638592afd123889592341e/header.jpg?t=1797581330",
+      "officialDescription": "デスクトップに住みついたドット絵の猫。モニターからモニターへ歩き回り、つかんで運ばれ、ひとりごとを言います。時間ごとに手に入る猫や帽子を集めて、ダブったら洗濯かトレードアップ。ロビーを開けば、フレンドの猫もあなたの画面を歩き回ります。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5485250",
+      "title": "Companion: Legends",
+      "storeUrl": "https://store.steampowered.com/app/5485250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5485250/20d133c3b2dc74cba3fec361f77f9de4d52ab671/header.jpg?t=1797574592",
+      "officialDescription": "8人で戦う基本プレイ無料のストラテジー・オートバトラー。すべてのクリーチャーに3段階の進化があります。自分のペースで遊べます。試合の途中でゲームを閉じて、あとで続きから再開できます。トレーナーを選び、アイテムを作り、ランクを上げましょう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5421860:permanent_free:1",
+      "productId": "5421860",
+      "title": "お絵描きユートピア",
+      "status": "sent",
+      "bufferPostId": "6b24f65b4242b7afb63d76ba"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4383440:permanent_free:1",
+      "productId": "4383440",
+      "title": "Not Yet",
+      "status": "sent",
+      "bufferPostId": "6b24f65cb91efb2317272e91"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4303170:permanent_free:1",
+      "productId": "4303170",
+      "title": "El Gato Que Corre",
+      "status": "sent",
+      "bufferPostId": "6b24f65eb91efb2317273523"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5485250:permanent_free:1",
+      "productId": "5485250",
+      "title": "Companion: Legends",
+      "status": "sent",
+      "bufferPostId": "6b24f65f93eccca857c51130"
+    }
+  ],
+  "errors": []
+}

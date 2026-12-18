@@ -4253,6 +4253,22 @@
     "steam:5604510:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5604510:permanent_free:1"
+    },
+    "steam:5421860:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5421860:permanent_free:1"
+    },
+    "steam:4383440:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4383440:permanent_free:1"
+    },
+    "steam:4303170:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4303170:permanent_free:1"
+    },
+    "steam:5485250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5485250:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36754,7 +36770,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-18T06:01:14.863Z",
+      "lastSeenAt": "2026-12-18T09:01:09.599Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -36974,11 +36990,131 @@
       },
       "bufferPostId": "6b24cc2f93eccca857b64179",
       "postedAt": "2026-12-18T06:01:20.941Z"
+    },
+    "steam:5421860:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5421860:permanent_free:1",
+      "store": "steam",
+      "productId": "5421860",
+      "generation": 1,
+      "title": "お絵描きユートピア",
+      "storeUrl": "https://store.steampowered.com/app/5421860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T09:01:09.599Z",
+      "lastSeenAt": "2026-12-18T09:01:09.599Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "世界中のアーティストやお絵描き好きとリアルタイムでつながろう。国境を越えたお絵描きチャット。遊んで、学んで、お絵描きを楽しもう。新しい友達や先生と出会えるかもしれない。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T09:01:09.599Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『お絵描きユートピア』\n✨ いつでも無料でプレイ\n\n世界中のアーティストやお絵描き好きとリアルタイムでつながろう。国境を越えたお絵描きチャット。遊んで、学んで、お絵描きを楽しもう。新しい友達や先生と出会えるかもしれない。\n\nhttps://store.steampowered.com/app/5421860/",
+        "attemptedAt": "2026-12-18T09:01:14.944Z",
+        "bufferPostId": "6b24f65b4242b7afb63d76ba",
+        "submittedAt": "2026-12-18T09:01:16.736Z",
+        "postedAt": "2026-12-18T09:01:16.736Z"
+      },
+      "bufferPostId": "6b24f65b4242b7afb63d76ba",
+      "postedAt": "2026-12-18T09:01:16.736Z"
+    },
+    "steam:4383440:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4383440:permanent_free:1",
+      "store": "steam",
+      "productId": "4383440",
+      "generation": 1,
+      "title": "Not Yet",
+      "storeUrl": "https://store.steampowered.com/app/4383440/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T09:01:09.599Z",
+      "lastSeenAt": "2026-12-18T09:01:09.599Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "You are in an interrogation room. On the table lies the evidence, one disc for every night that went wrong. Pick one up and play it. Not Yet is a growing collection of short PS1 style horror games, each one a self contained story you can finish in one sitting.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T09:01:09.599Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Not Yet』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4383440/",
+        "attemptedAt": "2026-12-18T09:01:16.748Z",
+        "bufferPostId": "6b24f65cb91efb2317272e91",
+        "submittedAt": "2026-12-18T09:01:18.225Z",
+        "postedAt": "2026-12-18T09:01:18.225Z"
+      },
+      "bufferPostId": "6b24f65cb91efb2317272e91",
+      "postedAt": "2026-12-18T09:01:18.225Z"
+    },
+    "steam:4303170:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4303170:permanent_free:1",
+      "store": "steam",
+      "productId": "4303170",
+      "generation": 1,
+      "title": "El Gato Que Corre",
+      "storeUrl": "https://store.steampowered.com/app/4303170/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T09:01:09.599Z",
+      "lastSeenAt": "2026-12-18T09:01:09.599Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "デスクトップに住みついたドット絵の猫。モニターからモニターへ歩き回り、つかんで運ばれ、ひとりごとを言います。時間ごとに手に入る猫や帽子を集めて、ダブったら洗濯かトレードアップ。ロビーを開けば、フレンドの猫もあなたの画面を歩き回ります。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T09:01:09.599Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『El Gato Que Corre』\n✨ いつでも無料でプレイ\n\nデスクトップに住みついたドット絵の猫。モニターからモニターへ歩き回り、つかんで運ばれ、ひとりごとを言います。時間ごとに手に入る猫や帽子を集めて、ダブったら洗濯かトレードアップ。…\n\nhttps://store.steampowered.com/app/4303170/",
+        "attemptedAt": "2026-12-18T09:01:18.242Z",
+        "bufferPostId": "6b24f65eb91efb2317273523",
+        "submittedAt": "2026-12-18T09:01:19.630Z",
+        "postedAt": "2026-12-18T09:01:19.630Z"
+      },
+      "bufferPostId": "6b24f65eb91efb2317273523",
+      "postedAt": "2026-12-18T09:01:19.630Z"
+    },
+    "steam:5485250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5485250:permanent_free:1",
+      "store": "steam",
+      "productId": "5485250",
+      "generation": 1,
+      "title": "Companion: Legends",
+      "storeUrl": "https://store.steampowered.com/app/5485250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T09:01:09.599Z",
+      "lastSeenAt": "2026-12-18T09:01:09.599Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "8人で戦う基本プレイ無料のストラテジー・オートバトラー。すべてのクリーチャーに3段階の進化があります。自分のペースで遊べます。試合の途中でゲームを閉じて、あとで続きから再開できます。トレーナーを選び、アイテムを作り、ランクを上げましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T09:01:09.599Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Companion: Legends』\n✨ いつでも無料でプレイ\n\n8人で戦う基本プレイ無料のストラテジー・オートバトラー。すべてのクリーチャーに3段階の進化があります。自分のペースで遊べます。試合の途中でゲームを閉じて、あとで続きから再開できま…\n\nhttps://store.steampowered.com/app/5485250/",
+        "attemptedAt": "2026-12-18T09:01:19.640Z",
+        "bufferPostId": "6b24f65f93eccca857c51130",
+        "submittedAt": "2026-12-18T09:01:20.899Z",
+        "postedAt": "2026-12-18T09:01:20.899Z"
+      },
+      "bufferPostId": "6b24f65f93eccca857c51130",
+      "postedAt": "2026-12-18T09:01:20.899Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-18T06:01:14.863Z",
+    "lastSuccessfulScanAt": "2026-12-18T09:01:09.599Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -37182,6 +37318,7 @@
       "4288780": "2026-11-02T12:01:08.821Z",
       "4293670": "2026-11-21T00:01:10.448Z",
       "4298110": "2026-12-10T18:01:17.270Z",
+      "4303170": "2026-12-18T09:01:09.599Z",
       "4303800": "2026-12-14T21:01:22.143Z",
       "4327800": "2026-12-01T09:01:16.360Z",
       "4338800": "2026-11-06T06:01:16.414Z",
@@ -37196,6 +37333,7 @@
       "4366550": "2026-11-15T03:01:08.806Z",
       "4369110": "2026-11-14T03:01:11.349Z",
       "4374510": "2026-10-31T09:00:59.059Z",
+      "4383440": "2026-12-18T09:01:09.599Z",
       "4394570": "2026-10-31T03:11:06.746Z",
       "4395610": "2026-11-23T18:01:14.768Z",
       "4398690": "2026-11-19T06:01:04.315Z",
@@ -37909,6 +38047,7 @@
       "5418360": "2026-11-13T18:01:06.687Z",
       "5420230": "2026-11-28T03:01:15.269Z",
       "5420420": "2026-12-15T03:01:09.713Z",
+      "5421860": "2026-12-18T09:01:09.599Z",
       "5421960": "2026-11-14T12:01:04.545Z",
       "5422900": "2026-11-20T15:01:27.184Z",
       "5423320": "2026-11-14T03:01:11.349Z",
@@ -37990,6 +38129,7 @@
       "5482550": "2026-12-11T00:01:14.911Z",
       "5484380": "2026-12-15T15:01:32.841Z",
       "5485060": "2026-11-13T15:01:22.449Z",
+      "5485250": "2026-12-18T09:01:09.599Z",
       "5485410": "2026-11-18T15:01:17.672Z",
       "5486310": "2026-11-06T12:01:14.375Z",
       "5486590": "2026-11-17T15:01:11.620Z",
