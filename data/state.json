@@ -4233,6 +4233,10 @@
     "steam:5066440:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5066440:permanent_free:1"
+    },
+    "steam:4442220:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4442220:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36734,11 +36738,11 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-17T21:01:17.845Z",
+      "lastSeenAt": "2026-12-18T00:01:16.006Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "submitted",
-      "postAttempts": 1,
+      "postStatus": "sent",
+      "postAttempts": 2,
       "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
       "tags": [
         "シミュレーション",
@@ -36764,14 +36768,16 @@
         "+"
       ],
       "delivery": {
-        "status": "submitted",
+        "status": "sent",
         "firstSeenAt": "2026-12-17T21:01:17.845Z",
         "postText": "🎮 今だけ無料で遊べる！\n\n『Train Simulator Classic』\n🆓 期間限定の無料プレイ\n\n穏やかな雰囲気が特徴のシミュレーションゲーム。\n\n✨ 気になっていたなら、今がチャンス！\nhttps://store.steampowered.com/app/24010/",
         "attemptedAt": "2026-12-17T21:01:22.391Z",
         "bufferPostId": "6b244da2ff6fe2967a5c53a3",
-        "submittedAt": "2026-12-17T21:01:33.070Z"
+        "submittedAt": "2026-12-17T21:01:33.070Z",
+        "postedAt": "2026-12-17T21:06:33.121Z"
       },
-      "bufferPostId": "6b244da2ff6fe2967a5c53a3"
+      "bufferPostId": "6b244da2ff6fe2967a5c53a3",
+      "postedAt": "2026-12-17T21:06:33.121Z"
     },
     "steam:5066440:permanent_free:1": {
       "kind": "permanent_free",
@@ -36802,11 +36808,41 @@
       },
       "bufferPostId": "6b244dad7d760e3e98631fdc",
       "postedAt": "2026-12-17T21:01:35.810Z"
+    },
+    "steam:4442220:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4442220:permanent_free:1",
+      "store": "steam",
+      "productId": "4442220",
+      "generation": 1,
+      "title": "The Altar Boy Adventures",
+      "storeUrl": "https://store.steampowered.com/app/4442220/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-18T00:01:16.006Z",
+      "lastSeenAt": "2026-12-18T00:01:16.006Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Step into the shoes of Józef, a young electronics technician and altar server in a Polish village. Repair equipment, prepare the sacristy for Mass, help your neighbors, and experience a heartwarming, humorous adventure around parish life.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-18T00:01:16.006Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Altar Boy Adventures』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4442220/",
+        "attemptedAt": "2026-12-18T00:01:19.434Z",
+        "bufferPostId": "6b2477cfc0c7ba1de163f772",
+        "submittedAt": "2026-12-18T00:01:20.922Z",
+        "postedAt": "2026-12-18T00:01:20.922Z"
+      },
+      "bufferPostId": "6b2477cfc0c7ba1de163f772",
+      "postedAt": "2026-12-18T00:01:20.922Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-17T21:01:17.845Z",
+    "lastSuccessfulScanAt": "2026-12-18T00:01:16.006Z",
     "seenProductIds": {
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
@@ -37047,6 +37083,7 @@
       "4437450": "2026-11-18T12:01:09.615Z",
       "4437770": "2026-10-17T21:01:00.535Z",
       "4440750": "2026-11-21T06:01:07.566Z",
+      "4442220": "2026-12-18T00:01:16.006Z",
       "4444880": "2026-11-29T15:01:01.571Z",
       "4450900": "2026-11-03T21:01:10.649Z",
       "4452480": "2026-11-03T06:01:07.148Z",
