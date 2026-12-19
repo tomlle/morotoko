@@ -4413,6 +4413,14 @@
     "steam:4908960:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4908960:permanent_free:1"
+    },
+    "steam:4781090:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4781090:permanent_free:1"
+    },
+    "steam:5405790:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5405790:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36914,7 +36922,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-19T18:01:17.056Z",
+      "lastSeenAt": "2026-12-19T21:01:14.979Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37567,7 +37575,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
-      "lastSeenAt": "2026-12-19T18:01:17.056Z",
+      "lastSeenAt": "2026-12-19T21:01:14.979Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38356,11 +38364,71 @@
       },
       "bufferPostId": "6b26c673544619e160b0c805",
       "postedAt": "2026-12-19T18:01:24.718Z"
+    },
+    "steam:4781090:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4781090:permanent_free:1",
+      "store": "steam",
+      "productId": "4781090",
+      "generation": 1,
+      "title": "Friction",
+      "storeUrl": "https://store.steampowered.com/app/4781090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T21:01:14.979Z",
+      "lastSeenAt": "2026-12-19T21:01:14.979Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Friction is a new take on tag. Use your skills to dodge and juke other players in an obstacle filled map. Whoever earns the most amount of points in 2 minutes wins the round.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T21:01:14.979Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Friction』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4781090/",
+        "attemptedAt": "2026-12-19T21:01:16.331Z",
+        "bufferPostId": "6b26f09c425e7504c45cf3da",
+        "submittedAt": "2026-12-19T21:01:18.252Z",
+        "postedAt": "2026-12-19T21:01:18.252Z"
+      },
+      "bufferPostId": "6b26f09c425e7504c45cf3da",
+      "postedAt": "2026-12-19T21:01:18.252Z"
+    },
+    "steam:5405790:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5405790:permanent_free:1",
+      "store": "steam",
+      "productId": "5405790",
+      "generation": 1,
+      "title": "Charon's Corner",
+      "storeUrl": "https://store.steampowered.com/app/5405790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T21:01:14.979Z",
+      "lastSeenAt": "2026-12-19T21:01:14.979Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A narrative 3D-platformer where you're a freshly-deceased skull bowling through the underworld. Steer, jump, and smash into pins across dark, winding lanes as you rediscover who you were, how you died, and whether that life is worth fighting for.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T21:01:14.979Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Charon's Corner』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5405790/",
+        "attemptedAt": "2026-12-19T21:01:18.274Z",
+        "bufferPostId": "6b26f09e425e7504c45cf3de",
+        "submittedAt": "2026-12-19T21:01:19.898Z",
+        "postedAt": "2026-12-19T21:01:19.898Z"
+      },
+      "bufferPostId": "6b26f09e425e7504c45cf3de",
+      "postedAt": "2026-12-19T21:01:19.898Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-19T18:01:17.056Z",
+    "lastSuccessfulScanAt": "2026-12-19T21:01:14.979Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -38716,6 +38784,7 @@
       "4775990": "2026-10-24T00:01:05.299Z",
       "4776360": "2026-11-02T06:01:05.538Z",
       "4781060": "2026-11-27T12:01:07.353Z",
+      "4781090": "2026-12-19T21:01:14.979Z",
       "4784980": "2026-12-03T18:01:07.912Z",
       "4786480": "2026-12-06T00:01:13.840Z",
       "4788590": "2026-11-17T21:01:07.295Z",
@@ -39293,6 +39362,7 @@
       "5403540": "2026-12-17T09:01:18.580Z",
       "5403900": "2026-12-14T21:01:22.143Z",
       "5405620": "2026-12-16T00:01:15.201Z",
+      "5405790": "2026-12-19T21:01:14.979Z",
       "5405810": "2026-10-29T12:01:05.996Z",
       "5406780": "2026-11-28T15:01:05.698Z",
       "5407690": "2026-11-20T09:01:08.183Z",

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50539127789",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T21:01:02.703Z",
+    "finishedAt": "2026-12-19T21:01:19.930Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50539127789"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "4 Player Local",
+        "Stylized",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4781090",
+      "title": "Friction",
+      "storeUrl": "https://store.steampowered.com/app/4781090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4781090/4189cb6628f86b5799718bff2b53e3003a6471d1/header.jpg?t=1797709630",
+      "officialDescription": "Friction is a new take on tag. Use your skills to dodge and juke other players in an obstacle filled map. Whoever earns the most amount of points in 2 minutes wins the round."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5405790",
+      "title": "Charon's Corner",
+      "storeUrl": "https://store.steampowered.com/app/5405790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405790/27f5c9f5c7914ecf7d77c6a92659ffbee37119d7/header.jpg?t=1797707400",
+      "officialDescription": "A narrative 3D-platformer where you're a freshly-deceased skull bowling through the underworld. Steer, jump, and smash into pins across dark, winding lanes as you rediscover who you were, how you died, and whether that life is worth fighting for."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4781090:permanent_free:1",
+      "productId": "4781090",
+      "title": "Friction",
+      "status": "sent",
+      "bufferPostId": "6b26f09c425e7504c45cf3da"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5405790:permanent_free:1",
+      "productId": "5405790",
+      "title": "Charon's Corner",
+      "status": "sent",
+      "bufferPostId": "6b26f09e425e7504c45cf3de"
+    }
+  ],
+  "errors": []
+}
