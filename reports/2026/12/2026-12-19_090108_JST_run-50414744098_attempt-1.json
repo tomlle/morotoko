@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50414744098",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T00:01:08.956Z",
+    "finishedAt": "2026-12-19T00:01:27.960Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50414744098"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 16,
+    "verified": 6,
+    "newPromotions": 4,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "Stylized",
+        "4 Player Local",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5629950",
+      "title": "The Endgame is ME",
+      "storeUrl": "https://store.steampowered.com/app/5629950/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629950/e526e1742b4ec9bce0d6785a0176c4a9b44d4a39/header.jpg?t=1797637850",
+      "officialDescription": "You are the raid boss. Patrol between two rocks, flatten parties of tiny heroes and listen to their panicked raid chat. Then break your leash and wreck a kingdom. Play the whole campaign free in Storybook 3D or Classic 2D."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4171130",
+      "title": "Isekai Guardians",
+      "storeUrl": "https://store.steampowered.com/app/4171130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4171130/2874f05acfda3df97af35f6c27e249aa4b6cfe92/header.jpg?t=1797631237",
+      "officialDescription": "異世界アニメ風ファンタジーの世界を舞台にしたテキストベースのMMORPG。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4930480",
+      "title": "Priest Amore",
+      "storeUrl": "https://store.steampowered.com/app/4930480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930480/88eeffb4fee9471fec18cf6d5eabbffae47ad837/header.jpg?t=1797559208",
+      "officialDescription": "Priest Amore is a cartoon-style, casual puzzle game. Players will take on the role of Amor, a priest working in the fictional institution \"Palace of Love,\" experiencing her day in the life while encountering a mundane yet meaningful adventure about love and understanding."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4574460",
+      "title": "Rabbit On The Rails",
+      "storeUrl": "https://store.steampowered.com/app/4574460/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4574460/a82e4511dcd1abb5ba9e15399637ab486aa62809/header.jpg?t=1797549140",
+      "officialDescription": "A short 3D side-scrolling puzzle horror game set on a mysterious circus train. Explore eerie train cars, solve unsettling puzzles, and guide a young girl as she tries to escape a world that feels both warm and deeply disturbing."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5629950:permanent_free:1",
+      "productId": "5629950",
+      "title": "The Endgame is ME",
+      "status": "sent",
+      "bufferPostId": "6b25c95247b676a5063a3712"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4171130:permanent_free:1",
+      "productId": "4171130",
+      "title": "Isekai Guardians",
+      "status": "sent",
+      "bufferPostId": "6b25c9530f5247b3d59de8d5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4930480:permanent_free:1",
+      "productId": "4930480",
+      "title": "Priest Amore",
+      "status": "sent",
+      "bufferPostId": "6b25c9559707a6660055f0f0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4574460:permanent_free:1",
+      "productId": "4574460",
+      "title": "Rabbit On The Rails",
+      "status": "sent",
+      "bufferPostId": "6b25c9566bf2cf66f5e126c1"
+    }
+  ],
+  "errors": []
+}
