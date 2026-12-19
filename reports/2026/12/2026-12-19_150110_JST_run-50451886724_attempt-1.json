@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50451886724",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T06:01:10.487Z",
+    "finishedAt": "2026-12-19T06:01:29.040Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50451886724"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "Stylized",
+        "4 Player Local",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4826480",
+      "title": "墨魂",
+      "storeUrl": "https://store.steampowered.com/app/4826480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826480/c417d6b203120ae914e02d9cafdfdbac7f5390bf/header.jpg?t=1797566348",
+      "officialDescription": "《墨魂》是一款中国风文化题材角色扮演游戏。中国传世诗词名作，因世人之爱凝魂化为人形，他们即为“墨魂”，以该架空世界为游戏背景，玩家将扮演墨痕斋兰台，重建墨痕斋、寻回离散的“墨魂”，并通过工坊经营、文学辩论、对诗等玩法养成“墨魂”，回溯经典诗词名篇创作时的情景。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5650360",
+      "title": "101 Cats: Merry Christmas!",
+      "storeUrl": "https://store.steampowered.com/app/5650360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650360/dc7d0b96438ab3ad83207d360ece55a50f96eafe/header.jpg?t=1797556992",
+      "officialDescription": "😺 メリークリスマスの雰囲気を楽しみながら、100匹以上の隠れた猫たち🐾を見つけよう！🗺️🏆 たくさんの実績を獲得しよう。何匹の猫🐈を見つけられるかな？🕵️ ゆっくり時間をかけて探してみて！⌛"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4826480:permanent_free:1",
+      "productId": "4826480",
+      "title": "墨魂",
+      "status": "sent",
+      "bufferPostId": "6b261db5d0c4ec9f2a3da495"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5650360:permanent_free:1",
+      "productId": "5650360",
+      "title": "101 Cats: Merry Christmas!",
+      "status": "sent",
+      "bufferPostId": "6b261db7a35e6e409da34cdb"
+    }
+  ],
+  "errors": []
+}

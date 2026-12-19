@@ -4361,6 +4361,14 @@
     "steam:5149130:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5149130:permanent_free:1"
+    },
+    "steam:4826480:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4826480:permanent_free:1"
+    },
+    "steam:5650360:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5650360:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36862,7 +36870,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-19T03:01:13.305Z",
+      "lastSeenAt": "2026-12-19T06:01:19.940Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37515,7 +37523,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
-      "lastSeenAt": "2026-12-19T03:01:13.305Z",
+      "lastSeenAt": "2026-12-19T06:01:19.940Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37914,11 +37922,71 @@
       },
       "bufferPostId": "6b25f38126775268ff218f70",
       "postedAt": "2026-12-19T03:01:22.450Z"
+    },
+    "steam:4826480:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4826480:permanent_free:1",
+      "store": "steam",
+      "productId": "4826480",
+      "generation": 1,
+      "title": "墨魂",
+      "storeUrl": "https://store.steampowered.com/app/4826480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T06:01:19.940Z",
+      "lastSeenAt": "2026-12-19T06:01:19.940Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "《墨魂》是一款中国风文化题材角色扮演游戏。中国传世诗词名作，因世人之爱凝魂化为人形，他们即为“墨魂”，以该架空世界为游戏背景，玩家将扮演墨痕斋兰台，重建墨痕斋、寻回离散的“墨魂”，并通过工坊经营、文学辩论、对诗等玩法养成“墨魂”，回溯经典诗词名篇创作时的情景。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T06:01:19.940Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『墨魂』\n✨ いつでも無料でプレイ\n\n《墨魂》是一款中国风文化题材角色扮演游戏。中国传世诗词名作，因世人之爱凝魂化为人形，他们即为“墨魂”，以该架空世界为游戏背景，玩家将扮演墨痕斋兰台，重建墨痕斋、寻回离散的“墨魂”，并通过工坊…\n\nhttps://store.steampowered.com/app/4826480/",
+        "attemptedAt": "2026-12-19T06:01:25.821Z",
+        "bufferPostId": "6b261db5d0c4ec9f2a3da495",
+        "submittedAt": "2026-12-19T06:01:27.227Z",
+        "postedAt": "2026-12-19T06:01:27.227Z"
+      },
+      "bufferPostId": "6b261db5d0c4ec9f2a3da495",
+      "postedAt": "2026-12-19T06:01:27.227Z"
+    },
+    "steam:5650360:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5650360:permanent_free:1",
+      "store": "steam",
+      "productId": "5650360",
+      "generation": 1,
+      "title": "101 Cats: Merry Christmas!",
+      "storeUrl": "https://store.steampowered.com/app/5650360/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T06:01:19.940Z",
+      "lastSeenAt": "2026-12-19T06:01:19.940Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "😺 メリークリスマスの雰囲気を楽しみながら、100匹以上の隠れた猫たち🐾を見つけよう！🗺️🏆 たくさんの実績を獲得しよう。何匹の猫🐈を見つけられるかな？🕵️ ゆっくり時間をかけて探してみて！⌛",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T06:01:19.940Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『101 Cats: Merry Christmas!』\n✨ いつでも無料でプレイ\n\n😺 メリークリスマスの雰囲気を楽しみながら、100匹以上の隠れた猫たち🐾を見つけよう！🗺️🏆 たくさんの実績を獲得しよう。何匹の猫🐈を見つけられるかな？🕵️ ゆっくり時間をか…\n\nhttps://store.steampowered.com/app/5650360/",
+        "attemptedAt": "2026-12-19T06:01:27.243Z",
+        "bufferPostId": "6b261db7a35e6e409da34cdb",
+        "submittedAt": "2026-12-19T06:01:29.000Z",
+        "postedAt": "2026-12-19T06:01:29.000Z"
+      },
+      "bufferPostId": "6b261db7a35e6e409da34cdb",
+      "postedAt": "2026-12-19T06:01:29.000Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-19T03:01:13.305Z",
+    "lastSuccessfulScanAt": "2026-12-19T06:01:19.940Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -38290,6 +38358,7 @@
       "4821590": "2026-11-13T03:01:05.989Z",
       "4823850": "2026-10-14T15:30:36.000Z",
       "4824200": "2026-11-29T18:01:07.108Z",
+      "4826480": "2026-12-19T06:01:19.940Z",
       "4832340": "2026-12-12T12:01:09.351Z",
       "4833230": "2026-12-13T00:01:12.856Z",
       "4833750": "2026-11-13T09:01:08.396Z",
@@ -39089,6 +39158,7 @@
       "5641980": "2026-12-14T21:01:22.143Z",
       "5644150": "2026-12-16T12:01:22.403Z",
       "5649750": "2026-12-16T15:01:11.616Z",
+      "5650360": "2026-12-19T06:01:19.940Z",
       "5652260": "2026-12-15T12:01:18.785Z",
       "5676670": "2026-12-18T21:01:20.487Z",
       "5679430": "2026-12-18T12:01:16.525Z",
