@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50468239687",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T09:01:02.241Z",
+    "finishedAt": "2026-12-19T09:01:23.682Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50468239687"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 19,
+    "verified": 9,
+    "newPromotions": 7,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "4 Player Local",
+        "Stylized",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5561930",
+      "title": "将軍",
+      "storeUrl": "https://store.steampowered.com/app/5561930/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/ac844b8f34aa230cefa03a9d76bd09aaafb57ed0/header_japanese.jpg?t=1797667476",
+      "officialDescription": "ランダム生成マップで一国を率いるターン制ストラテジー。経済と研究を発展させ、兵士と将軍を雇い、命令を出して領土を広げよう。年ごとに変わる国境を見守り、戦いの後は統計で各国の歩みを振り返ろう。AI戦、オンライン対戦、同じPCでの交代プレイに対応。無料・広告なし。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5643240",
+      "title": "Systemrise",
+      "storeUrl": "https://store.steampowered.com/app/5643240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643240/6e7356571b597af53738d77969d0893c12d5f91c/header.jpg?t=1797670637",
+      "officialDescription": "Build a human colony on an alien frontier. Mine resources, connect factories with conveyor networks, manage workers and life support, and keep your defenses supplied against enemy waves as you automate a growing sci-fi economy."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5641330",
+      "title": "信長： 天下再臨",
+      "storeUrl": "https://store.steampowered.com/app/5641330/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1797666410",
+      "officialDescription": "『信長：天下再臨』は、戦国武将を操って戦う5対5のMOBAです。敵兵や中立モンスターを倒してゴールドと経験値を稼ぎ、装備を購入・合成。スキルとアイテムを組み合わせ、相手に合わせて戦い方を変えていきます。馬に装備を運ばせたり、兵力を使って援軍を呼んだりすることもできます。仲間と連携して塔を攻め落とし、敵の本陣を破壊すれば勝利です。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5654420",
+      "title": "Volume Zero",
+      "storeUrl": "https://store.steampowered.com/app/5654420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5654420/137f8aaa537a2b3a336ce1523fa75f1e09257542/header.jpg?t=1797582600",
+      "officialDescription": "A rock and roll fantasy adventure! Third person action puzzler where you use your guitar to bring back creative expression and topple the silent regime. Made for the Canberra Digital Dissent Exhibition celebrating creativity and design to question social norms and environmental challenges."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5633970",
+      "title": "Umlaut Hero",
+      "storeUrl": "https://store.steampowered.com/app/5633970/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633970/aa47527b9596d84872130b5d9faf29f42f388d72/header.jpg?t=1797581231",
+      "officialDescription": "The rhythm game you play with your mouth. Speak everyday German on the beat while the game listens to your vowels in real time. Nail the Ä, Ö and Ü to chain streaks, fire Überpower and keep the crowd on its feet. Free to play: all you need is a microphone."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4412580",
+      "title": "DEFAUT",
+      "storeUrl": "https://store.steampowered.com/app/4412580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4412580/c4a8657a01a2121bd28fb44470238b674d5412bb/header.jpg?t=1797580819",
+      "officialDescription": "DEFAUT is a 2.5D platformer. As a restoration unit, collect flowers to gain resources and trigger special actions. Your choices in restoration shape the world's fate across different endings. Through overlapping footprints, a hidden narrative slowly reveals itself."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5656730",
+      "title": "The Legend of Lucy",
+      "storeUrl": "https://store.steampowered.com/app/5656730/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656730/b363dc73e8007c55231e34d07b23d8c8b8adb3b6/header.jpg?t=1797570838",
+      "officialDescription": "Bark, dash, and waggle through a colorful 3D platforming adventure. Rescue pups, recover the Heart Bells, and switch between Lucy, Queen Gi Gi, Molly, and Vinnie to solve puzzles only the whole pack can crack. Then chase your best time in Molly's Toy Yard."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5561930:permanent_free:1",
+      "productId": "5561930",
+      "title": "将軍",
+      "status": "sent",
+      "bufferPostId": "6b2647da87352906be10a885"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5643240:permanent_free:1",
+      "productId": "5643240",
+      "title": "Systemrise",
+      "status": "sent",
+      "bufferPostId": "6b2647db4d1fecd24a9a567a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5641330:permanent_free:1",
+      "productId": "5641330",
+      "title": "信長： 天下再臨",
+      "status": "sent",
+      "bufferPostId": "6b2647dc26775268ff3c6d38"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5654420:permanent_free:1",
+      "productId": "5654420",
+      "title": "Volume Zero",
+      "status": "sent",
+      "bufferPostId": "6b2647de26775268ff3c6d40"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5633970:permanent_free:1",
+      "productId": "5633970",
+      "title": "Umlaut Hero",
+      "status": "sent",
+      "bufferPostId": "6b2647dfa35e6e409db14513"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4412580:permanent_free:1",
+      "productId": "4412580",
+      "title": "DEFAUT",
+      "status": "sent",
+      "bufferPostId": "6b2647e187352906be10aaf0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5656730:permanent_free:1",
+      "productId": "5656730",
+      "title": "The Legend of Lucy",
+      "status": "sent",
+      "bufferPostId": "6b2647e226775268ff3c6dc4"
+    }
+  ],
+  "errors": []
+}
