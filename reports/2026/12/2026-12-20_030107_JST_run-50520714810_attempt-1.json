@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50520714810",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T18:01:07.195Z",
+    "finishedAt": "2026-12-19T18:01:24.757Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50520714810"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 3,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "4 Player Local",
+        "Stylized",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4978610",
+      "title": "PawTop Cats",
+      "storeUrl": "https://store.steampowered.com/app/4978610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4978610/14b85a4b5c1903d24b4eaedc0e27ee15e1cdc081/header.jpg?t=1797702374",
+      "officialDescription": "PawTop Catsは、ウィンドウの上で暮らすアニメーション猫たちと過ごせる、居心地のよいアプリです。さまざまなスキンを選び、ふわふわのアシスタントたちと触れ合い、デスクトップにちょっぴり可愛いカオスを加えましょう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4980300",
+      "title": "Solenoid",
+      "storeUrl": "https://store.steampowered.com/app/4980300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980300/5dfbe6ae4a7e37e0ab4ff246a37ff129c2903284/header.jpg?t=1797696959",
+      "officialDescription": "Pip crash-lands in a solar system hidden in the dark. Mine drifting rocks with your pickaxe, carry your lantern out into the dark, wake the sleepers waiting there and grow a village on your little home world. A cozy space-mining adventure where nothing can hurt you."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4908960",
+      "title": "Crooked Derby",
+      "storeUrl": "https://store.steampowered.com/app/4908960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908960/dbdb56f6810d6d5d59aa83f039831bdb42fce29e/header.jpg?t=1797614202",
+      "officialDescription": "Bet on one horse. Tell everyone you backed another. Crooked Derby is a party game of secret bets and public lies: rig the race with face-up cards, call your rivals’ bluffs, and get away with it. Play with friends online or solo against lying bots"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4978610:permanent_free:1",
+      "productId": "4978610",
+      "title": "PawTop Cats",
+      "status": "sent",
+      "bufferPostId": "6b26c670425e7504c44d7801"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4980300:permanent_free:1",
+      "productId": "4980300",
+      "title": "Solenoid",
+      "status": "sent",
+      "bufferPostId": "6b26c672425e7504c44d7803"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4908960:permanent_free:1",
+      "productId": "4908960",
+      "title": "Crooked Derby",
+      "status": "sent",
+      "bufferPostId": "6b26c673544619e160b0c805"
+    }
+  ],
+  "errors": []
+}
