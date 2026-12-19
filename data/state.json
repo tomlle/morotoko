@@ -4353,6 +4353,14 @@
     "steam:4574460:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4574460:permanent_free:1"
+    },
+    "steam:4729530:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4729530:permanent_free:1"
+    },
+    "steam:5149130:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5149130:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36854,7 +36862,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-19T00:01:18.941Z",
+      "lastSeenAt": "2026-12-19T03:01:13.305Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37507,7 +37515,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
-      "lastSeenAt": "2026-12-19T00:01:18.941Z",
+      "lastSeenAt": "2026-12-19T03:01:13.305Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37846,11 +37854,71 @@
       },
       "bufferPostId": "6b25c9566bf2cf66f5e126c1",
       "postedAt": "2026-12-19T00:01:27.922Z"
+    },
+    "steam:4729530:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4729530:permanent_free:1",
+      "store": "steam",
+      "productId": "4729530",
+      "generation": 1,
+      "title": "Coin Woned",
+      "storeUrl": "https://store.steampowered.com/app/4729530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T03:01:13.305Z",
+      "lastSeenAt": "2026-12-19T03:01:13.305Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Control over 100 real, physical arcade coin pusher machines in real time via ultra-low latency live video streaming! Drop coins, trigger chain-reaction jackpots, collect themed card albums, and upgrade Gacha artifacts right from your PC.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T03:01:13.305Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Coin Woned』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4729530/",
+        "attemptedAt": "2026-12-19T03:01:19.508Z",
+        "bufferPostId": "6b25f37fa35e6e409d97c4a7",
+        "submittedAt": "2026-12-19T03:01:21.110Z",
+        "postedAt": "2026-12-19T03:01:21.110Z"
+      },
+      "bufferPostId": "6b25f37fa35e6e409d97c4a7",
+      "postedAt": "2026-12-19T03:01:21.110Z"
+    },
+    "steam:5149130:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5149130:permanent_free:1",
+      "store": "steam",
+      "productId": "5149130",
+      "generation": 1,
+      "title": "Whispers from Below",
+      "storeUrl": "https://store.steampowered.com/app/5149130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T03:01:13.305Z",
+      "lastSeenAt": "2026-12-19T03:01:13.305Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Trapped in a mysterious mansion, two detectives investigate their mentor's disappearance. With different visions of their surroundings and a shell as their only tool and bond between them, they must cooperate to solve the puzzles, unravel the cult's story, and make it out alive.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T03:01:13.305Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Whispers from Below』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5149130/",
+        "attemptedAt": "2026-12-19T03:01:21.131Z",
+        "bufferPostId": "6b25f38126775268ff218f70",
+        "submittedAt": "2026-12-19T03:01:22.450Z",
+        "postedAt": "2026-12-19T03:01:22.450Z"
+      },
+      "bufferPostId": "6b25f38126775268ff218f70",
+      "postedAt": "2026-12-19T03:01:22.450Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-19T00:01:18.941Z",
+    "lastSuccessfulScanAt": "2026-12-19T03:01:13.305Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -38176,6 +38244,7 @@
       "4719360": "2026-10-16T12:01:06.356Z",
       "4724840": "2026-11-21T21:01:12.797Z",
       "4725520": "2026-10-14T15:30:36.000Z",
+      "4729530": "2026-12-19T03:01:13.305Z",
       "4729580": "2026-10-17T06:01:00.886Z",
       "4731030": "2026-10-14T15:30:36.000Z",
       "4731070": "2026-10-21T18:01:08.108Z",
@@ -38461,6 +38530,7 @@
       "5143140": "2026-12-02T03:01:08.723Z",
       "5144040": "2026-12-10T03:01:14.607Z",
       "5144300": "2026-10-14T15:30:36.000Z",
+      "5149130": "2026-12-19T03:01:13.305Z",
       "5151020": "2026-11-17T15:01:11.620Z",
       "5156550": "2026-10-21T06:00:58.776Z",
       "5158710": "2026-11-10T03:01:09.985Z",
