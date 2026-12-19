@@ -4397,6 +4397,10 @@
     "steam:5656730:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5656730:permanent_free:1"
+    },
+    "steam:3870940:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3870940:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36898,7 +36902,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-19T09:01:09.443Z",
+      "lastSeenAt": "2026-12-19T12:01:13.778Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37551,7 +37555,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
-      "lastSeenAt": "2026-12-19T09:01:09.443Z",
+      "lastSeenAt": "2026-12-19T12:01:13.778Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38220,11 +38224,41 @@
       },
       "bufferPostId": "6b2647e226775268ff3c6dc4",
       "postedAt": "2026-12-19T09:01:23.615Z"
+    },
+    "steam:3870940:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3870940:permanent_free:1",
+      "store": "steam",
+      "productId": "3870940",
+      "generation": 1,
+      "title": "VOICES LIE",
+      "storeUrl": "https://store.steampowered.com/app/3870940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-19T12:01:13.778Z",
+      "lastSeenAt": "2026-12-19T12:01:13.778Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "殺し屋はこの中にいます。夜が明けたら、一人ずつ言い分を聞いて、誰を追放するか投票で決めましょう。もし自分が殺し屋なら、何と言うかもう決めましたか？",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-19T12:01:13.778Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『VOICES LIE』\n✨ いつでも無料でプレイ\n\n殺し屋はこの中にいます。夜が明けたら、一人ずつ言い分を聞いて、誰を追放するか投票で決めましょう。もし自分が殺し屋なら、何と言うかもう決めましたか？\n\nhttps://store.steampowered.com/app/3870940/",
+        "attemptedAt": "2026-12-19T12:01:18.461Z",
+        "bufferPostId": "6b26720e26775268ff4bd38f",
+        "submittedAt": "2026-12-19T12:01:19.671Z",
+        "postedAt": "2026-12-19T12:01:19.671Z"
+      },
+      "bufferPostId": "6b26720e26775268ff4bd38f",
+      "postedAt": "2026-12-19T12:01:19.671Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-19T09:01:09.443Z",
+    "lastSuccessfulScanAt": "2026-12-19T12:01:13.778Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -38365,6 +38399,7 @@
       "3848360": "2026-12-01T18:01:16.772Z",
       "3851950": "2026-10-31T03:11:06.746Z",
       "3858540": "2026-10-14T15:30:36.000Z",
+      "3870940": "2026-12-19T12:01:13.778Z",
       "3873120": "2026-11-02T15:01:13.453Z",
       "3878980": "2026-12-02T03:01:08.723Z",
       "3911720": "2026-12-05T09:01:09.274Z",

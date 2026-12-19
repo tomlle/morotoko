@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50484732757",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T12:01:05.341Z",
+    "finishedAt": "2026-12-19T12:01:19.703Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50484732757"
+  },
+  "detection": {
+    "searched": 162,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 1,
+    "knownPromotions": 2,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "4 Player Local",
+        "Stylized",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3870940",
+      "title": "VOICES LIE",
+      "storeUrl": "https://store.steampowered.com/app/3870940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3870940/3eb2ae2c30ee5326955b9496aa93a4eb36e1f27a/header.jpg?t=1797680440",
+      "officialDescription": "殺し屋はこの中にいます。夜が明けたら、一人ずつ言い分を聞いて、誰を追放するか投票で決めましょう。もし自分が殺し屋なら、何と言うかもう決めましたか？"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3870940:permanent_free:1",
+      "productId": "3870940",
+      "title": "VOICES LIE",
+      "status": "sent",
+      "bufferPostId": "6b26720e26775268ff4bd38f"
+    }
+  ],
+  "errors": []
+}
