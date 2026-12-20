@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50660221745",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-20T18:01:04.353Z",
+    "finishedAt": "2026-12-20T18:01:20.002Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50660221745"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 12,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5407850",
+      "title": "Bible Quest",
+      "storeUrl": "https://store.steampowered.com/app/5407850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407850/a38a70a88037cf234e10616a7382759423b062eb/header.jpg?t=1797781415",
+      "officialDescription": "聖書を読んでレベルアップ。章を開いたままにしておけばカウント。XP、レベル1～99、六つのジャンルスキル、51枚の人物カード、131個の実績。ウルからローマまで、読むほどに地図が灯ります。連続記録もアカウントも不要、何も外部に送りません。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5407850:permanent_free:1",
+      "productId": "5407850",
+      "title": "Bible Quest",
+      "status": "sent",
+      "bufferPostId": "6b2817eec7a6e541bd5368bd"
+    }
+  ],
+  "errors": []
+}
