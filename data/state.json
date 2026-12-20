@@ -4311,8 +4311,7 @@
       "activeCampaignId": "steam:5518770:permanent_free:1"
     },
     "steam:5711280": {
-      "generation": 1,
-      "activeCampaignId": "steam:5711280:1"
+      "generation": 1
     },
     "steam:4145150:permanent_free": {
       "generation": 1,
@@ -36938,7 +36937,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-20T18:01:10.448Z",
+      "lastSeenAt": "2026-12-20T21:01:17.490Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37592,8 +37591,8 @@
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
       "lastSeenAt": "2026-12-20T15:01:14.574Z",
-      "active": true,
-      "consecutiveMisses": 1,
+      "active": false,
+      "consecutiveMisses": 2,
       "postStatus": "sent",
       "postAttempts": 1,
       "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
@@ -38577,7 +38576,7 @@
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-20T18:01:10.448Z",
+    "lastSuccessfulScanAt": "2026-12-20T21:01:17.490Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
