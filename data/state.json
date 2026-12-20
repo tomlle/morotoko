@@ -4421,6 +4421,10 @@
     "steam:5405790:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5405790:permanent_free:1"
+    },
+    "steam:5610940:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5610940:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36922,7 +36926,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-20T06:01:09.273Z",
+      "lastSeenAt": "2026-12-20T09:01:31.813Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37575,7 +37579,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
-      "lastSeenAt": "2026-12-20T06:01:09.273Z",
+      "lastSeenAt": "2026-12-20T09:01:31.813Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38436,11 +38440,41 @@
       },
       "bufferPostId": "6b26f09e425e7504c45cf3de",
       "postedAt": "2026-12-19T21:01:19.898Z"
+    },
+    "steam:5610940:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5610940:permanent_free:1",
+      "store": "steam",
+      "productId": "5610940",
+      "generation": 1,
+      "title": "SkillHouse: Football Circus",
+      "storeUrl": "https://store.steampowered.com/app/5610940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-20T09:01:31.813Z",
+      "lastSeenAt": "2026-12-20T09:01:31.813Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Create your own footballer in an illustrated online RPG. Train, upgrade your kit and find a club. Compete in a six-a-side league, make decisions at key moments in live matches and help your team climb the table.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-20T09:01:31.813Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『SkillHouse: Football Circus』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5610940/",
+        "attemptedAt": "2026-12-20T09:01:37.487Z",
+        "bufferPostId": "6b279971544619e160f635bc",
+        "submittedAt": "2026-12-20T09:01:39.153Z",
+        "postedAt": "2026-12-20T09:01:39.153Z"
+      },
+      "bufferPostId": "6b279971544619e160f635bc",
+      "postedAt": "2026-12-20T09:01:39.153Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-20T06:01:09.273Z",
+    "lastSuccessfulScanAt": "2026-12-20T09:01:31.813Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39604,6 +39638,7 @@
       "5607090": "2026-12-05T15:01:09.249Z",
       "5607720": "2026-12-09T21:01:11.290Z",
       "5609660": "2026-12-07T15:01:11.930Z",
+      "5610940": "2026-12-20T09:01:31.813Z",
       "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
       "5623830": "2026-12-14T09:01:14.915Z",
