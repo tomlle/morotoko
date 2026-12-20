@@ -4425,6 +4425,14 @@
     "steam:5610940:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5610940:permanent_free:1"
+    },
+    "steam:5676100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5676100:permanent_free:1"
+    },
+    "steam:5689270:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5689270:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36926,7 +36934,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-20T09:01:31.813Z",
+      "lastSeenAt": "2026-12-20T12:01:12.042Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -37579,7 +37587,7 @@
       "currency": "JPY",
       "discountPercent": 100,
       "firstSeenAt": "2026-12-18T18:01:24.421Z",
-      "lastSeenAt": "2026-12-20T09:01:31.813Z",
+      "lastSeenAt": "2026-12-20T12:01:12.042Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38470,11 +38478,71 @@
       },
       "bufferPostId": "6b279971544619e160f635bc",
       "postedAt": "2026-12-20T09:01:39.153Z"
+    },
+    "steam:5676100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5676100:permanent_free:1",
+      "store": "steam",
+      "productId": "5676100",
+      "generation": 1,
+      "title": "Crownibble",
+      "storeUrl": "https://store.steampowered.com/app/5676100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-20T12:01:12.042Z",
+      "lastSeenAt": "2026-12-20T12:01:12.042Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『Crownibble』は、六角マスでできた島を舞台にしたファンタジー・リアルタイムストラテジー。デッキを組み、部隊を雇って合体させ、領土と城を占領しよう。オンラインの1対1対戦や、人間・オーク・エルフ・ドワーフでAIとの練習戦が楽しめます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-20T12:01:12.042Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Crownibble』\n✨ いつでも無料でプレイ\n\n『Crownibble』は、六角マスでできた島を舞台にしたファンタジー・リアルタイムストラテジー。デッキを組み、部隊を雇って合体させ、領土と城を占領しよう。オンラインの1対1対戦や、人間・オーク・…\n\nhttps://store.steampowered.com/app/5676100/",
+        "attemptedAt": "2026-12-20T12:01:16.864Z",
+        "bufferPostId": "6b27c38dba690c34a141e422",
+        "submittedAt": "2026-12-20T12:01:18.276Z",
+        "postedAt": "2026-12-20T12:01:18.276Z"
+      },
+      "bufferPostId": "6b27c38dba690c34a141e422",
+      "postedAt": "2026-12-20T12:01:18.276Z"
+    },
+    "steam:5689270:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5689270:permanent_free:1",
+      "store": "steam",
+      "productId": "5689270",
+      "generation": 1,
+      "title": "First Realm",
+      "storeUrl": "https://store.steampowered.com/app/5689270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-20T12:01:12.042Z",
+      "lastSeenAt": "2026-12-20T12:01:12.042Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ファンタジー世界を舞台にしたリアルタイムストラテジー『First Realm』で王国を築き、領土を広げよう。人間、エルフ、ドワーフ、オーク、アンデッド、ノーム、砂漠に暮らす砂賊から種族を選び、「ホード」と「王国」の両モードで最大8対8の戦いに挑もう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-20T12:01:12.042Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『First Realm』\n✨ いつでも無料でプレイ\n\nファンタジー世界を舞台にしたリアルタイムストラテジー『First Realm』で王国を築き、領土を広げよう。人間、エルフ、ドワーフ、オーク、アンデッド、ノーム、砂漠に暮らす砂賊から種族を選び、「…\n\nhttps://store.steampowered.com/app/5689270/",
+        "attemptedAt": "2026-12-20T12:01:18.372Z",
+        "bufferPostId": "6b27c38ec7a6e541bd321465",
+        "submittedAt": "2026-12-20T12:01:19.679Z",
+        "postedAt": "2026-12-20T12:01:19.679Z"
+      },
+      "bufferPostId": "6b27c38ec7a6e541bd321465",
+      "postedAt": "2026-12-20T12:01:19.679Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-20T09:01:31.813Z",
+    "lastSuccessfulScanAt": "2026-12-20T12:01:12.042Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39662,8 +39730,10 @@
       "5652260": "2026-12-15T12:01:18.785Z",
       "5654420": "2026-12-19T09:01:09.443Z",
       "5656730": "2026-12-19T09:01:09.443Z",
+      "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
       "5679430": "2026-12-18T12:01:16.525Z",
+      "5689270": "2026-12-20T12:01:12.042Z",
       "5694330": "2026-12-15T06:01:19.492Z",
       "5711870": "2026-12-16T18:01:23.096Z"
     }

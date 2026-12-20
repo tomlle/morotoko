@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50622304741",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-20T12:01:05.837Z",
+    "finishedAt": "2026-12-20T12:01:19.831Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50622304741"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 13,
+    "verified": 4,
+    "newPromotions": 2,
+    "knownPromotions": 2,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "free_to_keep",
+      "store": "steam",
+      "productId": "5711280",
+      "title": "Vampire Party",
+      "storeUrl": "https://store.steampowered.com/app/5711280/",
+      "initialPrice": 20500,
+      "currency": "JPY",
+      "discountPercent": 100,
+      "packageId": "2031830",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
+      "officialDescription": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "tags": [
+        "Party Game",
+        "Casual",
+        "3D",
+        "Action",
+        "Surreal",
+        "Controller",
+        "Vampires",
+        "Comedy",
+        "4 Player Local",
+        "Stylized",
+        "Co-op",
+        "Local Co-Op",
+        "Local Multiplayer",
+        "Retro",
+        "Combat",
+        "Multiplayer",
+        "Online Co-Op",
+        "Singleplayer",
+        "+"
+      ],
+      "endsAt": "2026-12-20T16:00:00.000Z"
+    },
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5676100",
+      "title": "Crownibble",
+      "storeUrl": "https://store.steampowered.com/app/5676100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676100/61bd2e13c7cd62e83cd528990d98edec5def10cd/header.jpg?t=1797758373",
+      "officialDescription": "『Crownibble』は、六角マスでできた島を舞台にしたファンタジー・リアルタイムストラテジー。デッキを組み、部隊を雇って合体させ、領土と城を占領しよう。オンラインの1対1対戦や、人間・オーク・エルフ・ドワーフでAIとの練習戦が楽しめます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5689270",
+      "title": "First Realm",
+      "storeUrl": "https://store.steampowered.com/app/5689270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689270/4512cbcf05461adcd40f67a770535a9dcd55eab4/header.jpg?t=1797670036",
+      "officialDescription": "ファンタジー世界を舞台にしたリアルタイムストラテジー『First Realm』で王国を築き、領土を広げよう。人間、エルフ、ドワーフ、オーク、アンデッド、ノーム、砂漠に暮らす砂賊から種族を選び、「ホード」と「王国」の両モードで最大8対8の戦いに挑もう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5676100:permanent_free:1",
+      "productId": "5676100",
+      "title": "Crownibble",
+      "status": "sent",
+      "bufferPostId": "6b27c38dba690c34a141e422"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5689270:permanent_free:1",
+      "productId": "5689270",
+      "title": "First Realm",
+      "status": "sent",
+      "bufferPostId": "6b27c38ec7a6e541bd321465"
+    }
+  ],
+  "errors": []
+}
