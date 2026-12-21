@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50795897363",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-21T12:01:03.302Z",
+    "finishedAt": "2026-12-21T12:01:34.904Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50795897363"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 12,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5260790",
+      "title": "Sendokai Champions: Rising Senkun",
+      "storeUrl": "https://store.steampowered.com/app/5260790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260790/b7ee870d8dcd4b828d2ee6662578185f9027da82/header.jpg?t=1797850836",
+      "officialDescription": "Experience real Sendokai matches in a strategic card battle game! Team up with your favorite characters, channel Sen energy, unleash magical powers and score Kais. Unlock new cards, build your deck and climb the tournament rankings. Play for FREE!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5580610",
+      "title": "Windfire",
+      "storeUrl": "https://store.steampowered.com/app/5580610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580610/0a5e0d9258e0ca7a8d7420b38d109881c23d2ef9/header.jpg?t=1797845684",
+      "officialDescription": "Take on players from all over the world in real time! Two cities face to face: fire your missiles with the wind in mind, shoot the enemy's down in mid-air, send soldiers, tanks and planes, and flatten their city before they flatten yours. 85 cards, thousands of possible decks."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5260790:permanent_free:1",
+      "productId": "5260790",
+      "title": "Sendokai Champions: Rising Senkun",
+      "status": "sent",
+      "bufferPostId": "6b2915110490cf808161cb2a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5580610:permanent_free:1",
+      "productId": "5580610",
+      "title": "Windfire",
+      "status": "sent",
+      "bufferPostId": "6b29151a5697d6cc9214a7a8"
+    }
+  ],
+  "errors": []
+}
