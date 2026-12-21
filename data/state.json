@@ -4444,6 +4444,14 @@
     "steam:5579070:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5579070:permanent_free:1"
+    },
+    "steam:3861900:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3861900:permanent_free:1"
+    },
+    "steam:4891740:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4891740:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36945,7 +36953,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-21T03:01:16.240Z",
+      "lastSeenAt": "2026-12-21T06:01:25.550Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38640,11 +38648,71 @@
       },
       "bufferPostId": "6b286c4d1ade8fa540d1d33d",
       "postedAt": "2026-12-21T00:01:18.456Z"
+    },
+    "steam:3861900:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3861900:permanent_free:1",
+      "store": "steam",
+      "productId": "3861900",
+      "generation": 1,
+      "title": "Exploria",
+      "storeUrl": "https://store.steampowered.com/app/3861900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T06:01:25.550Z",
+      "lastSeenAt": "2026-12-21T06:01:25.550Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Exploria is a 2D online sandbox where you build worlds block by block and visit them by name. Dig through caves, reel in rare fish, trade with other players and run a shop in your own world. Bring friends along or join a guild for weekly challenges.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-21T06:01:25.550Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Exploria』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3861900/",
+        "attemptedAt": "2026-12-21T06:01:29.494Z",
+        "bufferPostId": "6b28c0b9e5e3a1422b51f888",
+        "submittedAt": "2026-12-21T06:01:30.860Z",
+        "postedAt": "2026-12-21T06:01:30.860Z"
+      },
+      "bufferPostId": "6b28c0b9e5e3a1422b51f888",
+      "postedAt": "2026-12-21T06:01:30.860Z"
+    },
+    "steam:4891740:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4891740:permanent_free:1",
+      "store": "steam",
+      "productId": "4891740",
+      "generation": 1,
+      "title": "Buncărul",
+      "storeUrl": "https://store.steampowered.com/app/4891740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T06:01:25.550Z",
+      "lastSeenAt": "2026-12-21T06:01:25.550Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Buncărul is a weird visual novel.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-21T06:01:25.550Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Buncărul』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4891740/",
+        "attemptedAt": "2026-12-21T06:01:30.872Z",
+        "bufferPostId": "6b28c0ba1ade8fa540ec04aa",
+        "submittedAt": "2026-12-21T06:01:32.373Z",
+        "postedAt": "2026-12-21T06:01:32.374Z"
+      },
+      "bufferPostId": "6b28c0ba1ade8fa540ec04aa",
+      "postedAt": "2026-12-21T06:01:32.374Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-21T03:01:16.240Z",
+    "lastSuccessfulScanAt": "2026-12-21T06:01:25.550Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -38785,6 +38853,7 @@
       "3848360": "2026-12-01T18:01:16.772Z",
       "3851950": "2026-10-31T03:11:06.746Z",
       "3858540": "2026-10-14T15:30:36.000Z",
+      "3861900": "2026-12-21T06:01:25.550Z",
       "3870940": "2026-12-19T12:01:13.778Z",
       "3873120": "2026-11-02T15:01:13.453Z",
       "3878980": "2026-12-02T03:01:08.723Z",
@@ -39052,6 +39121,7 @@
       "4889160": "2026-11-20T00:01:08.709Z",
       "4889610": "2026-10-19T21:01:06.551Z",
       "4890840": "2026-11-06T12:01:14.375Z",
+      "4891740": "2026-12-21T06:01:25.550Z",
       "4894260": "2026-10-14T15:30:36.000Z",
       "4894680": "2026-11-24T12:01:05.527Z",
       "4895300": "2026-10-26T18:01:07.648Z",
