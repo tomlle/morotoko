@@ -36981,7 +36981,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-21T18:01:20.577Z",
+      "lastSeenAt": "2026-12-21T21:01:26.440Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38839,19 +38839,23 @@
       "currency": "JPY",
       "discountPercent": 0,
       "firstSeenAt": "2026-12-21T18:01:20.577Z",
-      "lastSeenAt": "2026-12-21T18:01:20.577Z",
+      "lastSeenAt": "2026-12-21T21:01:26.440Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "pending",
-      "postAttempts": 1,
+      "postStatus": "sent",
+      "postAttempts": 2,
       "officialDescription": "Rediscover the classic feel of linear ARPGs in Aveos! Explore four unique levels with multiple stages, hundreds of unique items, and ongoing quest updates! Explore the world, find your own play style, and take on challenges alone or with friends in a new, unusual world.",
       "delivery": {
-        "status": "pending",
+        "status": "sent",
         "firstSeenAt": "2026-12-21T18:01:20.577Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Aveos』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5122240/",
-        "lastError": "Buffer API GraphQL error: An unexpected error occurred"
+        "attemptedAt": "2026-12-21T21:01:32.682Z",
+        "bufferPostId": "6b2993ac715798936f791618",
+        "submittedAt": "2026-12-21T21:01:34.447Z",
+        "postedAt": "2026-12-21T21:01:34.447Z"
       },
-      "lastPostError": "Buffer API GraphQL error: An unexpected error occurred"
+      "bufferPostId": "6b2993ac715798936f791618",
+      "postedAt": "2026-12-21T21:01:34.447Z"
     },
     "steam:5539860:permanent_free:1": {
       "kind": "permanent_free",
@@ -38946,7 +38950,7 @@
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-21T18:01:20.577Z",
+    "lastSuccessfulScanAt": "2026-12-21T21:01:26.440Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",

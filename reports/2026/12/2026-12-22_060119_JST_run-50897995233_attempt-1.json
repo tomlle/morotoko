@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50897995233",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-21T21:01:19.136Z",
+    "finishedAt": "2026-12-21T21:01:34.481Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50897995233"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 11,
+    "verified": 2,
+    "newPromotions": 0,
+    "knownPromotions": 2,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5122240",
+      "title": "Aveos",
+      "storeUrl": "https://store.steampowered.com/app/5122240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122240/d7a76814df4bb79c45cd0e665cb573a3011cd089/header.jpg?t=1797869901",
+      "officialDescription": "Rediscover the classic feel of linear ARPGs in Aveos! Explore four unique levels with multiple stages, hundreds of unique items, and ongoing quest updates! Explore the world, find your own play style, and take on challenges alone or with friends in a new, unusual world."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5122240:permanent_free:1",
+      "productId": "5122240",
+      "title": "Aveos",
+      "status": "sent",
+      "bufferPostId": "6b2993ac715798936f791618"
+    }
+  ],
+  "errors": []
+}
