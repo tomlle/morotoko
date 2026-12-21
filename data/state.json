@@ -4460,6 +4460,10 @@
     "steam:5580610:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5580610:permanent_free:1"
+    },
+    "steam:5076310:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5076310:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36961,7 +36965,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-21T12:01:09.680Z",
+      "lastSeenAt": "2026-12-21T15:01:10.813Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38776,11 +38780,41 @@
       },
       "bufferPostId": "6b29151a5697d6cc9214a7a8",
       "postedAt": "2026-12-21T12:01:34.852Z"
+    },
+    "steam:5076310:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5076310:permanent_free:1",
+      "store": "steam",
+      "productId": "5076310",
+      "generation": 1,
+      "title": "Cry Wolf",
+      "storeUrl": "https://store.steampowered.com/app/5076310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T15:01:10.813Z",
+      "lastSeenAt": "2026-12-21T15:01:10.813Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Cry Wolf is a multiplayer social deduction game inspired by Werewolf, where secret alliances, risky bets, and new roles turn the classic rules upside down. Face 5 to 19 other players over voice chat across varied maps and unmask the wolves before it's too late.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-21T15:01:10.813Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cry Wolf』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5076310/",
+        "attemptedAt": "2026-12-21T15:01:22.028Z",
+        "bufferPostId": "6b293f44295b5bb7a66c9482",
+        "submittedAt": "2026-12-21T15:01:27.024Z",
+        "postedAt": "2026-12-21T15:01:27.024Z"
+      },
+      "bufferPostId": "6b293f44295b5bb7a66c9482",
+      "postedAt": "2026-12-21T15:01:27.024Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-21T12:01:09.680Z",
+    "lastSuccessfulScanAt": "2026-12-21T15:01:10.813Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39338,6 +39372,7 @@
       "5073660": "2026-11-03T18:01:16.982Z",
       "5074450": "2026-11-03T03:01:07.417Z",
       "5075110": "2026-10-16T03:01:04.575Z",
+      "5076310": "2026-12-21T15:01:10.813Z",
       "5077520": "2026-12-01T00:01:22.593Z",
       "5079490": "2026-11-14T09:01:05.364Z",
       "5079520": "2026-12-03T21:01:12.897Z",
