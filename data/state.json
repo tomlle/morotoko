@@ -4464,6 +4464,22 @@
     "steam:5076310:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5076310:permanent_free:1"
+    },
+    "steam:5122240:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5122240:permanent_free:1"
+    },
+    "steam:5539860:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5539860:permanent_free:1"
+    },
+    "steam:5030690:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5030690:permanent_free:1"
+    },
+    "steam:5554880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5554880:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36965,7 +36981,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-21T15:01:10.813Z",
+      "lastSeenAt": "2026-12-21T18:01:20.577Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38810,11 +38826,127 @@
       },
       "bufferPostId": "6b293f44295b5bb7a66c9482",
       "postedAt": "2026-12-21T15:01:27.024Z"
+    },
+    "steam:5122240:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5122240:permanent_free:1",
+      "store": "steam",
+      "productId": "5122240",
+      "generation": 1,
+      "title": "Aveos",
+      "storeUrl": "https://store.steampowered.com/app/5122240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T18:01:20.577Z",
+      "lastSeenAt": "2026-12-21T18:01:20.577Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "pending",
+      "postAttempts": 1,
+      "officialDescription": "Rediscover the classic feel of linear ARPGs in Aveos! Explore four unique levels with multiple stages, hundreds of unique items, and ongoing quest updates! Explore the world, find your own play style, and take on challenges alone or with friends in a new, unusual world.",
+      "delivery": {
+        "status": "pending",
+        "firstSeenAt": "2026-12-21T18:01:20.577Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Aveos』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5122240/",
+        "lastError": "Buffer API GraphQL error: An unexpected error occurred"
+      },
+      "lastPostError": "Buffer API GraphQL error: An unexpected error occurred"
+    },
+    "steam:5539860:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5539860:permanent_free:1",
+      "store": "steam",
+      "productId": "5539860",
+      "generation": 1,
+      "title": "Ascenfell",
+      "storeUrl": "https://store.steampowered.com/app/5539860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T18:01:20.577Z",
+      "lastSeenAt": "2026-12-21T18:01:20.577Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A top-down pixel-art dungeon crawler for 1 to 3 players. Pick a Warrior, Ranger or Mage, survive waves of enemies, kill the boss on each floor and go deeper, with your own loot and a skill tree to build your hero.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-21T18:01:20.577Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Ascenfell』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5539860/",
+        "attemptedAt": "2026-12-21T18:01:40.467Z",
+        "bufferPostId": "6b296984bed1ad5fc9f87a9c",
+        "submittedAt": "2026-12-21T18:01:42.387Z",
+        "postedAt": "2026-12-21T18:01:42.387Z"
+      },
+      "bufferPostId": "6b296984bed1ad5fc9f87a9c",
+      "postedAt": "2026-12-21T18:01:42.387Z"
+    },
+    "steam:5030690:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5030690:permanent_free:1",
+      "store": "steam",
+      "productId": "5030690",
+      "generation": 1,
+      "title": "Crooked Crumbs",
+      "storeUrl": "https://store.steampowered.com/app/5030690/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T18:01:20.577Z",
+      "lastSeenAt": "2026-12-21T18:01:20.577Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "It's always December in a crooked little town. For 24 days until Christmas Eve, Tim keeps the bakery open, frying koblihy, Czech doughnuts, for its strange regulars, while a tall stranger lingers by the display case at dusk.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-21T18:01:20.577Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Crooked Crumbs』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5030690/",
+        "attemptedAt": "2026-12-21T18:01:42.402Z",
+        "bufferPostId": "6b296986a56bea5a802fa561",
+        "submittedAt": "2026-12-21T18:01:44.323Z",
+        "postedAt": "2026-12-21T18:01:44.323Z"
+      },
+      "bufferPostId": "6b296986a56bea5a802fa561",
+      "postedAt": "2026-12-21T18:01:44.323Z"
+    },
+    "steam:5554880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5554880:permanent_free:1",
+      "store": "steam",
+      "productId": "5554880",
+      "generation": 1,
+      "title": "Hinata",
+      "storeUrl": "https://store.steampowered.com/app/5554880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-21T18:01:20.577Z",
+      "lastSeenAt": "2026-12-21T18:01:20.577Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "動物なのに光合成をする実在のウミウシ「エリシア・クロロティカ」。ゆらめく光を浴び、藻を食べ、夜のカニから身を隠す。ファミコン風のレトロなドット絵で描かれる、潮だまりの切なくも美しい一年。卵から次の春へと、小さないのちをつなぐ生物シミュレーションゲーム。AIを使って作った個人制作のゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-21T18:01:20.577Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hinata』\n✨ いつでも無料でプレイ\n\n動物なのに光合成をする実在のウミウシ「エリシア・クロロティカ」。ゆらめく光を浴び、藻を食べ、夜のカニから身を隠す。ファミコン風のレトロなドット絵で描かれる、潮だまりの切なくも美しい一年。卵…\n\nhttps://store.steampowered.com/app/5554880/",
+        "attemptedAt": "2026-12-21T18:01:44.349Z",
+        "bufferPostId": "6b2969887a792a6c599e323d",
+        "submittedAt": "2026-12-21T18:01:45.833Z",
+        "postedAt": "2026-12-21T18:01:45.833Z"
+      },
+      "bufferPostId": "6b2969887a792a6c599e323d",
+      "postedAt": "2026-12-21T18:01:45.833Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-21T15:01:10.813Z",
+    "lastSuccessfulScanAt": "2026-12-21T18:01:20.577Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39330,6 +39462,7 @@
       "5022160": "2026-12-03T15:01:19.874Z",
       "5023780": "2026-10-14T15:30:36.000Z",
       "5027890": "2026-11-18T00:01:16.673Z",
+      "5030690": "2026-12-21T18:01:20.577Z",
       "5031770": "2026-12-15T06:01:19.492Z",
       "5032040": "2026-11-21T06:01:07.566Z",
       "5033020": "2026-11-19T06:01:04.315Z",
@@ -39415,6 +39548,7 @@
       "5118700": "2026-10-16T18:01:10.079Z",
       "5120560": "2026-10-23T03:01:08.088Z",
       "5121140": "2026-11-06T06:01:16.414Z",
+      "5122240": "2026-12-21T18:01:20.577Z",
       "5123480": "2026-10-14T15:30:36.000Z",
       "5123580": "2026-11-23T21:01:10.377Z",
       "5125120": "2026-11-29T06:01:02.483Z",
@@ -39922,6 +40056,7 @@
       "5538030": "2026-12-16T09:01:14.778Z",
       "5538620": "2026-12-11T18:01:16.184Z",
       "5538800": "2026-12-16T21:01:20.459Z",
+      "5539860": "2026-12-21T18:01:20.577Z",
       "5540250": "2026-12-02T03:01:08.723Z",
       "5541800": "2026-11-17T09:01:05.156Z",
       "5546650": "2026-12-16T06:01:13.817Z",
@@ -39934,6 +40069,7 @@
       "5553140": "2026-12-10T12:01:23.190Z",
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
+      "5554880": "2026-12-21T18:01:20.577Z",
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",
       "5561280": "2026-12-11T03:01:22.229Z",

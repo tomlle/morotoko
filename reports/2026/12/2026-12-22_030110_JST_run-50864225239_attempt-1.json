@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50864225239",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-21T18:01:10.405Z",
+    "finishedAt": "2026-12-21T18:01:45.873Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50864225239"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 14,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5122240",
+      "title": "Aveos",
+      "storeUrl": "https://store.steampowered.com/app/5122240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122240/d7a76814df4bb79c45cd0e665cb573a3011cd089/header.jpg?t=1797869901",
+      "officialDescription": "Rediscover the classic feel of linear ARPGs in Aveos! Explore four unique levels with multiple stages, hundreds of unique items, and ongoing quest updates! Explore the world, find your own play style, and take on challenges alone or with friends in a new, unusual world."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5539860",
+      "title": "Ascenfell",
+      "storeUrl": "https://store.steampowered.com/app/5539860/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539860/9c86555828bf681c9eb632f831759f84f91f83c7/header.jpg?t=1797871450",
+      "officialDescription": "A top-down pixel-art dungeon crawler for 1 to 3 players. Pick a Warrior, Ranger or Mage, survive waves of enemies, kill the boss on each floor and go deeper, with your own loot and a skill tree to build your hero."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5030690",
+      "title": "Crooked Crumbs",
+      "storeUrl": "https://store.steampowered.com/app/5030690/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5030690/2fcb376ddf705329f55aa79167c650b8505d1cc5/header.jpg?t=1797868076",
+      "officialDescription": "It's always December in a crooked little town. For 24 days until Christmas Eve, Tim keeps the bakery open, frying koblihy, Czech doughnuts, for its strange regulars, while a tall stranger lingers by the display case at dusk."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5554880",
+      "title": "Hinata",
+      "storeUrl": "https://store.steampowered.com/app/5554880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554880/a36a5191d65351c3bed323eeae218c8d80623322/header_japanese.jpg?t=1797789715",
+      "officialDescription": "動物なのに光合成をする実在のウミウシ「エリシア・クロロティカ」。ゆらめく光を浴び、藻を食べ、夜のカニから身を隠す。ファミコン風のレトロなドット絵で描かれる、潮だまりの切なくも美しい一年。卵から次の春へと、小さないのちをつなぐ生物シミュレーションゲーム。AIを使って作った個人制作のゲームです。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5122240:permanent_free:1",
+      "productId": "5122240",
+      "title": "Aveos",
+      "status": "failed",
+      "reason": "Buffer API GraphQL error: An unexpected error occurred"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5539860:permanent_free:1",
+      "productId": "5539860",
+      "title": "Ascenfell",
+      "status": "sent",
+      "bufferPostId": "6b296984bed1ad5fc9f87a9c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5030690:permanent_free:1",
+      "productId": "5030690",
+      "title": "Crooked Crumbs",
+      "status": "sent",
+      "bufferPostId": "6b296986a56bea5a802fa561"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5554880:permanent_free:1",
+      "productId": "5554880",
+      "title": "Hinata",
+      "status": "sent",
+      "bufferPostId": "6b2969887a792a6c599e323d"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API GraphQL error: An unexpected error occurred",
+      "productId": "5122240",
+      "retryCount": 1
+    }
+  ]
+}
