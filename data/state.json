@@ -4480,6 +4480,10 @@
     "steam:5554880:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5554880:permanent_free:1"
+    },
+    "steam:5677060:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5677060:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36981,7 +36985,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T00:01:22.966Z",
+      "lastSeenAt": "2026-12-22T03:01:18.817Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38946,11 +38950,41 @@
       },
       "bufferPostId": "6b2969887a792a6c599e323d",
       "postedAt": "2026-12-21T18:01:45.833Z"
+    },
+    "steam:5677060:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5677060:permanent_free:1",
+      "store": "steam",
+      "productId": "5677060",
+      "generation": 1,
+      "title": "Battle of Gods",
+      "storeUrl": "https://store.steampowered.com/app/5677060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T03:01:18.817Z",
+      "lastSeenAt": "2026-12-22T03:01:18.817Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "複数の独立したゲームモードを組み合わせた、広大なダークファンタジーのアクションRPG。各モードに固有のルールと成長要素があります。クエストに満ちたオープンワールドを探索し、ダンジョンのボスにソロや仲間と挑み、PvPで他のプレイヤーと激突——遊び方はあなた次第です。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T03:01:18.817Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Battle of Gods』\n✨ いつでも無料でプレイ\n\n複数の独立したゲームモードを組み合わせた、広大なダークファンタジーのアクションRPG。各モードに固有のルールと成長要素があります。クエストに満ちたオープンワールドを探索し、ダンジョン…\n\nhttps://store.steampowered.com/app/5677060/",
+        "attemptedAt": "2026-12-22T03:01:24.297Z",
+        "bufferPostId": "6b29e804b3b57be55d13aaf4",
+        "submittedAt": "2026-12-22T03:01:25.691Z",
+        "postedAt": "2026-12-22T03:01:25.691Z"
+      },
+      "bufferPostId": "6b29e804b3b57be55d13aaf4",
+      "postedAt": "2026-12-22T03:01:25.691Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T00:01:22.966Z",
+    "lastSuccessfulScanAt": "2026-12-22T03:01:18.817Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40152,6 +40186,7 @@
       "5656730": "2026-12-19T09:01:09.443Z",
       "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
+      "5677060": "2026-12-22T03:01:18.817Z",
       "5679430": "2026-12-18T12:01:16.525Z",
       "5689270": "2026-12-20T12:01:12.042Z",
       "5694330": "2026-12-15T06:01:19.492Z",

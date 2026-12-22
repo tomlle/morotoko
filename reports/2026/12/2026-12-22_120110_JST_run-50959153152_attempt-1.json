@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "50959153152",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-22T03:01:10.708Z",
+    "finishedAt": "2026-12-22T03:01:25.725Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/50959153152"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 11,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5677060",
+      "title": "Battle of Gods",
+      "storeUrl": "https://store.steampowered.com/app/5677060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677060/c3a95014720eb8bfd67e629a689fc560ba3ec327/header.jpg?t=1797900544",
+      "officialDescription": "複数の独立したゲームモードを組み合わせた、広大なダークファンタジーのアクションRPG。各モードに固有のルールと成長要素があります。クエストに満ちたオープンワールドを探索し、ダンジョンのボスにソロや仲間と挑み、PvPで他のプレイヤーと激突——遊び方はあなた次第です。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5677060:permanent_free:1",
+      "productId": "5677060",
+      "title": "Battle of Gods",
+      "status": "sent",
+      "bufferPostId": "6b29e804b3b57be55d13aaf4"
+    }
+  ],
+  "errors": []
+}
