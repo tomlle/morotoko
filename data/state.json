@@ -4484,6 +4484,10 @@
     "steam:5677060:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5677060:permanent_free:1"
+    },
+    "steam:5173610:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5173610:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36985,7 +36989,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T06:01:17.164Z",
+      "lastSeenAt": "2026-12-22T09:01:14.048Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -38980,11 +38984,41 @@
       },
       "bufferPostId": "6b29e804b3b57be55d13aaf4",
       "postedAt": "2026-12-22T03:01:25.691Z"
+    },
+    "steam:5173610:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5173610:permanent_free:1",
+      "store": "steam",
+      "productId": "5173610",
+      "generation": 1,
+      "title": "Arboreal Hotel",
+      "storeUrl": "https://store.steampowered.com/app/5173610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T09:01:14.048Z",
+      "lastSeenAt": "2026-12-22T09:01:14.048Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Arboreal Hotel is a cosy birdwatching game in which you’re able to easily build and customize a lot of different structures to satisfy the birds visiting your tree. Observe how the birds react to your constructions and learn a little more about the species’ preferences.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T09:01:14.048Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Arboreal Hotel』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5173610/",
+        "attemptedAt": "2026-12-22T09:01:27.652Z",
+        "bufferPostId": "6b2a3c69ab866dbb53ec8cb6",
+        "submittedAt": "2026-12-22T09:01:31.110Z",
+        "postedAt": "2026-12-22T09:01:31.110Z"
+      },
+      "bufferPostId": "6b2a3c69ab866dbb53ec8cb6",
+      "postedAt": "2026-12-22T09:01:31.110Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T06:01:17.164Z",
+    "lastSuccessfulScanAt": "2026-12-22T09:01:14.048Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39631,6 +39665,7 @@
       "5172820": "2026-10-31T12:01:05.079Z",
       "5173530": "2026-11-10T21:01:09.176Z",
       "5173540": "2026-11-13T09:01:08.396Z",
+      "5173610": "2026-12-22T09:01:14.048Z",
       "5173790": "2026-10-14T15:30:36.000Z",
       "5175130": "2026-11-19T21:01:06.896Z",
       "5178180": "2026-10-20T09:01:01.492Z",
