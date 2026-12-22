@@ -4488,6 +4488,10 @@
     "steam:5173610:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5173610:permanent_free:1"
+    },
+    "steam:5612300:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5612300:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36989,7 +36993,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T09:01:14.048Z",
+      "lastSeenAt": "2026-12-22T12:01:16.971Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39014,11 +39018,41 @@
       },
       "bufferPostId": "6b2a3c69ab866dbb53ec8cb6",
       "postedAt": "2026-12-22T09:01:31.110Z"
+    },
+    "steam:5612300:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5612300:permanent_free:1",
+      "store": "steam",
+      "productId": "5612300",
+      "generation": 1,
+      "title": "Big League",
+      "storeUrl": "https://store.steampowered.com/app/5612300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T12:01:16.971Z",
+      "lastSeenAt": "2026-12-22T12:01:16.971Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Ninja ropes. Massive explosions. High-speed parkour. Big League is a fast-paced 2D arena shooter where you fly through the air and blast new routes through destructible terrain. Do you have what it takes to be the last player standing?",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T12:01:16.971Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Big League』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5612300/",
+        "attemptedAt": "2026-12-22T12:01:25.403Z",
+        "bufferPostId": "6b2a66977e85aa5318d07c83",
+        "submittedAt": "2026-12-22T12:01:33.010Z",
+        "postedAt": "2026-12-22T12:01:33.010Z"
+      },
+      "bufferPostId": "6b2a66977e85aa5318d07c83",
+      "postedAt": "2026-12-22T12:01:33.010Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T09:01:14.048Z",
+    "lastSuccessfulScanAt": "2026-12-22T12:01:16.971Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40196,6 +40230,7 @@
       "5607720": "2026-12-09T21:01:11.290Z",
       "5609660": "2026-12-07T15:01:11.930Z",
       "5610940": "2026-12-20T09:01:31.813Z",
+      "5612300": "2026-12-22T12:01:16.971Z",
       "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
       "5623830": "2026-12-14T09:01:14.915Z",
