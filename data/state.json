@@ -4492,6 +4492,10 @@
     "steam:5612300:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5612300:permanent_free:1"
+    },
+    "steam:3488390:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3488390:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36993,7 +36997,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T12:01:16.971Z",
+      "lastSeenAt": "2026-12-22T15:01:22.798Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39048,11 +39052,41 @@
       },
       "bufferPostId": "6b2a66977e85aa5318d07c83",
       "postedAt": "2026-12-22T12:01:33.010Z"
+    },
+    "steam:3488390:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3488390:permanent_free:1",
+      "store": "steam",
+      "productId": "3488390",
+      "generation": 1,
+      "title": "eHUB cities - Blackout",
+      "storeUrl": "https://store.steampowered.com/app/3488390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T15:01:22.798Z",
+      "lastSeenAt": "2026-12-22T15:01:22.798Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The power grid has failed. You have no phone, no internet. Only the eHUB, your power source for emergencies. Your neighbors are counting on you — but what will you do? The story-driven simulation game “eHUB cities – Blackout” is being developed under the direction of the LOEWE Center emergenCITY.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T15:01:22.798Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『eHUB cities - Blackout』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3488390/",
+        "attemptedAt": "2026-12-22T15:01:31.113Z",
+        "bufferPostId": "6b2a90ce3bd3059e06ed06f9",
+        "submittedAt": "2026-12-22T15:01:38.426Z",
+        "postedAt": "2026-12-22T15:01:38.426Z"
+      },
+      "bufferPostId": "6b2a90ce3bd3059e06ed06f9",
+      "postedAt": "2026-12-22T15:01:38.426Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T12:01:16.971Z",
+    "lastSuccessfulScanAt": "2026-12-22T15:01:22.798Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39157,6 +39191,7 @@
       "3466220": "2026-10-29T09:01:05.116Z",
       "3466250": "2026-12-16T12:01:22.403Z",
       "3484110": "2026-11-03T06:01:07.148Z",
+      "3488390": "2026-12-22T15:01:22.798Z",
       "3513130": "2026-11-30T18:01:12.690Z",
       "3517360": "2026-11-20T12:01:11.705Z",
       "3522130": "2026-10-22T15:01:07.818Z",

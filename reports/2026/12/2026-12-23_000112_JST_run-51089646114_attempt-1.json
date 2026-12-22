@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51089646114",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-22T15:01:12.648Z",
+    "finishedAt": "2026-12-22T15:01:38.467Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51089646114"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 11,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3488390",
+      "title": "eHUB cities - Blackout",
+      "storeUrl": "https://store.steampowered.com/app/3488390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488390/68d34584a2ac2014d51fb68ff99aa161bff9ce46/header.jpg?t=1797858025",
+      "officialDescription": "The power grid has failed. You have no phone, no internet. Only the eHUB, your power source for emergencies. Your neighbors are counting on you — but what will you do? The story-driven simulation game “eHUB cities – Blackout” is being developed under the direction of the LOEWE Center emergenCITY."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3488390:permanent_free:1",
+      "productId": "3488390",
+      "title": "eHUB cities - Blackout",
+      "status": "sent",
+      "bufferPostId": "6b2a90ce3bd3059e06ed06f9"
+    }
+  ],
+  "errors": []
+}
