@@ -4496,6 +4496,18 @@
     "steam:3488390:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3488390:permanent_free:1"
+    },
+    "steam:4415980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4415980:permanent_free:1"
+    },
+    "steam:5656850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5656850:permanent_free:1"
+    },
+    "steam:5049100:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5049100:permanent_free:1"
     }
   },
   "campaigns": {
@@ -36997,7 +37009,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T15:01:22.798Z",
+      "lastSeenAt": "2026-12-22T18:01:16.060Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39082,11 +39094,101 @@
       },
       "bufferPostId": "6b2a90ce3bd3059e06ed06f9",
       "postedAt": "2026-12-22T15:01:38.426Z"
+    },
+    "steam:4415980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4415980:permanent_free:1",
+      "store": "steam",
+      "productId": "4415980",
+      "generation": 1,
+      "title": "Vessel Glitch",
+      "storeUrl": "https://store.steampowered.com/app/4415980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T18:01:16.060Z",
+      "lastSeenAt": "2026-12-22T18:01:16.060Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A soldier with a beard. A reality TV star. You wake together in a glitching reality. Your pasts are connected. A cult is hunting you. Who do you trust? Which side are you on? You can ignore the cow. But the cow is watching. Psychological horror , character-driven sci-fi interactive fiction.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T18:01:16.060Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Vessel Glitch』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4415980/",
+        "attemptedAt": "2026-12-22T18:01:23.023Z",
+        "bufferPostId": "6b2abaf3ebb2a1830b5cb1a0",
+        "submittedAt": "2026-12-22T18:01:24.969Z",
+        "postedAt": "2026-12-22T18:01:24.969Z"
+      },
+      "bufferPostId": "6b2abaf3ebb2a1830b5cb1a0",
+      "postedAt": "2026-12-22T18:01:24.969Z"
+    },
+    "steam:5656850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5656850:permanent_free:1",
+      "store": "steam",
+      "productId": "5656850",
+      "generation": 1,
+      "title": "Crush Club",
+      "storeUrl": "https://store.steampowered.com/app/5656850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T18:01:16.060Z",
+      "lastSeenAt": "2026-12-22T18:01:16.060Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "First day at a new high school, and Lyon drags you straight into the video game club: one couch, one old TV and five people worth falling for. You have two weeks. But in the club's cabinet there's a game with no name, and it already knows yours.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T18:01:16.060Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Crush Club』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5656850/",
+        "attemptedAt": "2026-12-22T18:01:24.992Z",
+        "bufferPostId": "6b2abaf5325413f17a67d127",
+        "submittedAt": "2026-12-22T18:01:27.556Z",
+        "postedAt": "2026-12-22T18:01:27.556Z"
+      },
+      "bufferPostId": "6b2abaf5325413f17a67d127",
+      "postedAt": "2026-12-22T18:01:27.556Z"
+    },
+    "steam:5049100:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5049100:permanent_free:1",
+      "store": "steam",
+      "productId": "5049100",
+      "generation": 1,
+      "title": "Mary, and Xmas... -メアリー・アンド・クリスマス-",
+      "storeUrl": "https://store.steampowered.com/app/5049100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T18:01:16.060Z",
+      "lastSeenAt": "2026-12-22T18:01:16.060Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "クリスマス・イブの夜。大好きだったおばあちゃんと、「マッチ売りの少女」に想いを馳せる、ひとりの女性。レコードの音色に誘われ、その目の前に現れたのは……。――これは、私が明日を生きるための掌編。VODALESが贈る選択肢なしのデジタルノベルです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T18:01:16.060Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Mary, and Xmas... -メアリー・アンド・クリスマス-』\n✨ いつでも無料でプレイ\n\nクリスマス・イブの夜。大好きだったおばあちゃんと、「マッチ売りの少女」に想いを馳せる、ひとりの女性。レコードの音色に誘われ、その目の前に現れたのは…\n\nhttps://store.steampowered.com/app/5049100/",
+        "attemptedAt": "2026-12-22T18:01:27.588Z",
+        "bufferPostId": "6b2abaf7fa9d6c9e04986f08",
+        "submittedAt": "2026-12-22T18:01:28.879Z",
+        "postedAt": "2026-12-22T18:01:28.879Z"
+      },
+      "bufferPostId": "6b2abaf7fa9d6c9e04986f08",
+      "postedAt": "2026-12-22T18:01:28.879Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T15:01:22.798Z",
+    "lastSuccessfulScanAt": "2026-12-22T18:01:16.060Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39323,6 +39425,7 @@
       "4410900": "2026-10-18T00:01:08.594Z",
       "4412580": "2026-12-19T09:01:09.443Z",
       "4413220": "2026-12-01T09:01:16.360Z",
+      "4415980": "2026-12-22T18:01:16.060Z",
       "4416200": "2026-12-08T09:01:20.123Z",
       "4416390": "2026-11-24T03:01:13.098Z",
       "4417600": "2026-11-28T21:01:07.888Z",
@@ -39624,6 +39727,7 @@
       "5045040": "2026-11-26T03:01:07.768Z",
       "5045330": "2026-11-16T21:01:09.959Z",
       "5048390": "2026-11-16T06:01:09.607Z",
+      "5049100": "2026-12-22T18:01:16.060Z",
       "5049260": "2026-11-10T12:01:08.585Z",
       "5049940": "2026-10-23T21:00:59.012Z",
       "5052450": "2026-11-06T06:01:16.414Z",
@@ -40289,6 +40393,7 @@
       "5652260": "2026-12-15T12:01:18.785Z",
       "5654420": "2026-12-19T09:01:09.443Z",
       "5656730": "2026-12-19T09:01:09.443Z",
+      "5656850": "2026-12-22T18:01:16.060Z",
       "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
       "5677060": "2026-12-22T03:01:18.817Z",

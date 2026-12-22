@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51130246375",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-22T18:01:07.209Z",
+    "finishedAt": "2026-12-22T18:01:28.915Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51130246375"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4415980",
+      "title": "Vessel Glitch",
+      "storeUrl": "https://store.steampowered.com/app/4415980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4415980/a6b1a7049d18ecfaeb66cf49435bb7ee6520fa22/header.jpg?t=1797957725",
+      "officialDescription": "A soldier with a beard. A reality TV star. You wake together in a glitching reality. Your pasts are connected. A cult is hunting you. Who do you trust? Which side are you on? You can ignore the cow. But the cow is watching. Psychological horror , character-driven sci-fi interactive fiction."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5656850",
+      "title": "Crush Club",
+      "storeUrl": "https://store.steampowered.com/app/5656850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656850/60d9f09ed129ca3536591028394fa01ba441c1b6/header.jpg?t=1797954020",
+      "officialDescription": "First day at a new high school, and Lyon drags you straight into the video game club: one couch, one old TV and five people worth falling for. You have two weeks. But in the club's cabinet there's a game with no name, and it already knows yours."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5049100",
+      "title": "Mary, and Xmas... -メアリー・アンド・クリスマス-",
+      "storeUrl": "https://store.steampowered.com/app/5049100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049100/737f12b3f940f1f5267a025398f1801de3c1d143/header.jpg?t=1797951646",
+      "officialDescription": "クリスマス・イブの夜。大好きだったおばあちゃんと、「マッチ売りの少女」に想いを馳せる、ひとりの女性。レコードの音色に誘われ、その目の前に現れたのは……。――これは、私が明日を生きるための掌編。VODALESが贈る選択肢なしのデジタルノベルです。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4415980:permanent_free:1",
+      "productId": "4415980",
+      "title": "Vessel Glitch",
+      "status": "sent",
+      "bufferPostId": "6b2abaf3ebb2a1830b5cb1a0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5656850:permanent_free:1",
+      "productId": "5656850",
+      "title": "Crush Club",
+      "status": "sent",
+      "bufferPostId": "6b2abaf5325413f17a67d127"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5049100:permanent_free:1",
+      "productId": "5049100",
+      "title": "Mary, and Xmas... -メアリー・アンド・クリスマス-",
+      "status": "sent",
+      "bufferPostId": "6b2abaf7fa9d6c9e04986f08"
+    }
+  ],
+  "errors": []
+}
