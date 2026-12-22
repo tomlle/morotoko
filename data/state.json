@@ -4508,6 +4508,14 @@
     "steam:5049100:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5049100:permanent_free:1"
+    },
+    "steam:5628110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5628110:permanent_free:1"
+    },
+    "steam:5485540:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5485540:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37009,7 +37017,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T18:01:16.060Z",
+      "lastSeenAt": "2026-12-22T21:01:18.240Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39184,11 +39192,71 @@
       },
       "bufferPostId": "6b2abaf7fa9d6c9e04986f08",
       "postedAt": "2026-12-22T18:01:28.879Z"
+    },
+    "steam:5628110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5628110:permanent_free:1",
+      "store": "steam",
+      "productId": "5628110",
+      "generation": 1,
+      "title": "OneShot: The Pancake Episode",
+      "storeUrl": "https://store.steampowered.com/app/5628110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T21:01:18.240Z",
+      "lastSeenAt": "2026-12-22T21:01:18.240Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『OneShot』の誰も死なないコーヒーショップパラレルワールドのカフェでの、特別な料理教室。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T21:01:18.240Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『OneShot: The Pancake Episode』\n✨ いつでも無料でプレイ\n\n『OneShot』の誰も死なないコーヒーショップパラレルワールドのカフェでの、特別な料理教室。\n\nhttps://store.steampowered.com/app/5628110/",
+        "attemptedAt": "2026-12-22T21:01:19.479Z",
+        "bufferPostId": "6b2ae51f955a94e58bf149b4",
+        "submittedAt": "2026-12-22T21:01:21.379Z",
+        "postedAt": "2026-12-22T21:01:21.379Z"
+      },
+      "bufferPostId": "6b2ae51f955a94e58bf149b4",
+      "postedAt": "2026-12-22T21:01:21.379Z"
+    },
+    "steam:5485540:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5485540:permanent_free:1",
+      "store": "steam",
+      "productId": "5485540",
+      "generation": 1,
+      "title": "The Gloaming Hand",
+      "storeUrl": "https://store.steampowered.com/app/5485540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-22T21:01:18.240Z",
+      "lastSeenAt": "2026-12-22T21:01:18.240Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "空が戦いの行方を決める、無料の1対1カードバトルゲームだ。「暁」にユニットを配置し、「昼」の間にかけて成長させ、「黄昏」の前にストライクを仕掛け、「夜」にはブラフを仕掛ける。5つのレーン、4つのフェイズ、1つの日時計――どのカードも、時間によってその価値が異なる。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-22T21:01:18.240Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『The Gloaming Hand』\n✨ いつでも無料でプレイ\n\n空が戦いの行方を決める、無料の1対1カードバトルゲームだ。「暁」にユニットを配置し、「昼」の間にかけて成長させ、「黄昏」の前にストライクを仕掛け、「夜」にはブラフを仕掛ける。5つの…\n\nhttps://store.steampowered.com/app/5485540/",
+        "attemptedAt": "2026-12-22T21:01:21.402Z",
+        "bufferPostId": "6b2ae521e4cc67a486bbfa14",
+        "submittedAt": "2026-12-22T21:01:23.194Z",
+        "postedAt": "2026-12-22T21:01:23.194Z"
+      },
+      "bufferPostId": "6b2ae521e4cc67a486bbfa14",
+      "postedAt": "2026-12-22T21:01:23.194Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T18:01:16.060Z",
+    "lastSuccessfulScanAt": "2026-12-22T21:01:18.240Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40240,6 +40308,7 @@
       "5485060": "2026-11-13T15:01:22.449Z",
       "5485250": "2026-12-18T09:01:09.599Z",
       "5485410": "2026-11-18T15:01:17.672Z",
+      "5485540": "2026-12-22T21:01:18.240Z",
       "5486310": "2026-11-06T12:01:14.375Z",
       "5486590": "2026-11-17T15:01:11.620Z",
       "5487050": "2026-12-01T15:01:23.486Z",
@@ -40374,6 +40443,7 @@
       "5620620": "2026-12-04T21:01:06.366Z",
       "5623830": "2026-12-14T09:01:14.915Z",
       "5625200": "2026-12-13T21:01:10.672Z",
+      "5628110": "2026-12-22T21:01:18.240Z",
       "5628690": "2026-12-15T18:01:19.598Z",
       "5629150": "2026-12-09T18:01:10.471Z",
       "5629950": "2026-12-19T00:01:18.941Z",
