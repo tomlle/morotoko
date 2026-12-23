@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51292721177",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T09:01:06.513Z",
+    "finishedAt": "2026-12-23T09:01:20.288Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51292721177"
+  },
+  "detection": {
+    "searched": 109,
+    "candidates": 10,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 8,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5672880",
+      "title": "Bunkoon",
+      "storeUrl": "https://store.steampowered.com/app/5672880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672880/283e607164734f9607dc5277b99d965d68a45a50/header.jpg?t=1798015822",
+      "officialDescription": "歩兵、戦車、航空機、艦隊を指揮する基本プレイ無料のリアルタイムストラテジー。島々の戦場で敵司令部を制圧し、ユニットカードを集めて強化しながら、次の作戦を支える基地を築きましょう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5672880:permanent_free:1",
+      "productId": "5672880",
+      "title": "Bunkoon",
+      "status": "sent",
+      "bufferPostId": "6b2b8ddebb9e79a598dea136"
+    }
+  ],
+  "errors": []
+}

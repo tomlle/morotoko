@@ -4552,6 +4552,10 @@
     "steam:4239590:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4239590:permanent_free:1"
+    },
+    "steam:5672880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5672880:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37053,7 +37057,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T06:01:18.615Z",
+      "lastSeenAt": "2026-12-23T09:01:11.091Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39558,11 +39562,41 @@
       },
       "bufferPostId": "6b2b63b50e2d6912ecd8604c",
       "postedAt": "2026-12-23T06:01:26.268Z"
+    },
+    "steam:5672880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5672880:permanent_free:1",
+      "store": "steam",
+      "productId": "5672880",
+      "generation": 1,
+      "title": "Bunkoon",
+      "storeUrl": "https://store.steampowered.com/app/5672880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T09:01:11.091Z",
+      "lastSeenAt": "2026-12-23T09:01:11.091Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "歩兵、戦車、航空機、艦隊を指揮する基本プレイ無料のリアルタイムストラテジー。島々の戦場で敵司令部を制圧し、ユニットカードを集めて強化しながら、次の作戦を支える基地を築きましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T09:01:11.091Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bunkoon』\n✨ いつでも無料でプレイ\n\n歩兵、戦車、航空機、艦隊を指揮する基本プレイ無料のリアルタイムストラテジー。島々の戦場で敵司令部を制圧し、ユニットカードを集めて強化しながら、次の作戦を支える基地を築きましょう。\n\nhttps://store.steampowered.com/app/5672880/",
+        "attemptedAt": "2026-12-23T09:01:18.777Z",
+        "bufferPostId": "6b2b8ddebb9e79a598dea136",
+        "submittedAt": "2026-12-23T09:01:20.233Z",
+        "postedAt": "2026-12-23T09:01:20.233Z"
+      },
+      "bufferPostId": "6b2b8ddebb9e79a598dea136",
+      "postedAt": "2026-12-23T09:01:20.233Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T06:01:18.615Z",
+    "lastSuccessfulScanAt": "2026-12-23T09:01:11.091Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40778,6 +40812,7 @@
       "5654420": "2026-12-19T09:01:09.443Z",
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
+      "5672880": "2026-12-23T09:01:11.091Z",
       "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
       "5677060": "2026-12-22T03:01:18.817Z",
