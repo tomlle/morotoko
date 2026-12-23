@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51233500651",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T03:01:11.543Z",
+    "finishedAt": "2026-12-23T03:01:30.741Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51233500651"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2511760",
+      "title": "Nothorian",
+      "storeUrl": "https://store.steampowered.com/app/2511760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2511760/92ccc95d1302448daf7d2d8f5aac50d83c747995/header.jpg?t=1797986755",
+      "officialDescription": "Nothorian is a dark, single-player action RPG set in a hub and rifts, featuring infinite build customization."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5099520",
+      "title": "タスクバー＆ドラゴンズ",
+      "storeUrl": "https://store.steampowered.com/app/5099520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099520/db258c092a91a0c353ad7cec9e6cb8298a2ae17d/header_japanese.jpg?t=1797993830",
+      "officialDescription": "タスクバー上でパズドラのモンスターが大暴れ！PC作業の邪魔をしない、デスクトップ常駐型の放置ディフェンスゲーム！バトルはすべて自動進行。モンスターの合成・育成で最強のモンスター軍団を作り上げよう！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4631870",
+      "title": "窗台世界（Sill World）",
+      "storeUrl": "https://store.steampowered.com/app/4631870/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631870/f37c2c2e5eed3d72f80c2e3927111f5badb34c24/header.jpg?t=1797905166",
+      "officialDescription": "デスクトップ壁紙エンジンであり、猫娘の仲間であり、集中ツールです。花、魚、模様替え、押し花工房、千種類以上のコレクション。ほぼすべてを自分好みに。壁紙は、あなたが決める！"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2511760:permanent_free:1",
+      "productId": "2511760",
+      "title": "Nothorian",
+      "status": "sent",
+      "bufferPostId": "6b2b3986a30292cd8341feb0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5099520:permanent_free:1",
+      "productId": "5099520",
+      "title": "タスクバー＆ドラゴンズ",
+      "status": "sent",
+      "bufferPostId": "6b2b398826d3a0dbe55e0878"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4631870:permanent_free:1",
+      "productId": "4631870",
+      "title": "窗台世界（Sill World）",
+      "status": "sent",
+      "bufferPostId": "6b2b39890e2d6912ecc996ab"
+    }
+  ],
+  "errors": []
+}

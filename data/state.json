@@ -4528,6 +4528,18 @@
     "steam:5593990:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5593990:permanent_free:1"
+    },
+    "steam:2511760:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2511760:permanent_free:1"
+    },
+    "steam:5099520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5099520:permanent_free:1"
+    },
+    "steam:4631870:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4631870:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37029,7 +37041,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T00:01:20.718Z",
+      "lastSeenAt": "2026-12-23T03:01:21.234Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39354,11 +39366,101 @@
       },
       "bufferPostId": "6b2b0f56c966e5f43cf13cba",
       "postedAt": "2026-12-23T00:01:27.532Z"
+    },
+    "steam:2511760:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2511760:permanent_free:1",
+      "store": "steam",
+      "productId": "2511760",
+      "generation": 1,
+      "title": "Nothorian",
+      "storeUrl": "https://store.steampowered.com/app/2511760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T03:01:21.234Z",
+      "lastSeenAt": "2026-12-23T03:01:21.234Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Nothorian is a dark, single-player action RPG set in a hub and rifts, featuring infinite build customization.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T03:01:21.234Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Nothorian』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2511760/",
+        "attemptedAt": "2026-12-23T03:01:26.723Z",
+        "bufferPostId": "6b2b3986a30292cd8341feb0",
+        "submittedAt": "2026-12-23T03:01:28.106Z",
+        "postedAt": "2026-12-23T03:01:28.106Z"
+      },
+      "bufferPostId": "6b2b3986a30292cd8341feb0",
+      "postedAt": "2026-12-23T03:01:28.106Z"
+    },
+    "steam:5099520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5099520:permanent_free:1",
+      "store": "steam",
+      "productId": "5099520",
+      "generation": 1,
+      "title": "タスクバー＆ドラゴンズ",
+      "storeUrl": "https://store.steampowered.com/app/5099520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T03:01:21.234Z",
+      "lastSeenAt": "2026-12-23T03:01:21.234Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "タスクバー上でパズドラのモンスターが大暴れ！PC作業の邪魔をしない、デスクトップ常駐型の放置ディフェンスゲーム！バトルはすべて自動進行。モンスターの合成・育成で最強のモンスター軍団を作り上げよう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T03:01:21.234Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『タスクバー＆ドラゴンズ』\n✨ いつでも無料でプレイ\n\nタスクバー上でパズドラのモンスターが大暴れ！PC作業の邪魔をしない、デスクトップ常駐型の放置ディフェンスゲーム！バトルはすべて自動進行。モンスターの合成・育成で最強のモンスタ…\n\nhttps://store.steampowered.com/app/5099520/",
+        "attemptedAt": "2026-12-23T03:01:28.133Z",
+        "bufferPostId": "6b2b398826d3a0dbe55e0878",
+        "submittedAt": "2026-12-23T03:01:29.419Z",
+        "postedAt": "2026-12-23T03:01:29.419Z"
+      },
+      "bufferPostId": "6b2b398826d3a0dbe55e0878",
+      "postedAt": "2026-12-23T03:01:29.419Z"
+    },
+    "steam:4631870:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4631870:permanent_free:1",
+      "store": "steam",
+      "productId": "4631870",
+      "generation": 1,
+      "title": "窗台世界（Sill World）",
+      "storeUrl": "https://store.steampowered.com/app/4631870/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T03:01:21.234Z",
+      "lastSeenAt": "2026-12-23T03:01:21.234Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "デスクトップ壁紙エンジンであり、猫娘の仲間であり、集中ツールです。花、魚、模様替え、押し花工房、千種類以上のコレクション。ほぼすべてを自分好みに。壁紙は、あなたが決める！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T03:01:21.234Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『窗台世界（Sill World）』\n✨ いつでも無料でプレイ\n\nデスクトップ壁紙エンジンであり、猫娘の仲間であり、集中ツールです。花、魚、模様替え、押し花工房、千種類以上のコレクション。ほぼすべてを自分好みに。壁紙は、あなたが決める！\n\nhttps://store.steampowered.com/app/4631870/",
+        "attemptedAt": "2026-12-23T03:01:29.435Z",
+        "bufferPostId": "6b2b39890e2d6912ecc996ab",
+        "submittedAt": "2026-12-23T03:01:30.701Z",
+        "postedAt": "2026-12-23T03:01:30.701Z"
+      },
+      "bufferPostId": "6b2b39890e2d6912ecc996ab",
+      "postedAt": "2026-12-23T03:01:30.701Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T00:01:20.718Z",
+    "lastSuccessfulScanAt": "2026-12-23T03:01:21.234Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39402,6 +39504,7 @@
       "2453200": "2026-12-16T18:01:23.096Z",
       "2460020": "2026-11-06T06:01:16.414Z",
       "2488560": "2026-10-22T21:01:15.937Z",
+      "2511760": "2026-12-23T03:01:21.234Z",
       "2551970": "2026-10-26T18:01:07.648Z",
       "2560840": "2026-12-16T15:01:11.616Z",
       "2582880": "2026-10-21T12:01:06.252Z",
@@ -39663,6 +39766,7 @@
       "4628970": "2026-12-01T09:01:16.360Z",
       "4631100": "2026-10-30T18:01:08.710Z",
       "4631420": "2026-10-28T00:01:10.872Z",
+      "4631870": "2026-12-23T03:01:21.234Z",
       "4632980": "2026-10-14T15:30:36.000Z",
       "4633650": "2026-11-30T18:01:12.690Z",
       "4637430": "2026-11-12T06:01:04.893Z",
@@ -39942,6 +40046,7 @@
       "5096020": "2026-12-04T21:01:06.366Z",
       "5097830": "2026-12-21T00:01:15.179Z",
       "5098970": "2026-12-11T18:01:16.184Z",
+      "5099520": "2026-12-23T03:01:21.234Z",
       "5099900": "2026-11-30T18:01:12.690Z",
       "5099990": "2026-10-14T15:30:36.000Z",
       "5100440": "2026-10-14T18:01:12.359Z",
