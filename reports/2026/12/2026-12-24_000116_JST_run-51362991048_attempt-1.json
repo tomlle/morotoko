@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51362991048",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T15:01:16.159Z",
+    "finishedAt": "2026-12-23T15:01:59.134Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51362991048"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 12,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4969020",
+      "title": "raythm",
+      "storeUrl": "https://store.steampowered.com/app/4969020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969020/af3a6b523de15296926c56c09b34f65193400dd7/header.jpg?t=1798037449",
+      "officialDescription": "『raythm』は、レーンを流れるノーツに合わせて、キーを押す・押し続ける・離すキーボードリズムゲームです。ソロで自己ベストを磨き、オンラインのルーム対戦やランキングに挑戦。公式・コミュニティの楽曲や譜面をダウンロードし、自分だけの譜面も制作できます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4383780",
+      "title": "Anomalift",
+      "storeUrl": "https://store.steampowered.com/app/4383780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383780/879e685dfa4059150adfd975b26ca6b7e0fd8cd8/header.jpg?t=1797938928",
+      "officialDescription": "Everything is normal. Or is it? Anomalift is a cooperative anomaly-spotting game where observation is your greatest tool. Search each area, and report your findings. One mistake leads you somewhere you were never meant to be."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4969020:permanent_free:1",
+      "productId": "4969020",
+      "title": "raythm",
+      "status": "sent",
+      "bufferPostId": "6b2be257cec113a4e0773d16"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4383780:permanent_free:1",
+      "productId": "4383780",
+      "title": "Anomalift",
+      "status": "sent",
+      "bufferPostId": "6b2be2622753ca5a680fcd71"
+    }
+  ],
+  "errors": []
+}

@@ -4556,6 +4556,14 @@
     "steam:5672880:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5672880:permanent_free:1"
+    },
+    "steam:4969020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4969020:permanent_free:1"
+    },
+    "steam:4383780:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4383780:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37057,7 +37065,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T12:01:23.678Z",
+      "lastSeenAt": "2026-12-23T15:01:23.907Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39592,11 +39600,71 @@
       },
       "bufferPostId": "6b2b8ddebb9e79a598dea136",
       "postedAt": "2026-12-23T09:01:20.233Z"
+    },
+    "steam:4969020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4969020:permanent_free:1",
+      "store": "steam",
+      "productId": "4969020",
+      "generation": 1,
+      "title": "raythm",
+      "storeUrl": "https://store.steampowered.com/app/4969020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T15:01:23.907Z",
+      "lastSeenAt": "2026-12-23T15:01:23.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『raythm』は、レーンを流れるノーツに合わせて、キーを押す・押し続ける・離すキーボードリズムゲームです。ソロで自己ベストを磨き、オンラインのルーム対戦やランキングに挑戦。公式・コミュニティの楽曲や譜面をダウンロードし、自分だけの譜面も制作できます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T15:01:23.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『raythm』\n✨ いつでも無料でプレイ\n\n『raythm』は、レーンを流れるノーツに合わせて、キーを押す・押し続ける・離すキーボードリズムゲームです。ソロで自己ベストを磨き、オンラインのルーム対戦やランキングに挑戦。公式・コミュニティの…\n\nhttps://store.steampowered.com/app/4969020/",
+        "attemptedAt": "2026-12-23T15:01:40.471Z",
+        "bufferPostId": "6b2be257cec113a4e0773d16",
+        "submittedAt": "2026-12-23T15:01:48.176Z",
+        "postedAt": "2026-12-23T15:01:48.176Z"
+      },
+      "bufferPostId": "6b2be257cec113a4e0773d16",
+      "postedAt": "2026-12-23T15:01:48.176Z"
+    },
+    "steam:4383780:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4383780:permanent_free:1",
+      "store": "steam",
+      "productId": "4383780",
+      "generation": 1,
+      "title": "Anomalift",
+      "storeUrl": "https://store.steampowered.com/app/4383780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T15:01:23.907Z",
+      "lastSeenAt": "2026-12-23T15:01:23.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Everything is normal. Or is it? Anomalift is a cooperative anomaly-spotting game where observation is your greatest tool. Search each area, and report your findings. One mistake leads you somewhere you were never meant to be.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T15:01:23.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Anomalift』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4383780/",
+        "attemptedAt": "2026-12-23T15:01:48.202Z",
+        "bufferPostId": "6b2be2622753ca5a680fcd71",
+        "submittedAt": "2026-12-23T15:01:59.093Z",
+        "postedAt": "2026-12-23T15:01:59.093Z"
+      },
+      "bufferPostId": "6b2be2622753ca5a680fcd71",
+      "postedAt": "2026-12-23T15:01:59.093Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T12:01:23.678Z",
+    "lastSuccessfulScanAt": "2026-12-23T15:01:23.907Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39827,6 +39895,7 @@
       "4369110": "2026-11-14T03:01:11.349Z",
       "4374510": "2026-10-31T09:00:59.059Z",
       "4383440": "2026-12-18T09:01:09.599Z",
+      "4383780": "2026-12-23T15:01:23.907Z",
       "4394570": "2026-10-31T03:11:06.746Z",
       "4395610": "2026-11-23T18:01:14.768Z",
       "4398690": "2026-11-19T06:01:04.315Z",
@@ -40067,6 +40136,7 @@
       "4965710": "2026-11-29T00:01:06.174Z",
       "4967370": "2026-11-07T12:38:12.800Z",
       "4969000": "2026-11-18T03:01:11.268Z",
+      "4969020": "2026-12-23T15:01:23.907Z",
       "4972120": "2026-11-19T06:01:04.315Z",
       "4972430": "2026-10-23T06:01:01.508Z",
       "4972450": "2026-12-01T15:01:23.486Z",
