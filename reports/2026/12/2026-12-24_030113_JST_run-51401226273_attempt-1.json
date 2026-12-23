@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51401226273",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T18:01:13.634Z",
+    "finishedAt": "2026-12-23T18:01:56.547Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51401226273"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5403550",
+      "title": "Runemoor",
+      "storeUrl": "https://store.steampowered.com/app/5403550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/0515680c329d130ccfad5a06b638ff1af5d1eec6/header.jpg?t=1798045418",
+      "officialDescription": "10vs10のPvP旗取りゲームです。31体のチャンピオンから1体を選び、敵のルーン軍旗を奪って自陣へ持ち帰りましょう。どんな戦いも数秒で形勢が変わる、スピーディーなチームバトル。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5656570",
+      "title": "T-Shot",
+      "storeUrl": "https://store.steampowered.com/app/5656570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656570/b8353c2992ab8b5325967208e916b25c6a37dd1f/header.jpg?t=1798039636",
+      "officialDescription": "T-Shot is a 4v4 tactical third-person shooter. Choose Assault, Recon, or Support, put your class gadgets to work, and take the map one objective at a time. Play offline with bots and earn upgrades for your operators."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4524790",
+      "title": "FRAGNAROK",
+      "storeUrl": "https://store.steampowered.com/app/4524790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4524790/0f34a5242eccf6fb58408ebbe91e00e7b36e22bd/header.jpg?t=1797957075",
+      "officialDescription": "Odin sneezed. Nobody survived. FRAGNAROK is a free-to-play arena shooter at the end of the world, where you wall-jump over rockets, fight for the high ground, and save the god-tier superweapon for when the room gets crowded. Bless you."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5403550:permanent_free:1",
+      "productId": "5403550",
+      "title": "Runemoor",
+      "status": "sent",
+      "bufferPostId": "6b2c0c87ff53bdb879a747d3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5656570:permanent_free:1",
+      "productId": "5656570",
+      "title": "T-Shot",
+      "status": "sent",
+      "bufferPostId": "6b2c0c8cff53bdb879a74d1a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4524790:permanent_free:1",
+      "productId": "4524790",
+      "title": "FRAGNAROK",
+      "status": "sent",
+      "bufferPostId": "6b2c0c9266616fbece8da963"
+    }
+  ],
+  "errors": []
+}

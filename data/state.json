@@ -4564,6 +4564,18 @@
     "steam:4383780:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4383780:permanent_free:1"
+    },
+    "steam:5403550:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5403550:permanent_free:1"
+    },
+    "steam:5656570:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5656570:permanent_free:1"
+    },
+    "steam:4524790:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4524790:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37065,7 +37077,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T15:01:23.907Z",
+      "lastSeenAt": "2026-12-23T18:01:22.683Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39660,11 +39672,101 @@
       },
       "bufferPostId": "6b2be2622753ca5a680fcd71",
       "postedAt": "2026-12-23T15:01:59.093Z"
+    },
+    "steam:5403550:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5403550:permanent_free:1",
+      "store": "steam",
+      "productId": "5403550",
+      "generation": 1,
+      "title": "Runemoor",
+      "storeUrl": "https://store.steampowered.com/app/5403550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T18:01:22.683Z",
+      "lastSeenAt": "2026-12-23T18:01:22.683Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "10vs10のPvP旗取りゲームです。31体のチャンピオンから1体を選び、敵のルーン軍旗を奪って自陣へ持ち帰りましょう。どんな戦いも数秒で形勢が変わる、スピーディーなチームバトル。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T18:01:22.683Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Runemoor』\n✨ いつでも無料でプレイ\n\n10vs10のPvP旗取りゲームです。31体のチャンピオンから1体を選び、敵のルーン軍旗を奪って自陣へ持ち帰りましょう。どんな戦いも数秒で形勢が変わる、スピーディーなチームバトル。\n\nhttps://store.steampowered.com/app/5403550/",
+        "attemptedAt": "2026-12-23T18:01:40.346Z",
+        "bufferPostId": "6b2c0c87ff53bdb879a747d3",
+        "submittedAt": "2026-12-23T18:01:44.770Z",
+        "postedAt": "2026-12-23T18:01:44.770Z"
+      },
+      "bufferPostId": "6b2c0c87ff53bdb879a747d3",
+      "postedAt": "2026-12-23T18:01:44.770Z"
+    },
+    "steam:5656570:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5656570:permanent_free:1",
+      "store": "steam",
+      "productId": "5656570",
+      "generation": 1,
+      "title": "T-Shot",
+      "storeUrl": "https://store.steampowered.com/app/5656570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T18:01:22.683Z",
+      "lastSeenAt": "2026-12-23T18:01:22.683Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "T-Shot is a 4v4 tactical third-person shooter. Choose Assault, Recon, or Support, put your class gadgets to work, and take the map one objective at a time. Play offline with bots and earn upgrades for your operators.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T18:01:22.683Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『T-Shot』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5656570/",
+        "attemptedAt": "2026-12-23T18:01:44.796Z",
+        "bufferPostId": "6b2c0c8cff53bdb879a74d1a",
+        "submittedAt": "2026-12-23T18:01:49.795Z",
+        "postedAt": "2026-12-23T18:01:49.795Z"
+      },
+      "bufferPostId": "6b2c0c8cff53bdb879a74d1a",
+      "postedAt": "2026-12-23T18:01:49.795Z"
+    },
+    "steam:4524790:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4524790:permanent_free:1",
+      "store": "steam",
+      "productId": "4524790",
+      "generation": 1,
+      "title": "FRAGNAROK",
+      "storeUrl": "https://store.steampowered.com/app/4524790/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T18:01:22.683Z",
+      "lastSeenAt": "2026-12-23T18:01:22.683Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Odin sneezed. Nobody survived. FRAGNAROK is a free-to-play arena shooter at the end of the world, where you wall-jump over rockets, fight for the high ground, and save the god-tier superweapon for when the room gets crowded. Bless you.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T18:01:22.683Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『FRAGNAROK』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4524790/",
+        "attemptedAt": "2026-12-23T18:01:49.819Z",
+        "bufferPostId": "6b2c0c9266616fbece8da963",
+        "submittedAt": "2026-12-23T18:01:56.508Z",
+        "postedAt": "2026-12-23T18:01:56.508Z"
+      },
+      "bufferPostId": "6b2c0c9266616fbece8da963",
+      "postedAt": "2026-12-23T18:01:56.508Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T15:01:23.907Z",
+    "lastSuccessfulScanAt": "2026-12-23T18:01:22.683Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39940,6 +40042,7 @@
       "4513920": "2026-11-06T06:01:16.414Z",
       "4522380": "2026-10-24T06:01:02.274Z",
       "4522450": "2026-12-11T21:01:12.494Z",
+      "4524790": "2026-12-23T18:01:22.683Z",
       "4527880": "2026-10-22T18:01:09.344Z",
       "4528520": "2026-10-30T06:01:06.346Z",
       "4532470": "2026-12-10T06:01:05.819Z",
@@ -40615,6 +40718,7 @@
       "5402790": "2026-11-04T03:01:08.084Z",
       "5403440": "2026-11-14T09:01:05.364Z",
       "5403540": "2026-12-17T09:01:18.580Z",
+      "5403550": "2026-12-23T18:01:22.683Z",
       "5403900": "2026-12-14T21:01:22.143Z",
       "5405620": "2026-12-16T00:01:15.201Z",
       "5405790": "2026-12-19T21:01:14.979Z",
@@ -40880,6 +40984,7 @@
       "5650360": "2026-12-19T06:01:19.940Z",
       "5652260": "2026-12-15T12:01:18.785Z",
       "5654420": "2026-12-19T09:01:09.443Z",
+      "5656570": "2026-12-23T18:01:22.683Z",
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
       "5672880": "2026-12-23T09:01:11.091Z",
