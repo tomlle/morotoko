@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51203557402",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T00:01:13.946Z",
+    "finishedAt": "2026-12-23T00:01:27.566Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51203557402"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5391600",
+      "title": "IdleBound - 2D Idle MMORPG",
+      "storeUrl": "https://store.steampowered.com/app/5391600/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391600/5e0490f9da5703da679448f7b3cb11ab82ef5657/header.jpg?t=1797983325",
+      "officialDescription": "Explore a colorful 2D pixel MMORPG. Choose your class, learn skills, hunt monsters, and quest across meadows, seaside paths, and snowy peaks. Party up with friends, trade your loot, gear up, and make your mark on a shared online world."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5694980",
+      "title": "L.U.N.A.",
+      "storeUrl": "https://store.steampowered.com/app/5694980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5694980/30dc720aea1e09b2eaf0b1034fbaf478ff6ea336/header.jpg?t=1797981155",
+      "officialDescription": "Build a space station that keeps working without you, then fly your own ship out to the frontier in 3D. Hatch pets, jump through the wormhole and take on bosses alone or in a group. Real money only buys looks and comfort."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5593990",
+      "title": "Hajwala",
+      "storeUrl": "https://store.steampowered.com/app/5593990/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593990/b2b1fe55b3914d0352c2e3d19ac09ab7bd66087c/header.jpg?t=1797887939",
+      "officialDescription": "The Gulf street-drifting game. Clutch-kick a manual car sideways down desert highways, chain left-right flicks for big combos, then pull into the parking lot to hang out, talk with voice chat, and show off your ride. Free to play."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5391600:permanent_free:1",
+      "productId": "5391600",
+      "title": "IdleBound - 2D Idle MMORPG",
+      "status": "sent",
+      "bufferPostId": "6b2b0f53e4cc67a486cec38a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5694980:permanent_free:1",
+      "productId": "5694980",
+      "title": "L.U.N.A.",
+      "status": "sent",
+      "bufferPostId": "6b2b0f54a30292cd83323586"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5593990:permanent_free:1",
+      "productId": "5593990",
+      "title": "Hajwala",
+      "status": "sent",
+      "bufferPostId": "6b2b0f56c966e5f43cf13cba"
+    }
+  ],
+  "errors": []
+}

@@ -4516,6 +4516,18 @@
     "steam:5485540:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5485540:permanent_free:1"
+    },
+    "steam:5391600:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5391600:permanent_free:1"
+    },
+    "steam:5694980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5694980:permanent_free:1"
+    },
+    "steam:5593990:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5593990:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37017,7 +37029,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-22T21:01:18.240Z",
+      "lastSeenAt": "2026-12-23T00:01:20.718Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39252,11 +39264,101 @@
       },
       "bufferPostId": "6b2ae521e4cc67a486bbfa14",
       "postedAt": "2026-12-22T21:01:23.194Z"
+    },
+    "steam:5391600:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5391600:permanent_free:1",
+      "store": "steam",
+      "productId": "5391600",
+      "generation": 1,
+      "title": "IdleBound - 2D Idle MMORPG",
+      "storeUrl": "https://store.steampowered.com/app/5391600/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T00:01:20.718Z",
+      "lastSeenAt": "2026-12-23T00:01:20.718Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Explore a colorful 2D pixel MMORPG. Choose your class, learn skills, hunt monsters, and quest across meadows, seaside paths, and snowy peaks. Party up with friends, trade your loot, gear up, and make your mark on a shared online world.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T00:01:20.718Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『IdleBound - 2D Idle MMORPG』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5391600/",
+        "attemptedAt": "2026-12-23T00:01:22.224Z",
+        "bufferPostId": "6b2b0f53e4cc67a486cec38a",
+        "submittedAt": "2026-12-23T00:01:24.503Z",
+        "postedAt": "2026-12-23T00:01:24.503Z"
+      },
+      "bufferPostId": "6b2b0f53e4cc67a486cec38a",
+      "postedAt": "2026-12-23T00:01:24.503Z"
+    },
+    "steam:5694980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5694980:permanent_free:1",
+      "store": "steam",
+      "productId": "5694980",
+      "generation": 1,
+      "title": "L.U.N.A.",
+      "storeUrl": "https://store.steampowered.com/app/5694980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T00:01:20.718Z",
+      "lastSeenAt": "2026-12-23T00:01:20.718Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build a space station that keeps working without you, then fly your own ship out to the frontier in 3D. Hatch pets, jump through the wormhole and take on bosses alone or in a group. Real money only buys looks and comfort.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T00:01:20.718Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『L.U.N.A.』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5694980/",
+        "attemptedAt": "2026-12-23T00:01:24.518Z",
+        "bufferPostId": "6b2b0f54a30292cd83323586",
+        "submittedAt": "2026-12-23T00:01:25.985Z",
+        "postedAt": "2026-12-23T00:01:25.985Z"
+      },
+      "bufferPostId": "6b2b0f54a30292cd83323586",
+      "postedAt": "2026-12-23T00:01:25.985Z"
+    },
+    "steam:5593990:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5593990:permanent_free:1",
+      "store": "steam",
+      "productId": "5593990",
+      "generation": 1,
+      "title": "Hajwala",
+      "storeUrl": "https://store.steampowered.com/app/5593990/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T00:01:20.718Z",
+      "lastSeenAt": "2026-12-23T00:01:20.718Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The Gulf street-drifting game. Clutch-kick a manual car sideways down desert highways, chain left-right flicks for big combos, then pull into the parking lot to hang out, talk with voice chat, and show off your ride. Free to play.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T00:01:20.718Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hajwala』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5593990/",
+        "attemptedAt": "2026-12-23T00:01:25.998Z",
+        "bufferPostId": "6b2b0f56c966e5f43cf13cba",
+        "submittedAt": "2026-12-23T00:01:27.532Z",
+        "postedAt": "2026-12-23T00:01:27.532Z"
+      },
+      "bufferPostId": "6b2b0f56c966e5f43cf13cba",
+      "postedAt": "2026-12-23T00:01:27.532Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-22T21:01:18.240Z",
+    "lastSuccessfulScanAt": "2026-12-23T00:01:20.718Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40186,6 +40288,7 @@
       "5390960": "2026-11-10T18:01:39.865Z",
       "5391500": "2026-10-26T15:01:10.225Z",
       "5391510": "2026-11-09T21:01:13.739Z",
+      "5391600": "2026-12-23T00:01:20.718Z",
       "5391790": "2026-11-02T03:01:22.328Z",
       "5391940": "2026-11-13T21:01:06.833Z",
       "5393800": "2026-11-14T15:01:03.788Z",
@@ -40424,6 +40527,7 @@
       "5591420": "2026-11-27T18:01:15.297Z",
       "5591670": "2026-12-11T21:01:12.494Z",
       "5591850": "2026-12-18T15:01:14.251Z",
+      "5593990": "2026-12-23T00:01:20.718Z",
       "5595690": "2026-12-15T03:01:09.713Z",
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
@@ -40470,6 +40574,7 @@
       "5679430": "2026-12-18T12:01:16.525Z",
       "5689270": "2026-12-20T12:01:12.042Z",
       "5694330": "2026-12-15T06:01:19.492Z",
+      "5694980": "2026-12-23T00:01:20.718Z",
       "5711870": "2026-12-16T18:01:23.096Z"
     }
   }
