@@ -4540,6 +4540,18 @@
     "steam:4631870:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4631870:permanent_free:1"
+    },
+    "steam:1144800:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:1144800:permanent_free:1"
+    },
+    "steam:5633260:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5633260:permanent_free:1"
+    },
+    "steam:4239590:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4239590:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37041,7 +37053,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T03:01:21.234Z",
+      "lastSeenAt": "2026-12-23T06:01:18.615Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39456,16 +39468,107 @@
       },
       "bufferPostId": "6b2b39890e2d6912ecc996ab",
       "postedAt": "2026-12-23T03:01:30.701Z"
+    },
+    "steam:1144800:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:1144800:permanent_free:1",
+      "store": "steam",
+      "productId": "1144800",
+      "generation": 1,
+      "title": "Drop In - VR F2P",
+      "storeUrl": "https://store.steampowered.com/app/1144800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T06:01:18.615Z",
+      "lastSeenAt": "2026-12-23T06:01:18.615Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Drop In - VR F2P is a Free to play Low poly social game space. In Early Access players will be able to hang out in a lobby, play mini games, Squad up for Apoc, Zombies or Sandbox. Missions are being actively developed. DLC will be added after the game comes out of early access.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T06:01:18.615Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Drop In - VR F2P』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/1144800/",
+        "attemptedAt": "2026-12-23T06:01:21.717Z",
+        "bufferPostId": "6b2b63b1e4cc67a486ed965e",
+        "submittedAt": "2026-12-23T06:01:23.174Z",
+        "postedAt": "2026-12-23T06:01:23.174Z"
+      },
+      "bufferPostId": "6b2b63b1e4cc67a486ed965e",
+      "postedAt": "2026-12-23T06:01:23.174Z"
+    },
+    "steam:5633260:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5633260:permanent_free:1",
+      "store": "steam",
+      "productId": "5633260",
+      "generation": 1,
+      "title": "Solitaire After Dark",
+      "storeUrl": "https://store.steampowered.com/app/5633260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T06:01:18.615Z",
+      "lastSeenAt": "2026-12-23T06:01:18.615Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A solitaire roguelike. Play Klondike, score points and pick up perks, or play 15 classic solitaire modes.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T06:01:18.615Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Solitaire After Dark』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5633260/",
+        "attemptedAt": "2026-12-23T06:01:23.402Z",
+        "bufferPostId": "6b2b63b30e2d6912ecd86047",
+        "submittedAt": "2026-12-23T06:01:24.710Z",
+        "postedAt": "2026-12-23T06:01:24.710Z"
+      },
+      "bufferPostId": "6b2b63b30e2d6912ecd86047",
+      "postedAt": "2026-12-23T06:01:24.710Z"
+    },
+    "steam:4239590:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4239590:permanent_free:1",
+      "store": "steam",
+      "productId": "4239590",
+      "generation": 1,
+      "title": "ソードマスターストーリー",
+      "storeUrl": "https://store.steampowered.com/app/4239590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T06:01:18.615Z",
+      "lastSeenAt": "2026-12-23T06:01:18.615Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "ハック&スラッシュ！二刀流で闘うアクションRPG",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T06:01:18.615Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ソードマスターストーリー』\n✨ いつでも無料でプレイ\n\nハック&スラッシュ！二刀流で闘うアクションRPG\n\nhttps://store.steampowered.com/app/4239590/",
+        "attemptedAt": "2026-12-23T06:01:24.727Z",
+        "bufferPostId": "6b2b63b50e2d6912ecd8604c",
+        "submittedAt": "2026-12-23T06:01:26.268Z",
+        "postedAt": "2026-12-23T06:01:26.268Z"
+      },
+      "bufferPostId": "6b2b63b50e2d6912ecd8604c",
+      "postedAt": "2026-12-23T06:01:26.268Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T03:01:21.234Z",
+    "lastSuccessfulScanAt": "2026-12-23T06:01:18.615Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
       "871460": "2026-11-26T18:01:03.997Z",
       "1118300": "2026-11-10T18:01:39.865Z",
+      "1144800": "2026-12-23T06:01:18.615Z",
       "1149050": "2026-10-29T00:01:06.982Z",
       "1191830": "2026-10-14T15:30:36.000Z",
       "1319990": "2026-10-29T00:01:06.982Z",
@@ -39659,6 +39762,7 @@
       "4217360": "2026-11-01T18:01:03.136Z",
       "4223760": "2026-11-07T12:38:12.800Z",
       "4232570": "2026-11-29T06:01:02.483Z",
+      "4239590": "2026-12-23T06:01:18.615Z",
       "4242850": "2026-11-21T03:01:07.171Z",
       "4246850": "2026-10-21T18:01:08.108Z",
       "4248630": "2026-10-28T03:01:23.689Z",
@@ -40657,6 +40761,7 @@
       "5629150": "2026-12-09T18:01:10.471Z",
       "5629950": "2026-12-19T00:01:18.941Z",
       "5633100": "2026-12-14T03:01:10.005Z",
+      "5633260": "2026-12-23T06:01:18.615Z",
       "5633640": "2026-12-14T12:01:12.216Z",
       "5633970": "2026-12-19T09:01:09.443Z",
       "5639120": "2026-12-16T00:01:15.201Z",

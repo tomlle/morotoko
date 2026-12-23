@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51261526643",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T06:01:10.776Z",
+    "finishedAt": "2026-12-23T06:01:26.309Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51261526643"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "1144800",
+      "title": "Drop In - VR F2P",
+      "storeUrl": "https://store.steampowered.com/app/1144800/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144800/header.jpg?t=1798002990",
+      "officialDescription": "Drop In - VR F2P is a Free to play Low poly social game space. In Early Access players will be able to hang out in a lobby, play mini games, Squad up for Apoc, Zombies or Sandbox. Missions are being actively developed. DLC will be added after the game comes out of early access."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5633260",
+      "title": "Solitaire After Dark",
+      "storeUrl": "https://store.steampowered.com/app/5633260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633260/8f1da38698f59d76e1a5523464e670d0e77740b6/header.jpg?t=1797995024",
+      "officialDescription": "A solitaire roguelike. Play Klondike, score points and pick up perks, or play 15 classic solitaire modes."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4239590",
+      "title": "ソードマスターストーリー",
+      "storeUrl": "https://store.steampowered.com/app/4239590/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239590/8f1c6603b9c36e45faeef5d62ca9773db1fb4a32/header.jpg?t=1797994823",
+      "officialDescription": "ハック&スラッシュ！二刀流で闘うアクションRPG"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:1144800:permanent_free:1",
+      "productId": "1144800",
+      "title": "Drop In - VR F2P",
+      "status": "sent",
+      "bufferPostId": "6b2b63b1e4cc67a486ed965e"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5633260:permanent_free:1",
+      "productId": "5633260",
+      "title": "Solitaire After Dark",
+      "status": "sent",
+      "bufferPostId": "6b2b63b30e2d6912ecd86047"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4239590:permanent_free:1",
+      "productId": "4239590",
+      "title": "ソードマスターストーリー",
+      "status": "sent",
+      "bufferPostId": "6b2b63b50e2d6912ecd8604c"
+    }
+  ],
+  "errors": []
+}
