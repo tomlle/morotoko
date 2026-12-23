@@ -4576,6 +4576,10 @@
     "steam:4524790:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4524790:permanent_free:1"
+    },
+    "steam:5165040:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5165040:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37077,7 +37081,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T18:01:22.683Z",
+      "lastSeenAt": "2026-12-23T21:01:14.013Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39762,11 +39766,41 @@
       },
       "bufferPostId": "6b2c0c9266616fbece8da963",
       "postedAt": "2026-12-23T18:01:56.508Z"
+    },
+    "steam:5165040:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5165040:permanent_free:1",
+      "store": "steam",
+      "productId": "5165040",
+      "generation": 1,
+      "title": "Helyoran",
+      "storeUrl": "https://store.steampowered.com/app/5165040/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-23T21:01:14.013Z",
+      "lastSeenAt": "2026-12-23T21:01:14.013Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Welcome to Helyoran! A cozy ghostly life sim where you farm, fish, mine and explore a colorful fantasy world. Befriend villagers, gather resources, discover mysterious lands and slowly automate your peaceful island!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-23T21:01:14.013Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Helyoran』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5165040/",
+        "attemptedAt": "2026-12-23T21:01:25.384Z",
+        "bufferPostId": "6b2c36a7ee91708c6ed0d05b",
+        "submittedAt": "2026-12-23T21:01:29.480Z",
+        "postedAt": "2026-12-23T21:01:29.480Z"
+      },
+      "bufferPostId": "6b2c36a7ee91708c6ed0d05b",
+      "postedAt": "2026-12-23T21:01:29.480Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T18:01:22.683Z",
+    "lastSuccessfulScanAt": "2026-12-23T21:01:14.013Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40412,6 +40446,7 @@
       "5162260": "2026-10-14T15:30:36.000Z",
       "5163890": "2026-12-04T18:01:12.815Z",
       "5164130": "2026-10-21T12:01:06.252Z",
+      "5165040": "2026-12-23T21:01:14.013Z",
       "5165560": "2026-12-08T18:01:11.040Z",
       "5166390": "2026-12-18T18:01:24.421Z",
       "5166830": "2026-12-03T12:01:19.727Z",
