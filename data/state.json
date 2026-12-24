@@ -4584,6 +4584,10 @@
     "steam:5665530:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5665530:permanent_free:1"
+    },
+    "steam:2974140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2974140:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37085,7 +37089,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-24T00:01:12.360Z",
+      "lastSeenAt": "2026-12-24T03:01:18.153Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39830,11 +39834,41 @@
       },
       "bufferPostId": "6b2c60cd19ced2050a7db54a",
       "postedAt": "2026-12-24T00:01:18.315Z"
+    },
+    "steam:2974140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2974140:permanent_free:1",
+      "store": "steam",
+      "productId": "2974140",
+      "generation": 1,
+      "title": "Sumo",
+      "storeUrl": "https://store.steampowered.com/app/2974140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T03:01:18.153Z",
+      "lastSeenAt": "2026-12-24T03:01:18.153Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "SUMO is a pixel-art multiplayer party game where friends charge, collide, and knock each other out of a shrinking arena. Use powerups, customize your sumo, and go fishing for coins between rounds.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T03:01:18.153Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Sumo』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2974140/",
+        "attemptedAt": "2026-12-24T03:01:22.710Z",
+        "bufferPostId": "6b2c8b02cf4001168b4da281",
+        "submittedAt": "2026-12-24T03:01:24.074Z",
+        "postedAt": "2026-12-24T03:01:24.074Z"
+      },
+      "bufferPostId": "6b2c8b02cf4001168b4da281",
+      "postedAt": "2026-12-24T03:01:24.074Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-24T00:01:12.360Z",
+    "lastSuccessfulScanAt": "2026-12-24T03:01:18.153Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -39907,6 +39941,7 @@
       "2928640": "2026-11-23T21:01:10.377Z",
       "2960140": "2026-12-14T00:01:17.938Z",
       "2967590": "2026-11-07T15:01:11.737Z",
+      "2974140": "2026-12-24T03:01:18.153Z",
       "2982680": "2026-10-27T00:01:18.126Z",
       "2986590": "2026-10-31T09:00:59.059Z",
       "3017040": "2026-11-01T21:01:00.687Z",

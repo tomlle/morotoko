@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51496505212",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-24T03:01:09.673Z",
+    "finishedAt": "2026-12-24T03:01:24.120Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51496505212"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 12,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2974140",
+      "title": "Sumo",
+      "storeUrl": "https://store.steampowered.com/app/2974140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2974140/5f7641824e3b8cdea93b4afac43b4384d926663f/header.jpg?t=1797987644",
+      "officialDescription": "SUMO is a pixel-art multiplayer party game where friends charge, collide, and knock each other out of a shrinking arena. Use powerups, customize your sumo, and go fishing for coins between rounds."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2974140:permanent_free:1",
+      "productId": "2974140",
+      "title": "Sumo",
+      "status": "sent",
+      "bufferPostId": "6b2c8b02cf4001168b4da281"
+    }
+  ],
+  "errors": []
+}
