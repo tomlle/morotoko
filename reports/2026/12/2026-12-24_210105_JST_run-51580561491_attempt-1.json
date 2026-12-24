@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51580561491",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-24T12:01:05.307Z",
+    "finishedAt": "2026-12-24T12:01:28.231Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51580561491"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5187420",
+      "title": "Merge The Kitty",
+      "storeUrl": "https://store.steampowered.com/app/5187420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187420/6e28600065c7c19338c12bde073074913b8af8f2/header.jpg?t=1798112029",
+      "officialDescription": "Merge adorable cats into increasingly bizarre creatures! Open crates, unlock upgrades, automate your cat collection, and ascend for permanent perks. Customize your cats with cosmetic skins and discover what the next merge will bring!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5740470",
+      "title": "MineAxis",
+      "storeUrl": "https://store.steampowered.com/app/5740470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5740470/bf28b620162dc218da5d911c7bf65cd3aef84f50/header.jpg?t=1798109024",
+      "officialDescription": "MineAxisは、隠された地雷を見抜き、彫刻を掘り出す3Dパズルゲームです。盤面を回して別の面に続くヒントを読み、ノノグラムを一層ずつ解きましょう。ひとりでじっくり遊ぶことも、記録を競うことも、同じ盤面で対戦することもできます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5771150",
+      "title": "Ruins and Heroes: RahGame",
+      "storeUrl": "https://store.steampowered.com/app/5771150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771150/049479cbd81509b66ed89ba4670a632ada64fdd2/header.jpg?t=1798103751",
+      "officialDescription": "A comic dark fantasy RPG where every hero starts from nothing. Take on quests, duel real players in the Arena, raise familiars and fight your way to the Pantheon throne with your clan. Free to play."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5187420:permanent_free:1",
+      "productId": "5187420",
+      "title": "Merge The Kitty",
+      "status": "sent",
+      "bufferPostId": "6b2d09932880381f19544835"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5740470:permanent_free:1",
+      "productId": "5740470",
+      "title": "MineAxis",
+      "status": "sent",
+      "bufferPostId": "6b2d0995f3f624c49fdbeaf0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5771150:permanent_free:1",
+      "productId": "5771150",
+      "title": "Ruins and Heroes: RahGame",
+      "status": "sent",
+      "bufferPostId": "6b2d0997f3f624c49fdbeb1d"
+    }
+  ],
+  "errors": []
+}

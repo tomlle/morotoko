@@ -4596,6 +4596,18 @@
     "steam:4817200:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4817200:permanent_free:1"
+    },
+    "steam:5187420:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5187420:permanent_free:1"
+    },
+    "steam:5740470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5740470:permanent_free:1"
+    },
+    "steam:5771150:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5771150:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37097,7 +37109,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-24T09:01:17.094Z",
+      "lastSeenAt": "2026-12-24T12:01:13.359Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39932,11 +39944,101 @@
       },
       "bufferPostId": "6b2cdf6319ced2050aa3ab81",
       "postedAt": "2026-12-24T09:01:25.000Z"
+    },
+    "steam:5187420:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5187420:permanent_free:1",
+      "store": "steam",
+      "productId": "5187420",
+      "generation": 1,
+      "title": "Merge The Kitty",
+      "storeUrl": "https://store.steampowered.com/app/5187420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T12:01:13.359Z",
+      "lastSeenAt": "2026-12-24T12:01:13.359Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Merge adorable cats into increasingly bizarre creatures! Open crates, unlock upgrades, automate your cat collection, and ascend for permanent perks. Customize your cats with cosmetic skins and discover what the next merge will bring!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T12:01:13.359Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Merge The Kitty』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5187420/",
+        "attemptedAt": "2026-12-24T12:01:21.895Z",
+        "bufferPostId": "6b2d09932880381f19544835",
+        "submittedAt": "2026-12-24T12:01:24.928Z",
+        "postedAt": "2026-12-24T12:01:24.928Z"
+      },
+      "bufferPostId": "6b2d09932880381f19544835",
+      "postedAt": "2026-12-24T12:01:24.928Z"
+    },
+    "steam:5740470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5740470:permanent_free:1",
+      "store": "steam",
+      "productId": "5740470",
+      "generation": 1,
+      "title": "MineAxis",
+      "storeUrl": "https://store.steampowered.com/app/5740470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T12:01:13.359Z",
+      "lastSeenAt": "2026-12-24T12:01:13.359Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "MineAxisは、隠された地雷を見抜き、彫刻を掘り出す3Dパズルゲームです。盤面を回して別の面に続くヒントを読み、ノノグラムを一層ずつ解きましょう。ひとりでじっくり遊ぶことも、記録を競うことも、同じ盤面で対戦することもできます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T12:01:13.359Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MineAxis』\n✨ いつでも無料でプレイ\n\nMineAxisは、隠された地雷を見抜き、彫刻を掘り出す3Dパズルゲームです。盤面を回して別の面に続くヒントを読み、ノノグラムを一層ずつ解きましょう。ひとりでじっくり遊ぶことも、記録を競うことも、…\n\nhttps://store.steampowered.com/app/5740470/",
+        "attemptedAt": "2026-12-24T12:01:25.042Z",
+        "bufferPostId": "6b2d0995f3f624c49fdbeaf0",
+        "submittedAt": "2026-12-24T12:01:26.722Z",
+        "postedAt": "2026-12-24T12:01:26.722Z"
+      },
+      "bufferPostId": "6b2d0995f3f624c49fdbeaf0",
+      "postedAt": "2026-12-24T12:01:26.722Z"
+    },
+    "steam:5771150:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5771150:permanent_free:1",
+      "store": "steam",
+      "productId": "5771150",
+      "generation": 1,
+      "title": "Ruins and Heroes: RahGame",
+      "storeUrl": "https://store.steampowered.com/app/5771150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T12:01:13.359Z",
+      "lastSeenAt": "2026-12-24T12:01:13.359Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A comic dark fantasy RPG where every hero starts from nothing. Take on quests, duel real players in the Arena, raise familiars and fight your way to the Pantheon throne with your clan. Free to play.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T12:01:13.359Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Ruins and Heroes: RahGame』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5771150/",
+        "attemptedAt": "2026-12-24T12:01:26.746Z",
+        "bufferPostId": "6b2d0997f3f624c49fdbeb1d",
+        "submittedAt": "2026-12-24T12:01:28.204Z",
+        "postedAt": "2026-12-24T12:01:28.204Z"
+      },
+      "bufferPostId": "6b2d0997f3f624c49fdbeb1d",
+      "postedAt": "2026-12-24T12:01:28.204Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-24T09:01:17.094Z",
+    "lastSuccessfulScanAt": "2026-12-24T12:01:13.359Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40613,6 +40715,7 @@
       "5186260": "2026-10-29T15:01:15.623Z",
       "5186400": "2026-11-12T15:01:10.708Z",
       "5186550": "2026-10-14T15:30:36.000Z",
+      "5187420": "2026-12-24T12:01:13.359Z",
       "5187830": "2026-12-18T21:01:20.487Z",
       "5187960": "2026-12-12T21:01:08.103Z",
       "5188570": "2026-11-01T03:01:08.471Z",
@@ -41170,7 +41273,9 @@
       "5689270": "2026-12-20T12:01:12.042Z",
       "5694330": "2026-12-15T06:01:19.492Z",
       "5694980": "2026-12-23T00:01:20.718Z",
-      "5711870": "2026-12-16T18:01:23.096Z"
+      "5711870": "2026-12-16T18:01:23.096Z",
+      "5740470": "2026-12-24T12:01:13.359Z",
+      "5771150": "2026-12-24T12:01:13.359Z"
     }
   }
 }
