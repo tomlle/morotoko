@@ -4608,6 +4608,22 @@
     "steam:5771150:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5771150:permanent_free:1"
+    },
+    "steam:5621850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5621850:permanent_free:1"
+    },
+    "steam:3987140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3987140:permanent_free:1"
+    },
+    "steam:4823070:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4823070:permanent_free:1"
+    },
+    "steam:5553980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5553980:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37109,7 +37125,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-24T12:01:13.359Z",
+      "lastSeenAt": "2026-12-24T15:01:13.515Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40034,11 +40050,131 @@
       },
       "bufferPostId": "6b2d0997f3f624c49fdbeb1d",
       "postedAt": "2026-12-24T12:01:28.204Z"
+    },
+    "steam:5621850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5621850:permanent_free:1",
+      "store": "steam",
+      "productId": "5621850",
+      "generation": 1,
+      "title": "Bubble Boom 2000",
+      "storeUrl": "https://store.steampowered.com/app/5621850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T15:01:13.515Z",
+      "lastSeenAt": "2026-12-24T15:01:13.515Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "BUBBLE BOOM 2000 is a free-to-play Top Down Shooter inspired by popular 2000s and early 2010s aesthetics, packaged in an experience that makes you feel like you're back in a 90s arcade. Play as bright and bubbly characters across different maps and pop all of your foes.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T15:01:13.515Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bubble Boom 2000』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5621850/",
+        "attemptedAt": "2026-12-24T15:01:27.694Z",
+        "bufferPostId": "6b2d33c8780f48bf2a652873",
+        "submittedAt": "2026-12-24T15:01:29.805Z",
+        "postedAt": "2026-12-24T15:01:29.805Z"
+      },
+      "bufferPostId": "6b2d33c8780f48bf2a652873",
+      "postedAt": "2026-12-24T15:01:29.805Z"
+    },
+    "steam:3987140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3987140:permanent_free:1",
+      "store": "steam",
+      "productId": "3987140",
+      "generation": 1,
+      "title": "LOOPR",
+      "storeUrl": "https://store.steampowered.com/app/3987140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T15:01:13.515Z",
+      "lastSeenAt": "2026-12-24T15:01:13.515Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A fast-paced puzzle platformer where you must loop through variations of the same level in order to win! Collect artifacts to make the previously impossible actually possible.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T15:01:13.515Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『LOOPR』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3987140/",
+        "attemptedAt": "2026-12-24T15:01:29.828Z",
+        "bufferPostId": "6b2d33cba2e9933895ea708a",
+        "submittedAt": "2026-12-24T15:01:33.112Z",
+        "postedAt": "2026-12-24T15:01:33.112Z"
+      },
+      "bufferPostId": "6b2d33cba2e9933895ea708a",
+      "postedAt": "2026-12-24T15:01:33.112Z"
+    },
+    "steam:4823070:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4823070:permanent_free:1",
+      "store": "steam",
+      "productId": "4823070",
+      "generation": 1,
+      "title": "时空·无界 ST UNLIMITED",
+      "storeUrl": "https://store.steampowered.com/app/4823070/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T15:01:13.515Z",
+      "lastSeenAt": "2026-12-24T15:01:13.515Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "《ST UNLIMITED》 A free and hilarious 2D pixel exploration RPG. You are the Dream Voyager. Worlds await.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T15:01:13.515Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『时空·无界 ST UNLIMITED』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4823070/",
+        "attemptedAt": "2026-12-24T15:01:33.135Z",
+        "bufferPostId": "6b2d33ce9b795f9a8da7367f",
+        "submittedAt": "2026-12-24T15:01:36.751Z",
+        "postedAt": "2026-12-24T15:01:36.751Z"
+      },
+      "bufferPostId": "6b2d33ce9b795f9a8da7367f",
+      "postedAt": "2026-12-24T15:01:36.751Z"
+    },
+    "steam:5553980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5553980:permanent_free:1",
+      "store": "steam",
+      "productId": "5553980",
+      "generation": 1,
+      "title": "You Have 5 Chances to Save the World from Being Ended",
+      "storeUrl": "https://store.steampowered.com/app/5553980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T15:01:13.515Z",
+      "lastSeenAt": "2026-12-24T15:01:13.515Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Mr. Suvitaerc is going to press the button to end this world. No, you are not the main character in this game. As the player, you are merely one of many bystanders who watch how the world approaches its end.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T15:01:13.515Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『You Have 5 Chances to Save the World from Being Ended』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5553980/",
+        "attemptedAt": "2026-12-24T15:01:36.764Z",
+        "bufferPostId": "6b2d33d3780f48bf2a65308c",
+        "submittedAt": "2026-12-24T15:01:40.913Z",
+        "postedAt": "2026-12-24T15:01:40.913Z"
+      },
+      "bufferPostId": "6b2d33d3780f48bf2a65308c",
+      "postedAt": "2026-12-24T15:01:40.913Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-24T12:01:13.359Z",
+    "lastSuccessfulScanAt": "2026-12-24T15:01:13.515Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40198,6 +40334,7 @@
       "3963000": "2026-11-16T06:01:09.607Z",
       "3976340": "2026-10-20T18:01:06.119Z",
       "3983230": "2026-11-09T12:01:11.937Z",
+      "3987140": "2026-12-24T15:01:13.515Z",
       "3990350": "2026-11-21T21:01:12.797Z",
       "3999990": "2026-11-02T15:01:13.453Z",
       "4010820": "2026-11-10T00:01:13.317Z",
@@ -40422,6 +40559,7 @@
       "4817200": "2026-12-24T09:01:17.094Z",
       "4818210": "2026-11-25T06:01:02.790Z",
       "4821590": "2026-11-13T03:01:05.989Z",
+      "4823070": "2026-12-24T15:01:13.515Z",
       "4823850": "2026-10-14T15:30:36.000Z",
       "4824200": "2026-11-29T18:01:07.108Z",
       "4826480": "2026-12-19T06:01:19.940Z",
@@ -41181,6 +41319,7 @@
       "5553140": "2026-12-10T12:01:23.190Z",
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
+      "5553980": "2026-12-24T15:01:13.515Z",
       "5554880": "2026-12-21T18:01:20.577Z",
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",
@@ -41239,6 +41378,7 @@
       "5612300": "2026-12-22T12:01:16.971Z",
       "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
+      "5621850": "2026-12-24T15:01:13.515Z",
       "5623830": "2026-12-14T09:01:14.915Z",
       "5625200": "2026-12-13T21:01:10.672Z",
       "5628110": "2026-12-22T21:01:18.240Z",

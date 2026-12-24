@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51610145622",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-24T15:01:08.456Z",
+    "finishedAt": "2026-12-24T15:01:40.964Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51610145622"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 14,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5621850",
+      "title": "Bubble Boom 2000",
+      "storeUrl": "https://store.steampowered.com/app/5621850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621850/f9610f05a2c7d46ef61162c7cd6298b321e7648d/header.jpg?t=1798120810",
+      "officialDescription": "BUBBLE BOOM 2000 is a free-to-play Top Down Shooter inspired by popular 2000s and early 2010s aesthetics, packaged in an experience that makes you feel like you're back in a 90s arcade. Play as bright and bubbly characters across different maps and pop all of your foes."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3987140",
+      "title": "LOOPR",
+      "storeUrl": "https://store.steampowered.com/app/3987140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3987140/0262c652d9113e9a33c7af67c1700a8473276663/header.jpg?t=1798115039",
+      "officialDescription": "A fast-paced puzzle platformer where you must loop through variations of the same level in order to win! Collect artifacts to make the previously impossible actually possible."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4823070",
+      "title": "时空·无界 ST UNLIMITED",
+      "storeUrl": "https://store.steampowered.com/app/4823070/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4823070/23ceb839690b1ae35ab38694acaee0a04cf830e9/header.jpg?t=1798037874",
+      "officialDescription": "《ST UNLIMITED》 A free and hilarious 2D pixel exploration RPG. You are the Dream Voyager. Worlds await."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5553980",
+      "title": "You Have 5 Chances to Save the World from Being Ended",
+      "storeUrl": "https://store.steampowered.com/app/5553980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5553980/e5af9f7fbbb7b1224eef93410bf41c5c46fe5696/header.jpg?t=1798025907",
+      "officialDescription": "Mr. Suvitaerc is going to press the button to end this world. No, you are not the main character in this game. As the player, you are merely one of many bystanders who watch how the world approaches its end."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5621850:permanent_free:1",
+      "productId": "5621850",
+      "title": "Bubble Boom 2000",
+      "status": "sent",
+      "bufferPostId": "6b2d33c8780f48bf2a652873"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3987140:permanent_free:1",
+      "productId": "3987140",
+      "title": "LOOPR",
+      "status": "sent",
+      "bufferPostId": "6b2d33cba2e9933895ea708a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4823070:permanent_free:1",
+      "productId": "4823070",
+      "title": "时空·无界 ST UNLIMITED",
+      "status": "sent",
+      "bufferPostId": "6b2d33ce9b795f9a8da7367f"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5553980:permanent_free:1",
+      "productId": "5553980",
+      "title": "You Have 5 Chances to Save the World from Being Ended",
+      "status": "sent",
+      "bufferPostId": "6b2d33d3780f48bf2a65308c"
+    }
+  ],
+  "errors": []
+}

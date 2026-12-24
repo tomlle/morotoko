@@ -189,7 +189,7 @@
       "event": {
         "id": "steam:1282110:paid-transition:1",
         "status": "sent",
-        "active": true,
+        "active": false,
         "announcementIds": [
           "1851095567588868"
         ],
@@ -198,8 +198,10 @@
         "attemptedAt": "2026-12-07T21:01:42.722Z",
         "bufferPostId": "6b171eb6509b37cfc2827421",
         "submittedAt": "2026-12-07T21:01:44.042Z",
-        "postedAt": "2026-12-07T21:01:44.042Z"
-      }
+        "postedAt": "2026-12-07T21:01:44.042Z",
+        "convertedAt": "2026-12-24T15:01:58.009Z"
+      },
+      "lastConvertedAt": "2026-12-24T15:01:58.009Z"
     },
     "steam:2640720": {
       "generation": 1,
