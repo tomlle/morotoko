@@ -4580,6 +4580,10 @@
     "steam:5165040:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5165040:permanent_free:1"
+    },
+    "steam:5665530:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5665530:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37081,7 +37085,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-23T21:01:14.013Z",
+      "lastSeenAt": "2026-12-24T00:01:12.360Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -39796,11 +39800,41 @@
       },
       "bufferPostId": "6b2c36a7ee91708c6ed0d05b",
       "postedAt": "2026-12-23T21:01:29.480Z"
+    },
+    "steam:5665530:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5665530:permanent_free:1",
+      "store": "steam",
+      "productId": "5665530",
+      "generation": 1,
+      "title": "Cheating Maze",
+      "storeUrl": "https://store.steampowered.com/app/5665530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T00:01:12.360Z",
+      "lastSeenAt": "2026-12-24T00:01:12.360Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Minigame features a simple maze with a hidden space",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T00:01:12.360Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cheating Maze』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5665530/",
+        "attemptedAt": "2026-12-24T00:01:16.768Z",
+        "bufferPostId": "6b2c60cd19ced2050a7db54a",
+        "submittedAt": "2026-12-24T00:01:18.315Z",
+        "postedAt": "2026-12-24T00:01:18.315Z"
+      },
+      "bufferPostId": "6b2c60cd19ced2050a7db54a",
+      "postedAt": "2026-12-24T00:01:18.315Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-23T21:01:14.013Z",
+    "lastSuccessfulScanAt": "2026-12-24T00:01:12.360Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41022,6 +41056,7 @@
       "5656570": "2026-12-23T18:01:22.683Z",
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
+      "5665530": "2026-12-24T00:01:12.360Z",
       "5672880": "2026-12-23T09:01:11.091Z",
       "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
