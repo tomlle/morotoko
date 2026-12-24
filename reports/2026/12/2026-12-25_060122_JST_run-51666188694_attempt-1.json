@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51666188694",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-24T21:01:22.280Z",
+    "finishedAt": "2026-12-24T21:01:33.571Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51666188694"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 12,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4979060",
+      "title": "END_LINE_65",
+      "storeUrl": "https://store.steampowered.com/app/4979060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979060/59efbeecf03d5da64bcc707b264827807d6b1afa/header.jpg?t=1798140908",
+      "officialDescription": "LAST LINE STANDING: Solo survival mode for a classic hi-score chasing arcade experience and a variety of multiplayer modes including deathmatch, CTF, color wars, and more. Import headlineGG and boxoutGG cards to customize your racer and bike! LOW SPEC CERTIFIED: Tested on 2011 Hardware. VR Optional"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5405210",
+      "title": "ジャニャン",
+      "storeUrl": "https://store.steampowered.com/app/5405210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405210/1419fc845fa1bea796ccd437317669920c9b09f6/header.jpg?t=1798141889",
+      "officialDescription": "戦ってバッグを満たし、生きて持ち帰れ！ジャニャンは、妖怪が宿るカードで戦う基本プレイ無料のエクストラクション・カードバトルです。勝つほどバッグは増えますが、負ければすべて失います。ここで脱出するか、さらに深く進むか？劣勢は覚醒でひっくり返しましょう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4979060:permanent_free:1",
+      "productId": "4979060",
+      "title": "END_LINE_65",
+      "status": "sent",
+      "bufferPostId": "6b2d882a9b795f9a8dc5eae5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5405210:permanent_free:1",
+      "productId": "5405210",
+      "title": "ジャニャン",
+      "status": "sent",
+      "bufferPostId": "6b2d882c9b795f9a8dc5eb4d"
+    }
+  ],
+  "errors": []
+}

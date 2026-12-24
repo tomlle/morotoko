@@ -4644,6 +4644,14 @@
     "steam:3547750:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:3547750:permanent_free:1"
+    },
+    "steam:4979060:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4979060:permanent_free:1"
+    },
+    "steam:5405210:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5405210:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37145,7 +37153,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-24T18:01:21.002Z",
+      "lastSeenAt": "2026-12-24T21:01:27.671Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40340,11 +40348,71 @@
       },
       "bufferPostId": "6b2d5dfebc1a406ff0b3ff83",
       "postedAt": "2026-12-24T18:01:35.147Z"
+    },
+    "steam:4979060:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4979060:permanent_free:1",
+      "store": "steam",
+      "productId": "4979060",
+      "generation": 1,
+      "title": "END_LINE_65",
+      "storeUrl": "https://store.steampowered.com/app/4979060/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T21:01:27.671Z",
+      "lastSeenAt": "2026-12-24T21:01:27.671Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "LAST LINE STANDING: Solo survival mode for a classic hi-score chasing arcade experience and a variety of multiplayer modes including deathmatch, CTF, color wars, and more. Import headlineGG and boxoutGG cards to customize your racer and bike! LOW SPEC CERTIFIED: Tested on 2011 Hardware. VR Optional",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T21:01:27.671Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『END_LINE_65』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4979060/",
+        "attemptedAt": "2026-12-24T21:01:30.753Z",
+        "bufferPostId": "6b2d882a9b795f9a8dc5eae5",
+        "submittedAt": "2026-12-24T21:01:32.146Z",
+        "postedAt": "2026-12-24T21:01:32.146Z"
+      },
+      "bufferPostId": "6b2d882a9b795f9a8dc5eae5",
+      "postedAt": "2026-12-24T21:01:32.146Z"
+    },
+    "steam:5405210:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5405210:permanent_free:1",
+      "store": "steam",
+      "productId": "5405210",
+      "generation": 1,
+      "title": "ジャニャン",
+      "storeUrl": "https://store.steampowered.com/app/5405210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T21:01:27.671Z",
+      "lastSeenAt": "2026-12-24T21:01:27.671Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "戦ってバッグを満たし、生きて持ち帰れ！ジャニャンは、妖怪が宿るカードで戦う基本プレイ無料のエクストラクション・カードバトルです。勝つほどバッグは増えますが、負ければすべて失います。ここで脱出するか、さらに深く進むか？劣勢は覚醒でひっくり返しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T21:01:27.671Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ジャニャン』\n✨ いつでも無料でプレイ\n\n戦ってバッグを満たし、生きて持ち帰れ！ジャニャンは、妖怪が宿るカードで戦う基本プレイ無料のエクストラクション・カードバトルです。勝つほどバッグは増えますが、負ければすべて失います。ここ…\n\nhttps://store.steampowered.com/app/5405210/",
+        "attemptedAt": "2026-12-24T21:01:32.186Z",
+        "bufferPostId": "6b2d882c9b795f9a8dc5eb4d",
+        "submittedAt": "2026-12-24T21:01:33.545Z",
+        "postedAt": "2026-12-24T21:01:33.545Z"
+      },
+      "bufferPostId": "6b2d882c9b795f9a8dc5eb4d",
+      "postedAt": "2026-12-24T21:01:33.545Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-24T18:01:21.002Z",
+    "lastSuccessfulScanAt": "2026-12-24T21:01:27.671Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40834,6 +40902,7 @@
       "4976270": "2026-11-07T12:38:12.800Z",
       "4977070": "2026-11-13T18:01:06.687Z",
       "4978610": "2026-12-19T18:01:17.056Z",
+      "4979060": "2026-12-24T21:01:27.671Z",
       "4979300": "2026-10-14T15:30:36.000Z",
       "4979430": "2026-10-14T15:30:36.000Z",
       "4980300": "2026-12-19T18:01:17.056Z",
@@ -41308,6 +41377,7 @@
       "5403540": "2026-12-17T09:01:18.580Z",
       "5403550": "2026-12-23T18:01:22.683Z",
       "5403900": "2026-12-14T21:01:22.143Z",
+      "5405210": "2026-12-24T21:01:27.671Z",
       "5405620": "2026-12-16T00:01:15.201Z",
       "5405790": "2026-12-19T21:01:14.979Z",
       "5405810": "2026-10-29T12:01:05.996Z",
