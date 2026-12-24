@@ -4624,6 +4624,26 @@
     "steam:5553980:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5553980:permanent_free:1"
+    },
+    "steam:5194380:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5194380:permanent_free:1"
+    },
+    "steam:5797700:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5797700:permanent_free:1"
+    },
+    "steam:3919900:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3919900:permanent_free:1"
+    },
+    "steam:5636500:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5636500:permanent_free:1"
+    },
+    "steam:3547750:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3547750:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37125,7 +37145,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-24T15:01:13.515Z",
+      "lastSeenAt": "2026-12-24T18:01:21.002Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40170,11 +40190,161 @@
       },
       "bufferPostId": "6b2d33d3780f48bf2a65308c",
       "postedAt": "2026-12-24T15:01:40.913Z"
+    },
+    "steam:5194380:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5194380:permanent_free:1",
+      "store": "steam",
+      "productId": "5194380",
+      "generation": 1,
+      "title": "FLATBED",
+      "storeUrl": "https://store.steampowered.com/app/5194380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T18:01:21.002Z",
+      "lastSeenAt": "2026-12-24T18:01:21.002Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "エリオルは軍事的手段では奪還できない。だから保護国は囚人を送り込んだ。誰もやらない仕事を引き受け、仲間を雇い、ヘックス制ターンバトルで Deep Works の奥へ。負ければ仲間は地下に残る。月に一度の蜘蛛の夜に死ねば、最初からやり直しだ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T18:01:21.002Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『FLATBED』\n✨ いつでも無料でプレイ\n\nエリオルは軍事的手段では奪還できない。だから保護国は囚人を送り込んだ。誰もやらない仕事を引き受け、仲間を雇い、ヘックス制ターンバトルで Deep Works の奥へ。負ければ仲間は地下に残る。月に一…\n\nhttps://store.steampowered.com/app/5194380/",
+        "attemptedAt": "2026-12-24T18:01:27.943Z",
+        "bufferPostId": "6b2d5df89b795f9a8db6456c",
+        "submittedAt": "2026-12-24T18:01:29.472Z",
+        "postedAt": "2026-12-24T18:01:29.472Z"
+      },
+      "bufferPostId": "6b2d5df89b795f9a8db6456c",
+      "postedAt": "2026-12-24T18:01:29.472Z"
+    },
+    "steam:5797700:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5797700:permanent_free:1",
+      "store": "steam",
+      "productId": "5797700",
+      "generation": 1,
+      "title": "Sigil Wright",
+      "storeUrl": "https://store.steampowered.com/app/5797700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T18:01:21.002Z",
+      "lastSeenAt": "2026-12-24T18:01:21.002Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "魔法陣を描き、その力を積み上げていくインクリメンタルゲーム。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T18:01:21.002Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Sigil Wright』\n✨ いつでも無料でプレイ\n\n魔法陣を描き、その力を積み上げていくインクリメンタルゲーム。\n\nhttps://store.steampowered.com/app/5797700/",
+        "attemptedAt": "2026-12-24T18:01:29.499Z",
+        "bufferPostId": "6b2d5df961e424a9f8ab9f04",
+        "submittedAt": "2026-12-24T18:01:30.827Z",
+        "postedAt": "2026-12-24T18:01:30.827Z"
+      },
+      "bufferPostId": "6b2d5df961e424a9f8ab9f04",
+      "postedAt": "2026-12-24T18:01:30.827Z"
+    },
+    "steam:3919900:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3919900:permanent_free:1",
+      "store": "steam",
+      "productId": "3919900",
+      "generation": 1,
+      "title": "Dead Zone Revive",
+      "storeUrl": "https://store.steampowered.com/app/3919900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T18:01:21.002Z",
+      "lastSeenAt": "2026-12-24T18:01:21.002Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The legendary 2012 zombie survival game is back, rebuilt on a new engine. Build and defend your compound, lead your survivors on real-time missions, loot and craft gear, and fight alongside your alliance. Free to play, no pay to win.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T18:01:21.002Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dead Zone Revive』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3919900/",
+        "attemptedAt": "2026-12-24T18:01:30.856Z",
+        "bufferPostId": "6b2d5dfba2e9933895fa56cf",
+        "submittedAt": "2026-12-24T18:01:32.352Z",
+        "postedAt": "2026-12-24T18:01:32.352Z"
+      },
+      "bufferPostId": "6b2d5dfba2e9933895fa56cf",
+      "postedAt": "2026-12-24T18:01:32.352Z"
+    },
+    "steam:5636500:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5636500:permanent_free:1",
+      "store": "steam",
+      "productId": "5636500",
+      "generation": 1,
+      "title": "GunMix",
+      "storeUrl": "https://store.steampowered.com/app/5636500/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T18:01:21.002Z",
+      "lastSeenAt": "2026-12-24T18:01:21.002Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "GunMix is ​​a top-down roguelike focused on experimentation: combine effects, discover synergies, create unpredictable strategies and arsenals in every playthrough. Explore rooms and acquire upgrades.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T18:01:21.002Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『GunMix』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5636500/",
+        "attemptedAt": "2026-12-24T18:01:32.369Z",
+        "bufferPostId": "6b2d5dfc799bc4be8f2c84b3",
+        "submittedAt": "2026-12-24T18:01:33.832Z",
+        "postedAt": "2026-12-24T18:01:33.832Z"
+      },
+      "bufferPostId": "6b2d5dfc799bc4be8f2c84b3",
+      "postedAt": "2026-12-24T18:01:33.832Z"
+    },
+    "steam:3547750:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3547750:permanent_free:1",
+      "store": "steam",
+      "productId": "3547750",
+      "generation": 1,
+      "title": "Doces & Calabouços: Caos no Reino do Doce",
+      "storeUrl": "https://store.steampowered.com/app/3547750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-24T18:01:21.002Z",
+      "lastSeenAt": "2026-12-24T18:01:21.002Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "In a world where sugar crystallizes destiny and chocolate melts hearts, castles have turned into dangerous dungeons, harboring secrets and rivals in pursuit of power. Sweet Heroes face cruel adversaries, discovering that true courage lies in the sweetness that endures amidst the chaos.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-24T18:01:21.002Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Doces & Calabouços: Caos no Reino do Doce』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3547750/",
+        "attemptedAt": "2026-12-24T18:01:33.859Z",
+        "bufferPostId": "6b2d5dfebc1a406ff0b3ff83",
+        "submittedAt": "2026-12-24T18:01:35.147Z",
+        "postedAt": "2026-12-24T18:01:35.147Z"
+      },
+      "bufferPostId": "6b2d5dfebc1a406ff0b3ff83",
+      "postedAt": "2026-12-24T18:01:35.147Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-24T15:01:13.515Z",
+    "lastSuccessfulScanAt": "2026-12-24T18:01:21.002Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40288,6 +40458,7 @@
       "3522130": "2026-10-22T15:01:07.818Z",
       "3541100": "2026-12-08T18:01:11.040Z",
       "3543960": "2026-11-06T06:01:16.414Z",
+      "3547750": "2026-12-24T18:01:21.002Z",
       "3558100": "2026-10-23T00:01:04.971Z",
       "3566470": "2026-12-16T00:01:15.201Z",
       "3571980": "2026-10-31T21:01:15.957Z",
@@ -40325,6 +40496,7 @@
       "3878980": "2026-12-02T03:01:08.723Z",
       "3911720": "2026-12-05T09:01:09.274Z",
       "3918850": "2026-11-24T18:01:08.103Z",
+      "3919900": "2026-12-24T18:01:21.002Z",
       "3920400": "2026-11-20T15:01:27.184Z",
       "3923300": "2026-10-14T15:30:36.000Z",
       "3945720": "2026-10-15T09:01:04.942Z",
@@ -40862,6 +41034,7 @@
       "5191970": "2026-10-28T18:01:10.127Z",
       "5192950": "2026-11-19T18:01:18.855Z",
       "5194360": "2026-11-18T06:01:05.627Z",
+      "5194380": "2026-12-24T18:01:21.002Z",
       "5195600": "2026-10-24T03:00:59.931Z",
       "5196280": "2026-10-31T09:00:59.059Z",
       "5196510": "2026-10-15T21:00:58.160Z",
@@ -41389,6 +41562,7 @@
       "5633260": "2026-12-23T06:01:18.615Z",
       "5633640": "2026-12-14T12:01:12.216Z",
       "5633970": "2026-12-19T09:01:09.443Z",
+      "5636500": "2026-12-24T18:01:21.002Z",
       "5639120": "2026-12-16T00:01:15.201Z",
       "5639130": "2026-12-11T12:01:15.400Z",
       "5641330": "2026-12-19T09:01:09.443Z",
@@ -41415,7 +41589,8 @@
       "5694980": "2026-12-23T00:01:20.718Z",
       "5711870": "2026-12-16T18:01:23.096Z",
       "5740470": "2026-12-24T12:01:13.359Z",
-      "5771150": "2026-12-24T12:01:13.359Z"
+      "5771150": "2026-12-24T12:01:13.359Z",
+      "5797700": "2026-12-24T18:01:21.002Z"
     }
   }
 }

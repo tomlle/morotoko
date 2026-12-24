@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51639580633",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-24T18:01:11.292Z",
+    "finishedAt": "2026-12-24T18:01:35.196Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51639580633"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 15,
+    "verified": 6,
+    "newPromotions": 5,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5194380",
+      "title": "FLATBED",
+      "storeUrl": "https://store.steampowered.com/app/5194380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194380/0d1183eace3ca01b002973f88cde4de7299c05d1/header.jpg?t=1798131386",
+      "officialDescription": "エリオルは軍事的手段では奪還できない。だから保護国は囚人を送り込んだ。誰もやらない仕事を引き受け、仲間を雇い、ヘックス制ターンバトルで Deep Works の奥へ。負ければ仲間は地下に残る。月に一度の蜘蛛の夜に死ねば、最初からやり直しだ。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5797700",
+      "title": "Sigil Wright",
+      "storeUrl": "https://store.steampowered.com/app/5797700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797700/5c1dc2aa5749598d03e8e31e57890be167012c15/header.jpg?t=1798126260",
+      "officialDescription": "魔法陣を描き、その力を積み上げていくインクリメンタルゲーム。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3919900",
+      "title": "Dead Zone Revive",
+      "storeUrl": "https://store.steampowered.com/app/3919900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3919900/774c0da58c69bb0fecb842dc708d40bd7db22ca1/header.jpg?t=1798052456",
+      "officialDescription": "The legendary 2012 zombie survival game is back, rebuilt on a new engine. Build and defend your compound, lead your survivors on real-time missions, loot and craft gear, and fight alongside your alliance. Free to play, no pay to win."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5636500",
+      "title": "GunMix",
+      "storeUrl": "https://store.steampowered.com/app/5636500/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636500/21ad42d16a91cd0992c6b9bd211cec1b327f0e81/header.jpg?t=1798049593",
+      "officialDescription": "GunMix is ​​a top-down roguelike focused on experimentation: combine effects, discover synergies, create unpredictable strategies and arsenals in every playthrough. Explore rooms and acquire upgrades."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3547750",
+      "title": "Doces & Calabouços: Caos no Reino do Doce",
+      "storeUrl": "https://store.steampowered.com/app/3547750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3547750/d60826cf5ac09196c9a1a865733d5e879d26aa90/header.jpg?t=1798042789",
+      "officialDescription": "In a world where sugar crystallizes destiny and chocolate melts hearts, castles have turned into dangerous dungeons, harboring secrets and rivals in pursuit of power. Sweet Heroes face cruel adversaries, discovering that true courage lies in the sweetness that endures amidst the chaos."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5194380:permanent_free:1",
+      "productId": "5194380",
+      "title": "FLATBED",
+      "status": "sent",
+      "bufferPostId": "6b2d5df89b795f9a8db6456c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5797700:permanent_free:1",
+      "productId": "5797700",
+      "title": "Sigil Wright",
+      "status": "sent",
+      "bufferPostId": "6b2d5df961e424a9f8ab9f04"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3919900:permanent_free:1",
+      "productId": "3919900",
+      "title": "Dead Zone Revive",
+      "status": "sent",
+      "bufferPostId": "6b2d5dfba2e9933895fa56cf"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5636500:permanent_free:1",
+      "productId": "5636500",
+      "title": "GunMix",
+      "status": "sent",
+      "bufferPostId": "6b2d5dfc799bc4be8f2c84b3"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3547750:permanent_free:1",
+      "productId": "3547750",
+      "title": "Doces & Calabouços: Caos no Reino do Doce",
+      "status": "sent",
+      "bufferPostId": "6b2d5dfebc1a406ff0b3ff83"
+    }
+  ],
+  "errors": []
+}
