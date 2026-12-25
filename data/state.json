@@ -4688,6 +4688,14 @@
     "steam:5666750:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5666750:permanent_free:1"
+    },
+    "steam:5774740:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5774740:permanent_free:1"
+    },
+    "steam:5445320:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5445320:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37189,7 +37197,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-25T12:01:09.980Z",
+      "lastSeenAt": "2026-12-25T15:01:20.495Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40714,11 +40722,71 @@
       },
       "bufferPostId": "6b2e5b119150bd720a39bb6c",
       "postedAt": "2026-12-25T12:01:23.018Z"
+    },
+    "steam:5774740:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5774740:permanent_free:1",
+      "store": "steam",
+      "productId": "5774740",
+      "generation": 1,
+      "title": "DiceTop: Virtual Tabletop Dice Roller",
+      "storeUrl": "https://store.steampowered.com/app/5774740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T15:01:20.495Z",
+      "lastSeenAt": "2026-12-25T15:01:20.495Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "テーブルの全員の画面で転がり、跳ね、止まる本物の3Dダイス。友達と一緒にダイスを振り、マップとトークンを置いて、戦場の霧や天候、イニシアチブ、チャットなどでTRPGのセッションを丸ごと遊べます。シンプルになったバーチャルテーブルトップ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T15:01:20.495Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『DiceTop: Virtual Tabletop Dice Roller』\n✨ いつでも無料でプレイ\n\nテーブルの全員の画面で転がり、跳ね、止まる本物の3Dダイス。友達と一緒にダイスを振り、マップとトークンを置いて、戦場の霧や天候、イニシアチブ、チャットなどでTRP…\n\nhttps://store.steampowered.com/app/5774740/",
+        "attemptedAt": "2026-12-25T15:01:27.416Z",
+        "bufferPostId": "6b2e85479150bd720a48d71d",
+        "submittedAt": "2026-12-25T15:01:29.388Z",
+        "postedAt": "2026-12-25T15:01:29.388Z"
+      },
+      "bufferPostId": "6b2e85479150bd720a48d71d",
+      "postedAt": "2026-12-25T15:01:29.388Z"
+    },
+    "steam:5445320:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5445320:permanent_free:1",
+      "store": "steam",
+      "productId": "5445320",
+      "generation": 1,
+      "title": "LittleShelf",
+      "storeUrl": "https://store.steampowered.com/app/5445320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T15:01:20.495Z",
+      "lastSeenAt": "2026-12-25T15:01:20.495Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "LittleShelf is a cozy collecting game for short breaks. Open chests, discover rare items and arrange your shelf – items that belong together form synergies and earn extra points. Complete collections, trade anonymously on the market and show your shelf to your friends.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T15:01:20.495Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『LittleShelf』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5445320/",
+        "attemptedAt": "2026-12-25T15:01:29.416Z",
+        "bufferPostId": "6b2e854a2b0a871074d9e7bc",
+        "submittedAt": "2026-12-25T15:01:31.724Z",
+        "postedAt": "2026-12-25T15:01:31.724Z"
+      },
+      "bufferPostId": "6b2e854a2b0a871074d9e7bc",
+      "postedAt": "2026-12-25T15:01:31.724Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-25T12:01:09.980Z",
+    "lastSuccessfulScanAt": "2026-12-25T15:01:20.495Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41739,6 +41807,7 @@
       "5442520": "2026-11-03T21:01:10.649Z",
       "5442940": "2026-11-24T00:01:09.151Z",
       "5444230": "2026-12-01T03:01:09.694Z",
+      "5445320": "2026-12-25T15:01:20.495Z",
       "5446180": "2026-12-02T15:01:19.995Z",
       "5446230": "2026-11-06T09:01:10.595Z",
       "5446260": "2026-11-10T15:01:08.654Z",
@@ -41975,6 +42044,7 @@
       "5712120": "2026-12-25T00:01:23.518Z",
       "5740470": "2026-12-24T12:01:13.359Z",
       "5771150": "2026-12-24T12:01:13.359Z",
+      "5774740": "2026-12-25T15:01:20.495Z",
       "5797700": "2026-12-24T18:01:21.002Z"
     }
   }

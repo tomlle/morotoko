@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51803677734",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-25T15:01:12.984Z",
+    "finishedAt": "2026-12-25T15:01:31.785Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51803677734"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5774740",
+      "title": "DiceTop: Virtual Tabletop Dice Roller",
+      "storeUrl": "https://store.steampowered.com/app/5774740/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774740/d3bb17514d2cebc16642390c432a91d83d7e9862/header.jpg?t=1798210870",
+      "officialDescription": "テーブルの全員の画面で転がり、跳ね、止まる本物の3Dダイス。友達と一緒にダイスを振り、マップとトークンを置いて、戦場の霧や天候、イニシアチブ、チャットなどでTRPGのセッションを丸ごと遊べます。シンプルになったバーチャルテーブルトップ。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5445320",
+      "title": "LittleShelf",
+      "storeUrl": "https://store.steampowered.com/app/5445320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445320/ac41be16ea1483928d193f7afa05da55fbb43319/header.jpg?t=1798117843",
+      "officialDescription": "LittleShelf is a cozy collecting game for short breaks. Open chests, discover rare items and arrange your shelf – items that belong together form synergies and earn extra points. Complete collections, trade anonymously on the market and show your shelf to your friends."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5774740:permanent_free:1",
+      "productId": "5774740",
+      "title": "DiceTop: Virtual Tabletop Dice Roller",
+      "status": "sent",
+      "bufferPostId": "6b2e85479150bd720a48d71d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5445320:permanent_free:1",
+      "productId": "5445320",
+      "title": "LittleShelf",
+      "status": "sent",
+      "bufferPostId": "6b2e854a2b0a871074d9e7bc"
+    }
+  ],
+  "errors": []
+}
