@@ -4672,6 +4672,14 @@
     "steam:5335450:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5335450:permanent_free:1"
+    },
+    "steam:5094770:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5094770:permanent_free:1"
+    },
+    "steam:5673080:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5673080:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37173,7 +37181,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-25T06:01:13.138Z",
+      "lastSeenAt": "2026-12-25T09:01:22.398Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40578,11 +40586,71 @@
       },
       "bufferPostId": "6b2e06b01444d0e1aa2af569",
       "postedAt": "2026-12-25T06:01:21.264Z"
+    },
+    "steam:5094770:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5094770:permanent_free:1",
+      "store": "steam",
+      "productId": "5094770",
+      "generation": 1,
+      "title": "Golf Orbit",
+      "storeUrl": "https://store.steampowered.com/app/5094770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T09:01:22.398Z",
+      "lastSeenAt": "2026-12-25T09:01:22.398Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "完璧なショットでゴルフボールを軌道へ飛ばそう！ タイミングよくスイングし、障害物を破壊してコインを獲得。能力を強化して驚異の飛距離を目指せ！ 自己記録を更新し、新たな世界を探索して、ボールがどこまで飛ぶか挑戦しよう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T09:01:22.398Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Golf Orbit』\n✨ いつでも無料でプレイ\n\n完璧なショットでゴルフボールを軌道へ飛ばそう！ タイミングよくスイングし、障害物を破壊してコインを獲得。能力を強化して驚異の飛距離を目指せ！ 自己記録を更新し、新たな世界を探索して、ボー…\n\nhttps://store.steampowered.com/app/5094770/",
+        "attemptedAt": "2026-12-25T09:01:25.333Z",
+        "bufferPostId": "6b2e30e59150bd720a2cdbc9",
+        "submittedAt": "2026-12-25T09:01:26.815Z",
+        "postedAt": "2026-12-25T09:01:26.815Z"
+      },
+      "bufferPostId": "6b2e30e59150bd720a2cdbc9",
+      "postedAt": "2026-12-25T09:01:26.815Z"
+    },
+    "steam:5673080:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5673080:permanent_free:1",
+      "store": "steam",
+      "productId": "5673080",
+      "generation": 1,
+      "title": "天尊传奇",
+      "storeUrl": "https://store.steampowered.com/app/5673080/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T09:01:22.398Z",
+      "lastSeenAt": "2026-12-25T09:01:22.398Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "一款自由打装备免氪金的传奇对战游戏，以其独特的游戏玩法和丰富多样的内容，吸引了众多玩家的关注。在游戏中，你将进入一个充满挑战和竞争的世界，与其他玩家展开激烈的对战，争夺珍贵的装备和资源，成为传奇战士的最终王者。 核心玩法",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T09:01:22.398Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『天尊传奇』\n✨ いつでも無料でプレイ\n\n一款自由打装备免氪金的传奇对战游戏，以其独特的游戏玩法和丰富多样的内容，吸引了众多玩家的关注。在游戏中，你将进入一个充满挑战和竞争的世界，与其他玩家展开激烈的对战，争夺珍贵的装备和资源，…\n\nhttps://store.steampowered.com/app/5673080/",
+        "attemptedAt": "2026-12-25T09:01:26.833Z",
+        "bufferPostId": "6b2e30e79150bd720a2cdbcb",
+        "submittedAt": "2026-12-25T09:01:28.348Z",
+        "postedAt": "2026-12-25T09:01:28.348Z"
+      },
+      "bufferPostId": "6b2e30e79150bd720a2cdbcb",
+      "postedAt": "2026-12-25T09:01:28.348Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-25T06:01:13.138Z",
+    "lastSuccessfulScanAt": "2026-12-25T09:01:22.398Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41175,6 +41243,7 @@
       "5090350": "2026-10-14T18:01:12.359Z",
       "5093040": "2026-11-13T12:01:06.895Z",
       "5094090": "2026-12-13T00:01:12.856Z",
+      "5094770": "2026-12-25T09:01:22.398Z",
       "5094790": "2026-11-13T09:01:08.396Z",
       "5095450": "2026-11-26T21:01:02.600Z",
       "5095690": "2026-10-29T18:01:09.856Z",
@@ -41824,6 +41893,7 @@
       "5656850": "2026-12-22T18:01:16.060Z",
       "5665530": "2026-12-24T00:01:12.360Z",
       "5672880": "2026-12-23T09:01:11.091Z",
+      "5673080": "2026-12-25T09:01:22.398Z",
       "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
       "5677060": "2026-12-22T03:01:18.817Z",
