@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51713591956",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-25T03:01:13.110Z",
+    "finishedAt": "2026-12-25T03:01:22.457Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51713591956"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 12,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "1715140",
+      "title": "Glimmerdeep",
+      "storeUrl": "https://store.steampowered.com/app/1715140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1715140/6e7df0c09361977a8ebf2f8e63a311540a21b581/header.jpg?t=1798080940",
+      "officialDescription": "Descend into Glimmerdeep, a 16-bit cozy action roguelike! Battle eldritch foes, solve ancient room puzzles, and collect whimsical weapons and relics across 7 procedural floors. Play solo, in 4-player online co-op, or shared-screen local co-op with full controller support."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:1715140:permanent_free:1",
+      "productId": "1715140",
+      "title": "Glimmerdeep",
+      "status": "sent",
+      "bufferPostId": "6b2ddc819150bd720a14f1c5"
+    }
+  ],
+  "errors": []
+}
