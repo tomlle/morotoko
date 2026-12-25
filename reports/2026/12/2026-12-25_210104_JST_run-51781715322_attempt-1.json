@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51781715322",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-25T12:01:04.873Z",
+    "finishedAt": "2026-12-25T12:01:23.051Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51781715322"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 12,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2955110",
+      "title": "Power Water Rangers",
+      "storeUrl": "https://store.steampowered.com/app/2955110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955110/eed9b3d86daebcd3edaf8764bd7a165fda98fb39/header.jpg?t=1798198707",
+      "officialDescription": "胞子に覆われた町を、ひとりで、または最大3人のフレンドと洗い流そう。高圧洗浄機で壁の汚れを落とし、モンスターの殻をはがし、巣を浄化すれば、消えていた明かりが戻ってくる。モンスターのいる協力おそうじゲーム。無料で、買うものはありません。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5666750",
+      "title": "Pilgrim of the Abyss",
+      "storeUrl": "https://store.steampowered.com/app/5666750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5666750/ba98e23b1ded512201e9d655fdbdb6a992c0174e/header.jpg?t=1798149069",
+      "officialDescription": "英雄たちを集め、深淵へ。『Pilgrim of the Abyss』は、パーティを育てながら強敵に挑むダークファンタジー放置RPGです。司祭、弓使い、盗賊、騎士から最初の英雄を選び、冒険を進めて仲間を増やしましょう。戦闘はオートと手動を切り替えられます。スキルを鍛え、武器や防具を強化・合成し、ペットを召喚してパーティを強くしましょう。さまざまな地域を巡り、ボス戦や週替わりのレイド、挑戦の塔に挑めます。条件を満たした通常ステージのオート戦闘では、ゲームを閉じている間も報酬が貯まります。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2955110:permanent_free:1",
+      "productId": "2955110",
+      "title": "Power Water Rangers",
+      "status": "sent",
+      "bufferPostId": "6b2e5b101190b2fe8491b7ae"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5666750:permanent_free:1",
+      "productId": "5666750",
+      "title": "Pilgrim of the Abyss",
+      "status": "sent",
+      "bufferPostId": "6b2e5b119150bd720a39bb6c"
+    }
+  ],
+  "errors": []
+}

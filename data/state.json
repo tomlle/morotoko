@@ -4680,6 +4680,14 @@
     "steam:5673080:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5673080:permanent_free:1"
+    },
+    "steam:2955110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2955110:permanent_free:1"
+    },
+    "steam:5666750:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5666750:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37181,7 +37189,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-25T09:01:22.398Z",
+      "lastSeenAt": "2026-12-25T12:01:09.980Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40646,11 +40654,71 @@
       },
       "bufferPostId": "6b2e30e79150bd720a2cdbcb",
       "postedAt": "2026-12-25T09:01:28.348Z"
+    },
+    "steam:2955110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2955110:permanent_free:1",
+      "store": "steam",
+      "productId": "2955110",
+      "generation": 1,
+      "title": "Power Water Rangers",
+      "storeUrl": "https://store.steampowered.com/app/2955110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T12:01:09.980Z",
+      "lastSeenAt": "2026-12-25T12:01:09.980Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "胞子に覆われた町を、ひとりで、または最大3人のフレンドと洗い流そう。高圧洗浄機で壁の汚れを落とし、モンスターの殻をはがし、巣を浄化すれば、消えていた明かりが戻ってくる。モンスターのいる協力おそうじゲーム。無料で、買うものはありません。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T12:01:09.980Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Power Water Rangers』\n✨ いつでも無料でプレイ\n\n胞子に覆われた町を、ひとりで、または最大3人のフレンドと洗い流そう。高圧洗浄機で壁の汚れを落とし、モンスターの殻をはがし、巣を浄化すれば、消えていた明かりが戻ってくる。モンスタ…\n\nhttps://store.steampowered.com/app/2955110/",
+        "attemptedAt": "2026-12-25T12:01:19.858Z",
+        "bufferPostId": "6b2e5b101190b2fe8491b7ae",
+        "submittedAt": "2026-12-25T12:01:21.608Z",
+        "postedAt": "2026-12-25T12:01:21.608Z"
+      },
+      "bufferPostId": "6b2e5b101190b2fe8491b7ae",
+      "postedAt": "2026-12-25T12:01:21.608Z"
+    },
+    "steam:5666750:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5666750:permanent_free:1",
+      "store": "steam",
+      "productId": "5666750",
+      "generation": 1,
+      "title": "Pilgrim of the Abyss",
+      "storeUrl": "https://store.steampowered.com/app/5666750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T12:01:09.980Z",
+      "lastSeenAt": "2026-12-25T12:01:09.980Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "英雄たちを集め、深淵へ。『Pilgrim of the Abyss』は、パーティを育てながら強敵に挑むダークファンタジー放置RPGです。司祭、弓使い、盗賊、騎士から最初の英雄を選び、冒険を進めて仲間を増やしましょう。戦闘はオートと手動を切り替えられます。スキルを鍛え、武器や防具を強化・合成し、ペットを召喚してパーティを強くしましょう。さまざまな地域を巡り、ボス戦や週替わりのレイド、挑戦の塔に挑めます。条件を満たした通常ステージのオート戦闘では、ゲームを閉じている間も報酬が貯まります。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T12:01:09.980Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Pilgrim of the Abyss』\n✨ いつでも無料でプレイ\n\n英雄たちを集め、深淵へ。『Pilgrim of the Abyss』は、パーティを育てながら強敵に挑むダークファンタジー放置RPGです。司祭、弓使い、盗賊、騎士から最初の英雄を選び、冒険を進めて仲…\n\nhttps://store.steampowered.com/app/5666750/",
+        "attemptedAt": "2026-12-25T12:01:21.628Z",
+        "bufferPostId": "6b2e5b119150bd720a39bb6c",
+        "submittedAt": "2026-12-25T12:01:23.018Z",
+        "postedAt": "2026-12-25T12:01:23.018Z"
+      },
+      "bufferPostId": "6b2e5b119150bd720a39bb6c",
+      "postedAt": "2026-12-25T12:01:23.018Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-25T09:01:22.398Z",
+    "lastSuccessfulScanAt": "2026-12-25T12:01:09.980Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -40722,6 +40790,7 @@
       "2919410": "2026-11-20T21:01:15.221Z",
       "2920710": "2026-11-16T03:01:14.549Z",
       "2928640": "2026-11-23T21:01:10.377Z",
+      "2955110": "2026-12-25T12:01:09.980Z",
       "2960140": "2026-12-14T00:01:17.938Z",
       "2967590": "2026-11-07T15:01:11.737Z",
       "2974140": "2026-12-24T03:01:18.153Z",
@@ -41892,6 +41961,7 @@
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
       "5665530": "2026-12-24T00:01:12.360Z",
+      "5666750": "2026-12-25T12:01:09.980Z",
       "5672880": "2026-12-23T09:01:11.091Z",
       "5673080": "2026-12-25T09:01:22.398Z",
       "5676100": "2026-12-20T12:01:12.042Z",
