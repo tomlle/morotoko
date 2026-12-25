@@ -4652,6 +4652,14 @@
     "steam:5405210:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5405210:permanent_free:1"
+    },
+    "steam:5712120:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5712120:permanent_free:1"
+    },
+    "steam:5613090:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5613090:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37153,7 +37161,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-24T21:01:27.671Z",
+      "lastSeenAt": "2026-12-25T00:01:23.518Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40408,11 +40416,71 @@
       },
       "bufferPostId": "6b2d882c9b795f9a8dc5eb4d",
       "postedAt": "2026-12-24T21:01:33.545Z"
+    },
+    "steam:5712120:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5712120:permanent_free:1",
+      "store": "steam",
+      "productId": "5712120",
+      "generation": 1,
+      "title": "Hexbrew: Idle Witch RPG",
+      "storeUrl": "https://store.steampowered.com/app/5712120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T00:01:23.518Z",
+      "lastSeenAt": "2026-12-25T00:01:23.518Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Fight monsters, collect loot, and build a stronger witch in a free-to-play idle RPG. Battles run automatically while you upgrade gear and experiment with spells and familiars to beat bosses and unlock new regions.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T00:01:23.518Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hexbrew: Idle Witch RPG』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5712120/",
+        "attemptedAt": "2026-12-25T00:01:25.828Z",
+        "bufferPostId": "6b2db2553b7750b7ea560724",
+        "submittedAt": "2026-12-25T00:01:27.169Z",
+        "postedAt": "2026-12-25T00:01:27.169Z"
+      },
+      "bufferPostId": "6b2db2553b7750b7ea560724",
+      "postedAt": "2026-12-25T00:01:27.169Z"
+    },
+    "steam:5613090:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5613090:permanent_free:1",
+      "store": "steam",
+      "productId": "5613090",
+      "generation": 1,
+      "title": "Into Ember Depths",
+      "storeUrl": "https://store.steampowered.com/app/5613090/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T00:01:23.518Z",
+      "lastSeenAt": "2026-12-25T00:01:23.518Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free online bullet-hell RPG where everyone shares one island. Its 41 bosses are built for groups, so whoever is nearby can jump in. When a hero dies, it is gone for good, and the foe that killed them may take their name. Below the island, the Descent has no bottom.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T00:01:23.518Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Into Ember Depths』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5613090/",
+        "attemptedAt": "2026-12-25T00:01:27.186Z",
+        "bufferPostId": "6b2db2571190b2fe845fc92a",
+        "submittedAt": "2026-12-25T00:01:28.481Z",
+        "postedAt": "2026-12-25T00:01:28.481Z"
+      },
+      "bufferPostId": "6b2db2571190b2fe845fc92a",
+      "postedAt": "2026-12-25T00:01:28.481Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-24T21:01:27.671Z",
+    "lastSuccessfulScanAt": "2026-12-25T00:01:23.518Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41619,6 +41687,7 @@
       "5609660": "2026-12-07T15:01:11.930Z",
       "5610940": "2026-12-20T09:01:31.813Z",
       "5612300": "2026-12-22T12:01:16.971Z",
+      "5613090": "2026-12-25T00:01:23.518Z",
       "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
       "5621850": "2026-12-24T15:01:13.515Z",
@@ -41658,6 +41727,7 @@
       "5694330": "2026-12-15T06:01:19.492Z",
       "5694980": "2026-12-23T00:01:20.718Z",
       "5711870": "2026-12-16T18:01:23.096Z",
+      "5712120": "2026-12-25T00:01:23.518Z",
       "5740470": "2026-12-24T12:01:13.359Z",
       "5771150": "2026-12-24T12:01:13.359Z",
       "5797700": "2026-12-24T18:01:21.002Z"
