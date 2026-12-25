@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51736075399",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-25T06:01:08.134Z",
+    "finishedAt": "2026-12-25T06:01:21.299Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51736075399"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5508150",
+      "title": "破煞吧，大师！",
+      "storeUrl": "https://store.steampowered.com/app/5508150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508150/2c59e11ca7abffcdefe7340e074a34b372d4977a/header.jpg?t=1798093049",
+      "officialDescription": "This is an indie puzzle game that ingeniously combines traditional feng shui, the \"Huarong Path\" puzzle, and word-puzzle-solving mechanics. Players take on the role of an amnesiac \"feng shui detective\" and must rearrange the furniture in a room to dispel the \"negative energy\" within the space."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5335450",
+      "title": "Fat Cat Cruz",
+      "storeUrl": "https://store.steampowered.com/app/5335450/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335450/1a835a9f0856fa66c8cb8dbb2484b0aba271ef7d/header.jpg?t=1798086474",
+      "officialDescription": "Free-to-play third-person robot action with RTS elements. Pilot giant machines, command allies, and fight 1v5, 2v5, or five-way free-for-all battles across 11 maps. Robots are sold separately. Online multiplayer and cross-platform play are coming soon."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5508150:permanent_free:1",
+      "productId": "5508150",
+      "title": "破煞吧，大师！",
+      "status": "sent",
+      "bufferPostId": "6b2e06ae1444d0e1aa2af562"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5335450:permanent_free:1",
+      "productId": "5335450",
+      "title": "Fat Cat Cruz",
+      "status": "sent",
+      "bufferPostId": "6b2e06b01444d0e1aa2af569"
+    }
+  ],
+  "errors": []
+}

@@ -4664,6 +4664,14 @@
     "steam:1715140:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:1715140:permanent_free:1"
+    },
+    "steam:5508150:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5508150:permanent_free:1"
+    },
+    "steam:5335450:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5335450:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37165,7 +37173,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-25T03:01:20.399Z",
+      "lastSeenAt": "2026-12-25T06:01:13.138Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40510,11 +40518,71 @@
       },
       "bufferPostId": "6b2ddc819150bd720a14f1c5",
       "postedAt": "2026-12-25T03:01:22.423Z"
+    },
+    "steam:5508150:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5508150:permanent_free:1",
+      "store": "steam",
+      "productId": "5508150",
+      "generation": 1,
+      "title": "破煞吧，大师！",
+      "storeUrl": "https://store.steampowered.com/app/5508150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T06:01:13.138Z",
+      "lastSeenAt": "2026-12-25T06:01:13.138Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "This is an indie puzzle game that ingeniously combines traditional feng shui, the \"Huarong Path\" puzzle, and word-puzzle-solving mechanics. Players take on the role of an amnesiac \"feng shui detective\" and must rearrange the furniture in a room to dispel the \"negative energy\" within the space.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T06:01:13.138Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『破煞吧，大师！』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5508150/",
+        "attemptedAt": "2026-12-25T06:01:18.225Z",
+        "bufferPostId": "6b2e06ae1444d0e1aa2af562",
+        "submittedAt": "2026-12-25T06:01:19.747Z",
+        "postedAt": "2026-12-25T06:01:19.747Z"
+      },
+      "bufferPostId": "6b2e06ae1444d0e1aa2af562",
+      "postedAt": "2026-12-25T06:01:19.747Z"
+    },
+    "steam:5335450:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5335450:permanent_free:1",
+      "store": "steam",
+      "productId": "5335450",
+      "generation": 1,
+      "title": "Fat Cat Cruz",
+      "storeUrl": "https://store.steampowered.com/app/5335450/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-25T06:01:13.138Z",
+      "lastSeenAt": "2026-12-25T06:01:13.138Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Free-to-play third-person robot action with RTS elements. Pilot giant machines, command allies, and fight 1v5, 2v5, or five-way free-for-all battles across 11 maps. Robots are sold separately. Online multiplayer and cross-platform play are coming soon.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-25T06:01:13.138Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Fat Cat Cruz』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5335450/",
+        "attemptedAt": "2026-12-25T06:01:19.769Z",
+        "bufferPostId": "6b2e06b01444d0e1aa2af569",
+        "submittedAt": "2026-12-25T06:01:21.264Z",
+        "postedAt": "2026-12-25T06:01:21.264Z"
+      },
+      "bufferPostId": "6b2e06b01444d0e1aa2af569",
+      "postedAt": "2026-12-25T06:01:21.264Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-25T03:01:20.399Z",
+    "lastSuccessfulScanAt": "2026-12-25T06:01:13.138Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41387,6 +41455,7 @@
       "5333130": "2026-11-07T12:38:12.800Z",
       "5333290": "2026-10-28T21:01:20.934Z",
       "5334390": "2026-11-07T12:38:12.800Z",
+      "5335450": "2026-12-25T06:01:13.138Z",
       "5338480": "2026-11-20T21:01:15.221Z",
       "5338650": "2026-11-07T12:38:12.800Z",
       "5339870": "2026-10-24T15:01:00.588Z",
@@ -41615,6 +41684,7 @@
       "5506880": "2026-12-08T09:01:20.123Z",
       "5507480": "2026-11-17T18:01:08.800Z",
       "5507520": "2026-12-18T03:01:32.657Z",
+      "5508150": "2026-12-25T06:01:13.138Z",
       "5510590": "2026-11-30T15:01:10.385Z",
       "5510730": "2026-11-23T21:01:10.377Z",
       "5512840": "2026-11-15T09:01:06.193Z",
