@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51925236652",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-26T09:01:24.870Z",
+    "finishedAt": "2026-12-26T09:01:38.881Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51925236652"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5763410",
+      "title": "RaidCats: Your Cat for Your Stream",
+      "storeUrl": "https://store.steampowered.com/app/5763410/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763410/60332142e9b1da2aa1a7d8ff3b1a0c13d053a9b7/header.jpg?t=1798190980",
+      "officialDescription": "配信に、生きている3Dのねこを。オーバーレイをおさんぽして、ウェブカメラの上でお昼寝して、チャットやレイドにも反応するよ。配信者どうしがレイドし合うと、2匹のねこに子ねこが生まれる！集めて、おめかしして、自慢の家族をみんなに見せよう。基本プレイ無料。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5070900",
+      "title": "Geo Book",
+      "storeUrl": "https://store.steampowered.com/app/5070900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070900/6c4aa4d689fd5a8ea507733fa89db4823dde6fdb/header.jpg?t=1798185463",
+      "officialDescription": "国旗、国、地図、統計、文化をテーマにした7つのテンポのいいミニゲームで、地理の腕試し！「ワールドツアー」やデイリー＆ウィークリーチャレンジに挑戦し、世界ランキングの上位を目指そう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5763410:permanent_free:1",
+      "productId": "5763410",
+      "title": "RaidCats: Your Cat for Your Stream",
+      "status": "sent",
+      "bufferPostId": "6b2f827073b72b98a409a70d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5070900:permanent_free:1",
+      "productId": "5070900",
+      "title": "Geo Book",
+      "status": "sent",
+      "bufferPostId": "6b2f82711190b2fe84f43031"
+    }
+  ],
+  "errors": []
+}

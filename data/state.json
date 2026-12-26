@@ -4704,6 +4704,14 @@
     "steam:5036990:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5036990:permanent_free:1"
+    },
+    "steam:5763410:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5763410:permanent_free:1"
+    },
+    "steam:5070900:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5070900:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37205,7 +37213,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-26T06:01:21.340Z",
+      "lastSeenAt": "2026-12-26T09:01:29.661Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40850,11 +40858,71 @@
       },
       "bufferPostId": "6b2f03d6b240e18b87b6de77",
       "postedAt": "2026-12-26T00:01:27.546Z"
+    },
+    "steam:5763410:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5763410:permanent_free:1",
+      "store": "steam",
+      "productId": "5763410",
+      "generation": 1,
+      "title": "RaidCats: Your Cat for Your Stream",
+      "storeUrl": "https://store.steampowered.com/app/5763410/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T09:01:29.661Z",
+      "lastSeenAt": "2026-12-26T09:01:29.661Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "配信に、生きている3Dのねこを。オーバーレイをおさんぽして、ウェブカメラの上でお昼寝して、チャットやレイドにも反応するよ。配信者どうしがレイドし合うと、2匹のねこに子ねこが生まれる！集めて、おめかしして、自慢の家族をみんなに見せよう。基本プレイ無料。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T09:01:29.661Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『RaidCats: Your Cat for Your Stream』\n✨ いつでも無料でプレイ\n\n配信に、生きている3Dのねこを。オーバーレイをおさんぽして、ウェブカメラの上でお昼寝して、チャットやレイドにも反応するよ。配信者どうしがレイドし合うと、2匹のねこ…\n\nhttps://store.steampowered.com/app/5763410/",
+        "attemptedAt": "2026-12-26T09:01:35.469Z",
+        "bufferPostId": "6b2f827073b72b98a409a70d",
+        "submittedAt": "2026-12-26T09:01:37.443Z",
+        "postedAt": "2026-12-26T09:01:37.443Z"
+      },
+      "bufferPostId": "6b2f827073b72b98a409a70d",
+      "postedAt": "2026-12-26T09:01:37.443Z"
+    },
+    "steam:5070900:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5070900:permanent_free:1",
+      "store": "steam",
+      "productId": "5070900",
+      "generation": 1,
+      "title": "Geo Book",
+      "storeUrl": "https://store.steampowered.com/app/5070900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T09:01:29.661Z",
+      "lastSeenAt": "2026-12-26T09:01:29.661Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "国旗、国、地図、統計、文化をテーマにした7つのテンポのいいミニゲームで、地理の腕試し！「ワールドツアー」やデイリー＆ウィークリーチャレンジに挑戦し、世界ランキングの上位を目指そう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T09:01:29.661Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Geo Book』\n✨ いつでも無料でプレイ\n\n国旗、国、地図、統計、文化をテーマにした7つのテンポのいいミニゲームで、地理の腕試し！「ワールドツアー」やデイリー＆ウィークリーチャレンジに挑戦し、世界ランキングの上位を目指そう。\n\nhttps://store.steampowered.com/app/5070900/",
+        "attemptedAt": "2026-12-26T09:01:37.456Z",
+        "bufferPostId": "6b2f82711190b2fe84f43031",
+        "submittedAt": "2026-12-26T09:01:38.846Z",
+        "postedAt": "2026-12-26T09:01:38.846Z"
+      },
+      "bufferPostId": "6b2f82711190b2fe84f43031",
+      "postedAt": "2026-12-26T09:01:38.846Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-26T06:01:21.340Z",
+    "lastSuccessfulScanAt": "2026-12-26T09:01:29.661Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41429,6 +41497,7 @@
       "5068630": "2026-11-20T09:01:08.183Z",
       "5069620": "2026-12-05T12:01:03.919Z",
       "5070720": "2026-11-26T00:01:11.247Z",
+      "5070900": "2026-12-26T09:01:29.661Z",
       "5071200": "2026-11-28T03:01:15.269Z",
       "5073660": "2026-11-03T18:01:16.982Z",
       "5074450": "2026-11-03T03:01:07.417Z",
@@ -42113,6 +42182,7 @@
       "5711870": "2026-12-16T18:01:23.096Z",
       "5712120": "2026-12-25T00:01:23.518Z",
       "5740470": "2026-12-24T12:01:13.359Z",
+      "5763410": "2026-12-26T09:01:29.661Z",
       "5771150": "2026-12-24T12:01:13.359Z",
       "5774740": "2026-12-25T15:01:20.495Z",
       "5797700": "2026-12-24T18:01:21.002Z"
