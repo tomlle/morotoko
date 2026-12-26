@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52007987737",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-26T21:01:13.214Z",
+    "finishedAt": "2026-12-26T21:01:32.621Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52007987737"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "1456420",
+      "title": "Manikineko Online",
+      "storeUrl": "https://store.steampowered.com/app/1456420/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1456420/767a59d64e4d4d753f6f4ac8557f5c1d40a20286/header.jpg?t=1798316877",
+      "officialDescription": "Enter Manikineko Online, where the Phoenix God's legacy lives. Blend anime, realism, and medieval fantasy in a vast MMORPG. Craft, fight legendary monsters, and choose from diverse classes. With modding for community areas and WoW-style combat, your adventure in this dreamscape begins now."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5499300",
+      "title": "White Ninja",
+      "storeUrl": "https://store.steampowered.com/app/5499300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5499300/e56036623355d999183abfde12a7858a216df7de/header.jpg?t=1798313367",
+      "officialDescription": "White Ninja is a colorful 2D action-platformer. Dash over hazards, cross tricky stages, and battle enemies with blades and ranged attacks as a young ninja fights to rescue a princess. Play with keyboard or controller."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:1456420:permanent_free:1",
+      "productId": "1456420",
+      "title": "Manikineko Online",
+      "status": "sent",
+      "bufferPostId": "6b302b286a8dfd2bf7639650"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5499300:permanent_free:1",
+      "productId": "5499300",
+      "title": "White Ninja",
+      "status": "sent",
+      "bufferPostId": "6b302b2be70c382fd898b43d"
+    }
+  ],
+  "errors": []
+}
