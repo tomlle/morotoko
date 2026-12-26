@@ -4712,6 +4712,22 @@
     "steam:5070900:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5070900:permanent_free:1"
+    },
+    "steam:5278520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5278520:permanent_free:1"
+    },
+    "steam:5554130:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5554130:permanent_free:1"
+    },
+    "steam:3102530:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3102530:permanent_free:1"
+    },
+    "steam:5246940:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5246940:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37213,7 +37229,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-26T09:01:29.661Z",
+      "lastSeenAt": "2026-12-26T12:01:18.457Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -40918,11 +40934,131 @@
       },
       "bufferPostId": "6b2f82711190b2fe84f43031",
       "postedAt": "2026-12-26T09:01:38.846Z"
+    },
+    "steam:5278520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5278520:permanent_free:1",
+      "store": "steam",
+      "productId": "5278520",
+      "generation": 1,
+      "title": "ARUFA - The Blade of Fate",
+      "storeUrl": "https://store.steampowered.com/app/5278520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T12:01:18.457Z",
+      "lastSeenAt": "2026-12-26T12:01:18.457Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "An anime-inspired 3D hack-and-slash game where you chain attacks, dodge enemy strikes, unleash powerful abilities, and challenge yourself to defeat a dangerous boss.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T12:01:18.457Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ARUFA - The Blade of Fate』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5278520/",
+        "attemptedAt": "2026-12-26T12:01:29.605Z",
+        "bufferPostId": "6b2fac9a2b0a8710743d4ae7",
+        "submittedAt": "2026-12-26T12:01:32.575Z",
+        "postedAt": "2026-12-26T12:01:32.575Z"
+      },
+      "bufferPostId": "6b2fac9a2b0a8710743d4ae7",
+      "postedAt": "2026-12-26T12:01:32.575Z"
+    },
+    "steam:5554130:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5554130:permanent_free:1",
+      "store": "steam",
+      "productId": "5554130",
+      "generation": 1,
+      "title": "TACTICTOE",
+      "storeUrl": "https://store.steampowered.com/app/5554130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T12:01:18.457Z",
+      "lastSeenAt": "2026-12-26T12:01:18.457Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Win a rock-paper-scissors showdown to make your move in noughts and crosses. Claim an empty square or steal one by beating the token on it. Get three in a row before your opponent does. Play online, share a screen or practise against the CPU.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T12:01:18.457Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『TACTICTOE』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5554130/",
+        "attemptedAt": "2026-12-26T12:01:32.592Z",
+        "bufferPostId": "6b2fac9d3b7750b7eaf84b29",
+        "submittedAt": "2026-12-26T12:01:34.733Z",
+        "postedAt": "2026-12-26T12:01:34.733Z"
+      },
+      "bufferPostId": "6b2fac9d3b7750b7eaf84b29",
+      "postedAt": "2026-12-26T12:01:34.733Z"
+    },
+    "steam:3102530:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3102530:permanent_free:1",
+      "store": "steam",
+      "productId": "3102530",
+      "generation": 1,
+      "title": "Boarberry Farm",
+      "storeUrl": "https://store.steampowered.com/app/3102530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T12:01:18.457Z",
+      "lastSeenAt": "2026-12-26T12:01:18.457Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Boarberry Farm is a super fun farm defence game! Harvest crops while defending your farm from hungry boars who try to invade! Play this 3D co-op game solo or with a friend! Fight hard, Farm Smart! 🐗🐗",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T12:01:18.457Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Boarberry Farm』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3102530/",
+        "attemptedAt": "2026-12-26T12:01:34.750Z",
+        "bufferPostId": "6b2fac9fb240e18b87eb931c",
+        "submittedAt": "2026-12-26T12:01:37.292Z",
+        "postedAt": "2026-12-26T12:01:37.292Z"
+      },
+      "bufferPostId": "6b2fac9fb240e18b87eb931c",
+      "postedAt": "2026-12-26T12:01:37.292Z"
+    },
+    "steam:5246940:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5246940:permanent_free:1",
+      "store": "steam",
+      "productId": "5246940",
+      "generation": 1,
+      "title": "Apex Girls",
+      "storeUrl": "https://store.steampowered.com/app/5246940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T12:01:18.457Z",
+      "lastSeenAt": "2026-12-26T12:01:18.457Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "文明が崩壊した終末世界で、魅力あふれるメカ少女たちと出会おう！ログインを重ねて、累計18,250回分の募集チャンスを獲得。お気に入りの「星霊」を気軽に集め、役割や陣営を自由に組み合わせよう！強力な部隊を編成して多彩なコンテンツに挑み、少女たちと肩を並べて世界を救おう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T12:01:18.457Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Apex Girls』\n✨ いつでも無料でプレイ\n\n文明が崩壊した終末世界で、魅力あふれるメカ少女たちと出会おう！ログインを重ねて、累計18,250回分の募集チャンスを獲得。お気に入りの「星霊」を気軽に集め、役割や陣営を自由に組み合わせよう！…\n\nhttps://store.steampowered.com/app/5246940/",
+        "attemptedAt": "2026-12-26T12:01:37.308Z",
+        "bufferPostId": "6b2faca21190b2fe8402a363",
+        "submittedAt": "2026-12-26T12:01:40.222Z",
+        "postedAt": "2026-12-26T12:01:40.222Z"
+      },
+      "bufferPostId": "6b2faca21190b2fe8402a363",
+      "postedAt": "2026-12-26T12:01:40.222Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-26T09:01:29.661Z",
+    "lastSuccessfulScanAt": "2026-12-26T12:01:18.457Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41006,6 +41142,7 @@
       "3058500": "2026-11-25T21:01:01.066Z",
       "3063380": "2026-10-28T06:01:11.657Z",
       "3081070": "2026-11-09T18:01:24.470Z",
+      "3102530": "2026-12-26T12:01:18.457Z",
       "3120010": "2026-10-30T03:01:09.846Z",
       "3138080": "2026-10-25T09:01:01.104Z",
       "3148090": "2026-11-24T12:01:05.527Z",
@@ -41671,6 +41808,7 @@
       "5246400": "2026-10-20T12:00:59.724Z",
       "5246420": "2026-12-06T12:01:09.968Z",
       "5246480": "2026-10-28T03:01:23.689Z",
+      "5246940": "2026-12-26T12:01:18.457Z",
       "5246960": "2026-11-08T12:01:09.576Z",
       "5247100": "2026-10-14T15:30:36.000Z",
       "5247120": "2026-11-06T06:01:16.414Z",
@@ -41721,6 +41859,7 @@
       "5277530": "2026-12-14T12:01:12.216Z",
       "5277750": "2026-10-14T15:30:36.000Z",
       "5278050": "2026-10-22T21:01:15.937Z",
+      "5278520": "2026-12-26T12:01:18.457Z",
       "5278650": "2026-10-15T18:01:01.152Z",
       "5279620": "2026-10-21T18:01:08.108Z",
       "5281020": "2026-10-24T15:01:00.588Z",
@@ -42082,6 +42221,7 @@
       "5553700": "2026-11-28T12:01:05.137Z",
       "5553820": "2026-11-26T15:01:17.545Z",
       "5553980": "2026-12-24T15:01:13.515Z",
+      "5554130": "2026-12-26T12:01:18.457Z",
       "5554880": "2026-12-21T18:01:20.577Z",
       "5558370": "2026-11-24T15:01:08.043Z",
       "5559200": "2026-11-24T06:01:02.972Z",

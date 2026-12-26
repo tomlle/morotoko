@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51944656710",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-26T12:01:10.422Z",
+    "finishedAt": "2026-12-26T12:01:40.250Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51944656710"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 14,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5278520",
+      "title": "ARUFA - The Blade of Fate",
+      "storeUrl": "https://store.steampowered.com/app/5278520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278520/0af17cb5ff4902d0f53dbc1374b653ae361ac532/header.jpg?t=1798281914",
+      "officialDescription": "An anime-inspired 3D hack-and-slash game where you chain attacks, dodge enemy strikes, unleash powerful abilities, and challenge yourself to defeat a dangerous boss."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5554130",
+      "title": "TACTICTOE",
+      "storeUrl": "https://store.steampowered.com/app/5554130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554130/aae1366ef0b42fd0cab6224023db948f9aa1e3a5/header.jpg?t=1798278765",
+      "officialDescription": "Win a rock-paper-scissors showdown to make your move in noughts and crosses. Claim an empty square or steal one by beating the token on it. Get three in a row before your opponent does. Play online, share a screen or practise against the CPU."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3102530",
+      "title": "Boarberry Farm",
+      "storeUrl": "https://store.steampowered.com/app/3102530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3102530/header.jpg?t=1798193689",
+      "officialDescription": "Boarberry Farm is a super fun farm defence game! Harvest crops while defending your farm from hungry boars who try to invade! Play this 3D co-op game solo or with a friend! Fight hard, Farm Smart! 🐗🐗"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5246940",
+      "title": "Apex Girls",
+      "storeUrl": "https://store.steampowered.com/app/5246940/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246940/c6ff8103ebd1c72ba0e7c3fef2f3a3d622dd7aec/header_japanese.jpg?t=1798189215",
+      "officialDescription": "文明が崩壊した終末世界で、魅力あふれるメカ少女たちと出会おう！ログインを重ねて、累計18,250回分の募集チャンスを獲得。お気に入りの「星霊」を気軽に集め、役割や陣営を自由に組み合わせよう！強力な部隊を編成して多彩なコンテンツに挑み、少女たちと肩を並べて世界を救おう！"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5278520:permanent_free:1",
+      "productId": "5278520",
+      "title": "ARUFA - The Blade of Fate",
+      "status": "sent",
+      "bufferPostId": "6b2fac9a2b0a8710743d4ae7"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5554130:permanent_free:1",
+      "productId": "5554130",
+      "title": "TACTICTOE",
+      "status": "sent",
+      "bufferPostId": "6b2fac9d3b7750b7eaf84b29"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3102530:permanent_free:1",
+      "productId": "3102530",
+      "title": "Boarberry Farm",
+      "status": "sent",
+      "bufferPostId": "6b2fac9fb240e18b87eb931c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5246940:permanent_free:1",
+      "productId": "5246940",
+      "title": "Apex Girls",
+      "status": "sent",
+      "bufferPostId": "6b2faca21190b2fe8402a363"
+    }
+  ],
+  "errors": []
+}
