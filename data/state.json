@@ -4740,6 +4740,14 @@
     "steam:2955170:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2955170:permanent_free:1"
+    },
+    "steam:5733110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5733110:permanent_free:1"
+    },
+    "steam:5657910:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5657910:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37241,7 +37249,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-26T15:01:22.080Z",
+      "lastSeenAt": "2026-12-26T18:01:14.321Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41156,11 +41164,71 @@
       },
       "bufferPostId": "6b2fd6d63b7750b7ea087cea",
       "postedAt": "2026-12-26T15:01:44.110Z"
+    },
+    "steam:5733110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5733110:permanent_free:1",
+      "store": "steam",
+      "productId": "5733110",
+      "generation": 1,
+      "title": "Knallbunt – Comic Arena Shooter",
+      "storeUrl": "https://store.steampowered.com/app/5733110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T18:01:14.321Z",
+      "lastSeenAt": "2026-12-26T18:01:14.321Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "走る列車の屋根でバネパンチを繰り出す？ それともフレンド2人と印刷機まで競走する？ 『Knallbunt』はコミックの世界で戦う無料のアリーナFPS。Steamのフレンドやボットと対戦したり、36のコースで自分のゴーストに挑んだりできます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T18:01:14.321Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Knallbunt – Comic Arena Shooter』\n✨ いつでも無料でプレイ\n\n走る列車の屋根でバネパンチを繰り出す？ それともフレンド2人と印刷機まで競走する？ 『Knallbunt』はコミックの世界で戦う無料のアリーナFPS。Steamのフレンドやボットと対…\n\nhttps://store.steampowered.com/app/5733110/",
+        "attemptedAt": "2026-12-26T18:01:39.312Z",
+        "bufferPostId": "6b3001066a8dfd2bf7538490",
+        "submittedAt": "2026-12-26T18:01:43.920Z",
+        "postedAt": "2026-12-26T18:01:43.920Z"
+      },
+      "bufferPostId": "6b3001066a8dfd2bf7538490",
+      "postedAt": "2026-12-26T18:01:43.920Z"
+    },
+    "steam:5657910:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5657910:permanent_free:1",
+      "store": "steam",
+      "productId": "5657910",
+      "generation": 1,
+      "title": "Celestial Peak",
+      "storeUrl": "https://store.steampowered.com/app/5657910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T18:01:14.321Z",
+      "lastSeenAt": "2026-12-26T18:01:14.321Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free online action RPG set in a mythical Japan. Choose from 5 classes with 155 evolution branches, explore 26 regions from the cherry blossom valley to the sea of clouds, team up for dungeons and colossal bosses, and fly on dragons.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T18:01:14.321Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Celestial Peak』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5657910/",
+        "attemptedAt": "2026-12-26T18:01:43.939Z",
+        "bufferPostId": "6b30010b2b0a8710745f0afc",
+        "submittedAt": "2026-12-26T18:01:48.998Z",
+        "postedAt": "2026-12-26T18:01:48.998Z"
+      },
+      "bufferPostId": "6b30010b2b0a8710745f0afc",
+      "postedAt": "2026-12-26T18:01:48.998Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-26T15:01:22.080Z",
+    "lastSuccessfulScanAt": "2026-12-26T18:01:14.321Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42413,6 +42481,7 @@
       "5656570": "2026-12-23T18:01:22.683Z",
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
+      "5657910": "2026-12-26T18:01:14.321Z",
       "5665530": "2026-12-24T00:01:12.360Z",
       "5666750": "2026-12-25T12:01:09.980Z",
       "5672880": "2026-12-23T09:01:11.091Z",
@@ -42426,6 +42495,7 @@
       "5694980": "2026-12-23T00:01:20.718Z",
       "5711870": "2026-12-16T18:01:23.096Z",
       "5712120": "2026-12-25T00:01:23.518Z",
+      "5733110": "2026-12-26T18:01:14.321Z",
       "5740470": "2026-12-24T12:01:13.359Z",
       "5763410": "2026-12-26T09:01:29.661Z",
       "5771150": "2026-12-24T12:01:13.359Z",

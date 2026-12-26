@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51986501395",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-26T18:01:05.006Z",
+    "finishedAt": "2026-12-26T18:01:49.024Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51986501395"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 12,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5733110",
+      "title": "Knallbunt – Comic Arena Shooter",
+      "storeUrl": "https://store.steampowered.com/app/5733110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733110/df997bc1490cade76396428a2e26377d88fad191/header.jpg?t=1798299936",
+      "officialDescription": "走る列車の屋根でバネパンチを繰り出す？ それともフレンド2人と印刷機まで競走する？ 『Knallbunt』はコミックの世界で戦う無料のアリーナFPS。Steamのフレンドやボットと対戦したり、36のコースで自分のゴーストに挑んだりできます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5657910",
+      "title": "Celestial Peak",
+      "storeUrl": "https://store.steampowered.com/app/5657910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657910/cf2dbb18303dee3c62e1818244c9cc6b3d361ae6/header.jpg?t=1798211801",
+      "officialDescription": "A free online action RPG set in a mythical Japan. Choose from 5 classes with 155 evolution branches, explore 26 regions from the cherry blossom valley to the sea of clouds, team up for dungeons and colossal bosses, and fly on dragons."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5733110:permanent_free:1",
+      "productId": "5733110",
+      "title": "Knallbunt – Comic Arena Shooter",
+      "status": "sent",
+      "bufferPostId": "6b3001066a8dfd2bf7538490"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5657910:permanent_free:1",
+      "productId": "5657910",
+      "title": "Celestial Peak",
+      "status": "sent",
+      "bufferPostId": "6b30010b2b0a8710745f0afc"
+    }
+  ],
+  "errors": []
+}
