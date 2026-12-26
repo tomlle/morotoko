@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "51964931847",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-26T15:01:15.755Z",
+    "finishedAt": "2026-12-26T15:01:44.134Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/51964931847"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2520770",
+      "title": "骑士派对",
+      "storeUrl": "https://store.steampowered.com/app/2520770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520770/header.jpg?t=1798289599",
+      "officialDescription": "『骑士派对』は3つのモードを無料で遊べるミニゲーム集です。最大8人のアクションローグライク・バトルロイヤル「裂け目への遠征」、街の運営とカード戦略を楽しむ「騎士オートチェス」、ソロ・画面分割のローカル2人・最大4人オンライン対戦に対応した格闘モード「騎士大騒動」。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4775510",
+      "title": "Phemx",
+      "storeUrl": "https://store.steampowered.com/app/4775510/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775510/169df70f304c9732baeae39dea3688756d243c23/header.jpg?t=1798288838",
+      "officialDescription": "『Phemx』は、ZX Spectrumの時代を思わせるレトロなスコアアタック型アーケードゲーム。ボールを落とさずに打ち返し、コンボをつないで、世界と国内のランキングでトップを目指そう！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2955170",
+      "title": "Bird Hunt: Idle Rampage",
+      "storeUrl": "https://store.steampowered.com/app/2955170/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955170/6a8213cd5bc6943fa2ac221d94d66e0a37bd5aa0/header.jpg?t=1798198715",
+      "officialDescription": "群れを撃て。マシンを育てろ。3D ジオラマの中のピクセルアート射的場で、レベルアップのたびにカードを選び、ハントのたびに研究が進む。リボルバー 1 丁から始めて、代わりに狩ってくれるドローン、タレット、誘導ミサイルを揃え、5 つの狩り場と 5 体のボスに挑もう。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:2520770:permanent_free:1",
+      "productId": "2520770",
+      "title": "骑士派对",
+      "status": "sent",
+      "bufferPostId": "6b2fd6d01190b2fe84132791"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4775510:permanent_free:1",
+      "productId": "4775510",
+      "title": "Phemx",
+      "status": "sent",
+      "bufferPostId": "6b2fd6d41190b2fe84132914"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2955170:permanent_free:1",
+      "productId": "2955170",
+      "title": "Bird Hunt: Idle Rampage",
+      "status": "sent",
+      "bufferPostId": "6b2fd6d63b7750b7ea087cea"
+    }
+  ],
+  "errors": []
+}

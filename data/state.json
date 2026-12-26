@@ -4728,6 +4728,18 @@
     "steam:5246940:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5246940:permanent_free:1"
+    },
+    "steam:2520770:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2520770:permanent_free:1"
+    },
+    "steam:4775510:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4775510:permanent_free:1"
+    },
+    "steam:2955170:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2955170:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37229,7 +37241,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-26T12:01:18.457Z",
+      "lastSeenAt": "2026-12-26T15:01:22.080Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41054,11 +41066,101 @@
       },
       "bufferPostId": "6b2faca21190b2fe8402a363",
       "postedAt": "2026-12-26T12:01:40.222Z"
+    },
+    "steam:2520770:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2520770:permanent_free:1",
+      "store": "steam",
+      "productId": "2520770",
+      "generation": 1,
+      "title": "骑士派对",
+      "storeUrl": "https://store.steampowered.com/app/2520770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T15:01:22.080Z",
+      "lastSeenAt": "2026-12-26T15:01:22.080Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『骑士派对』は3つのモードを無料で遊べるミニゲーム集です。最大8人のアクションローグライク・バトルロイヤル「裂け目への遠征」、街の運営とカード戦略を楽しむ「騎士オートチェス」、ソロ・画面分割のローカル2人・最大4人オンライン対戦に対応した格闘モード「騎士大騒動」。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T15:01:22.080Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『骑士派对』\n✨ いつでも無料でプレイ\n\n『骑士派对』は3つのモードを無料で遊べるミニゲーム集です。最大8人のアクションローグライク・バトルロイヤル「裂け目への遠征」、街の運営とカード戦略を楽しむ「騎士オートチェス」、ソロ・画面分…\n\nhttps://store.steampowered.com/app/2520770/",
+        "attemptedAt": "2026-12-26T15:01:33.524Z",
+        "bufferPostId": "6b2fd6d01190b2fe84132791",
+        "submittedAt": "2026-12-26T15:01:37.916Z",
+        "postedAt": "2026-12-26T15:01:37.916Z"
+      },
+      "bufferPostId": "6b2fd6d01190b2fe84132791",
+      "postedAt": "2026-12-26T15:01:37.916Z"
+    },
+    "steam:4775510:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4775510:permanent_free:1",
+      "store": "steam",
+      "productId": "4775510",
+      "generation": 1,
+      "title": "Phemx",
+      "storeUrl": "https://store.steampowered.com/app/4775510/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T15:01:22.080Z",
+      "lastSeenAt": "2026-12-26T15:01:22.080Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『Phemx』は、ZX Spectrumの時代を思わせるレトロなスコアアタック型アーケードゲーム。ボールを落とさずに打ち返し、コンボをつないで、世界と国内のランキングでトップを目指そう！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T15:01:22.080Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Phemx』\n✨ いつでも無料でプレイ\n\n『Phemx』は、ZX Spectrumの時代を思わせるレトロなスコアアタック型アーケードゲーム。ボールを落とさずに打ち返し、コンボをつないで、世界と国内のランキングでトップを目指そう！\n\nhttps://store.steampowered.com/app/4775510/",
+        "attemptedAt": "2026-12-26T15:01:37.940Z",
+        "bufferPostId": "6b2fd6d41190b2fe84132914",
+        "submittedAt": "2026-12-26T15:01:41.495Z",
+        "postedAt": "2026-12-26T15:01:41.495Z"
+      },
+      "bufferPostId": "6b2fd6d41190b2fe84132914",
+      "postedAt": "2026-12-26T15:01:41.495Z"
+    },
+    "steam:2955170:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2955170:permanent_free:1",
+      "store": "steam",
+      "productId": "2955170",
+      "generation": 1,
+      "title": "Bird Hunt: Idle Rampage",
+      "storeUrl": "https://store.steampowered.com/app/2955170/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-26T15:01:22.080Z",
+      "lastSeenAt": "2026-12-26T15:01:22.080Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "群れを撃て。マシンを育てろ。3D ジオラマの中のピクセルアート射的場で、レベルアップのたびにカードを選び、ハントのたびに研究が進む。リボルバー 1 丁から始めて、代わりに狩ってくれるドローン、タレット、誘導ミサイルを揃え、5 つの狩り場と 5 体のボスに挑もう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-26T15:01:22.080Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bird Hunt: Idle Rampage』\n✨ いつでも無料でプレイ\n\n群れを撃て。マシンを育てろ。3D ジオラマの中のピクセルアート射的場で、レベルアップのたびにカードを選び、ハントのたびに研究が進む。リボルバー 1 丁から始めて、代わりに狩って…\n\nhttps://store.steampowered.com/app/2955170/",
+        "attemptedAt": "2026-12-26T15:01:41.517Z",
+        "bufferPostId": "6b2fd6d63b7750b7ea087cea",
+        "submittedAt": "2026-12-26T15:01:44.110Z",
+        "postedAt": "2026-12-26T15:01:44.110Z"
+      },
+      "bufferPostId": "6b2fd6d63b7750b7ea087cea",
+      "postedAt": "2026-12-26T15:01:44.110Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-26T12:01:18.457Z",
+    "lastSuccessfulScanAt": "2026-12-26T15:01:22.080Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41105,6 +41207,7 @@
       "2460020": "2026-11-06T06:01:16.414Z",
       "2488560": "2026-10-22T21:01:15.937Z",
       "2511760": "2026-12-23T03:01:21.234Z",
+      "2520770": "2026-12-26T15:01:22.080Z",
       "2551970": "2026-10-26T18:01:07.648Z",
       "2560840": "2026-12-16T15:01:11.616Z",
       "2582880": "2026-10-21T12:01:06.252Z",
@@ -41131,6 +41234,7 @@
       "2920710": "2026-11-16T03:01:14.549Z",
       "2928640": "2026-11-23T21:01:10.377Z",
       "2955110": "2026-12-25T12:01:09.980Z",
+      "2955170": "2026-12-26T15:01:22.080Z",
       "2960140": "2026-12-14T00:01:17.938Z",
       "2967590": "2026-11-07T15:01:11.737Z",
       "2974140": "2026-12-24T03:01:18.153Z",
@@ -41427,6 +41531,7 @@
       "4773320": "2026-11-30T15:01:10.385Z",
       "4773800": "2026-11-06T06:01:16.414Z",
       "4773930": "2026-10-23T03:01:08.088Z",
+      "4775510": "2026-12-26T15:01:22.080Z",
       "4775990": "2026-10-24T00:01:05.299Z",
       "4776360": "2026-11-02T06:01:05.538Z",
       "4781060": "2026-11-27T12:01:07.353Z",
