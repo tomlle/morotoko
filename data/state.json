@@ -4760,6 +4760,10 @@
     "steam:4954960:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4954960:permanent_free:1"
+    },
+    "steam:5777150:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5777150:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37261,7 +37265,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-27T06:01:31.071Z",
+      "lastSeenAt": "2026-12-27T09:01:15.157Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41326,11 +41330,41 @@
       },
       "bufferPostId": "6b3055513b7750b7ea388503",
       "postedAt": "2026-12-27T00:01:22.686Z"
+    },
+    "steam:5777150:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5777150:permanent_free:1",
+      "store": "steam",
+      "productId": "5777150",
+      "generation": 1,
+      "title": "Pewpkins",
+      "storeUrl": "https://store.steampowered.com/app/5777150/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T09:01:15.157Z",
+      "lastSeenAt": "2026-12-27T09:01:15.157Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "キャンディカラーのめいろで、ともだちをレーザーポインターでザップ！あてるたびにマンガみたいなPEW!と、キュッと鳴く「いたっ！」がとびだすよ。ゆかいなゲームモードが9つ、15のミッションがあるストーリー、きせかえいっぱいのロッカーも。子どものためにつくった、広告なしの基本プレイ無料ゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T09:01:15.157Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Pewpkins』\n✨ いつでも無料でプレイ\n\nキャンディカラーのめいろで、ともだちをレーザーポインターでザップ！あてるたびにマンガみたいなPEW!と、キュッと鳴く「いたっ！」がとびだすよ。ゆかいなゲームモードが9つ、15のミッションがある…\n\nhttps://store.steampowered.com/app/5777150/",
+        "attemptedAt": "2026-12-27T09:01:16.248Z",
+        "bufferPostId": "6b30d3dc099bea9d03ef2d8f",
+        "submittedAt": "2026-12-27T09:01:17.644Z",
+        "postedAt": "2026-12-27T09:01:17.644Z"
+      },
+      "bufferPostId": "6b30d3dc099bea9d03ef2d8f",
+      "postedAt": "2026-12-27T09:01:17.644Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-27T06:01:31.071Z",
+    "lastSuccessfulScanAt": "2026-12-27T09:01:15.157Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42605,6 +42639,7 @@
       "5763410": "2026-12-26T09:01:29.661Z",
       "5771150": "2026-12-24T12:01:13.359Z",
       "5774740": "2026-12-25T15:01:20.495Z",
+      "5777150": "2026-12-27T09:01:15.157Z",
       "5797700": "2026-12-24T18:01:21.002Z"
     }
   }
