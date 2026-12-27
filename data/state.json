@@ -4784,6 +4784,10 @@
     "steam:5782850:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5782850:permanent_free:1"
+    },
+    "steam:5686750:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5686750:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37285,7 +37289,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-27T18:01:21.104Z",
+      "lastSeenAt": "2026-12-27T21:01:25.300Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41530,11 +41534,41 @@
       },
       "bufferPostId": "6b315279463a1e36787d20b5",
       "postedAt": "2026-12-27T18:01:31.153Z"
+    },
+    "steam:5686750:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5686750:permanent_free:1",
+      "store": "steam",
+      "productId": "5686750",
+      "generation": 1,
+      "title": "Mars47: Spaceport",
+      "storeUrl": "https://store.steampowered.com/app/5686750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T21:01:25.300Z",
+      "lastSeenAt": "2026-12-27T21:01:25.300Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build and run a spaceport on a stretch of desert coast. Lay out roads, power your facilities, and weigh the cost of a new research lab against your next launch. Test engines on the ground, roll a rocket to the pad, and send a satellite into orbit.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T21:01:25.300Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Mars47: Spaceport』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5686750/",
+        "attemptedAt": "2026-12-27T21:01:29.623Z",
+        "bufferPostId": "6b317ca94276e63d63b37b2e",
+        "submittedAt": "2026-12-27T21:01:31.185Z",
+        "postedAt": "2026-12-27T21:01:31.185Z"
+      },
+      "bufferPostId": "6b317ca94276e63d63b37b2e",
+      "postedAt": "2026-12-27T21:01:31.185Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-27T18:01:21.104Z",
+    "lastSuccessfulScanAt": "2026-12-27T21:01:25.300Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42803,6 +42837,7 @@
       "5677020": "2026-12-27T12:01:10.222Z",
       "5677060": "2026-12-22T03:01:18.817Z",
       "5679430": "2026-12-18T12:01:16.525Z",
+      "5686750": "2026-12-27T21:01:25.300Z",
       "5689270": "2026-12-20T12:01:12.042Z",
       "5694330": "2026-12-15T06:01:19.492Z",
       "5694980": "2026-12-23T00:01:20.718Z",
