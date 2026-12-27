@@ -4756,6 +4756,10 @@
     "steam:5499300:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5499300:permanent_free:1"
+    },
+    "steam:4954960:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4954960:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37257,7 +37261,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-26T21:01:19.834Z",
+      "lastSeenAt": "2026-12-27T00:01:20.044Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41292,11 +41296,41 @@
       },
       "bufferPostId": "6b302b2be70c382fd898b43d",
       "postedAt": "2026-12-26T21:01:32.568Z"
+    },
+    "steam:4954960:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4954960:permanent_free:1",
+      "store": "steam",
+      "productId": "4954960",
+      "generation": 1,
+      "title": "Train Trek",
+      "storeUrl": "https://store.steampowered.com/app/4954960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T00:01:20.044Z",
+      "lastSeenAt": "2026-12-27T00:01:20.044Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "基本プレイ無料のレール上タワーディフェンス。最後の装甲列車を目覚めさせ、あらゆる車両の内部を歩き、タレットで埋め尽くした編成で17の生きたバイオームを駆け抜けろ。内装付きの町を制圧し、警備された洞窟の保管庫へ突入、40種のキャリアパークを解放し、10のSteamリーダーボードを駆け上がれ。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T00:01:20.044Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Train Trek』\n✨ いつでも無料でプレイ\n\n基本プレイ無料のレール上タワーディフェンス。最後の装甲列車を目覚めさせ、あらゆる車両の内部を歩き、タレットで埋め尽くした編成で17の生きたバイオームを駆け抜けろ。内装付きの町を制圧し、警…\n\nhttps://store.steampowered.com/app/4954960/",
+        "attemptedAt": "2026-12-27T00:01:20.975Z",
+        "bufferPostId": "6b3055513b7750b7ea388503",
+        "submittedAt": "2026-12-27T00:01:22.686Z",
+        "postedAt": "2026-12-27T00:01:22.686Z"
+      },
+      "bufferPostId": "6b3055513b7750b7ea388503",
+      "postedAt": "2026-12-27T00:01:22.686Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-26T21:01:19.834Z",
+    "lastSuccessfulScanAt": "2026-12-27T00:01:20.044Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41774,6 +41808,7 @@
       "4950970": "2026-12-03T03:01:16.293Z",
       "4952940": "2026-11-15T18:01:15.376Z",
       "4952950": "2026-10-15T18:01:01.152Z",
+      "4954960": "2026-12-27T00:01:20.044Z",
       "4956060": "2026-10-14T21:01:00.572Z",
       "4957910": "2026-10-27T00:01:18.126Z",
       "4959560": "2026-11-07T12:38:12.800Z",
