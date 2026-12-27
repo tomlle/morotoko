@@ -4780,6 +4780,10 @@
     "steam:5222520:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5222520:permanent_free:1"
+    },
+    "steam:5782850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5782850:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37281,7 +37285,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-27T15:01:14.924Z",
+      "lastSeenAt": "2026-12-27T18:01:21.104Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41496,11 +41500,41 @@
       },
       "bufferPostId": "6b312845099bea9d030ff8a5",
       "postedAt": "2026-12-27T15:01:27.299Z"
+    },
+    "steam:5782850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5782850:permanent_free:1",
+      "store": "steam",
+      "productId": "5782850",
+      "generation": 1,
+      "title": "Lava and Ice",
+      "storeUrl": "https://store.steampowered.com/app/5782850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T18:01:21.104Z",
+      "lastSeenAt": "2026-12-27T18:01:21.104Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Heat it up or cool it down. Fire lava and ice to get the temperature just right, drop the enemy's shields and break their cores. Bank your shots, pick your ammo and fight from the skies over your city to the enemy's home world, one puzzle at a time.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T18:01:21.104Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Lava and Ice』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5782850/",
+        "attemptedAt": "2026-12-27T18:01:29.086Z",
+        "bufferPostId": "6b315279463a1e36787d20b5",
+        "submittedAt": "2026-12-27T18:01:31.153Z",
+        "postedAt": "2026-12-27T18:01:31.153Z"
+      },
+      "bufferPostId": "6b315279463a1e36787d20b5",
+      "postedAt": "2026-12-27T18:01:31.153Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-27T15:01:14.924Z",
+    "lastSuccessfulScanAt": "2026-12-27T18:01:21.104Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42780,6 +42814,7 @@
       "5771150": "2026-12-24T12:01:13.359Z",
       "5774740": "2026-12-25T15:01:20.495Z",
       "5777150": "2026-12-27T09:01:15.157Z",
+      "5782850": "2026-12-27T18:01:21.104Z",
       "5797700": "2026-12-24T18:01:21.002Z"
     }
   }
