@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52126763128",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-27T15:01:06.620Z",
+    "finishedAt": "2026-12-27T15:01:27.336Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52126763128"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5337400",
+      "title": "Cake Watch",
+      "storeUrl": "https://store.steampowered.com/app/5337400/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337400/066f924277e801ff0fc332d9f98ed40e98b0fd45/header.jpg?t=1798378927",
+      "officialDescription": "CAKE WATCH is not just a game, but a crowning jewel to grace your library. Take the harrowing journey to sit upon your throne (wooden chair) and watch the centre of the universe light anew (watch the birthday cake). You shall receive the ultimate reward for your efforts (little achievement)."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5222520",
+      "title": "Burrito Aftermath",
+      "storeUrl": "https://store.steampowered.com/app/5222520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222520/d63e340b0f8b3c2363584afb3b2cb55a9647b634/header.jpg?t=1798379849",
+      "officialDescription": "Make burritos fast, beat the clock, and throw your creations into the hole before the bomb goes off. Burrito Aftermath is a chaotic first-person arcade cooking game about speed, high scores, unlocks, with questionable concerns for work place safety"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5337400:permanent_free:1",
+      "productId": "5337400",
+      "title": "Cake Watch",
+      "status": "sent",
+      "bufferPostId": "6b312841099bea9d030ff639"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5222520:permanent_free:1",
+      "productId": "5222520",
+      "title": "Burrito Aftermath",
+      "status": "sent",
+      "bufferPostId": "6b312845099bea9d030ff8a5"
+    }
+  ],
+  "errors": []
+}

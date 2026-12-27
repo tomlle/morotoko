@@ -4772,6 +4772,14 @@
     "steam:5023050:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5023050:permanent_free:1"
+    },
+    "steam:5337400:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5337400:permanent_free:1"
+    },
+    "steam:5222520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5222520:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37273,7 +37281,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-27T12:01:10.222Z",
+      "lastSeenAt": "2026-12-27T15:01:14.924Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41428,11 +41436,71 @@
       },
       "bufferPostId": "6b30fe12e1a66c0620bba10f",
       "postedAt": "2026-12-27T12:01:24.463Z"
+    },
+    "steam:5337400:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5337400:permanent_free:1",
+      "store": "steam",
+      "productId": "5337400",
+      "generation": 1,
+      "title": "Cake Watch",
+      "storeUrl": "https://store.steampowered.com/app/5337400/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T15:01:14.924Z",
+      "lastSeenAt": "2026-12-27T15:01:14.924Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "CAKE WATCH is not just a game, but a crowning jewel to grace your library. Take the harrowing journey to sit upon your throne (wooden chair) and watch the centre of the universe light anew (watch the birthday cake). You shall receive the ultimate reward for your efforts (little achievement).",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T15:01:14.924Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cake Watch』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5337400/",
+        "attemptedAt": "2026-12-27T15:01:19.908Z",
+        "bufferPostId": "6b312841099bea9d030ff639",
+        "submittedAt": "2026-12-27T15:01:23.480Z",
+        "postedAt": "2026-12-27T15:01:23.480Z"
+      },
+      "bufferPostId": "6b312841099bea9d030ff639",
+      "postedAt": "2026-12-27T15:01:23.480Z"
+    },
+    "steam:5222520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5222520:permanent_free:1",
+      "store": "steam",
+      "productId": "5222520",
+      "generation": 1,
+      "title": "Burrito Aftermath",
+      "storeUrl": "https://store.steampowered.com/app/5222520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T15:01:14.924Z",
+      "lastSeenAt": "2026-12-27T15:01:14.924Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Make burritos fast, beat the clock, and throw your creations into the hole before the bomb goes off. Burrito Aftermath is a chaotic first-person arcade cooking game about speed, high scores, unlocks, with questionable concerns for work place safety",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T15:01:14.924Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Burrito Aftermath』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5222520/",
+        "attemptedAt": "2026-12-27T15:01:23.519Z",
+        "bufferPostId": "6b312845099bea9d030ff8a5",
+        "submittedAt": "2026-12-27T15:01:27.299Z",
+        "postedAt": "2026-12-27T15:01:27.299Z"
+      },
+      "bufferPostId": "6b312845099bea9d030ff8a5",
+      "postedAt": "2026-12-27T15:01:27.299Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-27T12:01:10.222Z",
+    "lastSuccessfulScanAt": "2026-12-27T15:01:14.924Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42161,6 +42229,7 @@
       "5220530": "2026-11-12T18:01:08.650Z",
       "5220670": "2026-11-30T06:01:03.557Z",
       "5220890": "2026-10-16T18:01:10.079Z",
+      "5222520": "2026-12-27T15:01:14.924Z",
       "5222880": "2026-11-18T06:01:05.627Z",
       "5223700": "2026-10-14T15:30:36.000Z",
       "5223810": "2026-10-14T15:30:36.000Z",
@@ -42320,6 +42389,7 @@
       "5333290": "2026-10-28T21:01:20.934Z",
       "5334390": "2026-11-07T12:38:12.800Z",
       "5335450": "2026-12-25T06:01:13.138Z",
+      "5337400": "2026-12-27T15:01:14.924Z",
       "5338480": "2026-11-20T21:01:15.221Z",
       "5338650": "2026-11-07T12:38:12.800Z",
       "5339870": "2026-10-24T15:01:00.588Z",
