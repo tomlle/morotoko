@@ -4764,6 +4764,14 @@
     "steam:5777150:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5777150:permanent_free:1"
+    },
+    "steam:5677020:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5677020:permanent_free:1"
+    },
+    "steam:5023050:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5023050:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37265,7 +37273,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-27T09:01:15.157Z",
+      "lastSeenAt": "2026-12-27T12:01:10.222Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41360,11 +41368,71 @@
       },
       "bufferPostId": "6b30d3dc099bea9d03ef2d8f",
       "postedAt": "2026-12-27T09:01:17.644Z"
+    },
+    "steam:5677020:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5677020:permanent_free:1",
+      "store": "steam",
+      "productId": "5677020",
+      "generation": 1,
+      "title": "Paris 1574 1611",
+      "storeUrl": "https://store.steampowered.com/app/5677020/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T12:01:10.222Z",
+      "lastSeenAt": "2026-12-27T12:01:10.222Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Become a street cleaner in late 16th-century Paris. Clear the streets, earn your bread, look after your health and discover the parishes, inhabitants and stories of a troubled city. A survival adventure on a historical map of Paris. Currently playable in French.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T12:01:10.222Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Paris 1574 1611』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5677020/",
+        "attemptedAt": "2026-12-27T12:01:18.759Z",
+        "bufferPostId": "6b30fe0f7ef1858d8512b71b",
+        "submittedAt": "2026-12-27T12:01:21.281Z",
+        "postedAt": "2026-12-27T12:01:21.281Z"
+      },
+      "bufferPostId": "6b30fe0f7ef1858d8512b71b",
+      "postedAt": "2026-12-27T12:01:21.281Z"
+    },
+    "steam:5023050:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5023050:permanent_free:1",
+      "store": "steam",
+      "productId": "5023050",
+      "generation": 1,
+      "title": "SUMMIT",
+      "storeUrl": "https://store.steampowered.com/app/5023050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-27T12:01:10.222Z",
+      "lastSeenAt": "2026-12-27T12:01:10.222Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free-to-play survival shooter on a low-poly island. Loot monuments, rob an armored train, build a base and raid everyone else's. Go solo or bring a team, and get your haul home before another player takes it.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-27T12:01:10.222Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『SUMMIT』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5023050/",
+        "attemptedAt": "2026-12-27T12:01:21.309Z",
+        "bufferPostId": "6b30fe12e1a66c0620bba10f",
+        "submittedAt": "2026-12-27T12:01:24.463Z",
+        "postedAt": "2026-12-27T12:01:24.463Z"
+      },
+      "bufferPostId": "6b30fe12e1a66c0620bba10f",
+      "postedAt": "2026-12-27T12:01:24.463Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-27T09:01:15.157Z",
+    "lastSuccessfulScanAt": "2026-12-27T12:01:10.222Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -41902,6 +41970,7 @@
       "5021400": "2026-10-14T15:30:36.000Z",
       "5021660": "2026-11-10T12:01:08.585Z",
       "5022160": "2026-12-03T15:01:19.874Z",
+      "5023050": "2026-12-27T12:01:10.222Z",
       "5023780": "2026-10-14T15:30:36.000Z",
       "5027890": "2026-11-18T00:01:16.673Z",
       "5030690": "2026-12-21T18:01:20.577Z",
@@ -42627,6 +42696,7 @@
       "5673080": "2026-12-25T09:01:22.398Z",
       "5676100": "2026-12-20T12:01:12.042Z",
       "5676670": "2026-12-18T21:01:20.487Z",
+      "5677020": "2026-12-27T12:01:10.222Z",
       "5677060": "2026-12-22T03:01:18.817Z",
       "5679430": "2026-12-18T12:01:16.525Z",
       "5689270": "2026-12-20T12:01:12.042Z",
