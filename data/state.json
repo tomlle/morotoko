@@ -4800,6 +4800,14 @@
     "steam:5620650:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5620650:permanent_free:1"
+    },
+    "steam:5532160:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5532160:permanent_free:1"
+    },
+    "steam:5793540:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5793540:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37301,7 +37309,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-28T03:01:18.156Z",
+      "lastSeenAt": "2026-12-28T06:01:21.783Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41666,11 +41674,71 @@
       },
       "bufferPostId": "6b31d10265381f754b7f634c",
       "postedAt": "2026-12-28T03:01:23.215Z"
+    },
+    "steam:5532160:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5532160:permanent_free:1",
+      "store": "steam",
+      "productId": "5532160",
+      "generation": 1,
+      "title": "Coalescence",
+      "storeUrl": "https://store.steampowered.com/app/5532160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-28T06:01:21.783Z",
+      "lastSeenAt": "2026-12-28T06:01:21.783Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Coalescence is an urban fantasy, character driven visual novel focusing on two monster hunters on a trip across the US.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-28T06:01:21.783Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Coalescence』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5532160/",
+        "attemptedAt": "2026-12-28T06:01:29.654Z",
+        "bufferPostId": "6b31fb3a7b4f623d92ca29c6",
+        "submittedAt": "2026-12-28T06:01:31.348Z",
+        "postedAt": "2026-12-28T06:01:31.348Z"
+      },
+      "bufferPostId": "6b31fb3a7b4f623d92ca29c6",
+      "postedAt": "2026-12-28T06:01:31.348Z"
+    },
+    "steam:5793540:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5793540:permanent_free:1",
+      "store": "steam",
+      "productId": "5793540",
+      "generation": 1,
+      "title": "LiangYu",
+      "storeUrl": "https://store.steampowered.com/app/5793540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-28T06:01:21.783Z",
+      "lastSeenAt": "2026-12-28T06:01:21.783Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A short visual novel that tells the story of two girls who are so far away from home and meet each other at a nightclub in San Francisco in 1926.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-28T06:01:21.783Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『LiangYu』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5793540/",
+        "attemptedAt": "2026-12-28T06:01:31.378Z",
+        "bufferPostId": "6b31fb3b31208f43e1df2f2e",
+        "submittedAt": "2026-12-28T06:01:32.919Z",
+        "postedAt": "2026-12-28T06:01:32.919Z"
+      },
+      "bufferPostId": "6b31fb3b31208f43e1df2f2e",
+      "postedAt": "2026-12-28T06:01:32.919Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-28T03:01:18.156Z",
+    "lastSuccessfulScanAt": "2026-12-28T06:01:21.783Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42817,6 +42885,7 @@
       "5529340": "2026-12-01T15:01:23.486Z",
       "5530970": "2026-11-20T15:01:27.184Z",
       "5531990": "2026-11-26T12:01:06.959Z",
+      "5532160": "2026-12-28T06:01:21.783Z",
       "5532190": "2026-11-19T00:01:12.361Z",
       "5532770": "2026-11-18T03:01:11.268Z",
       "5532830": "2026-12-06T09:01:06.018Z",
@@ -42955,6 +43024,7 @@
       "5777150": "2026-12-27T09:01:15.157Z",
       "5782850": "2026-12-27T18:01:21.104Z",
       "5793120": "2026-12-28T00:01:13.977Z",
+      "5793540": "2026-12-28T06:01:21.783Z",
       "5797700": "2026-12-24T18:01:21.002Z"
     }
   }

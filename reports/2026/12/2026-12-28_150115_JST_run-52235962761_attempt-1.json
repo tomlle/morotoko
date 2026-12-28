@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52235962761",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-28T06:01:15.447Z",
+    "finishedAt": "2026-12-28T06:01:32.966Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52235962761"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5532160",
+      "title": "Coalescence",
+      "storeUrl": "https://store.steampowered.com/app/5532160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532160/fe1455497f9fc28928be7ebbf667cfc5e58219d6/header.jpg?t=1798434101",
+      "officialDescription": "Coalescence is an urban fantasy, character driven visual novel focusing on two monster hunters on a trip across the US."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5793540",
+      "title": "LiangYu",
+      "storeUrl": "https://store.steampowered.com/app/5793540/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793540/ca7a61a6807b80ace46f6388db27395d1df6c3a6/header.jpg?t=1798429713",
+      "officialDescription": "A short visual novel that tells the story of two girls who are so far away from home and meet each other at a nightclub in San Francisco in 1926."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5532160:permanent_free:1",
+      "productId": "5532160",
+      "title": "Coalescence",
+      "status": "sent",
+      "bufferPostId": "6b31fb3a7b4f623d92ca29c6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5793540:permanent_free:1",
+      "productId": "5793540",
+      "title": "LiangYu",
+      "status": "sent",
+      "bufferPostId": "6b31fb3b31208f43e1df2f2e"
+    }
+  ],
+  "errors": []
+}
