@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52321052165",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-28T15:01:13.480Z",
+    "finishedAt": "2026-12-28T15:02:14.630Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52321052165"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 18,
+    "verified": 8,
+    "newPromotions": 7,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5082480",
+      "title": "EMOLDAU-Fairy-",
+      "storeUrl": "https://store.steampowered.com/app/5082480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5082480/67efa31643352d6b5bd5c9884328ad23479c2a5e/header.jpg?t=1798470038",
+      "officialDescription": "暴走か、廃人化か。その瀬戸際で、あなたは感情を制御できるか。 デッキ構築は不要。全員が同じ山札を使う、感情がテーマのターン制カードゲームです。 手札は、あなたの感情そのもの。ターン終了時に0枚なら廃人化、8枚以上なら暴走化で脱落の危機に。相手のカード効果でも手札は増減します。次の一手を読み、手札の均衡を保って生き残れ。 ひとりならCPU戦で気軽に一局。オンラインでは最大4人で卓を囲み、フレンドとのカスタムマッチや、腕を競うランクマッチを楽しめます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3471780",
+      "title": "Space Opera",
+      "storeUrl": "https://store.steampowered.com/app/3471780/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3471780/fa7c1d17d1e5ba3aea4f762504ad36eeb338a935/header.jpg?t=1798469131",
+      "officialDescription": "Found colonies, create spaceships from modules, colonize planets, form alliances and destroy your opponents in a turn-based game."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5467250",
+      "title": "Better than Extinction: Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5467250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467250/47aa4279110b6322927c23bcd113596f52cf98dc/header.jpg?t=1798468760",
+      "officialDescription": "Play the free prologue to Better than Extinction, a story-driven sci-fi RTS. Fly a top-down mission through space, hold out against endless spawning waves in Survival, and take on the AI in Skirmish. Single-player, no purchase required."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5020330",
+      "title": "A Little Lost",
+      "storeUrl": "https://store.steampowered.com/app/5020330/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020330/aaaf1d886b15f07707c15ac21e09a3aecd09ad58/header.jpg?t=1798466180",
+      "officialDescription": "Sail between mysterious islands in a peaceful 3D exploration adventure. Solve environmental puzzles, collect items, help lonely inhabitants and uncover the story of an abandoned world as you journey toward a distant lighthouse."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4483240",
+      "title": "選べ！メロス！～選択肢をミスるとセリヌンティウスが処刑～",
+      "storeUrl": "https://store.steampowered.com/app/4483240/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4483240/ee2746329b5f4fbd9c7b6f366261729a56cf0277/header_japanese.jpg?t=1798467347",
+      "officialDescription": "「走れメロス」をもとにしたギャグノベルゲーム。変な選択肢をくぐり抜けてセリヌンティウスを救おう！さもなくば処刑だ！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3934500",
+      "title": "Spheromania",
+      "storeUrl": "https://store.steampowered.com/app/3934500/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934500/09465303eb7316cbf20b058eba050314fce68444/header.jpg?t=1798460180",
+      "officialDescription": "Bounce, blast, and outlast in Spheromania. A fast-paced arena shooter where drones duel with blasters, mines, and mid-air hops. Manage your energy, dodge the shrinking arena, and be the last sphere hovering. Solo mode or online multiplayer."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5419050",
+      "title": "Black Brew Simulator: Prologue",
+      "storeUrl": "https://store.steampowered.com/app/5419050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419050/175ff839b5ae1a5a41e333beaaa243e308c01b54/header.jpg?t=1798464851",
+      "officialDescription": "Black Brewの世界を舞台とした無料のスタンドアロン犯罪シミュレーションゲーム。レイの物語を体験し、密造酒を製造・販売し、ギャングを集め、自由に探索できる街で縄張りを巡って戦いましょう。ソロプレイまたは最大4人のオンライン協力プレイに対応。他のゲームは必要ありません。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5082480:permanent_free:1",
+      "productId": "5082480",
+      "title": "EMOLDAU-Fairy-",
+      "status": "sent",
+      "bufferPostId": "6b3279d1648b3eea779e406c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3471780:permanent_free:1",
+      "productId": "3471780",
+      "title": "Space Opera",
+      "status": "sent",
+      "bufferPostId": "6b3279da128e65085a8f1741"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5467250:permanent_free:1",
+      "productId": "5467250",
+      "title": "Better than Extinction: Prologue",
+      "status": "sent",
+      "bufferPostId": "6b3279e39b9383d4d1262592"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5020330:permanent_free:1",
+      "productId": "5020330",
+      "title": "A Little Lost",
+      "status": "sent",
+      "bufferPostId": "6b3279e6326e2938d62b4f41"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4483240:permanent_free:1",
+      "productId": "4483240",
+      "title": "選べ！メロス！～選択肢をミスるとセリヌンティウスが処刑～",
+      "status": "sent",
+      "bufferPostId": "6b3279e8648b3eea779e4b55"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3934500:permanent_free:1",
+      "productId": "3934500",
+      "title": "Spheromania",
+      "status": "sent",
+      "bufferPostId": "6b3279eefcf6738affb5c48c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5419050:permanent_free:1",
+      "productId": "5419050",
+      "title": "Black Brew Simulator: Prologue",
+      "status": "sent",
+      "bufferPostId": "6b3279f3d63213d7343485a2"
+    }
+  ],
+  "errors": []
+}
