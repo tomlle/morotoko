@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52290496744",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-28T12:01:12.058Z",
+    "finishedAt": "2026-12-28T12:01:42.755Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52290496744"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 16,
+    "verified": 6,
+    "newPromotions": 5,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5707270",
+      "title": "Empty Bed",
+      "storeUrl": "https://store.steampowered.com/app/5707270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707270/15bb82040e6dcaadaed470119c9321059da04120/header.jpg?t=1798458179",
+      "officialDescription": "A recent graduate named Zhong Shi, who was struggling to find a job, rented a top-floor loft in an old neighborhood and met the landlord's son, Xiao Ye. When they turned on the TV, they unexpectedly discovered some strange messages left twenty years ago."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5679260",
+      "title": "Echoes of Liangzhou",
+      "storeUrl": "https://store.steampowered.com/app/5679260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679260/d84d63ba8d0fc128a9f21765e9f18d64673447c9/header.jpg?t=1798453226",
+      "officialDescription": "121 BCE. War nears the Hexi Corridor. Rise from a youth outside Longxi to a frontier soldier: outthink foes on a turn-based grid battlefield, march west, and live the frontier stories unfolding across Liangzhou. A Silk Road tale of tactics, town building and Han-dynasty history."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4374750",
+      "title": "Bound By Fate - Cursed Soulmates",
+      "storeUrl": "https://store.steampowered.com/app/4374750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4374750/0d9c773b43df8f4bc20999bedba1072fbe113f2b/header.jpg?t=1798450469",
+      "officialDescription": "Break the cycle and find new love, or embrace your handsome (but creepy) Yandere soulmate in this horror romance visual novel."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4221270",
+      "title": "Cauldron Chaos: Co-op Potion Shop",
+      "storeUrl": "https://store.steampowered.com/app/4221270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4221270/cc9176c87b7a91de371e512dad370fb8100aa9e0/header.jpg?t=1798367583",
+      "officialDescription": "Run a potion shop with up to 3 friends as wooden witch dolls. brew potions, levitate everything, fling each other across the room, and try not to blow up the cauldron. You will."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2678570",
+      "title": "Hit The Buzzer",
+      "storeUrl": "https://store.steampowered.com/app/2678570/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2678570/51d06da5f967d0041ad0e0ab9b2747b4c08c25fa/header.jpg?t=1798366149",
+      "officialDescription": "Stop the clock – to the hundredth of a second. One press starts it, the second stops it. But at some point the display goes dark, and from then on only your sense of time counts. From 1 to 60 seconds: how close can you get?"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5707270:permanent_free:1",
+      "productId": "5707270",
+      "title": "Empty Bed",
+      "status": "sent",
+      "bufferPostId": "6b324f9320fdbc2800032335"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5679260:permanent_free:1",
+      "productId": "5679260",
+      "title": "Echoes of Liangzhou",
+      "status": "sent",
+      "bufferPostId": "6b324f9708cb2b40c10d7ff1"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4374750:permanent_free:1",
+      "productId": "4374750",
+      "title": "Bound By Fate - Cursed Soulmates",
+      "status": "sent",
+      "bufferPostId": "6b324f9bd281bb90e85a22d8"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4221270:permanent_free:1",
+      "productId": "4221270",
+      "title": "Cauldron Chaos: Co-op Potion Shop",
+      "status": "sent",
+      "bufferPostId": "6b324f9e68f15583ca28527c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2678570:permanent_free:1",
+      "productId": "2678570",
+      "title": "Hit The Buzzer",
+      "status": "sent",
+      "bufferPostId": "6b324fa408cb2b40c10d90d4"
+    }
+  ],
+  "errors": []
+}
