@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52191774781",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-28T00:01:06.546Z",
+    "finishedAt": "2026-12-28T00:01:20.995Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52191774781"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 13,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5793120",
+      "title": "ブンシンバトル",
+      "storeUrl": "https://store.steampowered.com/app/5793120/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793120/0f5a1d77de24606f5762d30c5b121ece390f2ebe/header_japanese.jpg?t=1798414033",
+      "officialDescription": "SNSから生まれるUGCカードゲーム あなたのSNSアカウントが、カードになる！友達のカードも集めてデッキを組み、1回5分の読み合いで戦おう。育てたカードは Steam マーケットで取引できます。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5793120:permanent_free:1",
+      "productId": "5793120",
+      "title": "ブンシンバトル",
+      "status": "sent",
+      "bufferPostId": "6b31a6cfd04507edc8ad339d"
+    }
+  ],
+  "errors": []
+}
