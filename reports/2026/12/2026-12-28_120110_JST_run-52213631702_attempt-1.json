@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52213631702",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-28T03:01:10.641Z",
+    "finishedAt": "2026-12-28T03:01:23.250Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52213631702"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 14,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5659210",
+      "title": "国序总署：调查部",
+      "storeUrl": "https://store.steampowered.com/app/5659210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659210/5177c24d3d0a5fd73fcd393276fac7ce27ecea89/header.jpg?t=1798424622",
+      "officialDescription": "In the modern world, supernatural phenomena are no mere legends. Most are simply dealt with before they attract widespread attention. In this little story, you play as an agent of a government agency dedicated to handling such incidents."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5620650",
+      "title": "Myrin",
+      "storeUrl": "https://store.steampowered.com/app/5620650/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620650/0e30d649fcc484c67e415dc246b9a9165c9733be/header.jpg?t=1798332275",
+      "officialDescription": "Myrin is our own unique take on the beauty of roguelike, hack-and-slash and MMORPG genres, 150+ unique petals (weapons), 5 different biomes, dozens of monsters, 4+ bosses, and 14 petal rarities! Prestiges, enchanting, crafting, loadouts, talents, dungeons & more."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5659210:permanent_free:1",
+      "productId": "5659210",
+      "title": "国序总署：调查部",
+      "status": "sent",
+      "bufferPostId": "6b31d100d04507edc8bc7745"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5620650:permanent_free:1",
+      "productId": "5620650",
+      "title": "Myrin",
+      "status": "sent",
+      "bufferPostId": "6b31d10265381f754b7f634c"
+    }
+  ],
+  "errors": []
+}

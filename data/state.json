@@ -4792,6 +4792,14 @@
     "steam:5793120:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5793120:permanent_free:1"
+    },
+    "steam:5659210:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5659210:permanent_free:1"
+    },
+    "steam:5620650:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5620650:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37293,7 +37301,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-28T00:01:13.977Z",
+      "lastSeenAt": "2026-12-28T03:01:18.156Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -41598,11 +41606,71 @@
       },
       "bufferPostId": "6b31a6cfd04507edc8ad339d",
       "postedAt": "2026-12-28T00:01:20.962Z"
+    },
+    "steam:5659210:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5659210:permanent_free:1",
+      "store": "steam",
+      "productId": "5659210",
+      "generation": 1,
+      "title": "国序总署：调查部",
+      "storeUrl": "https://store.steampowered.com/app/5659210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-28T03:01:18.156Z",
+      "lastSeenAt": "2026-12-28T03:01:18.156Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "In the modern world, supernatural phenomena are no mere legends. Most are simply dealt with before they attract widespread attention. In this little story, you play as an agent of a government agency dedicated to handling such incidents.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-28T03:01:18.156Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『国序总署：调查部』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5659210/",
+        "attemptedAt": "2026-12-28T03:01:20.573Z",
+        "bufferPostId": "6b31d100d04507edc8bc7745",
+        "submittedAt": "2026-12-28T03:01:21.876Z",
+        "postedAt": "2026-12-28T03:01:21.876Z"
+      },
+      "bufferPostId": "6b31d100d04507edc8bc7745",
+      "postedAt": "2026-12-28T03:01:21.876Z"
+    },
+    "steam:5620650:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5620650:permanent_free:1",
+      "store": "steam",
+      "productId": "5620650",
+      "generation": 1,
+      "title": "Myrin",
+      "storeUrl": "https://store.steampowered.com/app/5620650/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-28T03:01:18.156Z",
+      "lastSeenAt": "2026-12-28T03:01:18.156Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Myrin is our own unique take on the beauty of roguelike, hack-and-slash and MMORPG genres, 150+ unique petals (weapons), 5 different biomes, dozens of monsters, 4+ bosses, and 14 petal rarities! Prestiges, enchanting, crafting, loadouts, talents, dungeons & more.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-28T03:01:18.156Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Myrin』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5620650/",
+        "attemptedAt": "2026-12-28T03:01:21.894Z",
+        "bufferPostId": "6b31d10265381f754b7f634c",
+        "submittedAt": "2026-12-28T03:01:23.215Z",
+        "postedAt": "2026-12-28T03:01:23.215Z"
+      },
+      "bufferPostId": "6b31d10265381f754b7f634c",
+      "postedAt": "2026-12-28T03:01:23.215Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-28T00:01:13.977Z",
+    "lastSuccessfulScanAt": "2026-12-28T03:01:18.156Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42834,6 +42902,7 @@
       "5613090": "2026-12-25T00:01:23.518Z",
       "5620460": "2026-12-14T06:01:11.766Z",
       "5620620": "2026-12-04T21:01:06.366Z",
+      "5620650": "2026-12-28T03:01:18.156Z",
       "5621850": "2026-12-24T15:01:13.515Z",
       "5623830": "2026-12-14T09:01:14.915Z",
       "5625200": "2026-12-13T21:01:10.672Z",
@@ -42862,6 +42931,7 @@
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
       "5657910": "2026-12-26T18:01:14.321Z",
+      "5659210": "2026-12-28T03:01:18.156Z",
       "5665530": "2026-12-24T00:01:12.360Z",
       "5666750": "2026-12-25T12:01:09.980Z",
       "5672880": "2026-12-23T09:01:11.091Z",
