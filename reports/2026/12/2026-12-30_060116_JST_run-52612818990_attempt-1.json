@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52612818990",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-29T21:01:16.484Z",
+    "finishedAt": "2026-12-29T21:01:31.125Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52612818990"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3869980",
+      "title": "MONSTER WAR: Clicker & RPG",
+      "storeUrl": "https://store.steampowered.com/app/3869980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3869980/42f9580f433d7b3f90a4651709f8ffacdecb6727/header.jpg?t=1798573673",
+      "officialDescription": "MONSTER WAR is a hybrid of clicker and RPG, where complex solutions are hidden behind the clicker shell. Progress depends on calculation, the choice of development paths, and ability to see the connections between systems. This game will open up to those who love experimentation and infinite growth."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4945210",
+      "title": "Super Mush Bros",
+      "storeUrl": "https://store.steampowered.com/app/4945210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945210/2d8d3ee603c1feef3071a53485187dda015a7dd5/header.jpg?t=1798567635",
+      "officialDescription": "SUPER MUSH BROS establishes itself as the most ABSURDLY ATROCIOUSLY AWESOME 2d platformer EVER!!! The game focuses on exploration throughout a plethora of vibrant and dull levels. Gameplay is seasoned with devilishly tricky bosses and moments when players can't figure where in the world they are."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3869980:permanent_free:1",
+      "productId": "3869980",
+      "title": "MONSTER WAR: Clicker & RPG",
+      "status": "sent",
+      "bufferPostId": "6b341fa8ee76f8b08e252637"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4945210:permanent_free:1",
+      "productId": "4945210",
+      "title": "Super Mush Bros",
+      "status": "sent",
+      "bufferPostId": "6b341fa9929979eff770d611"
+    }
+  ],
+  "errors": []
+}

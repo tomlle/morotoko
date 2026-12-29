@@ -4920,6 +4920,14 @@
     "steam:5773890:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5773890:permanent_free:1"
+    },
+    "steam:3869980:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3869980:permanent_free:1"
+    },
+    "steam:4945210:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4945210:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37421,7 +37429,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-29T18:01:27.530Z",
+      "lastSeenAt": "2026-12-29T21:01:24.178Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42686,11 +42694,71 @@
       },
       "bufferPostId": "6b33f584ee76f8b08e11dedb",
       "postedAt": "2026-12-29T18:01:41.549Z"
+    },
+    "steam:3869980:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3869980:permanent_free:1",
+      "store": "steam",
+      "productId": "3869980",
+      "generation": 1,
+      "title": "MONSTER WAR: Clicker & RPG",
+      "storeUrl": "https://store.steampowered.com/app/3869980/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T21:01:24.178Z",
+      "lastSeenAt": "2026-12-29T21:01:24.178Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "MONSTER WAR is a hybrid of clicker and RPG, where complex solutions are hidden behind the clicker shell. Progress depends on calculation, the choice of development paths, and ability to see the connections between systems. This game will open up to those who love experimentation and infinite growth.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T21:01:24.178Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MONSTER WAR: Clicker & RPG』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3869980/",
+        "attemptedAt": "2026-12-29T21:01:28.237Z",
+        "bufferPostId": "6b341fa8ee76f8b08e252637",
+        "submittedAt": "2026-12-29T21:01:29.689Z",
+        "postedAt": "2026-12-29T21:01:29.689Z"
+      },
+      "bufferPostId": "6b341fa8ee76f8b08e252637",
+      "postedAt": "2026-12-29T21:01:29.689Z"
+    },
+    "steam:4945210:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4945210:permanent_free:1",
+      "store": "steam",
+      "productId": "4945210",
+      "generation": 1,
+      "title": "Super Mush Bros",
+      "storeUrl": "https://store.steampowered.com/app/4945210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T21:01:24.178Z",
+      "lastSeenAt": "2026-12-29T21:01:24.178Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "SUPER MUSH BROS establishes itself as the most ABSURDLY ATROCIOUSLY AWESOME 2d platformer EVER!!! The game focuses on exploration throughout a plethora of vibrant and dull levels. Gameplay is seasoned with devilishly tricky bosses and moments when players can't figure where in the world they are.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T21:01:24.178Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Super Mush Bros』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4945210/",
+        "attemptedAt": "2026-12-29T21:01:29.708Z",
+        "bufferPostId": "6b341fa9929979eff770d611",
+        "submittedAt": "2026-12-29T21:01:31.080Z",
+        "postedAt": "2026-12-29T21:01:31.080Z"
+      },
+      "bufferPostId": "6b341fa9929979eff770d611",
+      "postedAt": "2026-12-29T21:01:31.080Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-29T18:01:27.530Z",
+    "lastSuccessfulScanAt": "2026-12-29T21:01:24.178Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42846,6 +42914,7 @@
       "3851950": "2026-10-31T03:11:06.746Z",
       "3858540": "2026-10-14T15:30:36.000Z",
       "3861900": "2026-12-21T06:01:25.550Z",
+      "3869980": "2026-12-29T21:01:24.178Z",
       "3870940": "2026-12-19T12:01:13.778Z",
       "3873120": "2026-11-02T15:01:13.453Z",
       "3878980": "2026-12-02T03:01:08.723Z",
@@ -43169,6 +43238,7 @@
       "4941580": "2026-10-14T15:30:36.000Z",
       "4942830": "2026-12-15T09:01:29.478Z",
       "4944360": "2026-10-14T15:30:36.000Z",
+      "4945210": "2026-12-29T21:01:24.178Z",
       "4946250": "2026-11-02T21:01:11.825Z",
       "4946530": "2026-11-21T12:01:09.209Z",
       "4946790": "2026-11-26T09:01:04.504Z",
