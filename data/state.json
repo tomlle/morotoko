@@ -37357,7 +37357,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-28T21:01:24.513Z",
+      "lastSeenAt": "2026-12-29T00:01:24.760Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42146,7 +42146,7 @@
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-28T21:01:24.513Z",
+    "lastSuccessfulScanAt": "2026-12-29T00:01:24.760Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
