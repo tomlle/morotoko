@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52580853976",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-29T18:01:19.990Z",
+    "finishedAt": "2026-12-29T18:01:41.574Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52580853976"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 15,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5652210",
+      "title": "Fishaster",
+      "storeUrl": "https://store.steampowered.com/app/5652210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652210/92ceddaaa0f99a82c5cbe3911e7f8c2683244418/header.jpg?t=1798566188",
+      "officialDescription": "\"I just wanted a vacation.\" Billiards inspired game about a fisherman fighting to get her vacation back."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4304470",
+      "title": "On Sight",
+      "storeUrl": "https://store.steampowered.com/app/4304470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4304470/b4ed9cc4c6754084b8e31e9007fb2614895a2c11/header.jpg?t=1798563627",
+      "officialDescription": "On Sight is a love letter to classic shooters that drops players into high energy gunfights in arenas across the galaxy. Play with friends, strangers, or solo with bot support on every map."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5773890",
+      "title": "ABNORMAL HOSPITALITY",
+      "storeUrl": "https://store.steampowered.com/app/5773890/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773890/050a7a1a5ee484f1014f104d9ddf6409135e4c98/header.jpg?t=1798563310",
+      "officialDescription": "Under the watchful eye of the Reclamations and Reconstruction Confederation your objective is to document the strange life you encounter, bring back valuable objects and data, and buy your freedom or die trying."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5652210:permanent_free:1",
+      "productId": "5652210",
+      "title": "Fishaster",
+      "status": "sent",
+      "bufferPostId": "6b33f57e2a68e87cc672abdf"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4304470:permanent_free:1",
+      "productId": "4304470",
+      "title": "On Sight",
+      "status": "sent",
+      "bufferPostId": "6b33f581f825697b225c0e1a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5773890:permanent_free:1",
+      "productId": "5773890",
+      "title": "ABNORMAL HOSPITALITY",
+      "status": "sent",
+      "bufferPostId": "6b33f584ee76f8b08e11dedb"
+    }
+  ],
+  "errors": []
+}

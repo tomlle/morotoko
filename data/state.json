@@ -4908,6 +4908,18 @@
     "steam:5684990:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5684990:permanent_free:1"
+    },
+    "steam:5652210:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5652210:permanent_free:1"
+    },
+    "steam:4304470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4304470:permanent_free:1"
+    },
+    "steam:5773890:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5773890:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37409,7 +37421,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-29T15:01:30.850Z",
+      "lastSeenAt": "2026-12-29T18:01:27.530Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42584,11 +42596,101 @@
       },
       "bufferPostId": "6b33cb572a68e87cc65f2695",
       "postedAt": "2026-12-29T15:01:44.687Z"
+    },
+    "steam:5652210:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5652210:permanent_free:1",
+      "store": "steam",
+      "productId": "5652210",
+      "generation": 1,
+      "title": "Fishaster",
+      "storeUrl": "https://store.steampowered.com/app/5652210/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T18:01:27.530Z",
+      "lastSeenAt": "2026-12-29T18:01:27.530Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "\"I just wanted a vacation.\" Billiards inspired game about a fisherman fighting to get her vacation back.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T18:01:27.530Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Fishaster』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5652210/",
+        "attemptedAt": "2026-12-29T18:01:34.788Z",
+        "bufferPostId": "6b33f57e2a68e87cc672abdf",
+        "submittedAt": "2026-12-29T18:01:36.338Z",
+        "postedAt": "2026-12-29T18:01:36.338Z"
+      },
+      "bufferPostId": "6b33f57e2a68e87cc672abdf",
+      "postedAt": "2026-12-29T18:01:36.338Z"
+    },
+    "steam:4304470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4304470:permanent_free:1",
+      "store": "steam",
+      "productId": "4304470",
+      "generation": 1,
+      "title": "On Sight",
+      "storeUrl": "https://store.steampowered.com/app/4304470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T18:01:27.530Z",
+      "lastSeenAt": "2026-12-29T18:01:27.530Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "On Sight is a love letter to classic shooters that drops players into high energy gunfights in arenas across the galaxy. Play with friends, strangers, or solo with bot support on every map.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T18:01:27.530Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『On Sight』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4304470/",
+        "attemptedAt": "2026-12-29T18:01:36.361Z",
+        "bufferPostId": "6b33f581f825697b225c0e1a",
+        "submittedAt": "2026-12-29T18:01:40.074Z",
+        "postedAt": "2026-12-29T18:01:40.074Z"
+      },
+      "bufferPostId": "6b33f581f825697b225c0e1a",
+      "postedAt": "2026-12-29T18:01:40.074Z"
+    },
+    "steam:5773890:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5773890:permanent_free:1",
+      "store": "steam",
+      "productId": "5773890",
+      "generation": 1,
+      "title": "ABNORMAL HOSPITALITY",
+      "storeUrl": "https://store.steampowered.com/app/5773890/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T18:01:27.530Z",
+      "lastSeenAt": "2026-12-29T18:01:27.530Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Under the watchful eye of the Reclamations and Reconstruction Confederation your objective is to document the strange life you encounter, bring back valuable objects and data, and buy your freedom or die trying.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T18:01:27.530Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ABNORMAL HOSPITALITY』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5773890/",
+        "attemptedAt": "2026-12-29T18:01:40.097Z",
+        "bufferPostId": "6b33f584ee76f8b08e11dedb",
+        "submittedAt": "2026-12-29T18:01:41.549Z",
+        "postedAt": "2026-12-29T18:01:41.549Z"
+      },
+      "bufferPostId": "6b33f584ee76f8b08e11dedb",
+      "postedAt": "2026-12-29T18:01:41.549Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-29T15:01:30.850Z",
+    "lastSuccessfulScanAt": "2026-12-29T18:01:27.530Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42821,6 +42923,7 @@
       "4298110": "2026-12-10T18:01:17.270Z",
       "4303170": "2026-12-18T09:01:09.599Z",
       "4303800": "2026-12-14T21:01:22.143Z",
+      "4304470": "2026-12-29T18:01:27.530Z",
       "4327800": "2026-12-01T09:01:16.360Z",
       "4338800": "2026-11-06T06:01:16.414Z",
       "4347270": "2026-10-14T15:30:36.000Z",
@@ -43859,6 +43962,7 @@
       "5644150": "2026-12-16T12:01:22.403Z",
       "5649750": "2026-12-16T15:01:11.616Z",
       "5650360": "2026-12-19T06:01:19.940Z",
+      "5652210": "2026-12-29T18:01:27.530Z",
       "5652260": "2026-12-15T12:01:18.785Z",
       "5654420": "2026-12-19T09:01:09.443Z",
       "5656570": "2026-12-23T18:01:22.683Z",
@@ -43892,6 +43996,7 @@
       "5740470": "2026-12-24T12:01:13.359Z",
       "5763410": "2026-12-26T09:01:29.661Z",
       "5771150": "2026-12-24T12:01:13.359Z",
+      "5773890": "2026-12-29T18:01:27.530Z",
       "5774740": "2026-12-25T15:01:20.495Z",
       "5777150": "2026-12-27T09:01:15.157Z",
       "5782850": "2026-12-27T18:01:21.104Z",
