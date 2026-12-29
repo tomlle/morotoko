@@ -4892,6 +4892,22 @@
     "steam:5709370:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5709370:permanent_free:1"
+    },
+    "steam:5808580:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5808580:permanent_free:1"
+    },
+    "steam:3705840:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3705840:permanent_free:1"
+    },
+    "steam:5434580:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5434580:permanent_free:1"
+    },
+    "steam:5684990:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5684990:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37393,7 +37409,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-29T12:01:13.072Z",
+      "lastSeenAt": "2026-12-29T15:01:30.850Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42448,11 +42464,131 @@
       },
       "bufferPostId": "6b33a11a915474806abea6ad",
       "postedAt": "2026-12-29T12:01:32.133Z"
+    },
+    "steam:5808580:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5808580:permanent_free:1",
+      "store": "steam",
+      "productId": "5808580",
+      "generation": 1,
+      "title": "Count Your Sheep",
+      "storeUrl": "https://store.steampowered.com/app/5808580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T15:01:30.850Z",
+      "lastSeenAt": "2026-12-29T15:01:30.850Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "With a history of trouble sleeping, you find yourself resorting to the only effective way to doze off, counting sheep... Try to fall asleep for the night by counting different types of sheep, making sure to manage your anxiety every once and a while. Just make sure to avoid HIM at all costs...",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T15:01:30.850Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Count Your Sheep』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5808580/",
+        "attemptedAt": "2026-12-29T15:01:38.414Z",
+        "bufferPostId": "6b33cb52131484acae03bbcc",
+        "submittedAt": "2026-12-29T15:01:40.064Z",
+        "postedAt": "2026-12-29T15:01:40.064Z"
+      },
+      "bufferPostId": "6b33cb52131484acae03bbcc",
+      "postedAt": "2026-12-29T15:01:40.064Z"
+    },
+    "steam:3705840:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3705840:permanent_free:1",
+      "store": "steam",
+      "productId": "3705840",
+      "generation": 1,
+      "title": "My Desktop Friend",
+      "storeUrl": "https://store.steampowered.com/app/3705840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T15:01:30.850Z",
+      "lastSeenAt": "2026-12-29T15:01:30.850Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "いつもそばにいて、あなたの生産性にごほうびをくれ、便利な日常ツールで毎日のタスクを手伝ってくれる相棒。自由にカスタマイズでき、集めたくなるアイテムもいっぱい。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T15:01:30.850Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『My Desktop Friend』\n✨ いつでも無料でプレイ\n\nいつもそばにいて、あなたの生産性にごほうびをくれ、便利な日常ツールで毎日のタスクを手伝ってくれる相棒。自由にカスタマイズでき、集めたくなるアイテムもいっぱい。\n\nhttps://store.steampowered.com/app/3705840/",
+        "attemptedAt": "2026-12-29T15:01:40.087Z",
+        "bufferPostId": "6b33cb5483506ddaddc6e736",
+        "submittedAt": "2026-12-29T15:01:41.531Z",
+        "postedAt": "2026-12-29T15:01:41.531Z"
+      },
+      "bufferPostId": "6b33cb5483506ddaddc6e736",
+      "postedAt": "2026-12-29T15:01:41.531Z"
+    },
+    "steam:5434580:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5434580:permanent_free:1",
+      "store": "steam",
+      "productId": "5434580",
+      "generation": 1,
+      "title": "Drop Blocks",
+      "storeUrl": "https://store.steampowered.com/app/5434580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T15:01:30.850Z",
+      "lastSeenAt": "2026-12-29T15:01:30.850Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "落ちものブロックパズルと、しずくの戦士たちのバトルがひとつに！ピースを動かして横一列をそろえ、コインを獲得しましょう。戦士、タンク、ヒーラー、魔法使いの顔を購入し、盤面で同じ顔を3つ以上集めると仲間を召喚できます。仲間が自動で戦う間も、あなたはパズルに集中。炎・氷・雷の魔法や回復を活かしてお城を守り、敵のウェーブを乗り越えて全10ステージの勝利を目指しましょう。チュートリアル付きで、キーボードとマウスで遊べます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T15:01:30.850Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Drop Blocks』\n✨ いつでも無料でプレイ\n\n落ちものブロックパズルと、しずくの戦士たちのバトルがひとつに！ピースを動かして横一列をそろえ、コインを獲得しましょう。戦士、タンク、ヒーラー、魔法使いの顔を購入し、盤面で同じ顔を3つ以…\n\nhttps://store.steampowered.com/app/5434580/",
+        "attemptedAt": "2026-12-29T15:01:41.560Z",
+        "bufferPostId": "6b33cb5583506ddaddc6e749",
+        "submittedAt": "2026-12-29T15:01:43.146Z",
+        "postedAt": "2026-12-29T15:01:43.146Z"
+      },
+      "bufferPostId": "6b33cb5583506ddaddc6e749",
+      "postedAt": "2026-12-29T15:01:43.146Z"
+    },
+    "steam:5684990:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5684990:permanent_free:1",
+      "store": "steam",
+      "productId": "5684990",
+      "generation": 1,
+      "title": "hanaisaway",
+      "storeUrl": "https://store.steampowered.com/app/5684990/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T15:01:30.850Z",
+      "lastSeenAt": "2026-12-29T15:01:30.850Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free visual novel about three friends in a small southern Asian city. inspired by Emily is away.make choices that shape friendship, romance, and the years that follow.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T15:01:30.850Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『hanaisaway』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5684990/",
+        "attemptedAt": "2026-12-29T15:01:43.168Z",
+        "bufferPostId": "6b33cb572a68e87cc65f2695",
+        "submittedAt": "2026-12-29T15:01:44.687Z",
+        "postedAt": "2026-12-29T15:01:44.687Z"
+      },
+      "bufferPostId": "6b33cb572a68e87cc65f2695",
+      "postedAt": "2026-12-29T15:01:44.687Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-29T12:01:13.072Z",
+    "lastSuccessfulScanAt": "2026-12-29T15:01:30.850Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42594,6 +42730,7 @@
       "3701290": "2026-10-30T15:01:09.322Z",
       "3703550": "2026-10-17T15:01:03.979Z",
       "3703890": "2026-10-14T15:30:36.000Z",
+      "3705840": "2026-12-29T15:01:30.850Z",
       "3753100": "2026-12-08T03:01:11.858Z",
       "3757940": "2026-11-23T18:01:14.768Z",
       "3775510": "2026-10-14T15:30:36.000Z",
@@ -43486,6 +43623,7 @@
       "5433020": "2026-11-06T09:01:10.595Z",
       "5433480": "2026-12-11T12:01:15.400Z",
       "5434000": "2026-11-13T18:01:06.687Z",
+      "5434580": "2026-12-29T15:01:30.850Z",
       "5434630": "2026-11-18T00:01:16.673Z",
       "5434650": "2026-11-13T18:01:06.687Z",
       "5435190": "2026-11-07T15:01:11.737Z",
@@ -43740,6 +43878,7 @@
       "5679260": "2026-12-28T12:01:20.393Z",
       "5679430": "2026-12-18T12:01:16.525Z",
       "5684440": "2026-12-29T06:01:34.025Z",
+      "5684990": "2026-12-29T15:01:30.850Z",
       "5686750": "2026-12-27T21:01:25.300Z",
       "5689270": "2026-12-20T12:01:12.042Z",
       "5692520": "2026-12-29T09:01:21.873Z",
@@ -43760,6 +43899,7 @@
       "5793540": "2026-12-28T06:01:21.783Z",
       "5797700": "2026-12-24T18:01:21.002Z",
       "5799360": "2026-12-29T03:01:19.923Z",
+      "5808580": "2026-12-29T15:01:30.850Z",
       "5816960": "2026-12-29T09:01:21.873Z"
     }
   }

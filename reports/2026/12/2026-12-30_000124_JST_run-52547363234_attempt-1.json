@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52547363234",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-29T15:01:24.214Z",
+    "finishedAt": "2026-12-29T15:01:44.721Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52547363234"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5808580",
+      "title": "Count Your Sheep",
+      "storeUrl": "https://store.steampowered.com/app/5808580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808580/d2f0a62a803690efb2e091a94ea3ea6d5464d957/header.jpg?t=1798556409",
+      "officialDescription": "With a history of trouble sleeping, you find yourself resorting to the only effective way to doze off, counting sheep... Try to fall asleep for the night by counting different types of sheep, making sure to manage your anxiety every once and a while. Just make sure to avoid HIM at all costs..."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3705840",
+      "title": "My Desktop Friend",
+      "storeUrl": "https://store.steampowered.com/app/3705840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3705840/532a71c1ff42b33c35c455bd7d1fced19703d2a6/header.jpg?t=1798551006",
+      "officialDescription": "いつもそばにいて、あなたの生産性にごほうびをくれ、便利な日常ツールで毎日のタスクを手伝ってくれる相棒。自由にカスタマイズでき、集めたくなるアイテムもいっぱい。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5434580",
+      "title": "Drop Blocks",
+      "storeUrl": "https://store.steampowered.com/app/5434580/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5434580/1fccf2db255467005c06a689635e2b0c966f82c1/header.jpg?t=1798471366",
+      "officialDescription": "落ちものブロックパズルと、しずくの戦士たちのバトルがひとつに！ピースを動かして横一列をそろえ、コインを獲得しましょう。戦士、タンク、ヒーラー、魔法使いの顔を購入し、盤面で同じ顔を3つ以上集めると仲間を召喚できます。仲間が自動で戦う間も、あなたはパズルに集中。炎・氷・雷の魔法や回復を活かしてお城を守り、敵のウェーブを乗り越えて全10ステージの勝利を目指しましょう。チュートリアル付きで、キーボードとマウスで遊べます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5684990",
+      "title": "hanaisaway",
+      "storeUrl": "https://store.steampowered.com/app/5684990/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684990/70977cc6fef05583f9f833ed4b17fa917921d1b4/header.jpg?t=1798453816",
+      "officialDescription": "A free visual novel about three friends in a small southern Asian city. inspired by Emily is away.make choices that shape friendship, romance, and the years that follow."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5808580:permanent_free:1",
+      "productId": "5808580",
+      "title": "Count Your Sheep",
+      "status": "sent",
+      "bufferPostId": "6b33cb52131484acae03bbcc"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3705840:permanent_free:1",
+      "productId": "3705840",
+      "title": "My Desktop Friend",
+      "status": "sent",
+      "bufferPostId": "6b33cb5483506ddaddc6e736"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5434580:permanent_free:1",
+      "productId": "5434580",
+      "title": "Drop Blocks",
+      "status": "sent",
+      "bufferPostId": "6b33cb5583506ddaddc6e749"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5684990:permanent_free:1",
+      "productId": "5684990",
+      "title": "hanaisaway",
+      "status": "sent",
+      "bufferPostId": "6b33cb572a68e87cc65f2695"
+    }
+  ],
+  "errors": []
+}
