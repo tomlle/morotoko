@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52486795875",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-29T09:01:14.227Z",
+    "finishedAt": "2026-12-29T09:01:32.798Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52486795875"
+  },
+  "detection": {
+    "searched": 109,
+    "candidates": 14,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 9,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5046380",
+      "title": "CubeOut",
+      "storeUrl": "https://store.steampowered.com/app/5046380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046380/5cc4b418f9767509c54080d5028f58094eca44ee/header.jpg?t=1798533600",
+      "officialDescription": "『CubeOut』で物理慣性を極めろ。200以上のソロ＆4人協力パズルで転がり、壁ジャンプし、仲間と磁力合体して裂け目を渡りスイッチを起動。最大32人の6対戦モードとSteam Workshop対応3Dレベルエディターを搭載。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5692520",
+      "title": "SK:Frenemy",
+      "storeUrl": "https://store.steampowered.com/app/5692520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5692520/62d95112428efe9502eff51fbe62ec0d474af40f/header.jpg?t=1798532752",
+      "officialDescription": "A 5-player online card party game. Play with friends: partners today, rivals tomorrow. Guess, prank, pay tribute, block it, and flip it all on the last trick. Every round, the teams are random: find your hidden partners, and watch out for enemies you can't see! Suspect someone? Throw a spoon!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5816960",
+      "title": "Quintward - 魔石の五目並べ",
+      "storeUrl": "https://store.steampowered.com/app/5816960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5816960/94d6c7b408900766dc8cf31e80c36d6e7b221602/header.jpg?t=1798531362",
+      "officialDescription": "魔法の石で一手を変える、基本プレイ無料の対戦五目並べ。6つの職業と9種類の特殊石を組み合わせ、たまったマナで盤面をひっくり返そう。COMの100レベルで腕を磨き、Android版のプレイヤーと同じオンライン対戦でランクの頂点を目指す。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5514550",
+      "title": "Before Lily: 莉莉出生之前",
+      "storeUrl": "https://store.steampowered.com/app/5514550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514550/0dd1adf3aef3a4cc51f9ef0445677e6e2ec3098e/header.jpg?t=1798448126",
+      "officialDescription": "A 2D text adventure game. Will the \"virtual pet\" you raise turn into a \"living girl\"? The game contains mild psychological horror elements such as weirdcore and generative horror. It can be completed within one hour, with 17 growth forms and 14 endings to collect."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5046380:permanent_free:1",
+      "productId": "5046380",
+      "title": "CubeOut",
+      "status": "sent",
+      "bufferPostId": "6b3376e77ea0379e222cf43b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5692520:permanent_free:1",
+      "productId": "5692520",
+      "title": "SK:Frenemy",
+      "status": "sent",
+      "bufferPostId": "6b3376e82e0f5d2fa06b1ab2"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5816960:permanent_free:1",
+      "productId": "5816960",
+      "title": "Quintward - 魔石の五目並べ",
+      "status": "sent",
+      "bufferPostId": "6b3376ea540cfa944394fcf7"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5514550:permanent_free:1",
+      "productId": "5514550",
+      "title": "Before Lily: 莉莉出生之前",
+      "status": "sent",
+      "bufferPostId": "6b3376eb7cf40506c88d2577"
+    }
+  ],
+  "errors": []
+}

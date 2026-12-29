@@ -4864,6 +4864,22 @@
     "steam:5684440:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5684440:permanent_free:1"
+    },
+    "steam:5046380:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5046380:permanent_free:1"
+    },
+    "steam:5692520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5692520:permanent_free:1"
+    },
+    "steam:5816960:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5816960:permanent_free:1"
+    },
+    "steam:5514550:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5514550:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37365,7 +37381,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-29T06:01:34.025Z",
+      "lastSeenAt": "2026-12-29T09:01:21.873Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42210,11 +42226,131 @@
       },
       "bufferPostId": "6b334cc12e0f5d2fa05a1cd5",
       "postedAt": "2026-12-29T06:01:38.812Z"
+    },
+    "steam:5046380:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5046380:permanent_free:1",
+      "store": "steam",
+      "productId": "5046380",
+      "generation": 1,
+      "title": "CubeOut",
+      "storeUrl": "https://store.steampowered.com/app/5046380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T09:01:21.873Z",
+      "lastSeenAt": "2026-12-29T09:01:21.873Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『CubeOut』で物理慣性を極めろ。200以上のソロ＆4人協力パズルで転がり、壁ジャンプし、仲間と磁力合体して裂け目を渡りスイッチを起動。最大32人の6対戦モードとSteam Workshop対応3Dレベルエディターを搭載。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T09:01:21.873Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『CubeOut』\n✨ いつでも無料でプレイ\n\n『CubeOut』で物理慣性を極めろ。200以上のソロ＆4人協力パズルで転がり、壁ジャンプし、仲間と磁力合体して裂け目を渡りスイッチを起動。最大32人の6対戦モードとSteam Workshop対応3Dレベルエディタ…\n\nhttps://store.steampowered.com/app/5046380/",
+        "attemptedAt": "2026-12-29T09:01:27.388Z",
+        "bufferPostId": "6b3376e77ea0379e222cf43b",
+        "submittedAt": "2026-12-29T09:01:28.626Z",
+        "postedAt": "2026-12-29T09:01:28.626Z"
+      },
+      "bufferPostId": "6b3376e77ea0379e222cf43b",
+      "postedAt": "2026-12-29T09:01:28.626Z"
+    },
+    "steam:5692520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5692520:permanent_free:1",
+      "store": "steam",
+      "productId": "5692520",
+      "generation": 1,
+      "title": "SK:Frenemy",
+      "storeUrl": "https://store.steampowered.com/app/5692520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T09:01:21.873Z",
+      "lastSeenAt": "2026-12-29T09:01:21.873Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A 5-player online card party game. Play with friends: partners today, rivals tomorrow. Guess, prank, pay tribute, block it, and flip it all on the last trick. Every round, the teams are random: find your hidden partners, and watch out for enemies you can't see! Suspect someone? Throw a spoon!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T09:01:21.873Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『SK:Frenemy』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5692520/",
+        "attemptedAt": "2026-12-29T09:01:28.644Z",
+        "bufferPostId": "6b3376e82e0f5d2fa06b1ab2",
+        "submittedAt": "2026-12-29T09:01:29.987Z",
+        "postedAt": "2026-12-29T09:01:29.987Z"
+      },
+      "bufferPostId": "6b3376e82e0f5d2fa06b1ab2",
+      "postedAt": "2026-12-29T09:01:29.987Z"
+    },
+    "steam:5816960:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5816960:permanent_free:1",
+      "store": "steam",
+      "productId": "5816960",
+      "generation": 1,
+      "title": "Quintward - 魔石の五目並べ",
+      "storeUrl": "https://store.steampowered.com/app/5816960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T09:01:21.873Z",
+      "lastSeenAt": "2026-12-29T09:01:21.873Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "魔法の石で一手を変える、基本プレイ無料の対戦五目並べ。6つの職業と9種類の特殊石を組み合わせ、たまったマナで盤面をひっくり返そう。COMの100レベルで腕を磨き、Android版のプレイヤーと同じオンライン対戦でランクの頂点を目指す。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T09:01:21.873Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Quintward - 魔石の五目並べ』\n✨ いつでも無料でプレイ\n\n魔法の石で一手を変える、基本プレイ無料の対戦五目並べ。6つの職業と9種類の特殊石を組み合わせ、たまったマナで盤面をひっくり返そう。COMの100レベルで腕を磨き、Android版のプ…\n\nhttps://store.steampowered.com/app/5816960/",
+        "attemptedAt": "2026-12-29T09:01:30.005Z",
+        "bufferPostId": "6b3376ea540cfa944394fcf7",
+        "submittedAt": "2026-12-29T09:01:31.383Z",
+        "postedAt": "2026-12-29T09:01:31.383Z"
+      },
+      "bufferPostId": "6b3376ea540cfa944394fcf7",
+      "postedAt": "2026-12-29T09:01:31.383Z"
+    },
+    "steam:5514550:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5514550:permanent_free:1",
+      "store": "steam",
+      "productId": "5514550",
+      "generation": 1,
+      "title": "Before Lily: 莉莉出生之前",
+      "storeUrl": "https://store.steampowered.com/app/5514550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T09:01:21.873Z",
+      "lastSeenAt": "2026-12-29T09:01:21.873Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A 2D text adventure game. Will the \"virtual pet\" you raise turn into a \"living girl\"? The game contains mild psychological horror elements such as weirdcore and generative horror. It can be completed within one hour, with 17 growth forms and 14 endings to collect.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T09:01:21.873Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Before Lily: 莉莉出生之前』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5514550/",
+        "attemptedAt": "2026-12-29T09:01:31.401Z",
+        "bufferPostId": "6b3376eb7cf40506c88d2577",
+        "submittedAt": "2026-12-29T09:01:32.753Z",
+        "postedAt": "2026-12-29T09:01:32.753Z"
+      },
+      "bufferPostId": "6b3376eb7cf40506c88d2577",
+      "postedAt": "2026-12-29T09:01:32.753Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-29T06:01:34.025Z",
+    "lastSuccessfulScanAt": "2026-12-29T09:01:21.873Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42783,6 +42919,7 @@
       "5043860": "2026-10-21T00:01:08.212Z",
       "5045040": "2026-11-26T03:01:07.768Z",
       "5045330": "2026-11-16T21:01:09.959Z",
+      "5046380": "2026-12-29T09:01:21.873Z",
       "5048390": "2026-11-16T06:01:09.607Z",
       "5049100": "2026-12-22T18:01:16.060Z",
       "5049260": "2026-11-10T12:01:08.585Z",
@@ -43351,6 +43488,7 @@
       "5513350": "2026-11-30T15:01:10.385Z",
       "5514130": "2026-11-26T18:01:03.997Z",
       "5514200": "2026-12-08T00:01:06.659Z",
+      "5514550": "2026-12-29T09:01:21.873Z",
       "5515070": "2026-11-24T12:01:05.527Z",
       "5515410": "2026-12-16T12:01:22.403Z",
       "5515850": "2026-11-16T18:01:09.149Z",
@@ -43500,6 +43638,7 @@
       "5684440": "2026-12-29T06:01:34.025Z",
       "5686750": "2026-12-27T21:01:25.300Z",
       "5689270": "2026-12-20T12:01:12.042Z",
+      "5692520": "2026-12-29T09:01:21.873Z",
       "5694330": "2026-12-15T06:01:19.492Z",
       "5694980": "2026-12-23T00:01:20.718Z",
       "5707270": "2026-12-28T12:01:20.393Z",
@@ -43515,7 +43654,8 @@
       "5793120": "2026-12-28T00:01:13.977Z",
       "5793540": "2026-12-28T06:01:21.783Z",
       "5797700": "2026-12-24T18:01:21.002Z",
-      "5799360": "2026-12-29T03:01:19.923Z"
+      "5799360": "2026-12-29T03:01:19.923Z",
+      "5816960": "2026-12-29T09:01:21.873Z"
     }
   }
 }
