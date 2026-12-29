@@ -4880,6 +4880,18 @@
     "steam:5514550:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5514550:permanent_free:1"
+    },
+    "steam:4179320:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4179320:permanent_free:1"
+    },
+    "steam:5657140:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5657140:permanent_free:1"
+    },
+    "steam:5709370:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5709370:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37381,7 +37393,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-29T09:01:21.873Z",
+      "lastSeenAt": "2026-12-29T12:01:13.072Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42346,11 +42358,101 @@
       },
       "bufferPostId": "6b3376eb7cf40506c88d2577",
       "postedAt": "2026-12-29T09:01:32.753Z"
+    },
+    "steam:4179320:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4179320:permanent_free:1",
+      "store": "steam",
+      "productId": "4179320",
+      "generation": 1,
+      "title": "Reflex Blitz",
+      "storeUrl": "https://store.steampowered.com/app/4179320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T12:01:13.072Z",
+      "lastSeenAt": "2026-12-29T12:01:13.072Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Welcome fellow Blitzers, to Reflex Blitz! Arguably the world's lamest Incremental clicker / idle game!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T12:01:13.072Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Reflex Blitz』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4179320/",
+        "attemptedAt": "2026-12-29T12:01:23.281Z",
+        "bufferPostId": "6b33a1157e0aa6b99b25d048",
+        "submittedAt": "2026-12-29T12:01:29.449Z",
+        "postedAt": "2026-12-29T12:01:29.449Z"
+      },
+      "bufferPostId": "6b33a1157e0aa6b99b25d048",
+      "postedAt": "2026-12-29T12:01:29.449Z"
+    },
+    "steam:5657140:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5657140:permanent_free:1",
+      "store": "steam",
+      "productId": "5657140",
+      "generation": 1,
+      "title": "Kidnap The Queen",
+      "storeUrl": "https://store.steampowered.com/app/5657140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T12:01:13.072Z",
+      "lastSeenAt": "2026-12-29T12:01:13.072Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A tongue-in-cheek arcade dodger: snatch the Queen from Buckingham Palace, then flee London, Europe and Earth itself while guards, police, the Army, Interpol and finally aliens fill the screen with bullets. Dodge, dash and sip tea to survive. Nobody has ever won.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T12:01:13.072Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Kidnap The Queen』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5657140/",
+        "attemptedAt": "2026-12-29T12:01:29.472Z",
+        "bufferPostId": "6b33a119915474806abea4ee",
+        "submittedAt": "2026-12-29T12:01:30.770Z",
+        "postedAt": "2026-12-29T12:01:30.770Z"
+      },
+      "bufferPostId": "6b33a119915474806abea4ee",
+      "postedAt": "2026-12-29T12:01:30.770Z"
+    },
+    "steam:5709370:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5709370:permanent_free:1",
+      "store": "steam",
+      "productId": "5709370",
+      "generation": 1,
+      "title": "Papa Katsu: Seven Treasures",
+      "storeUrl": "https://store.steampowered.com/app/5709370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-29T12:01:13.072Z",
+      "lastSeenAt": "2026-12-29T12:01:13.072Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "キツネの相棒と、絵本のような世界へ。足場を飛び移り、仕掛けを解き、斧や熊手、弓を使い分けながら、七つの聖なる宝を取り戻すひとり用のアクションゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-29T12:01:13.072Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Papa Katsu: Seven Treasures』\n✨ いつでも無料でプレイ\n\nキツネの相棒と、絵本のような世界へ。足場を飛び移り、仕掛けを解き、斧や熊手、弓を使い分けながら、七つの聖なる宝を取り戻すひとり用のアクションゲームです。\n\nhttps://store.steampowered.com/app/5709370/",
+        "attemptedAt": "2026-12-29T12:01:30.790Z",
+        "bufferPostId": "6b33a11a915474806abea6ad",
+        "submittedAt": "2026-12-29T12:01:32.133Z",
+        "postedAt": "2026-12-29T12:01:32.133Z"
+      },
+      "bufferPostId": "6b33a11a915474806abea6ad",
+      "postedAt": "2026-12-29T12:01:32.133Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-29T09:01:21.873Z",
+    "lastSuccessfulScanAt": "2026-12-29T12:01:13.072Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42554,6 +42656,7 @@
       "4150920": "2026-10-14T15:30:36.000Z",
       "4170240": "2026-10-30T21:01:07.872Z",
       "4171130": "2026-12-19T00:01:18.941Z",
+      "4179320": "2026-12-29T12:01:13.072Z",
       "4182680": "2026-11-13T03:01:05.989Z",
       "4183850": "2026-11-07T12:38:12.800Z",
       "4188150": "2026-11-24T18:01:08.103Z",
@@ -43623,6 +43726,7 @@
       "5656570": "2026-12-23T18:01:22.683Z",
       "5656730": "2026-12-19T09:01:09.443Z",
       "5656850": "2026-12-22T18:01:16.060Z",
+      "5657140": "2026-12-29T12:01:13.072Z",
       "5657910": "2026-12-26T18:01:14.321Z",
       "5659210": "2026-12-28T03:01:18.156Z",
       "5665530": "2026-12-24T00:01:12.360Z",
@@ -43642,6 +43746,7 @@
       "5694330": "2026-12-15T06:01:19.492Z",
       "5694980": "2026-12-23T00:01:20.718Z",
       "5707270": "2026-12-28T12:01:20.393Z",
+      "5709370": "2026-12-29T12:01:13.072Z",
       "5711870": "2026-12-16T18:01:23.096Z",
       "5712120": "2026-12-25T00:01:23.518Z",
       "5733110": "2026-12-26T18:01:14.321Z",

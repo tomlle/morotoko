@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52516037920",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-29T12:01:06.255Z",
+    "finishedAt": "2026-12-29T12:01:32.165Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52516037920"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4179320",
+      "title": "Reflex Blitz",
+      "storeUrl": "https://store.steampowered.com/app/4179320/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/62acd0b91562843a75fa697c1ad372d767a8afaa/header.jpg?t=1798545596",
+      "officialDescription": "Welcome fellow Blitzers, to Reflex Blitz! Arguably the world's lamest Incremental clicker / idle game!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5657140",
+      "title": "Kidnap The Queen",
+      "storeUrl": "https://store.steampowered.com/app/5657140/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657140/6a4de81aa5d480382184591a986285f2c64578e0/header.jpg?t=1798457607",
+      "officialDescription": "A tongue-in-cheek arcade dodger: snatch the Queen from Buckingham Palace, then flee London, Europe and Earth itself while guards, police, the Army, Interpol and finally aliens fill the screen with bullets. Dodge, dash and sip tea to survive. Nobody has ever won."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5709370",
+      "title": "Papa Katsu: Seven Treasures",
+      "storeUrl": "https://store.steampowered.com/app/5709370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5709370/62ad03be30c37c2a393aac4a65eb83d3ca06e5a9/header.jpg?t=1798446031",
+      "officialDescription": "キツネの相棒と、絵本のような世界へ。足場を飛び移り、仕掛けを解き、斧や熊手、弓を使い分けながら、七つの聖なる宝を取り戻すひとり用のアクションゲームです。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4179320:permanent_free:1",
+      "productId": "4179320",
+      "title": "Reflex Blitz",
+      "status": "sent",
+      "bufferPostId": "6b33a1157e0aa6b99b25d048"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5657140:permanent_free:1",
+      "productId": "5657140",
+      "title": "Kidnap The Queen",
+      "status": "sent",
+      "bufferPostId": "6b33a119915474806abea4ee"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5709370:permanent_free:1",
+      "productId": "5709370",
+      "title": "Papa Katsu: Seven Treasures",
+      "status": "sent",
+      "bufferPostId": "6b33a11a915474806abea6ad"
+    }
+  ],
+  "errors": []
+}
