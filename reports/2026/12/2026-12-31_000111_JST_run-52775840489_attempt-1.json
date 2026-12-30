@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52775840489",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-30T15:01:11.147Z",
+    "finishedAt": "2026-12-30T15:01:40.196Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52775840489"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 15,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5676500",
+      "title": "Crunky's Critter Collector",
+      "storeUrl": "https://store.steampowered.com/app/5676500/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676500/92a8d4fcd5229d81a7170be19dd01e7b95acbb24/header.jpg?t=1798639605",
+      "officialDescription": "A cozy idle/incremental farming game about raising snack-loving critters called \"crunkoids\". Fill their pen with tasty snacks, train them up in quick minigames, battle your way to the top, and pass on your farm to future generations."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4705100",
+      "title": "无名作",
+      "storeUrl": "https://store.steampowered.com/app/4705100/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705100/567b6b50573f2c97f90f42e2a4051d2169570fda/header.jpg?t=1798636953",
+      "officialDescription": "This comic-style visual novel combines light turn-based combat with multiple endings. Players uncover the full story through the perspectives of different protagonists."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5825110",
+      "title": "Morphlands",
+      "storeUrl": "https://store.steampowered.com/app/5825110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825110/ea082736245ad67d9384150431177c0ea952a46c/header.jpg?t=1798639346",
+      "officialDescription": "Tame 296 creatures in an endless pixel-art world you share with friends. Build a homestead, raise a team that morphs into new forms, challenge town Wardens and wake the Ancients. Choose your battles well: a fallen creature is gone for good."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5676500:permanent_free:1",
+      "productId": "5676500",
+      "title": "Crunky's Critter Collector",
+      "status": "sent",
+      "bufferPostId": "6b351cc62d966fc1e3a9f17d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4705100:permanent_free:1",
+      "productId": "4705100",
+      "title": "无名作",
+      "status": "sent",
+      "bufferPostId": "6b351ccc6fcef7f14c04af16"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5825110:permanent_free:1",
+      "productId": "5825110",
+      "title": "Morphlands",
+      "status": "sent",
+      "bufferPostId": "6b351cd2efeef029ca19bdf4"
+    }
+  ],
+  "errors": []
+}
