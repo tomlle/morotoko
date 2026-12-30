@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52641800496",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-30T00:01:11.781Z",
+    "finishedAt": "2026-12-30T00:01:27.193Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52641800496"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3011610",
+      "title": "Privateer Online",
+      "storeUrl": "https://store.steampowered.com/app/3011610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3011610/079584fbacf51df207ea4b43c7a729b1caafbb40/header.jpg?t=1798581380",
+      "officialDescription": "基本プレイ無料の宇宙MMO。艦船を装備し、2,000を超える星系が広がる共有宇宙で採掘、交易、戦闘。6つの勢力から選択。PCとスマートフォンで同じパイロット。開発者とはDiscordで話せます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5029270",
+      "title": "Anispo",
+      "storeUrl": "https://store.steampowered.com/app/5029270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029270/c6e97e914a893a2128c8ffb96ac0b73571650560/header.jpg?t=1798500635",
+      "officialDescription": "Anispo is a fast paced 2D real time strategy game set inside a digital warzone. Command streams of bytes of data, capture network nodes, reinforce your defenses, and outmaneuver computer controlled or online rivals across customizable cyber battlefields."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:3011610:permanent_free:1",
+      "productId": "3011610",
+      "title": "Privateer Online",
+      "status": "sent",
+      "bufferPostId": "6b3449d4929979eff78280d6"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5029270:permanent_free:1",
+      "productId": "5029270",
+      "title": "Anispo",
+      "status": "sent",
+      "bufferPostId": "6b3449d5131484acae3c8fb2"
+    }
+  ],
+  "errors": []
+}

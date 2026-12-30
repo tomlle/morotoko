@@ -4928,6 +4928,14 @@
     "steam:4945210:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4945210:permanent_free:1"
+    },
+    "steam:3011610:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3011610:permanent_free:1"
+    },
+    "steam:5029270:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5029270:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37429,7 +37437,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-29T21:01:24.178Z",
+      "lastSeenAt": "2026-12-30T00:01:19.035Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42754,11 +42762,71 @@
       },
       "bufferPostId": "6b341fa9929979eff770d611",
       "postedAt": "2026-12-29T21:01:31.080Z"
+    },
+    "steam:3011610:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3011610:permanent_free:1",
+      "store": "steam",
+      "productId": "3011610",
+      "generation": 1,
+      "title": "Privateer Online",
+      "storeUrl": "https://store.steampowered.com/app/3011610/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T00:01:19.035Z",
+      "lastSeenAt": "2026-12-30T00:01:19.035Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "基本プレイ無料の宇宙MMO。艦船を装備し、2,000を超える星系が広がる共有宇宙で採掘、交易、戦闘。6つの勢力から選択。PCとスマートフォンで同じパイロット。開発者とはDiscordで話せます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T00:01:19.035Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Privateer Online』\n✨ いつでも無料でプレイ\n\n基本プレイ無料の宇宙MMO。艦船を装備し、2,000を超える星系が広がる共有宇宙で採掘、交易、戦闘。6つの勢力から選択。PCとスマートフォンで同じパイロット。開発者とはDiscordで話せます。\n\nhttps://store.steampowered.com/app/3011610/",
+        "attemptedAt": "2026-12-30T00:01:23.843Z",
+        "bufferPostId": "6b3449d4929979eff78280d6",
+        "submittedAt": "2026-12-30T00:01:25.817Z",
+        "postedAt": "2026-12-30T00:01:25.817Z"
+      },
+      "bufferPostId": "6b3449d4929979eff78280d6",
+      "postedAt": "2026-12-30T00:01:25.817Z"
+    },
+    "steam:5029270:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5029270:permanent_free:1",
+      "store": "steam",
+      "productId": "5029270",
+      "generation": 1,
+      "title": "Anispo",
+      "storeUrl": "https://store.steampowered.com/app/5029270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T00:01:19.035Z",
+      "lastSeenAt": "2026-12-30T00:01:19.035Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Anispo is a fast paced 2D real time strategy game set inside a digital warzone. Command streams of bytes of data, capture network nodes, reinforce your defenses, and outmaneuver computer controlled or online rivals across customizable cyber battlefields.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T00:01:19.035Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Anispo』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5029270/",
+        "attemptedAt": "2026-12-30T00:01:25.829Z",
+        "bufferPostId": "6b3449d5131484acae3c8fb2",
+        "submittedAt": "2026-12-30T00:01:27.165Z",
+        "postedAt": "2026-12-30T00:01:27.165Z"
+      },
+      "bufferPostId": "6b3449d5131484acae3c8fb2",
+      "postedAt": "2026-12-30T00:01:27.165Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-29T21:01:24.178Z",
+    "lastSuccessfulScanAt": "2026-12-30T00:01:19.035Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -42840,6 +42908,7 @@
       "2974140": "2026-12-24T03:01:18.153Z",
       "2982680": "2026-10-27T00:01:18.126Z",
       "2986590": "2026-10-31T09:00:59.059Z",
+      "3011610": "2026-12-30T00:01:19.035Z",
       "3017040": "2026-11-01T21:01:00.687Z",
       "3026390": "2026-11-23T21:01:10.377Z",
       "3046540": "2026-11-17T18:01:08.800Z",
@@ -43311,6 +43380,7 @@
       "5023050": "2026-12-27T12:01:10.222Z",
       "5023780": "2026-10-14T15:30:36.000Z",
       "5027890": "2026-11-18T00:01:16.673Z",
+      "5029270": "2026-12-30T00:01:19.035Z",
       "5030690": "2026-12-21T18:01:20.577Z",
       "5031770": "2026-12-15T06:01:19.492Z",
       "5032040": "2026-11-21T06:01:07.566Z",
