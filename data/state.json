@@ -4936,6 +4936,22 @@
     "steam:5029270:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5029270:permanent_free:1"
+    },
+    "steam:5775490:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5775490:permanent_free:1"
+    },
+    "steam:4997430:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4997430:permanent_free:1"
+    },
+    "steam:5527700:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5527700:permanent_free:1"
+    },
+    "steam:5817250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5817250:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37437,7 +37453,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-30T03:01:19.078Z",
+      "lastSeenAt": "2026-12-30T06:01:29.605Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42822,11 +42838,131 @@
       },
       "bufferPostId": "6b3449d5131484acae3c8fb2",
       "postedAt": "2026-12-30T00:01:27.165Z"
+    },
+    "steam:5775490:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5775490:permanent_free:1",
+      "store": "steam",
+      "productId": "5775490",
+      "generation": 1,
+      "title": "Hoard Road",
+      "storeUrl": "https://store.steampowered.com/app/5775490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T06:01:29.605Z",
+      "lastSeenAt": "2026-12-30T06:01:29.605Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free idle adventure. Your hero runs an endless road on their own; you jump for coins, forge gear you can see on them and beat the guardian of each land. Prestige for Stars and chart new worlds: crystal mines, a magma rift, a sunken reef, another planet, a citadel in the clouds and the Void.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T06:01:29.605Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hoard Road』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5775490/",
+        "attemptedAt": "2026-12-30T06:01:35.073Z",
+        "bufferPostId": "6b349e3fea7c68aecbf98e22",
+        "submittedAt": "2026-12-30T06:01:36.449Z",
+        "postedAt": "2026-12-30T06:01:36.449Z"
+      },
+      "bufferPostId": "6b349e3fea7c68aecbf98e22",
+      "postedAt": "2026-12-30T06:01:36.449Z"
+    },
+    "steam:4997430:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4997430:permanent_free:1",
+      "store": "steam",
+      "productId": "4997430",
+      "generation": 1,
+      "title": "ローマ帝国の逆襲",
+      "storeUrl": "https://store.steampowered.com/app/4997430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T06:01:29.605Z",
+      "lastSeenAt": "2026-12-30T06:01:29.605Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "若き将軍ユリアヌスとなり、ローマ軍を率いてガリアに侵入した蛮族を撃破せよ！部隊の移動・陣形配置・補充を駆使して戦う本格リアルタイムストラテジー（RTS）。戦果に応じて獲得できる金・食料・捕虜の雇用で軍団を強化し、帝国の威信を取り戻せ！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T06:01:29.605Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ローマ帝国の逆襲』\n✨ いつでも無料でプレイ\n\n若き将軍ユリアヌスとなり、ローマ軍を率いてガリアに侵入した蛮族を撃破せよ！部隊の移動・陣形配置・補充を駆使して戦う本格リアルタイムストラテジー（RTS）。戦果に応じて獲得できる金・…\n\nhttps://store.steampowered.com/app/4997430/",
+        "attemptedAt": "2026-12-30T06:01:36.471Z",
+        "bufferPostId": "6b349e4057756705bf9e7be5",
+        "submittedAt": "2026-12-30T06:01:37.700Z",
+        "postedAt": "2026-12-30T06:01:37.700Z"
+      },
+      "bufferPostId": "6b349e4057756705bf9e7be5",
+      "postedAt": "2026-12-30T06:01:37.700Z"
+    },
+    "steam:5527700:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5527700:permanent_free:1",
+      "store": "steam",
+      "productId": "5527700",
+      "generation": 1,
+      "title": "DFC : Desktop Football Club",
+      "storeUrl": "https://store.steampowered.com/app/5527700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T06:01:29.605Z",
+      "lastSeenAt": "2026-12-30T06:01:29.605Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Windowsのタスクバーの上にある、小さなサッカークラブ。選手を集めてチームを組み、戦術を決めたら、PCを使いながら自動で進む11対11の試合を見守りましょう。リーグ戦を重ねてクラブを育てる、放置系サッカークラブ経営ゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T06:01:29.605Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『DFC : Desktop Football Club』\n✨ いつでも無料でプレイ\n\nWindowsのタスクバーの上にある、小さなサッカークラブ。選手を集めてチームを組み、戦術を決めたら、PCを使いながら自動で進む11対11の試合を見守りましょう。リーグ戦を重ねてク…\n\nhttps://store.steampowered.com/app/5527700/",
+        "attemptedAt": "2026-12-30T06:01:37.714Z",
+        "bufferPostId": "6b349e41ee76f8b08e53a434",
+        "submittedAt": "2026-12-30T06:01:38.933Z",
+        "postedAt": "2026-12-30T06:01:38.933Z"
+      },
+      "bufferPostId": "6b349e41ee76f8b08e53a434",
+      "postedAt": "2026-12-30T06:01:38.933Z"
+    },
+    "steam:5817250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5817250:permanent_free:1",
+      "store": "steam",
+      "productId": "5817250",
+      "generation": 1,
+      "title": "Aidacra",
+      "storeUrl": "https://store.steampowered.com/app/5817250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T06:01:29.605Z",
+      "lastSeenAt": "2026-12-30T06:01:29.605Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A hand-crafted trading card game of three nations. Pick your starter nation, battle AI rivals along their Journeys, win new cards, and unlock the other two nations as you beat them. Free to play — every card is earned by playing.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T06:01:29.605Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Aidacra』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5817250/",
+        "attemptedAt": "2026-12-30T06:01:38.946Z",
+        "bufferPostId": "6b349e43816c717eb77e1684",
+        "submittedAt": "2026-12-30T06:01:40.271Z",
+        "postedAt": "2026-12-30T06:01:40.271Z"
+      },
+      "bufferPostId": "6b349e43816c717eb77e1684",
+      "postedAt": "2026-12-30T06:01:40.271Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-30T03:01:19.078Z",
+    "lastSuccessfulScanAt": "2026-12-30T06:01:29.605Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -43350,6 +43486,7 @@
       "4993710": "2026-10-30T21:01:07.872Z",
       "4994410": "2026-10-14T15:30:36.000Z",
       "4997370": "2026-10-28T09:01:06.160Z",
+      "4997430": "2026-12-30T06:01:29.605Z",
       "4997960": "2026-10-23T21:00:59.012Z",
       "5000500": "2026-11-27T09:01:05.408Z",
       "5002430": "2026-11-03T18:01:16.982Z",
@@ -43989,6 +44126,7 @@
       "5522410": "2026-12-18T15:01:14.251Z",
       "5522720": "2026-12-10T15:01:18.086Z",
       "5524760": "2026-12-11T12:01:15.400Z",
+      "5527700": "2026-12-30T06:01:29.605Z",
       "5527850": "2026-12-10T12:01:23.190Z",
       "5529340": "2026-12-01T15:01:23.486Z",
       "5530970": "2026-11-20T15:01:27.184Z",
@@ -44138,6 +44276,7 @@
       "5771150": "2026-12-24T12:01:13.359Z",
       "5773890": "2026-12-29T18:01:27.530Z",
       "5774740": "2026-12-25T15:01:20.495Z",
+      "5775490": "2026-12-30T06:01:29.605Z",
       "5777150": "2026-12-27T09:01:15.157Z",
       "5782850": "2026-12-27T18:01:21.104Z",
       "5793120": "2026-12-28T00:01:13.977Z",
@@ -44145,7 +44284,8 @@
       "5797700": "2026-12-24T18:01:21.002Z",
       "5799360": "2026-12-29T03:01:19.923Z",
       "5808580": "2026-12-29T15:01:30.850Z",
-      "5816960": "2026-12-29T09:01:21.873Z"
+      "5816960": "2026-12-29T09:01:21.873Z",
+      "5817250": "2026-12-30T06:01:29.605Z"
     }
   }
 }

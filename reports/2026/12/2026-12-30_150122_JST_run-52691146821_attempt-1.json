@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52691146821",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-30T06:01:22.887Z",
+    "finishedAt": "2026-12-30T06:01:40.307Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52691146821"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5775490",
+      "title": "Hoard Road",
+      "storeUrl": "https://store.steampowered.com/app/5775490/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5775490/2902ae803b71e5070aa4c18e73c5ffbcb7eff277/header.jpg?t=1798607688",
+      "officialDescription": "A free idle adventure. Your hero runs an endless road on their own; you jump for coins, forge gear you can see on them and beat the guardian of each land. Prestige for Stars and chart new worlds: crystal mines, a magma rift, a sunken reef, another planet, a citadel in the clouds and the Void."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4997430",
+      "title": "ローマ帝国の逆襲",
+      "storeUrl": "https://store.steampowered.com/app/4997430/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4997430/69e5ff49358770a238b397172843ce9764b597a9/header.jpg?t=1798607360",
+      "officialDescription": "若き将軍ユリアヌスとなり、ローマ軍を率いてガリアに侵入した蛮族を撃破せよ！部隊の移動・陣形配置・補充を駆使して戦う本格リアルタイムストラテジー（RTS）。戦果に応じて獲得できる金・食料・捕虜の雇用で軍団を強化し、帝国の威信を取り戻せ！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5527700",
+      "title": "DFC : Desktop Football Club",
+      "storeUrl": "https://store.steampowered.com/app/5527700/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527700/04279235fdd0c755beea0fcb054280bb28669d85/header.jpg?t=1798606848",
+      "officialDescription": "Windowsのタスクバーの上にある、小さなサッカークラブ。選手を集めてチームを組み、戦術を決めたら、PCを使いながら自動で進む11対11の試合を見守りましょう。リーグ戦を重ねてクラブを育てる、放置系サッカークラブ経営ゲームです。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5817250",
+      "title": "Aidacra",
+      "storeUrl": "https://store.steampowered.com/app/5817250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5817250/e2cf4be4a6c96827bfdc935b11392435ef631287/header.jpg?t=1798602530",
+      "officialDescription": "A hand-crafted trading card game of three nations. Pick your starter nation, battle AI rivals along their Journeys, win new cards, and unlock the other two nations as you beat them. Free to play — every card is earned by playing."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5775490:permanent_free:1",
+      "productId": "5775490",
+      "title": "Hoard Road",
+      "status": "sent",
+      "bufferPostId": "6b349e3fea7c68aecbf98e22"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4997430:permanent_free:1",
+      "productId": "4997430",
+      "title": "ローマ帝国の逆襲",
+      "status": "sent",
+      "bufferPostId": "6b349e4057756705bf9e7be5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5527700:permanent_free:1",
+      "productId": "5527700",
+      "title": "DFC : Desktop Football Club",
+      "status": "sent",
+      "bufferPostId": "6b349e41ee76f8b08e53a434"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5817250:permanent_free:1",
+      "productId": "5817250",
+      "title": "Aidacra",
+      "status": "sent",
+      "bufferPostId": "6b349e43816c717eb77e1684"
+    }
+  ],
+  "errors": []
+}
