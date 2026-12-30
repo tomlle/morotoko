@@ -4952,6 +4952,14 @@
     "steam:5817250:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5817250:permanent_free:1"
+    },
+    "steam:4126730:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4126730:permanent_free:1"
+    },
+    "steam:4766400:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4766400:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37453,7 +37461,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-30T06:01:29.605Z",
+      "lastSeenAt": "2026-12-30T09:01:23.769Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -42958,11 +42966,71 @@
       },
       "bufferPostId": "6b349e43816c717eb77e1684",
       "postedAt": "2026-12-30T06:01:40.271Z"
+    },
+    "steam:4126730:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4126730:permanent_free:1",
+      "store": "steam",
+      "productId": "4126730",
+      "generation": 1,
+      "title": "Talescape: Write. Branch. Play.",
+      "storeUrl": "https://store.steampowered.com/app/4126730/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T09:01:23.769Z",
+      "lastSeenAt": "2026-12-30T09:01:23.769Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "雰囲気と選択が紡ぐ、丁寧に作られたインタラクティブな物語を楽しんだり、プログラミング不要で自分だけの分岐する物語を創作したりできます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T09:01:23.769Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Talescape: Write. Branch. Play.』\n✨ いつでも無料でプレイ\n\n雰囲気と選択が紡ぐ、丁寧に作られたインタラクティブな物語を楽しんだり、プログラミング不要で自分だけの分岐する物語を創作したりできます。\n\nhttps://store.steampowered.com/app/4126730/",
+        "attemptedAt": "2026-12-30T09:01:29.237Z",
+        "bufferPostId": "6b34c869f825697b22ae2bb3",
+        "submittedAt": "2026-12-30T09:01:30.806Z",
+        "postedAt": "2026-12-30T09:01:30.806Z"
+      },
+      "bufferPostId": "6b34c869f825697b22ae2bb3",
+      "postedAt": "2026-12-30T09:01:30.806Z"
+    },
+    "steam:4766400:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4766400:permanent_free:1",
+      "store": "steam",
+      "productId": "4766400",
+      "generation": 1,
+      "title": "Fairyland Online",
+      "storeUrl": "https://store.steampowered.com/app/4766400/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T09:01:23.769Z",
+      "lastSeenAt": "2026-12-30T09:01:23.769Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Set in a beloved Fairyland universe, this charming MMORPG brings together iconic Fairyland characters, quests, and pets from around the world into a warm, whimsical fantasy adventure. The Global Edition is inviting players worldwide to join the adventure together!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T09:01:23.769Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Fairyland Online』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4766400/",
+        "attemptedAt": "2026-12-30T09:01:30.823Z",
+        "bufferPostId": "6b34c86aea7c68aecb0a3fea",
+        "submittedAt": "2026-12-30T09:01:32.169Z",
+        "postedAt": "2026-12-30T09:01:32.169Z"
+      },
+      "bufferPostId": "6b34c86aea7c68aecb0a3fea",
+      "postedAt": "2026-12-30T09:01:32.169Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-30T06:01:29.605Z",
+    "lastSuccessfulScanAt": "2026-12-30T09:01:23.769Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -43158,6 +43226,7 @@
       "4112730": "2026-10-14T15:30:36.000Z",
       "4122580": "2026-12-10T18:01:17.270Z",
       "4126400": "2026-11-13T18:01:06.687Z",
+      "4126730": "2026-12-30T09:01:23.769Z",
       "4127390": "2026-10-30T18:01:08.710Z",
       "4129970": "2026-12-04T18:01:12.815Z",
       "4134620": "2026-11-30T18:01:12.690Z",
@@ -43337,6 +43406,7 @@
       "4757880": "2026-11-15T15:01:07.240Z",
       "4762500": "2026-12-09T12:01:14.244Z",
       "4763980": "2026-11-12T18:01:08.650Z",
+      "4766400": "2026-12-30T09:01:23.769Z",
       "4766670": "2026-11-06T09:01:10.595Z",
       "4769100": "2026-12-03T06:01:12.067Z",
       "4769150": "2026-10-19T18:01:19.647Z",
