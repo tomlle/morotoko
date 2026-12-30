@@ -4960,6 +4960,14 @@
     "steam:4766400:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4766400:permanent_free:1"
+    },
+    "steam:5676370:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5676370:permanent_free:1"
+    },
+    "steam:5769110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5769110:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37461,7 +37469,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-30T09:01:23.769Z",
+      "lastSeenAt": "2026-12-30T12:01:15.470Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43026,11 +43034,71 @@
       },
       "bufferPostId": "6b34c86aea7c68aecb0a3fea",
       "postedAt": "2026-12-30T09:01:32.169Z"
+    },
+    "steam:5676370:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5676370:permanent_free:1",
+      "store": "steam",
+      "productId": "5676370",
+      "generation": 1,
+      "title": "A WOOL WAR",
+      "storeUrl": "https://store.steampowered.com/app/5676370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T12:01:15.470Z",
+      "lastSeenAt": "2026-12-30T12:01:15.470Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Turn-based sheep warfare with a very black sense of humour. One herd shoots while the other builds. 50 absurd weapons, destructible terrain, gas, fire, floods and fallout on five battlefields. Comic gore, adults only.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T12:01:15.470Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『A WOOL WAR』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5676370/",
+        "attemptedAt": "2026-12-30T12:01:21.852Z",
+        "bufferPostId": "6b34f292897ea2906678e626",
+        "submittedAt": "2026-12-30T12:01:23.388Z",
+        "postedAt": "2026-12-30T12:01:23.388Z"
+      },
+      "bufferPostId": "6b34f292897ea2906678e626",
+      "postedAt": "2026-12-30T12:01:23.388Z"
+    },
+    "steam:5769110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5769110:permanent_free:1",
+      "store": "steam",
+      "productId": "5769110",
+      "generation": 1,
+      "title": "AEROSIM",
+      "storeUrl": "https://store.steampowered.com/app/5769110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-30T12:01:15.470Z",
+      "lastSeenAt": "2026-12-30T12:01:15.470Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A flight and combat simulator with realistic physics, set in scenery built from real aerial photography. Fly a trainer, a propeller fighter, a jet fighter or a firefighting floatplane. Learn to land, fight wildfires and hunt pirate ships. Plays offline, no purchases.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-30T12:01:15.470Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『AEROSIM』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5769110/",
+        "attemptedAt": "2026-12-30T12:01:23.402Z",
+        "bufferPostId": "6b34f2946fcef7f14cf0946f",
+        "submittedAt": "2026-12-30T12:01:25.706Z",
+        "postedAt": "2026-12-30T12:01:25.706Z"
+      },
+      "bufferPostId": "6b34f2946fcef7f14cf0946f",
+      "postedAt": "2026-12-30T12:01:25.706Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-30T09:01:23.769Z",
+    "lastSuccessfulScanAt": "2026-12-30T12:01:15.470Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44324,6 +44392,7 @@
       "5672880": "2026-12-23T09:01:11.091Z",
       "5673080": "2026-12-25T09:01:22.398Z",
       "5676100": "2026-12-20T12:01:12.042Z",
+      "5676370": "2026-12-30T12:01:15.470Z",
       "5676670": "2026-12-18T21:01:20.487Z",
       "5677020": "2026-12-27T12:01:10.222Z",
       "5677060": "2026-12-22T03:01:18.817Z",
@@ -44343,6 +44412,7 @@
       "5733110": "2026-12-26T18:01:14.321Z",
       "5740470": "2026-12-24T12:01:13.359Z",
       "5763410": "2026-12-26T09:01:29.661Z",
+      "5769110": "2026-12-30T12:01:15.470Z",
       "5771150": "2026-12-24T12:01:13.359Z",
       "5773890": "2026-12-29T18:01:27.530Z",
       "5774740": "2026-12-25T15:01:20.495Z",
