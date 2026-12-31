@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53037569739",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T21:01:00.504Z",
+    "finishedAt": "2026-12-31T21:01:21.328Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53037569739"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5410880",
+      "title": "Void Frontier",
+      "storeUrl": "https://store.steampowered.com/app/5410880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5410880/8f36f4dc494c62fb3a13a39c17d8309c6d217bad/header.jpg?t=1798746376",
+      "officialDescription": "Void Frontier is a space MMO featuring tactical combat, mining, trading, and exploration. Customize your ship, train your skills, and discover wormholes. Face pirates and rival pilots, or venture into space alongside your clan."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5111470",
+      "title": "Dubbed",
+      "storeUrl": "https://store.steampowered.com/app/5111470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111470/4c8f24b300511de6dae97052d2db503465d83789/header.jpg?t=1798744134",
+      "officialDescription": "Pick a scene. Hand out the parts. Perform it together over your own microphones and get the clip back with your voices on it. Every line records separately, so you can retake the one that didn't land. Then watch the finished dub with the whole room."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4565840",
+      "title": "Bet On It",
+      "storeUrl": "https://store.steampowered.com/app/4565840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4565840/4e54130ba3909ceeef9dfcf1053017d50f937232/header.jpg?t=1798749499",
+      "officialDescription": "Step up to the table for a high-stakes game of intense survival where every pull of the trigger could be your last. Wager your life for chips against friends or AI, and unlock rare loot. Will you walk away wealthy, or lose it all?"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4313160",
+      "title": "Castle of the Winds",
+      "storeUrl": "https://store.steampowered.com/app/4313160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4313160/26fc4c717516839c0fa75f0f95c12b2f3063005e/header.jpg?t=1798654853",
+      "officialDescription": "Castle of the Winds is a classic early Windows roguelike. Set in a world inspired by Norse mythology, players explore procedurally generated dungeons beneath a quiet village, battling monsters, discovering magical items, and unraveling the mystery of an ancient evil."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5410880:permanent_free:1",
+      "productId": "5410880",
+      "title": "Void Frontier",
+      "status": "sent",
+      "bufferPostId": "6b36c29a7dc5efb273e0f860"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5111470:permanent_free:1",
+      "productId": "5111470",
+      "title": "Dubbed",
+      "status": "sent",
+      "bufferPostId": "6b36c29ce2ea5b483680e37b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4565840:permanent_free:1",
+      "productId": "4565840",
+      "title": "Bet On It",
+      "status": "sent",
+      "bufferPostId": "6b36c29ee2ea5b483680e394"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4313160:permanent_free:1",
+      "productId": "4313160",
+      "title": "Castle of the Winds",
+      "status": "sent",
+      "bufferPostId": "6b36c2a057624d7ef76624ac"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 3
+    }
+  ]
+}

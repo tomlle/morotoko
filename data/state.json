@@ -5072,6 +5072,22 @@
     "steam:5326260:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5326260:permanent_free:1"
+    },
+    "steam:5410880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5410880:permanent_free:1"
+    },
+    "steam:5111470:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5111470:permanent_free:1"
+    },
+    "steam:4565840:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4565840:permanent_free:1"
+    },
+    "steam:4313160:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4313160:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37573,7 +37589,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-31T18:01:22.418Z",
+      "lastSeenAt": "2026-12-31T21:01:07.833Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43845,7 +43861,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 2,
+      "postAttempts": 3,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -43975,11 +43991,131 @@
       },
       "bufferPostId": "6b36988a57624d7ef7521f99",
       "postedAt": "2026-12-31T18:01:50.057Z"
+    },
+    "steam:5410880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5410880:permanent_free:1",
+      "store": "steam",
+      "productId": "5410880",
+      "generation": 1,
+      "title": "Void Frontier",
+      "storeUrl": "https://store.steampowered.com/app/5410880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T21:01:07.833Z",
+      "lastSeenAt": "2026-12-31T21:01:07.833Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Void Frontier is a space MMO featuring tactical combat, mining, trading, and exploration. Customize your ship, train your skills, and discover wormholes. Face pirates and rival pilots, or venture into space alongside your clan.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T21:01:07.833Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Void Frontier』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5410880/",
+        "attemptedAt": "2026-12-31T21:01:14.241Z",
+        "bufferPostId": "6b36c29a7dc5efb273e0f860",
+        "submittedAt": "2026-12-31T21:01:15.767Z",
+        "postedAt": "2026-12-31T21:01:15.767Z"
+      },
+      "bufferPostId": "6b36c29a7dc5efb273e0f860",
+      "postedAt": "2026-12-31T21:01:15.767Z"
+    },
+    "steam:5111470:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5111470:permanent_free:1",
+      "store": "steam",
+      "productId": "5111470",
+      "generation": 1,
+      "title": "Dubbed",
+      "storeUrl": "https://store.steampowered.com/app/5111470/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T21:01:07.833Z",
+      "lastSeenAt": "2026-12-31T21:01:07.833Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Pick a scene. Hand out the parts. Perform it together over your own microphones and get the clip back with your voices on it. Every line records separately, so you can retake the one that didn't land. Then watch the finished dub with the whole room.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T21:01:07.833Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dubbed』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5111470/",
+        "attemptedAt": "2026-12-31T21:01:15.778Z",
+        "bufferPostId": "6b36c29ce2ea5b483680e37b",
+        "submittedAt": "2026-12-31T21:01:18.023Z",
+        "postedAt": "2026-12-31T21:01:18.023Z"
+      },
+      "bufferPostId": "6b36c29ce2ea5b483680e37b",
+      "postedAt": "2026-12-31T21:01:18.023Z"
+    },
+    "steam:4565840:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4565840:permanent_free:1",
+      "store": "steam",
+      "productId": "4565840",
+      "generation": 1,
+      "title": "Bet On It",
+      "storeUrl": "https://store.steampowered.com/app/4565840/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T21:01:07.833Z",
+      "lastSeenAt": "2026-12-31T21:01:07.833Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Step up to the table for a high-stakes game of intense survival where every pull of the trigger could be your last. Wager your life for chips against friends or AI, and unlock rare loot. Will you walk away wealthy, or lose it all?",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T21:01:07.833Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Bet On It』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4565840/",
+        "attemptedAt": "2026-12-31T21:01:18.136Z",
+        "bufferPostId": "6b36c29ee2ea5b483680e394",
+        "submittedAt": "2026-12-31T21:01:19.732Z",
+        "postedAt": "2026-12-31T21:01:19.732Z"
+      },
+      "bufferPostId": "6b36c29ee2ea5b483680e394",
+      "postedAt": "2026-12-31T21:01:19.732Z"
+    },
+    "steam:4313160:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4313160:permanent_free:1",
+      "store": "steam",
+      "productId": "4313160",
+      "generation": 1,
+      "title": "Castle of the Winds",
+      "storeUrl": "https://store.steampowered.com/app/4313160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T21:01:07.833Z",
+      "lastSeenAt": "2026-12-31T21:01:07.833Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Castle of the Winds is a classic early Windows roguelike. Set in a world inspired by Norse mythology, players explore procedurally generated dungeons beneath a quiet village, battling monsters, discovering magical items, and unraveling the mystery of an ancient evil.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T21:01:07.833Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Castle of the Winds』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4313160/",
+        "attemptedAt": "2026-12-31T21:01:19.743Z",
+        "bufferPostId": "6b36c2a057624d7ef76624ac",
+        "submittedAt": "2026-12-31T21:01:21.300Z",
+        "postedAt": "2026-12-31T21:01:21.300Z"
+      },
+      "bufferPostId": "6b36c2a057624d7ef76624ac",
+      "postedAt": "2026-12-31T21:01:21.300Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-31T18:01:22.418Z",
+    "lastSuccessfulScanAt": "2026-12-31T21:01:07.833Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44218,6 +44354,7 @@
       "4303170": "2026-12-18T09:01:09.599Z",
       "4303800": "2026-12-14T21:01:22.143Z",
       "4304470": "2026-12-29T18:01:27.530Z",
+      "4313160": "2026-12-31T21:01:07.833Z",
       "4327800": "2026-12-01T09:01:16.360Z",
       "4338800": "2026-11-06T06:01:16.414Z",
       "4347270": "2026-10-14T15:30:36.000Z",
@@ -44294,6 +44431,7 @@
       "4550980": "2026-11-02T15:01:13.453Z",
       "4556050": "2026-11-06T06:01:16.414Z",
       "4561260": "2026-10-17T00:01:02.592Z",
+      "4565840": "2026-12-31T21:01:07.833Z",
       "4567680": "2026-10-14T15:30:36.000Z",
       "4570290": "2026-12-05T06:01:06.409Z",
       "4574330": "2026-10-30T15:01:09.322Z",
@@ -44627,6 +44765,7 @@
       "5108310": "2026-10-18T12:00:59.249Z",
       "5109640": "2026-10-16T00:01:03.084Z",
       "5111020": "2026-11-22T03:01:13.730Z",
+      "5111470": "2026-12-31T21:01:07.833Z",
       "5111880": "2026-11-06T06:01:16.414Z",
       "5112180": "2026-10-27T06:01:12.023Z",
       "5114130": "2026-10-17T12:01:03.272Z",
@@ -45005,6 +45144,7 @@
       "5408030": "2026-11-15T06:01:04.768Z",
       "5408400": "2026-12-05T18:01:10.065Z",
       "5409660": "2026-11-06T06:01:16.414Z",
+      "5410880": "2026-12-31T21:01:07.833Z",
       "5411640": "2026-10-29T15:01:15.623Z",
       "5411880": "2026-12-14T21:01:22.143Z",
       "5412000": "2026-11-13T03:01:05.989Z",
