@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53013092018",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T18:01:14.141Z",
+    "finishedAt": "2026-12-31T18:01:50.093Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53013092018"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 16,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2668600",
+      "title": "Escape from the Collector",
+      "storeUrl": "https://store.steampowered.com/app/2668600/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668600/370ed8a2ce1f45fa06472430578fae47dd37a57b/header.jpg?t=1798738259",
+      "officialDescription": "Find your way out of an old house full of mechanisms and riddles. Examine every room, gather clues, and discover what happened within its walls in this first-person puzzle adventure inspired by escape rooms."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5594910",
+      "title": "Kittysaurus",
+      "storeUrl": "https://store.steampowered.com/app/5594910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594910/8e782d214d330b85f53056bea2e439e7b866a325/header.jpg?t=1798732744",
+      "officialDescription": "Explore a forest maze, solve puzzles, and photograph the elusive Kittysaurus in this free first-person adventure based on the children’s book series. Get your picture—and escape alive before dark."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5843300",
+      "title": "Spellbuddies",
+      "storeUrl": "https://store.steampowered.com/app/5843300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843300/80b4e36f449646d65ce3baeac497d255a6d38d49/header.jpg?t=1798729853",
+      "officialDescription": "卵から相棒をかえし、自動で発動する呪文をデッキに組んで、敵の大群をかわそう。1～4人で遊べるファンタジーサバイバル。相棒に宝箱の運び方を教えたら、部隊を集めて8分後に現れるボスに備えよう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5326260",
+      "title": "FluxShot",
+      "storeUrl": "https://store.steampowered.com/app/5326260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326260/3903c8501401d05494ae1476122b21f0b3d6265e/header.jpg?t=1798647444",
+      "officialDescription": "The fast-paced free multiplayer FPS where abilities are your lives. Choose three, arrange their order, and switch to the next every time you die. Lose them all, and you’re out."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2668600:permanent_free:1",
+      "productId": "2668600",
+      "title": "Escape from the Collector",
+      "status": "sent",
+      "bufferPostId": "6b36987a5ba8f61323979932"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5594910:permanent_free:1",
+      "productId": "5594910",
+      "title": "Kittysaurus",
+      "status": "sent",
+      "bufferPostId": "6b36987ce2ea5b48366d2266"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5843300:permanent_free:1",
+      "productId": "5843300",
+      "title": "Spellbuddies",
+      "status": "sent",
+      "bufferPostId": "6b36988257624d7ef7521be1"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5326260:permanent_free:1",
+      "productId": "5326260",
+      "title": "FluxShot",
+      "status": "sent",
+      "bufferPostId": "6b36988a57624d7ef7521f99"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 2
+    }
+  ]
+}

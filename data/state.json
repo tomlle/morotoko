@@ -5056,6 +5056,22 @@
     "steam:5798270:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5798270:permanent_free:1"
+    },
+    "steam:2668600:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2668600:permanent_free:1"
+    },
+    "steam:5594910:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5594910:permanent_free:1"
+    },
+    "steam:5843300:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5843300:permanent_free:1"
+    },
+    "steam:5326260:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5326260:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37557,7 +37573,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-31T15:01:32.426Z",
+      "lastSeenAt": "2026-12-31T18:01:22.418Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43829,21 +43845,141 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 1,
+      "postAttempts": 2,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
         "firstSeenAt": "2026-12-31T15:01:32.426Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Ashenreign』\n✨ いつでも無料でプレイ\n\nAshenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアル…\n\nhttps://store.steampowered.com/app/5798270/",
         "attemptedAt": "2026-12-31T15:01:58.474Z",
-        "lastError": "Buffer rejected the post: Failed to create post"
+        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
       },
-      "lastPostError": "Buffer rejected the post: Failed to create post"
+      "lastPostError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    "steam:2668600:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2668600:permanent_free:1",
+      "store": "steam",
+      "productId": "2668600",
+      "generation": 1,
+      "title": "Escape from the Collector",
+      "storeUrl": "https://store.steampowered.com/app/2668600/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T18:01:22.418Z",
+      "lastSeenAt": "2026-12-31T18:01:22.418Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Find your way out of an old house full of mechanisms and riddles. Examine every room, gather clues, and discover what happened within its walls in this first-person puzzle adventure inspired by escape rooms.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T18:01:22.418Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Escape from the Collector』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2668600/",
+        "attemptedAt": "2026-12-31T18:01:30.091Z",
+        "bufferPostId": "6b36987a5ba8f61323979932",
+        "submittedAt": "2026-12-31T18:01:31.597Z",
+        "postedAt": "2026-12-31T18:01:31.597Z"
+      },
+      "bufferPostId": "6b36987a5ba8f61323979932",
+      "postedAt": "2026-12-31T18:01:31.597Z"
+    },
+    "steam:5594910:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5594910:permanent_free:1",
+      "store": "steam",
+      "productId": "5594910",
+      "generation": 1,
+      "title": "Kittysaurus",
+      "storeUrl": "https://store.steampowered.com/app/5594910/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T18:01:22.418Z",
+      "lastSeenAt": "2026-12-31T18:01:22.418Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Explore a forest maze, solve puzzles, and photograph the elusive Kittysaurus in this free first-person adventure based on the children’s book series. Get your picture—and escape alive before dark.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T18:01:22.418Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Kittysaurus』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5594910/",
+        "attemptedAt": "2026-12-31T18:01:31.610Z",
+        "bufferPostId": "6b36987ce2ea5b48366d2266",
+        "submittedAt": "2026-12-31T18:01:34.357Z",
+        "postedAt": "2026-12-31T18:01:34.357Z"
+      },
+      "bufferPostId": "6b36987ce2ea5b48366d2266",
+      "postedAt": "2026-12-31T18:01:34.357Z"
+    },
+    "steam:5843300:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5843300:permanent_free:1",
+      "store": "steam",
+      "productId": "5843300",
+      "generation": 1,
+      "title": "Spellbuddies",
+      "storeUrl": "https://store.steampowered.com/app/5843300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T18:01:22.418Z",
+      "lastSeenAt": "2026-12-31T18:01:22.418Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "卵から相棒をかえし、自動で発動する呪文をデッキに組んで、敵の大群をかわそう。1～4人で遊べるファンタジーサバイバル。相棒に宝箱の運び方を教えたら、部隊を集めて8分後に現れるボスに備えよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T18:01:22.418Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Spellbuddies』\n✨ いつでも無料でプレイ\n\n卵から相棒をかえし、自動で発動する呪文をデッキに組んで、敵の大群をかわそう。1～4人で遊べるファンタジーサバイバル。相棒に宝箱の運び方を教えたら、部隊を集めて8分後に現れるボスに備えよ…\n\nhttps://store.steampowered.com/app/5843300/",
+        "attemptedAt": "2026-12-31T18:01:34.371Z",
+        "bufferPostId": "6b36988257624d7ef7521be1",
+        "submittedAt": "2026-12-31T18:01:43.347Z",
+        "postedAt": "2026-12-31T18:01:43.347Z"
+      },
+      "bufferPostId": "6b36988257624d7ef7521be1",
+      "postedAt": "2026-12-31T18:01:43.347Z"
+    },
+    "steam:5326260:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5326260:permanent_free:1",
+      "store": "steam",
+      "productId": "5326260",
+      "generation": 1,
+      "title": "FluxShot",
+      "storeUrl": "https://store.steampowered.com/app/5326260/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T18:01:22.418Z",
+      "lastSeenAt": "2026-12-31T18:01:22.418Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "The fast-paced free multiplayer FPS where abilities are your lives. Choose three, arrange their order, and switch to the next every time you die. Lose them all, and you’re out.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T18:01:22.418Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『FluxShot』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5326260/",
+        "attemptedAt": "2026-12-31T18:01:43.361Z",
+        "bufferPostId": "6b36988a57624d7ef7521f99",
+        "submittedAt": "2026-12-31T18:01:50.057Z",
+        "postedAt": "2026-12-31T18:01:50.057Z"
+      },
+      "bufferPostId": "6b36988a57624d7ef7521f99",
+      "postedAt": "2026-12-31T18:01:50.057Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-31T15:01:32.426Z",
+    "lastSuccessfulScanAt": "2026-12-31T18:01:22.418Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -43898,6 +44034,7 @@
       "2613480": "2026-12-17T00:01:20.419Z",
       "2622100": "2026-10-28T03:01:23.689Z",
       "2658840": "2026-12-14T21:01:22.143Z",
+      "2668600": "2026-12-31T18:01:22.418Z",
       "2678570": "2026-12-28T12:01:20.393Z",
       "2691250": "2026-12-03T15:01:19.874Z",
       "2694490": "2026-12-11T21:01:12.494Z",
@@ -44746,6 +44883,7 @@
       "5324400": "2026-11-20T06:01:06.206Z",
       "5325220": "2026-11-07T15:01:11.737Z",
       "5326090": "2026-12-14T15:01:12.454Z",
+      "5326260": "2026-12-31T18:01:22.418Z",
       "5326340": "2026-10-31T15:01:00.614Z",
       "5327320": "2026-12-02T15:01:19.995Z",
       "5328020": "2026-11-04T03:01:08.084Z",
@@ -45093,6 +45231,7 @@
       "5591670": "2026-12-11T21:01:12.494Z",
       "5591850": "2026-12-18T15:01:14.251Z",
       "5593990": "2026-12-23T00:01:20.718Z",
+      "5594910": "2026-12-31T18:01:22.418Z",
       "5595690": "2026-12-15T03:01:09.713Z",
       "5597230": "2026-12-05T12:01:03.919Z",
       "5598580": "2026-12-05T12:01:03.919Z",
@@ -45192,6 +45331,7 @@
       "5825110": "2026-12-30T15:01:18.439Z",
       "5825270": "2026-12-31T09:01:36.480Z",
       "5827480": "2026-12-31T00:01:17.907Z",
+      "5843300": "2026-12-31T18:01:22.418Z",
       "5844750": "2026-12-31T09:01:36.480Z"
     }
   }
