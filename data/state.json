@@ -5044,6 +5044,18 @@
     "steam:5784250:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5784250:permanent_free:1"
+    },
+    "steam:4447250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4447250:permanent_free:1"
+    },
+    "steam:5773550:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5773550:permanent_free:1"
+    },
+    "steam:5798270:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5798270:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37545,7 +37557,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-31T12:01:29.024Z",
+      "lastSeenAt": "2026-12-31T15:01:32.426Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43740,11 +43752,98 @@
       },
       "bufferPostId": "6b3644295871fb99d5d5b6d9",
       "postedAt": "2026-12-31T12:01:46.712Z"
+    },
+    "steam:4447250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4447250:permanent_free:1",
+      "store": "steam",
+      "productId": "4447250",
+      "generation": 1,
+      "title": "Dark Bros",
+      "storeUrl": "https://store.steampowered.com/app/4447250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T15:01:32.426Z",
+      "lastSeenAt": "2026-12-31T15:01:32.426Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Dark Bros is a simple 3D arena brawler. Select a character, each with their own attack timing and special ability, and fight friends, randoms, or bots. The goal of the game is to knock each other off the stage.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T15:01:32.426Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Dark Bros』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4447250/",
+        "attemptedAt": "2026-12-31T15:01:40.672Z",
+        "bufferPostId": "6b366e57897ea290661ecd70",
+        "submittedAt": "2026-12-31T15:01:46.555Z",
+        "postedAt": "2026-12-31T15:01:46.555Z"
+      },
+      "bufferPostId": "6b366e57897ea290661ecd70",
+      "postedAt": "2026-12-31T15:01:46.555Z"
+    },
+    "steam:5773550:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5773550:permanent_free:1",
+      "store": "steam",
+      "productId": "5773550",
+      "generation": 1,
+      "title": "Mixo PIX: Wonderful World",
+      "storeUrl": "https://store.steampowered.com/app/5773550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T15:01:32.426Z",
+      "lastSeenAt": "2026-12-31T15:01:32.426Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Discover natural beauty and cultural wonders through relaxing picture puzzles, one piece at a time.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T15:01:32.426Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Mixo PIX: Wonderful World』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5773550/",
+        "attemptedAt": "2026-12-31T15:01:46.578Z",
+        "bufferPostId": "6b366e600ddb17bb3e7ab0f5",
+        "submittedAt": "2026-12-31T15:01:58.443Z",
+        "postedAt": "2026-12-31T15:01:58.443Z"
+      },
+      "bufferPostId": "6b366e600ddb17bb3e7ab0f5",
+      "postedAt": "2026-12-31T15:01:58.443Z"
+    },
+    "steam:5798270:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5798270:permanent_free:1",
+      "store": "steam",
+      "productId": "5798270",
+      "generation": 1,
+      "title": "Ashenreign",
+      "storeUrl": "https://store.steampowered.com/app/5798270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T15:01:32.426Z",
+      "lastSeenAt": "2026-12-31T15:01:32.426Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "uncertain",
+      "postAttempts": 1,
+      "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
+      "delivery": {
+        "status": "uncertain",
+        "firstSeenAt": "2026-12-31T15:01:32.426Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Ashenreign』\n✨ いつでも無料でプレイ\n\nAshenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアル…\n\nhttps://store.steampowered.com/app/5798270/",
+        "attemptedAt": "2026-12-31T15:01:58.474Z",
+        "lastError": "Buffer rejected the post: Failed to create post"
+      },
+      "lastPostError": "Buffer rejected the post: Failed to create post"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-31T12:01:29.024Z",
+    "lastSuccessfulScanAt": "2026-12-31T15:01:32.426Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44026,6 +44125,7 @@
       "4440750": "2026-11-21T06:01:07.566Z",
       "4442220": "2026-12-18T00:01:16.006Z",
       "4444880": "2026-11-29T15:01:01.571Z",
+      "4447250": "2026-12-31T15:01:32.426Z",
       "4450900": "2026-11-03T21:01:10.649Z",
       "4452480": "2026-11-03T06:01:07.148Z",
       "4460390": "2026-12-31T00:01:17.907Z",
@@ -45073,6 +45173,7 @@
       "5763410": "2026-12-26T09:01:29.661Z",
       "5769110": "2026-12-30T12:01:15.470Z",
       "5771150": "2026-12-24T12:01:13.359Z",
+      "5773550": "2026-12-31T15:01:32.426Z",
       "5773890": "2026-12-29T18:01:27.530Z",
       "5774740": "2026-12-25T15:01:20.495Z",
       "5775490": "2026-12-30T06:01:29.605Z",
@@ -45082,6 +45183,7 @@
       "5793120": "2026-12-28T00:01:13.977Z",
       "5793540": "2026-12-28T06:01:21.783Z",
       "5797700": "2026-12-24T18:01:21.002Z",
+      "5798270": "2026-12-31T15:01:32.426Z",
       "5799360": "2026-12-29T03:01:19.923Z",
       "5808580": "2026-12-29T15:01:30.850Z",
       "5816960": "2026-12-29T09:01:21.873Z",

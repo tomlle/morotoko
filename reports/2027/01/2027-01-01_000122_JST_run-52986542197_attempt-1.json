@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52986542197",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T15:01:22.035Z",
+    "finishedAt": "2026-12-31T15:02:09.658Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52986542197"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4447250",
+      "title": "Dark Bros",
+      "storeUrl": "https://store.steampowered.com/app/4447250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4447250/02827b89c77315ff8a44f8f28e2d1b55f61e16ef/header.jpg?t=1798728276",
+      "officialDescription": "Dark Bros is a simple 3D arena brawler. Select a character, each with their own attack timing and special ability, and fight friends, randoms, or bots. The goal of the game is to knock each other off the stage."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5773550",
+      "title": "Mixo PIX: Wonderful World",
+      "storeUrl": "https://store.steampowered.com/app/5773550/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773550/5dc09a96650ffa28ea700d6e73f7649acfcb31e0/header.jpg?t=1798725565",
+      "officialDescription": "Discover natural beauty and cultural wonders through relaxing picture puzzles, one piece at a time."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "storeUrl": "https://store.steampowered.com/app/5798270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798270/285dd60fb595b220ac912e12e7c14b264c11af03/header.jpg?t=1798724919",
+      "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:4447250:permanent_free:1",
+      "productId": "4447250",
+      "title": "Dark Bros",
+      "status": "sent",
+      "bufferPostId": "6b366e57897ea290661ecd70"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5773550:permanent_free:1",
+      "productId": "5773550",
+      "title": "Mixo PIX: Wonderful World",
+      "status": "sent",
+      "bufferPostId": "6b366e600ddb17bb3e7ab0f5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer rejected the post: Failed to create post"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer rejected the post: Failed to create post",
+      "productId": "5798270",
+      "retryCount": 1
+    }
+  ]
+}
