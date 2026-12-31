@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52935831821",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T09:01:31.219Z",
+    "finishedAt": "2026-12-31T09:01:45.024Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52935831821"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 14,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5407710",
+      "title": "Catjong 8: Return to Purradise",
+      "storeUrl": "https://store.steampowered.com/app/5407710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407710/617f183d805f1a745004baa3b98d987a170648e7/header.jpg?t=1798707458",
+      "officialDescription": "遊び好きな猫とPurradiseへ帰ろう！200の新しいマージャン3レベルを楽しみ、陽光あふれる遊歩道、屋上庭園、海を見下ろすテラスを修復しましょう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5844750",
+      "title": "Oil Age: Last Wars",
+      "storeUrl": "https://store.steampowered.com/app/5844750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844750/925991fdc9d88dd5e649ac0249da7f64180e6eb9/header.jpg?t=1798704546",
+      "officialDescription": "石油と軍隊のリアルタイムストラテジー。誰にも見えない石油を掘り当て、タンクローリーで製油所へ運び、基地と、ハンヴィーから戦闘機やミサイルまでそろう軍隊を築きましょう。最初の油井から、ドローン、ロボット、そして軌道の時代まで、人々を導きます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5825270",
+      "title": "Vacuum a Million Cubes",
+      "storeUrl": "https://store.steampowered.com/app/5825270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5825270/c93693c5fab9ee07580d6d9629b9abfbec3e6016/header.jpg?t=1798634449",
+      "officialDescription": "Vacuum a million cubes at your own pace in this relaxing first-person automation game. Upgrade your vacuum, put a fleet of robots to work and build a rocket. Play all of Green Plains for free, from your first cube to liftoff."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5407710:permanent_free:1",
+      "productId": "5407710",
+      "title": "Catjong 8: Return to Purradise",
+      "status": "sent",
+      "bufferPostId": "6b3619f46fcef7f14c7066a0"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5844750:permanent_free:1",
+      "productId": "5844750",
+      "title": "Oil Age: Last Wars",
+      "status": "sent",
+      "bufferPostId": "6b3619f66fcef7f14c7066a4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5825270:permanent_free:1",
+      "productId": "5825270",
+      "title": "Vacuum a Million Cubes",
+      "status": "sent",
+      "bufferPostId": "6b3619f76fcef7f14c7066d0"
+    }
+  ],
+  "errors": []
+}

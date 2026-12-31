@@ -5008,6 +5008,18 @@
     "steam:5178530:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5178530:permanent_free:1"
+    },
+    "steam:5407710:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5407710:permanent_free:1"
+    },
+    "steam:5844750:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5844750:permanent_free:1"
+    },
+    "steam:5825270:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5825270:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37509,7 +37521,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-31T06:01:21.955Z",
+      "lastSeenAt": "2026-12-31T09:01:36.480Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43434,11 +43446,101 @@
       },
       "bufferPostId": "6b35efb80ddb17bb3e42431f",
       "postedAt": "2026-12-31T06:01:29.340Z"
+    },
+    "steam:5407710:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5407710:permanent_free:1",
+      "store": "steam",
+      "productId": "5407710",
+      "generation": 1,
+      "title": "Catjong 8: Return to Purradise",
+      "storeUrl": "https://store.steampowered.com/app/5407710/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T09:01:36.480Z",
+      "lastSeenAt": "2026-12-31T09:01:36.480Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "遊び好きな猫とPurradiseへ帰ろう！200の新しいマージャン3レベルを楽しみ、陽光あふれる遊歩道、屋上庭園、海を見下ろすテラスを修復しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T09:01:36.480Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Catjong 8: Return to Purradise』\n✨ いつでも無料でプレイ\n\n遊び好きな猫とPurradiseへ帰ろう！200の新しいマージャン3レベルを楽しみ、陽光あふれる遊歩道、屋上庭園、海を見下ろすテラスを修復しましょう。\n\nhttps://store.steampowered.com/app/5407710/",
+        "attemptedAt": "2026-12-31T09:01:40.220Z",
+        "bufferPostId": "6b3619f46fcef7f14c7066a0",
+        "submittedAt": "2026-12-31T09:01:41.868Z",
+        "postedAt": "2026-12-31T09:01:41.868Z"
+      },
+      "bufferPostId": "6b3619f46fcef7f14c7066a0",
+      "postedAt": "2026-12-31T09:01:41.868Z"
+    },
+    "steam:5844750:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5844750:permanent_free:1",
+      "store": "steam",
+      "productId": "5844750",
+      "generation": 1,
+      "title": "Oil Age: Last Wars",
+      "storeUrl": "https://store.steampowered.com/app/5844750/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T09:01:36.480Z",
+      "lastSeenAt": "2026-12-31T09:01:36.480Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "石油と軍隊のリアルタイムストラテジー。誰にも見えない石油を掘り当て、タンクローリーで製油所へ運び、基地と、ハンヴィーから戦闘機やミサイルまでそろう軍隊を築きましょう。最初の油井から、ドローン、ロボット、そして軌道の時代まで、人々を導きます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T09:01:36.480Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Oil Age: Last Wars』\n✨ いつでも無料でプレイ\n\n石油と軍隊のリアルタイムストラテジー。誰にも見えない石油を掘り当て、タンクローリーで製油所へ運び、基地と、ハンヴィーから戦闘機やミサイルまでそろう軍隊を築きましょう。最初の油井…\n\nhttps://store.steampowered.com/app/5844750/",
+        "attemptedAt": "2026-12-31T09:01:41.888Z",
+        "bufferPostId": "6b3619f66fcef7f14c7066a4",
+        "submittedAt": "2026-12-31T09:01:43.360Z",
+        "postedAt": "2026-12-31T09:01:43.360Z"
+      },
+      "bufferPostId": "6b3619f66fcef7f14c7066a4",
+      "postedAt": "2026-12-31T09:01:43.360Z"
+    },
+    "steam:5825270:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5825270:permanent_free:1",
+      "store": "steam",
+      "productId": "5825270",
+      "generation": 1,
+      "title": "Vacuum a Million Cubes",
+      "storeUrl": "https://store.steampowered.com/app/5825270/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T09:01:36.480Z",
+      "lastSeenAt": "2026-12-31T09:01:36.480Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Vacuum a million cubes at your own pace in this relaxing first-person automation game. Upgrade your vacuum, put a fleet of robots to work and build a rocket. Play all of Green Plains for free, from your first cube to liftoff.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T09:01:36.480Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Vacuum a Million Cubes』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5825270/",
+        "attemptedAt": "2026-12-31T09:01:43.377Z",
+        "bufferPostId": "6b3619f76fcef7f14c7066d0",
+        "submittedAt": "2026-12-31T09:01:44.985Z",
+        "postedAt": "2026-12-31T09:01:44.985Z"
+      },
+      "bufferPostId": "6b3619f76fcef7f14c7066d0",
+      "postedAt": "2026-12-31T09:01:44.985Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-31T06:01:21.955Z",
+    "lastSuccessfulScanAt": "2026-12-31T09:01:36.480Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44450,6 +44552,7 @@
       "5405810": "2026-10-29T12:01:05.996Z",
       "5406780": "2026-11-28T15:01:05.698Z",
       "5407690": "2026-11-20T09:01:08.183Z",
+      "5407710": "2026-12-31T09:01:36.480Z",
       "5407720": "2026-11-26T15:01:17.545Z",
       "5407750": "2026-12-02T15:01:19.995Z",
       "5407790": "2026-12-01T00:01:22.593Z",
@@ -44775,7 +44878,9 @@
       "5817250": "2026-12-30T06:01:29.605Z",
       "5824390": "2026-12-30T18:01:19.651Z",
       "5825110": "2026-12-30T15:01:18.439Z",
-      "5827480": "2026-12-31T00:01:17.907Z"
+      "5825270": "2026-12-31T09:01:36.480Z",
+      "5827480": "2026-12-31T00:01:17.907Z",
+      "5844750": "2026-12-31T09:01:36.480Z"
     }
   }
 }
