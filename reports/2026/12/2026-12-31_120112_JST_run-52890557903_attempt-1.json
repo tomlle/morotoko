@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52890557903",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T03:01:12.610Z",
+    "finishedAt": "2026-12-31T03:01:28.202Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52890557903"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 14,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5417890",
+      "title": "逍遥游",
+      "storeUrl": "https://store.steampowered.com/app/5417890/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5417890/83642c9ae789f9f50f8898ae9192b82426429f5e/header.jpg?t=1798675548",
+      "officialDescription": "《逍遥游》是一款东方玄幻题材的经典回合制线上游戏。五大门派、召唤兽养成、装备打造、拍卖行自由交易，缉拿强盗、捉拿恶鬼、封印妖王、挑战星君——老回合制的味道都在。支持一人五开，挂机不肝，每天两小时，玩得自在。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4736520",
+      "title": "Celestial Oath",
+      "storeUrl": "https://store.steampowered.com/app/4736520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4736520/d38214ff773811e2d4dbcdbde2b37a4517247f15/header.jpg?t=1798600259",
+      "officialDescription": "Easy to Learn. Instantly Accessible. Simple Mechanics. Endless Possibilities. Epic Dungeons. Diverse Character Builds. Enter a world of ancient myths, legendary heroes, and timeless traditions. Join players from around the globe and discover the epic legends of the East."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5417890:permanent_free:1",
+      "productId": "5417890",
+      "title": "逍遥游",
+      "status": "sent",
+      "bufferPostId": "6b35c585bb0f54f22da43bce"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4736520:permanent_free:1",
+      "productId": "4736520",
+      "title": "Celestial Oath",
+      "status": "sent",
+      "bufferPostId": "6b35c5865871fb99d5a3e63b"
+    }
+  ],
+  "errors": []
+}

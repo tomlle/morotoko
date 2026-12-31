@@ -4996,6 +4996,14 @@
     "steam:4460390:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4460390:permanent_free:1"
+    },
+    "steam:5417890:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5417890:permanent_free:1"
+    },
+    "steam:4736520:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4736520:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37497,7 +37505,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-31T00:01:17.907Z",
+      "lastSeenAt": "2026-12-31T03:01:21.344Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43332,11 +43340,71 @@
       },
       "bufferPostId": "6b359b55066df54c82c7f141",
       "postedAt": "2026-12-31T00:01:27.778Z"
+    },
+    "steam:5417890:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5417890:permanent_free:1",
+      "store": "steam",
+      "productId": "5417890",
+      "generation": 1,
+      "title": "逍遥游",
+      "storeUrl": "https://store.steampowered.com/app/5417890/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T03:01:21.344Z",
+      "lastSeenAt": "2026-12-31T03:01:21.344Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "《逍遥游》是一款东方玄幻题材的经典回合制线上游戏。五大门派、召唤兽养成、装备打造、拍卖行自由交易，缉拿强盗、捉拿恶鬼、封印妖王、挑战星君——老回合制的味道都在。支持一人五开，挂机不肝，每天两小时，玩得自在。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T03:01:21.344Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『逍遥游』\n✨ いつでも無料でプレイ\n\n《逍遥游》是一款东方玄幻题材的经典回合制线上游戏。五大门派、召唤兽养成、装备打造、拍卖行自由交易，缉拿强盗、捉拿恶鬼、封印妖王、挑战星君——老回合制的味道都在。支持一人五开，挂机不肝，每天…\n\nhttps://store.steampowered.com/app/5417890/",
+        "attemptedAt": "2026-12-31T03:01:25.493Z",
+        "bufferPostId": "6b35c585bb0f54f22da43bce",
+        "submittedAt": "2026-12-31T03:01:26.775Z",
+        "postedAt": "2026-12-31T03:01:26.775Z"
+      },
+      "bufferPostId": "6b35c585bb0f54f22da43bce",
+      "postedAt": "2026-12-31T03:01:26.775Z"
+    },
+    "steam:4736520:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4736520:permanent_free:1",
+      "store": "steam",
+      "productId": "4736520",
+      "generation": 1,
+      "title": "Celestial Oath",
+      "storeUrl": "https://store.steampowered.com/app/4736520/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T03:01:21.344Z",
+      "lastSeenAt": "2026-12-31T03:01:21.344Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Easy to Learn. Instantly Accessible. Simple Mechanics. Endless Possibilities. Epic Dungeons. Diverse Character Builds. Enter a world of ancient myths, legendary heroes, and timeless traditions. Join players from around the globe and discover the epic legends of the East.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T03:01:21.344Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Celestial Oath』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4736520/",
+        "attemptedAt": "2026-12-31T03:01:26.793Z",
+        "bufferPostId": "6b35c5865871fb99d5a3e63b",
+        "submittedAt": "2026-12-31T03:01:28.162Z",
+        "postedAt": "2026-12-31T03:01:28.162Z"
+      },
+      "bufferPostId": "6b35c5865871fb99d5a3e63b",
+      "postedAt": "2026-12-31T03:01:28.162Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-31T00:01:17.907Z",
+    "lastSuccessfulScanAt": "2026-12-31T03:01:21.344Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -43702,6 +43770,7 @@
       "4731030": "2026-10-14T15:30:36.000Z",
       "4731070": "2026-10-21T18:01:08.108Z",
       "4732690": "2026-10-15T00:01:02.108Z",
+      "4736520": "2026-12-31T03:01:21.344Z",
       "4744800": "2026-10-14T15:30:36.000Z",
       "4744820": "2026-10-14T15:30:36.000Z",
       "4744830": "2026-10-14T15:30:36.000Z",
@@ -44362,6 +44431,7 @@
       "5415190": "2026-11-30T18:01:12.690Z",
       "5415410": "2026-11-06T06:01:16.414Z",
       "5416440": "2026-11-04T03:01:08.084Z",
+      "5417890": "2026-12-31T03:01:21.344Z",
       "5418360": "2026-11-13T18:01:06.687Z",
       "5419050": "2026-12-28T15:01:23.444Z",
       "5420230": "2026-11-28T03:01:15.269Z",
