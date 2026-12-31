@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52960776476",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T12:01:23.298Z",
+    "finishedAt": "2026-12-31T12:01:46.747Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52960776476"
+  },
+  "detection": {
+    "searched": 110,
+    "candidates": 17,
+    "verified": 7,
+    "newPromotions": 6,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5706160",
+      "title": "Nimbora Desktop Companions",
+      "storeUrl": "https://store.steampowered.com/app/5706160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5706160/228e99788aa5089c727e1d9fe33c0ac9352e4b1b/header.jpg?t=1798717868",
+      "officialDescription": "Free desktop pals from Nimbora! Start with 3 cozy buddies—Little Chick, Little Star & pocket Lin Zhiqiu. Pat their heads, squish their bouncy cheeks, watch them pout if teased, bonk cheeky caterpillars with a soft mallet, and share stylish daily check-in cards!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5041770",
+      "title": "World Of Surfcasting",
+      "storeUrl": "https://store.steampowered.com/app/5041770/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5041770/17df521c420b3c8c9ac7284c0684e46dbc64443e/header.jpg?t=1798713906",
+      "officialDescription": "A surfcasting simulation game: competitive seaside fishing. You will be able to compete in 4 different types of competitions: Club, Regional, National, and World. Each contest lasts 5 minutes, and the number of contests varies depending on the competition. The game is played in solo mode only."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5265310",
+      "title": "焚き火ルーム",
+      "storeUrl": "https://store.steampowered.com/app/5265310/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265310/6f7b117d21c19634490fac1349501fe730863bd7/header_japanese.jpg?t=1798713363",
+      "officialDescription": "静かな夜、小さな拠点に集まって焚き火を囲むだけの2〜4人用まったり系マルチプレイ体験です。薪をくべて炎を育て、座って火を眺め、6種類のエモートで気持ちを伝え合い、記念写真を残す。目的も競争も会話の強制もなく、ただ誰かと同じ場所で同じ時間を過ごすこと自体が遊びになります。友人とじっくり語らう場としても、一人で炎の音を聞きながら作業用BGM代わりに流しておくのにも向いています。プレイ時間の目安は10分ほど。日本語・英語対応です。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5662510",
+      "title": "WHO SLAPPED MY BUTT?!",
+      "storeUrl": "https://store.steampowered.com/app/5662510/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662510/1c8acbf54b6690735b756bb6d18ae0d071df558e/header.jpg?t=1798711878",
+      "officialDescription": "仲間の背後に忍び寄り、お尻をひっぱたいたら、知らん顔で別の誰かに罪をなすりつけよう。4～12人向けの一人称正体隠匿ゲーム。マンゴー前哨基地を維持し、緊急会議で弁明しながら、正体を隠した平手打ち役を投票で追放しよう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4087410",
+      "title": "時間ステッカー",
+      "storeUrl": "https://store.steampowered.com/app/4087410/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4087410/59fe9ea15d057cbcb9c421b409d1a20d46d0ad58/header.jpg?t=1798710575",
+      "officialDescription": "テンポの速いゲームに神経が高ぶっていませんか？ならば、この「時間で楽しさを換える」軽量な放置系ゲームを試してみてください。ゲームを開くと、精巧な時計が静かに動き出します。あなたがするのは、それをそばに置き、毎秒自動でポイントを獲得させるだけです。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5784250",
+      "title": "妙音虚拟社交世界",
+      "storeUrl": "https://store.steampowered.com/app/5784250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5784250/84acf814bf67768be1c300d1ff6d24626ab6266c/header.jpg?t=1798709602",
+      "officialDescription": "PC VR urban life game: online social, AI residents with long-term memory, real-time voice; day-night/weather city; AI guide Xiaoyou; cafés, plaza, Chinese naming pavilion; dances, street shows; shooting range, robot coach, Steam leaderboards; no main story, 1–3h sessions, replayable."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5706160:permanent_free:1",
+      "productId": "5706160",
+      "title": "Nimbora Desktop Companions",
+      "status": "sent",
+      "bufferPostId": "6b36441f0ddb17bb3e65d08c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5041770:permanent_free:1",
+      "productId": "5041770",
+      "title": "World Of Surfcasting",
+      "status": "sent",
+      "bufferPostId": "6b3644210ddb17bb3e65d120"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5265310:permanent_free:1",
+      "productId": "5265310",
+      "title": "焚き火ルーム",
+      "status": "sent",
+      "bufferPostId": "6b364423897ea290660abb52"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5662510:permanent_free:1",
+      "productId": "5662510",
+      "title": "WHO SLAPPED MY BUTT?!",
+      "status": "sent",
+      "bufferPostId": "6b364426bb0f54f22dd6e62f"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4087410:permanent_free:1",
+      "productId": "4087410",
+      "title": "時間ステッカー",
+      "status": "sent",
+      "bufferPostId": "6b3644282d966fc1e32988e4"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5784250:permanent_free:1",
+      "productId": "5784250",
+      "title": "妙音虚拟社交世界",
+      "status": "sent",
+      "bufferPostId": "6b3644295871fb99d5d5b6d9"
+    }
+  ],
+  "errors": []
+}
