@@ -5004,6 +5004,10 @@
     "steam:4736520:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4736520:permanent_free:1"
+    },
+    "steam:5178530:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5178530:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37505,7 +37509,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-31T03:01:21.344Z",
+      "lastSeenAt": "2026-12-31T06:01:21.955Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43400,11 +43404,41 @@
       },
       "bufferPostId": "6b35c5865871fb99d5a3e63b",
       "postedAt": "2026-12-31T03:01:28.162Z"
+    },
+    "steam:5178530:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5178530:permanent_free:1",
+      "store": "steam",
+      "productId": "5178530",
+      "generation": 1,
+      "title": "ゾンビアース",
+      "storeUrl": "https://store.steampowered.com/app/5178530/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T06:01:21.955Z",
+      "lastSeenAt": "2026-12-31T06:01:21.955Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『ゾンビアース』はデスクトップで遊べるゾンビのマネジメントゲームです。隕石に乗ってきたゾンビを掘り出し、合体させてレベルアップ。胞子を集めて発電所に届け、施設を強化し、新しい技術を研究しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T06:01:21.955Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ゾンビアース』\n✨ いつでも無料でプレイ\n\n『ゾンビアース』はデスクトップで遊べるゾンビのマネジメントゲームです。隕石に乗ってきたゾンビを掘り出し、合体させてレベルアップ。胞子を集めて発電所に届け、施設を強化し、新しい技術を研…\n\nhttps://store.steampowered.com/app/5178530/",
+        "attemptedAt": "2026-12-31T06:01:28.004Z",
+        "bufferPostId": "6b35efb80ddb17bb3e42431f",
+        "submittedAt": "2026-12-31T06:01:29.340Z",
+        "postedAt": "2026-12-31T06:01:29.340Z"
+      },
+      "bufferPostId": "6b35efb80ddb17bb3e42431f",
+      "postedAt": "2026-12-31T06:01:29.340Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-31T03:01:21.344Z",
+    "lastSuccessfulScanAt": "2026-12-31T06:01:21.955Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44109,6 +44143,7 @@
       "5175130": "2026-11-19T21:01:06.896Z",
       "5178180": "2026-10-20T09:01:01.492Z",
       "5178350": "2026-10-14T15:30:36.000Z",
+      "5178530": "2026-12-31T06:01:21.955Z",
       "5178800": "2026-11-30T09:01:06.492Z",
       "5179280": "2026-10-23T03:01:08.088Z",
       "5180840": "2026-10-14T15:30:36.000Z",
