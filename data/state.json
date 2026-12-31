@@ -4984,6 +4984,18 @@
     "steam:5824390:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5824390:permanent_free:1"
+    },
+    "steam:5588000:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5588000:permanent_free:1"
+    },
+    "steam:5827480:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5827480:permanent_free:1"
+    },
+    "steam:4460390:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4460390:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37485,7 +37497,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2026-12-30T21:01:18.800Z",
+      "lastSeenAt": "2026-12-31T00:01:17.907Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43230,11 +43242,101 @@
       },
       "bufferPostId": "6b3546fc897ea29066a2c51e",
       "postedAt": "2026-12-30T18:01:33.624Z"
+    },
+    "steam:5588000:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5588000:permanent_free:1",
+      "store": "steam",
+      "productId": "5588000",
+      "generation": 1,
+      "title": "放置の王座",
+      "storeUrl": "https://store.steampowered.com/app/5588000/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T00:01:17.907Z",
+      "lastSeenAt": "2026-12-31T00:01:17.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "デスクトップの下端に常駐する、ちびキャラ×ダークファンタジーのパーティ放置ハクスラRPG。操作しなくても、育成と戦利品集めの楽しさを味わえます！仕事や勉強の合間に、放置で集めた資源を使って戦力を強化し、ステージを進めましょう。運が良ければ取引可能なレアアイテムを入手し、ゲーム内の取引所やSteamコミュニティマーケットで売却できます。AFK Throneの世界へようこそ！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T00:01:17.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『放置の王座』\n✨ いつでも無料でプレイ\n\nデスクトップの下端に常駐する、ちびキャラ×ダークファンタジーのパーティ放置ハクスラRPG。操作しなくても、育成と戦利品集めの楽しさを味わえます！仕事や勉強の合間に、放置で集めた資源を使って…\n\nhttps://store.steampowered.com/app/5588000/",
+        "attemptedAt": "2026-12-31T00:01:22.490Z",
+        "bufferPostId": "6b359b520ddb17bb3e241cdf",
+        "submittedAt": "2026-12-31T00:01:24.008Z",
+        "postedAt": "2026-12-31T00:01:24.008Z"
+      },
+      "bufferPostId": "6b359b520ddb17bb3e241cdf",
+      "postedAt": "2026-12-31T00:01:24.008Z"
+    },
+    "steam:5827480:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5827480:permanent_free:1",
+      "store": "steam",
+      "productId": "5827480",
+      "generation": 1,
+      "title": "Putt Party",
+      "storeUrl": "https://store.steampowered.com/app/5827480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T00:01:17.907Z",
+      "lastSeenAt": "2026-12-31T00:01:17.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free to play multiplayer mini golf game where you build the course before you play it. Each round, place boost pads, trampolines, portals and traps on the map, then putt through the chaos with your friends. Sabotage your rivals and unlock new balls, cursors and trails.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T00:01:17.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Putt Party』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5827480/",
+        "attemptedAt": "2026-12-31T00:01:24.020Z",
+        "bufferPostId": "6b359b545871fb99d593572d",
+        "submittedAt": "2026-12-31T00:01:25.421Z",
+        "postedAt": "2026-12-31T00:01:25.421Z"
+      },
+      "bufferPostId": "6b359b545871fb99d593572d",
+      "postedAt": "2026-12-31T00:01:25.421Z"
+    },
+    "steam:4460390:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4460390:permanent_free:1",
+      "store": "steam",
+      "productId": "4460390",
+      "generation": 1,
+      "title": "LoopiaLike",
+      "storeUrl": "https://store.steampowered.com/app/4460390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2026-12-31T00:01:17.907Z",
+      "lastSeenAt": "2026-12-31T00:01:17.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "魔法サバイバー。属性を組み合わせて反応を起こし、レリックを集めて変身し、呪われた祭壇に賭け、30分を生き延びて最終ボスを倒そう。最初から使える魔法使いは3人。それぞれに専用の武器と融合がある。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2026-12-31T00:01:17.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『LoopiaLike』\n✨ いつでも無料でプレイ\n\n魔法サバイバー。属性を組み合わせて反応を起こし、レリックを集めて変身し、呪われた祭壇に賭け、30分を生き延びて最終ボスを倒そう。最初から使える魔法使いは3人。それぞれに専用の武器と融合が…\n\nhttps://store.steampowered.com/app/4460390/",
+        "attemptedAt": "2026-12-31T00:01:25.440Z",
+        "bufferPostId": "6b359b55066df54c82c7f141",
+        "submittedAt": "2026-12-31T00:01:27.778Z",
+        "postedAt": "2026-12-31T00:01:27.778Z"
+      },
+      "bufferPostId": "6b359b55066df54c82c7f141",
+      "postedAt": "2026-12-31T00:01:27.778Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2026-12-30T21:01:18.800Z",
+    "lastSuccessfulScanAt": "2026-12-31T00:01:17.907Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -43517,6 +43619,7 @@
       "4444880": "2026-11-29T15:01:01.571Z",
       "4450900": "2026-11-03T21:01:10.649Z",
       "4452480": "2026-11-03T06:01:07.148Z",
+      "4460390": "2026-12-31T00:01:17.907Z",
       "4463860": "2026-10-30T12:01:07.408Z",
       "4465520": "2026-12-15T21:01:13.553Z",
       "4475300": "2026-11-16T06:01:09.607Z",
@@ -44467,6 +44570,7 @@
       "5584920": "2026-11-28T00:01:07.706Z",
       "5587250": "2026-12-13T18:01:13.181Z",
       "5587630": "2026-12-06T15:01:11.547Z",
+      "5588000": "2026-12-31T00:01:17.907Z",
       "5589330": "2026-12-16T00:01:15.201Z",
       "5590270": "2026-12-13T18:01:13.181Z",
       "5590730": "2026-11-30T09:01:06.492Z",
@@ -44565,7 +44669,8 @@
       "5816960": "2026-12-29T09:01:21.873Z",
       "5817250": "2026-12-30T06:01:29.605Z",
       "5824390": "2026-12-30T18:01:19.651Z",
-      "5825110": "2026-12-30T15:01:18.439Z"
+      "5825110": "2026-12-30T15:01:18.439Z",
+      "5827480": "2026-12-31T00:01:17.907Z"
     }
   }
 }

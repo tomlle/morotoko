@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "52866731874",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T00:01:07.437Z",
+    "finishedAt": "2026-12-31T00:01:27.843Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/52866731874"
+  },
+  "detection": {
+    "searched": 111,
+    "candidates": 15,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5588000",
+      "title": "放置の王座",
+      "storeUrl": "https://store.steampowered.com/app/5588000/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588000/42b4a62f4594ed648233cc6889084ed1cbb70b5c/header_japanese.jpg?t=1798674307",
+      "officialDescription": "デスクトップの下端に常駐する、ちびキャラ×ダークファンタジーのパーティ放置ハクスラRPG。操作しなくても、育成と戦利品集めの楽しさを味わえます！仕事や勉強の合間に、放置で集めた資源を使って戦力を強化し、ステージを進めましょう。運が良ければ取引可能なレアアイテムを入手し、ゲーム内の取引所やSteamコミュニティマーケットで売却できます。AFK Throneの世界へようこそ！"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5827480",
+      "title": "Putt Party",
+      "storeUrl": "https://store.steampowered.com/app/5827480/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827480/a92c897c54562a98597e485beb30fd6b0c667978/header.jpg?t=1798671675",
+      "officialDescription": "A free to play multiplayer mini golf game where you build the course before you play it. Each round, place boost pads, trampolines, portals and traps on the map, then putt through the chaos with your friends. Sabotage your rivals and unlock new balls, cursors and trails."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4460390",
+      "title": "LoopiaLike",
+      "storeUrl": "https://store.steampowered.com/app/4460390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460390/8fbd926d970a6a823ac93ba1be22f03e24fda87b/header.jpg?t=1798666619",
+      "officialDescription": "魔法サバイバー。属性を組み合わせて反応を起こし、レリックを集めて変身し、呪われた祭壇に賭け、30分を生き延びて最終ボスを倒そう。最初から使える魔法使いは3人。それぞれに専用の武器と融合がある。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5588000:permanent_free:1",
+      "productId": "5588000",
+      "title": "放置の王座",
+      "status": "sent",
+      "bufferPostId": "6b359b520ddb17bb3e241cdf"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5827480:permanent_free:1",
+      "productId": "5827480",
+      "title": "Putt Party",
+      "status": "sent",
+      "bufferPostId": "6b359b545871fb99d593572d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4460390:permanent_free:1",
+      "productId": "4460390",
+      "title": "LoopiaLike",
+      "status": "sent",
+      "bufferPostId": "6b359b55066df54c82c7f141"
+    }
+  ],
+  "errors": []
+}
