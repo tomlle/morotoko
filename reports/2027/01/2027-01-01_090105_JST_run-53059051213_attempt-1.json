@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53059051213",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-01T00:01:05.275Z",
+    "finishedAt": "2027-01-01T00:01:25.952Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53059051213"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 18,
+    "verified": 7,
+    "newPromotions": 6,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 6,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "2949760",
+      "title": "罗森图鉴Online",
+      "storeUrl": "https://store.steampowered.com/app/2949760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949760/941c435dd4775932f7614c0deaa25ff6af9c9a43/header.jpg?t=1798760320",
+      "officialDescription": "欢迎来到《罗森图鉴Online》！这是一款由个人制作的MMORPG，持续更新中。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3223200",
+      "title": "The Tower to God",
+      "storeUrl": "https://store.steampowered.com/app/3223200/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3223200/1e58f49babda3241b2608db0287060b83808d7ab/header.jpg?t=1798759103",
+      "officialDescription": "A tower built to reach God. A wound that never healed. It is bleeding the world dry. Ascend it anyway. Defy a structure that even does not want to be reached. Hope is your only weapon."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5774110",
+      "title": "Lootwake",
+      "storeUrl": "https://store.steampowered.com/app/5774110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774110/2a6eacabf492055c7dcd9318e59bf0abface5758/header.jpg?t=1798758666",
+      "officialDescription": "Lootwake is a free multiplayer idle RPG. Everyone plays in one shared online world: team up in parties of up to 8 against bosses, join a guild, trade on the market and chat. Your hero keeps fighting on the server while you are away."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4820160",
+      "title": "Frod",
+      "storeUrl": "https://store.steampowered.com/app/4820160/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4820160/c81da1f66925245bc99ecbe0bf242fd6c27624f6/header.jpg?t=1798751691",
+      "officialDescription": "Choose your class and take up arms. Play alone, with friends or in public rooms of up to 10. Explore five islands, clear dungeons and bring down bosses. Find company in World chat, found your own island and conquer the fleet isles. A hack and slash RPG."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4897380",
+      "title": "Bug City: Antlantis",
+      "storeUrl": "https://store.steampowered.com/app/4897380/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4897380/5eb0931469cab3c3f9ee6ccd2fede7833049a523/header.jpg?t=1798750882",
+      "officialDescription": "Water levels rise and numbers go brrr as this 2D incremental colony game promises to put socks on you, and explode them off crazy style. It's an ant-eat-ant world out here, so lets get rich before the storm begins the world anew!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5346900",
+      "title": "Veylsea",
+      "storeUrl": "https://store.steampowered.com/app/5346900/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5346900/d73a98f47040cffff9420220c76fca75931e479f/header.jpg?t=1798678111",
+      "officialDescription": "Veylsea is a classic MMO RPG style game with Pirate Ships! Live out your pirate naval warfare fantasy by farming for resources, teaming with friends, forming guilds to conquer the seas and taking part in arenas to see who is the strongest!"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:2949760:permanent_free:1",
+      "productId": "2949760",
+      "title": "罗森图鉴Online",
+      "status": "sent",
+      "bufferPostId": "6b36eccd5871fb99d523beac"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3223200:permanent_free:1",
+      "productId": "3223200",
+      "title": "The Tower to God",
+      "status": "sent",
+      "bufferPostId": "6b36eccebb0f54f22d25e74d"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5774110:permanent_free:1",
+      "productId": "5774110",
+      "title": "Lootwake",
+      "status": "sent",
+      "bufferPostId": "6b36eccf5871fb99d523bfef"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4820160:permanent_free:1",
+      "productId": "4820160",
+      "title": "Frod",
+      "status": "sent",
+      "bufferPostId": "6b36ecd12d966fc1e3763273"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4897380:permanent_free:1",
+      "productId": "4897380",
+      "title": "Bug City: Antlantis",
+      "status": "sent",
+      "bufferPostId": "6b36ecd2e2ea5b4836913da5"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5346900:permanent_free:1",
+      "productId": "5346900",
+      "title": "Veylsea",
+      "status": "sent",
+      "bufferPostId": "6b36ecd4bb0f54f22d25f031"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 4
+    }
+  ]
+}
