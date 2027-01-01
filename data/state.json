@@ -5120,6 +5120,22 @@
     "steam:5766390:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5766390:permanent_free:1"
+    },
+    "steam:5021190:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5021190:permanent_free:1"
+    },
+    "steam:4578730:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4578730:permanent_free:1"
+    },
+    "steam:3764180:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3764180:permanent_free:1"
+    },
+    "steam:4739250:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4739250:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37621,7 +37637,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T03:01:13.623Z",
+      "lastSeenAt": "2027-01-01T06:01:31.883Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43893,7 +43909,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 5,
+      "postAttempts": 6,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -44383,11 +44399,131 @@
       },
       "bufferPostId": "6b37170285d68a419cfcc256",
       "postedAt": "2027-01-01T03:01:23.613Z"
+    },
+    "steam:5021190:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5021190:permanent_free:1",
+      "store": "steam",
+      "productId": "5021190",
+      "generation": 1,
+      "title": "MeMe Fight",
+      "storeUrl": "https://store.steampowered.com/app/5021190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T06:01:31.883Z",
+      "lastSeenAt": "2027-01-01T06:01:31.883Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『MeMe Fight』は、自由に描いたキャラクターや武器にパーツを組み付けて戦うマルチプレイ対戦ゲームです。パーツの組み合わせで独自の能力を引き出し、自分の作品を操ってライバルを場外に吹き飛ばしましょう。最後まで残ったプレイヤーの勝利です！",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T06:01:31.883Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『MeMe Fight』\n✨ いつでも無料でプレイ\n\n『MeMe Fight』は、自由に描いたキャラクターや武器にパーツを組み付けて戦うマルチプレイ対戦ゲームです。パーツの組み合わせで独自の能力を引き出し、自分の作品を操ってライバルを場外に吹き飛ば…\n\nhttps://store.steampowered.com/app/5021190/",
+        "attemptedAt": "2027-01-01T06:01:43.111Z",
+        "bufferPostId": "6b374147bb0f54f22d447e1a",
+        "submittedAt": "2027-01-01T06:01:44.428Z",
+        "postedAt": "2027-01-01T06:01:44.428Z"
+      },
+      "bufferPostId": "6b374147bb0f54f22d447e1a",
+      "postedAt": "2027-01-01T06:01:44.428Z"
+    },
+    "steam:4578730:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4578730:permanent_free:1",
+      "store": "steam",
+      "productId": "4578730",
+      "generation": 1,
+      "title": "Massive Frontier",
+      "storeUrl": "https://store.steampowered.com/app/4578730/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T06:01:31.883Z",
+      "lastSeenAt": "2027-01-01T06:01:31.883Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free-to-play space MMO set in one persistent galaxy shared by every player. Command your fleets in real-time battles, build a starbase, raid your rivals, trade, mine and fight for one of eleven factions, while an ancient alien Tide closes in on the Frontier.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T06:01:31.883Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Massive Frontier』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4578730/",
+        "attemptedAt": "2027-01-01T06:01:44.439Z",
+        "bufferPostId": "6b3741481ce30ac4b7ddd52c",
+        "submittedAt": "2027-01-01T06:01:45.800Z",
+        "postedAt": "2027-01-01T06:01:45.800Z"
+      },
+      "bufferPostId": "6b3741481ce30ac4b7ddd52c",
+      "postedAt": "2027-01-01T06:01:45.800Z"
+    },
+    "steam:3764180:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3764180:permanent_free:1",
+      "store": "steam",
+      "productId": "3764180",
+      "generation": 1,
+      "title": "Lone City",
+      "storeUrl": "https://store.steampowered.com/app/3764180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T06:01:31.883Z",
+      "lastSeenAt": "2027-01-01T06:01:31.883Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "『Lone City』は、美女たちとの交流、銃撃戦、サバイバルと探索が融合した、終末世界を舞台にしたオープンワールドゲームです。廃墟を探索して物資を集め、ゾンビやさまざまな変異モンスターと戦いましょう。スポーツカーを駆り、愛犬とともに街を駆け抜けましょう。拠点に帰ったら、個性豊かな女性たちと絆を深め、終末世界で自分たちだけの暮らしを育んでいきましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T06:01:31.883Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Lone City』\n✨ いつでも無料でプレイ\n\n『Lone City』は、美女たちとの交流、銃撃戦、サバイバルと探索が融合した、終末世界を舞台にしたオープンワールドゲームです。廃墟を探索して物資を集め、ゾンビやさまざまな変異モンスターと戦いま…\n\nhttps://store.steampowered.com/app/3764180/",
+        "attemptedAt": "2027-01-01T06:01:45.813Z",
+        "bufferPostId": "6b374149392b2fb2d389512a",
+        "submittedAt": "2027-01-01T06:01:47.104Z",
+        "postedAt": "2027-01-01T06:01:47.104Z"
+      },
+      "bufferPostId": "6b374149392b2fb2d389512a",
+      "postedAt": "2027-01-01T06:01:47.104Z"
+    },
+    "steam:4739250:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4739250:permanent_free:1",
+      "store": "steam",
+      "productId": "4739250",
+      "generation": 1,
+      "title": "Hustle On High",
+      "storeUrl": "https://store.steampowered.com/app/4739250/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T06:01:31.883Z",
+      "lastSeenAt": "2027-01-01T06:01:31.883Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A fast paced game where you play as Kaz and you enter human labs and defeat loads of strange creatures and creations, will you make it to the end only time will tell",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T06:01:31.883Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hustle On High』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4739250/",
+        "attemptedAt": "2027-01-01T06:01:47.116Z",
+        "bufferPostId": "6b37414b392b2fb2d389512c",
+        "submittedAt": "2027-01-01T06:01:48.343Z",
+        "postedAt": "2027-01-01T06:01:48.343Z"
+      },
+      "bufferPostId": "6b37414b392b2fb2d389512c",
+      "postedAt": "2027-01-01T06:01:48.343Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T03:01:13.623Z",
+    "lastSuccessfulScanAt": "2027-01-01T06:01:31.883Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44536,6 +44672,7 @@
       "3705840": "2026-12-29T15:01:30.850Z",
       "3753100": "2026-12-08T03:01:11.858Z",
       "3757940": "2026-11-23T18:01:14.768Z",
+      "3764180": "2027-01-01T06:01:31.883Z",
       "3775510": "2026-10-14T15:30:36.000Z",
       "3784840": "2026-11-30T12:01:11.173Z",
       "3810590": "2026-11-18T18:01:04.021Z",
@@ -44711,6 +44848,7 @@
       "4574330": "2026-10-30T15:01:09.322Z",
       "4574460": "2026-12-19T00:01:18.941Z",
       "4578590": "2026-11-14T03:01:11.349Z",
+      "4578730": "2027-01-01T06:01:31.883Z",
       "4594300": "2026-10-27T09:01:03.509Z",
       "4597820": "2026-10-27T00:01:18.126Z",
       "4601360": "2026-11-27T18:01:15.297Z",
@@ -44761,6 +44899,7 @@
       "4731070": "2026-10-21T18:01:08.108Z",
       "4732690": "2026-10-15T00:01:02.108Z",
       "4736520": "2026-12-31T03:01:21.344Z",
+      "4739250": "2027-01-01T06:01:31.883Z",
       "4744800": "2026-10-14T15:30:36.000Z",
       "4744820": "2026-10-14T15:30:36.000Z",
       "4744830": "2026-10-14T15:30:36.000Z",
@@ -44949,6 +45088,7 @@
       "5017520": "2026-10-30T15:01:09.322Z",
       "5019180": "2026-10-29T09:01:05.116Z",
       "5020330": "2026-12-28T15:01:23.444Z",
+      "5021190": "2027-01-01T06:01:31.883Z",
       "5021380": "2026-10-14T15:30:36.000Z",
       "5021400": "2026-10-14T15:30:36.000Z",
       "5021660": "2026-11-10T12:01:08.585Z",
