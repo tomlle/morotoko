@@ -5112,6 +5112,14 @@
     "steam:5346900:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5346900:permanent_free:1"
+    },
+    "steam:5164640:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5164640:permanent_free:1"
+    },
+    "steam:5766390:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5766390:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37613,7 +37621,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T00:01:15.466Z",
+      "lastSeenAt": "2027-01-01T03:01:13.623Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43885,7 +43893,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 4,
+      "postAttempts": 5,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -44315,11 +44323,71 @@
       },
       "bufferPostId": "6b36ecd4bb0f54f22d25f031",
       "postedAt": "2027-01-01T00:01:25.908Z"
+    },
+    "steam:5164640:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5164640:permanent_free:1",
+      "store": "steam",
+      "productId": "5164640",
+      "generation": 1,
+      "title": "Neon Strike",
+      "storeUrl": "https://store.steampowered.com/app/5164640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T03:01:13.623Z",
+      "lastSeenAt": "2027-01-01T03:01:13.623Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Slide round a corner, kick off a wall and land a shotgun blast before your feet hit the ground. Neon Strike is a free-to-play arena FPS with online PvP, solo bot matches and a gun that can cut a building in half.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T03:01:13.623Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Neon Strike』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5164640/",
+        "attemptedAt": "2027-01-01T03:01:20.755Z",
+        "bufferPostId": "6b3717005871fb99d533abed",
+        "submittedAt": "2027-01-01T03:01:22.180Z",
+        "postedAt": "2027-01-01T03:01:22.180Z"
+      },
+      "bufferPostId": "6b3717005871fb99d533abed",
+      "postedAt": "2027-01-01T03:01:22.180Z"
+    },
+    "steam:5766390:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5766390:permanent_free:1",
+      "store": "steam",
+      "productId": "5766390",
+      "generation": 1,
+      "title": "Cozy Cat Gomoku",
+      "storeUrl": "https://store.steampowered.com/app/5766390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T03:01:13.623Z",
+      "lastSeenAt": "2027-01-01T03:01:13.623Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A cozy pixel-art Gomoku: five in a row with Carla and Rosa, two real cats. Play ranked or in tournaments, shake it up with Paw Cards for 2-4, race in the cat lounge, solve a daily puzzle and decorate your living room. Free to play.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T03:01:13.623Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Cozy Cat Gomoku』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5766390/",
+        "attemptedAt": "2027-01-01T03:01:22.190Z",
+        "bufferPostId": "6b37170285d68a419cfcc256",
+        "submittedAt": "2027-01-01T03:01:23.613Z",
+        "postedAt": "2027-01-01T03:01:23.613Z"
+      },
+      "bufferPostId": "6b37170285d68a419cfcc256",
+      "postedAt": "2027-01-01T03:01:23.613Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T00:01:15.466Z",
+    "lastSuccessfulScanAt": "2027-01-01T03:01:13.623Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -45017,6 +45085,7 @@
       "5162260": "2026-10-14T15:30:36.000Z",
       "5163890": "2026-12-04T18:01:12.815Z",
       "5164130": "2026-10-21T12:01:06.252Z",
+      "5164640": "2027-01-01T03:01:13.623Z",
       "5165040": "2026-12-23T21:01:14.013Z",
       "5165560": "2026-12-08T18:01:11.040Z",
       "5166390": "2026-12-18T18:01:24.421Z",
@@ -45659,6 +45728,7 @@
       "5733110": "2026-12-26T18:01:14.321Z",
       "5740470": "2026-12-24T12:01:13.359Z",
       "5763410": "2026-12-26T09:01:29.661Z",
+      "5766390": "2027-01-01T03:01:13.623Z",
       "5769110": "2026-12-30T12:01:15.470Z",
       "5771150": "2026-12-24T12:01:13.359Z",
       "5773550": "2026-12-31T15:01:32.426Z",

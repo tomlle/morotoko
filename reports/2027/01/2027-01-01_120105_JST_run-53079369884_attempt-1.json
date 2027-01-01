@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53079369884",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-01T03:01:05.941Z",
+    "finishedAt": "2027-01-01T03:01:23.644Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53079369884"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 14,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5164640",
+      "title": "Neon Strike",
+      "storeUrl": "https://store.steampowered.com/app/5164640/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164640/3afa9c4f78d4c8a7615b57b38d04db54571f32d0/header.jpg?t=1798767602",
+      "officialDescription": "Slide round a corner, kick off a wall and land a shotgun blast before your feet hit the ground. Neon Strike is a free-to-play arena FPS with online PvP, solo bot matches and a gun that can cut a building in half."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5766390",
+      "title": "Cozy Cat Gomoku",
+      "storeUrl": "https://store.steampowered.com/app/5766390/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766390/64e3d3d8e17201a3042cbc12710e9f1a5b2deb2c/header.jpg?t=1798764597",
+      "officialDescription": "A cozy pixel-art Gomoku: five in a row with Carla and Rosa, two real cats. Play ranked or in tournaments, shake it up with Paw Cards for 2-4, race in the cat lounge, solve a daily puzzle and decorate your living room. Free to play."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5164640:permanent_free:1",
+      "productId": "5164640",
+      "title": "Neon Strike",
+      "status": "sent",
+      "bufferPostId": "6b3717005871fb99d533abed"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5766390:permanent_free:1",
+      "productId": "5766390",
+      "title": "Cozy Cat Gomoku",
+      "status": "sent",
+      "bufferPostId": "6b37170285d68a419cfcc256"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 5
+    }
+  ]
+}
