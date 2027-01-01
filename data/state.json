@@ -5180,6 +5180,18 @@
     "steam:5305850:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5305850:permanent_free:1"
+    },
+    "steam:5590970:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5590970:permanent_free:1"
+    },
+    "steam:4237370:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4237370:permanent_free:1"
+    },
+    "steam:2415880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2415880:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37681,7 +37693,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T18:01:14.743Z",
+      "lastSeenAt": "2027-01-01T21:01:08.897Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43953,7 +43965,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 10,
+      "postAttempts": 11,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -44893,11 +44905,101 @@
       },
       "bufferPostId": "6b37e9fb57624d7ef7e08767",
       "postedAt": "2027-01-01T18:01:35.363Z"
+    },
+    "steam:5590970:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5590970:permanent_free:1",
+      "store": "steam",
+      "productId": "5590970",
+      "generation": 1,
+      "title": "Octo Reticula - Desert Mountains",
+      "storeUrl": "https://store.steampowered.com/app/5590970/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T21:01:08.897Z",
+      "lastSeenAt": "2027-01-01T21:01:08.897Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Octo Reticularians believe in human based knowledge, not just AI. They believed that humans still have a right to research life questions and draw conclusions based on human thought. That is the purpose of Octo Reticula. This series of 10 games provide 400 opportunities for human deduction.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T21:01:08.897Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Octo Reticula - Desert Mountains』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5590970/",
+        "attemptedAt": "2027-01-01T21:01:20.668Z",
+        "bufferPostId": "6b381421392b2fb2d3e85cc2",
+        "submittedAt": "2027-01-01T21:01:22.379Z",
+        "postedAt": "2027-01-01T21:01:22.379Z"
+      },
+      "bufferPostId": "6b381421392b2fb2d3e85cc2",
+      "postedAt": "2027-01-01T21:01:22.379Z"
+    },
+    "steam:4237370:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4237370:permanent_free:1",
+      "store": "steam",
+      "productId": "4237370",
+      "generation": 1,
+      "title": "LumoraVR",
+      "storeUrl": "https://store.steampowered.com/app/4237370/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T21:01:08.897Z",
+      "lastSeenAt": "2027-01-01T21:01:08.897Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "LumoraVR is a social VR platform built on Godot Engine, where users can explore, create, and connect in immersive virtual worlds. Featuring real-time world editing and community-driven spaces, it's a platform built for creativity and connection.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T21:01:08.897Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『LumoraVR』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4237370/",
+        "attemptedAt": "2027-01-01T21:01:22.392Z",
+        "bufferPostId": "6b3814227dc5efb27370f304",
+        "submittedAt": "2027-01-01T21:01:23.798Z",
+        "postedAt": "2027-01-01T21:01:23.798Z"
+      },
+      "bufferPostId": "6b3814227dc5efb27370f304",
+      "postedAt": "2027-01-01T21:01:23.798Z"
+    },
+    "steam:2415880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2415880:permanent_free:1",
+      "store": "steam",
+      "productId": "2415880",
+      "generation": 1,
+      "title": "CyberIdle",
+      "storeUrl": "https://store.steampowered.com/app/2415880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T21:01:08.897Z",
+      "lastSeenAt": "2027-01-01T21:01:08.897Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Run, fight and grow stronger in CyberIdle, a pixel-art idle RPG. Collect coins and monster drops, unlock upgrades, craft gear from blueprints and shape your build with equipment bonuses. Let combat run automatically or tap to attack faster.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T21:01:08.897Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『CyberIdle』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2415880/",
+        "attemptedAt": "2027-01-01T21:01:23.811Z",
+        "bufferPostId": "6b3814237dc5efb27370f309",
+        "submittedAt": "2027-01-01T21:01:25.334Z",
+        "postedAt": "2027-01-01T21:01:25.334Z"
+      },
+      "bufferPostId": "6b3814237dc5efb27370f309",
+      "postedAt": "2027-01-01T21:01:25.334Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T18:01:14.743Z",
+    "lastSuccessfulScanAt": "2027-01-01T21:01:08.897Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44941,6 +45043,7 @@
       "2365370": "2026-11-14T12:01:04.545Z",
       "2415210": "2026-11-16T18:01:09.149Z",
       "2415710": "2026-10-30T12:01:07.408Z",
+      "2415880": "2027-01-01T21:01:08.897Z",
       "2453200": "2026-12-16T18:01:23.096Z",
       "2460020": "2026-11-06T06:01:16.414Z",
       "2488560": "2026-10-22T21:01:15.937Z",
@@ -45124,6 +45227,7 @@
       "4221270": "2026-12-28T12:01:20.393Z",
       "4223760": "2026-11-07T12:38:12.800Z",
       "4232570": "2026-11-29T06:01:02.483Z",
+      "4237370": "2027-01-01T21:01:08.897Z",
       "4239590": "2026-12-23T06:01:18.615Z",
       "4242850": "2026-11-21T03:01:07.171Z",
       "4246850": "2026-10-21T18:01:08.108Z",
@@ -46167,6 +46271,7 @@
       "5589330": "2026-12-16T00:01:15.201Z",
       "5590270": "2026-12-13T18:01:13.181Z",
       "5590730": "2026-11-30T09:01:06.492Z",
+      "5590970": "2027-01-01T21:01:08.897Z",
       "5591420": "2026-11-27T18:01:15.297Z",
       "5591670": "2026-12-11T21:01:12.494Z",
       "5591850": "2026-12-18T15:01:14.251Z",
