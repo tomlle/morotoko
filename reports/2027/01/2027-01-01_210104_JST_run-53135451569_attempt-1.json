@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53135451569",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-01T12:01:04.387Z",
+    "finishedAt": "2027-01-01T12:01:19.631Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53135451569"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5828670",
+      "title": "Espivan Arena",
+      "storeUrl": "https://store.steampowered.com/app/5828670/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5828670/6f6d98e32ab05098a908499f4cf856dd9208728a/header.jpg?t=1798799740",
+      "officialDescription": "Espivan Arena is a two-player turn-based tactics game. Four figures a side, one shared board, and two ways to win: take the enemy flag home, or clear the board. Play a friend on Steam, or the computer."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4902130",
+      "title": "崇祯模拟器",
+      "storeUrl": "https://store.steampowered.com/app/4902130/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902130/5661646916434284b3fbb6f214a781e670f14b00/header.jpg?t=1798799639",
+      "officialDescription": "1644—the Ming Dynasty is collapsing. Rebels close on Beijing, Manchu armies at the gates, the treasury empty. As Chongzhen, China's last emperor, you command AI-driven ministers who flatter, scheme, and defy you. Rewrite history—or fall as the records say?"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5828670:permanent_free:1",
+      "productId": "5828670",
+      "title": "Espivan Arena",
+      "status": "sent",
+      "bufferPostId": "6b37958c392b2fb2d3aa4892"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4902130:permanent_free:1",
+      "productId": "4902130",
+      "title": "崇祯模拟器",
+      "status": "sent",
+      "bufferPostId": "6b37958e5491fab3501d2306"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 8
+    }
+  ]
+}
