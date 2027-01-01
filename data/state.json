@@ -5168,6 +5168,18 @@
     "steam:5705110:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5705110:permanent_free:1"
+    },
+    "steam:5835230:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5835230:permanent_free:1"
+    },
+    "steam:4068830:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4068830:permanent_free:1"
+    },
+    "steam:5305850:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5305850:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37669,7 +37681,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T15:01:11.092Z",
+      "lastSeenAt": "2027-01-01T18:01:14.743Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43941,16 +43953,16 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 9,
+      "postAttempts": 10,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
         "firstSeenAt": "2026-12-31T15:01:32.426Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Ashenreign』\n✨ いつでも無料でプレイ\n\nAshenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアル…\n\nhttps://store.steampowered.com/app/5798270/",
         "attemptedAt": "2026-12-31T15:01:58.474Z",
-        "lastError": "Buffer API GraphQL error: An unexpected error occurred"
+        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
       },
-      "lastPostError": "Buffer API GraphQL error: An unexpected error occurred"
+      "lastPostError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
     },
     "steam:2668600:permanent_free:1": {
       "kind": "permanent_free",
@@ -44791,11 +44803,101 @@
       },
       "bufferPostId": "6b37bfd157624d7ef7cb0990",
       "postedAt": "2027-01-01T15:01:38.910Z"
+    },
+    "steam:5835230:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5835230:permanent_free:1",
+      "store": "steam",
+      "productId": "5835230",
+      "generation": 1,
+      "title": "Boop Squad",
+      "storeUrl": "https://store.steampowered.com/app/5835230/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T18:01:14.743Z",
+      "lastSeenAt": "2027-01-01T18:01:14.743Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A free desktop companion: a little French Bulldog sits on your screen and boops it with its nose every time you type or click. Its nose prints fade away, it never reads your keys, and it never gets in your way.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T18:01:14.743Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Boop Squad』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5835230/",
+        "attemptedAt": "2027-01-01T18:01:24.493Z",
+        "bufferPostId": "6b37e9f55871fb99d58b910b",
+        "submittedAt": "2027-01-01T18:01:27.617Z",
+        "postedAt": "2027-01-01T18:01:27.617Z"
+      },
+      "bufferPostId": "6b37e9f55871fb99d58b910b",
+      "postedAt": "2027-01-01T18:01:27.617Z"
+    },
+    "steam:4068830:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4068830:permanent_free:1",
+      "store": "steam",
+      "productId": "4068830",
+      "generation": 1,
+      "title": "Tiny Realms",
+      "storeUrl": "https://store.steampowered.com/app/4068830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T18:01:14.743Z",
+      "lastSeenAt": "2027-01-01T18:01:14.743Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build your own worlds block by block, farm and splice seeds into new items, and trade with other players. Take on dungeons and their bosses, dig in the Mines, fish at the Harbour and team up in guilds. A free online sandbox for everyone.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T18:01:14.743Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Tiny Realms』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4068830/",
+        "attemptedAt": "2027-01-01T18:01:27.634Z",
+        "bufferPostId": "6b37e9f7bb0f54f22d909c1a",
+        "submittedAt": "2027-01-01T18:01:29.142Z",
+        "postedAt": "2027-01-01T18:01:29.142Z"
+      },
+      "bufferPostId": "6b37e9f7bb0f54f22d909c1a",
+      "postedAt": "2027-01-01T18:01:29.142Z"
+    },
+    "steam:5305850:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5305850:permanent_free:1",
+      "store": "steam",
+      "productId": "5305850",
+      "generation": 1,
+      "title": "ArcMages",
+      "storeUrl": "https://store.steampowered.com/app/5305850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T18:01:14.743Z",
+      "lastSeenAt": "2027-01-01T18:01:14.743Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Choose your spellbook and blast your rivals off the map in turn-based online artillery battles. Hurl fireballs, call down meteors, summon dragons, and carve the destructible battlefield into fortresses or craters. One turn, one spell, one perfect shot.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T18:01:14.743Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『ArcMages』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5305850/",
+        "attemptedAt": "2027-01-01T18:01:29.161Z",
+        "bufferPostId": "6b37e9fb57624d7ef7e08767",
+        "submittedAt": "2027-01-01T18:01:35.363Z",
+        "postedAt": "2027-01-01T18:01:35.363Z"
+      },
+      "bufferPostId": "6b37e9fb57624d7ef7e08767",
+      "postedAt": "2027-01-01T18:01:35.363Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T15:01:11.092Z",
+    "lastSuccessfulScanAt": "2027-01-01T18:01:14.743Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44985,6 +45087,7 @@
       "4026430": "2026-11-23T06:01:07.559Z",
       "4036370": "2026-10-22T12:01:30.927Z",
       "4054580": "2026-11-26T18:01:03.997Z",
+      "4068830": "2027-01-01T18:01:14.743Z",
       "4074000": "2026-12-02T06:01:04.710Z",
       "4078690": "2026-11-18T15:01:17.672Z",
       "4079960": "2026-10-19T00:01:02.686Z",
@@ -45693,6 +45796,7 @@
       "5303740": "2026-10-14T15:30:36.000Z",
       "5303830": "2026-11-19T12:01:09.406Z",
       "5305760": "2026-11-20T09:01:08.183Z",
+      "5305850": "2027-01-01T18:01:14.743Z",
       "5306270": "2026-10-14T15:30:36.000Z",
       "5306710": "2026-11-21T03:01:07.171Z",
       "5308110": "2026-10-27T09:01:03.509Z",
@@ -46171,6 +46275,7 @@
       "5825270": "2026-12-31T09:01:36.480Z",
       "5827480": "2026-12-31T00:01:17.907Z",
       "5828670": "2027-01-01T12:01:10.731Z",
+      "5835230": "2027-01-01T18:01:14.743Z",
       "5843300": "2026-12-31T18:01:22.418Z",
       "5844750": "2026-12-31T09:01:36.480Z"
     }

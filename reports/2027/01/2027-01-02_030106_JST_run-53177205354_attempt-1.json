@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53177205354",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-01T18:01:06.208Z",
+    "finishedAt": "2027-01-01T18:01:35.415Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53177205354"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 15,
+    "verified": 4,
+    "newPromotions": 3,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 3,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5835230",
+      "title": "Boop Squad",
+      "storeUrl": "https://store.steampowered.com/app/5835230/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5835230/10d27e17d8bd6233cdbf386dee6ee31f0ef90fb5/header.jpg?t=1798825755",
+      "officialDescription": "A free desktop companion: a little French Bulldog sits on your screen and boops it with its nose every time you type or click. Its nose prints fade away, it never reads your keys, and it never gets in your way."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4068830",
+      "title": "Tiny Realms",
+      "storeUrl": "https://store.steampowered.com/app/4068830/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4068830/a6f4bb044ca49e04f58c9ac58bd7287a761aa7c3/header.jpg?t=1798822186",
+      "officialDescription": "Build your own worlds block by block, farm and splice seeds into new items, and trade with other players. Take on dungeons and their bosses, dig in the Mines, fish at the Harbour and team up in guilds. A free online sandbox for everyone."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5305850",
+      "title": "ArcMages",
+      "storeUrl": "https://store.steampowered.com/app/5305850/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305850/8c5c07040d08e2f9aaa4b5524c5c215d1121509f/header.jpg?t=1798819139",
+      "officialDescription": "Choose your spellbook and blast your rivals off the map in turn-based online artillery battles. Hurl fireballs, call down meteors, summon dragons, and carve the destructible battlefield into fortresses or craters. One turn, one spell, one perfect shot."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5835230:permanent_free:1",
+      "productId": "5835230",
+      "title": "Boop Squad",
+      "status": "sent",
+      "bufferPostId": "6b37e9f55871fb99d58b910b"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4068830:permanent_free:1",
+      "productId": "4068830",
+      "title": "Tiny Realms",
+      "status": "sent",
+      "bufferPostId": "6b37e9f7bb0f54f22d909c1a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5305850:permanent_free:1",
+      "productId": "5305850",
+      "title": "ArcMages",
+      "status": "sent",
+      "bufferPostId": "6b37e9fb57624d7ef7e08767"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 10
+    }
+  ]
+}
