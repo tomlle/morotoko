@@ -5136,6 +5136,14 @@
     "steam:4739250:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4739250:permanent_free:1"
+    },
+    "steam:2660890:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:2660890:permanent_free:1"
+    },
+    "steam:5200180:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5200180:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37637,7 +37645,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T06:01:31.883Z",
+      "lastSeenAt": "2027-01-01T09:01:11.872Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43909,7 +43917,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 6,
+      "postAttempts": 7,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -44519,11 +44527,71 @@
       },
       "bufferPostId": "6b37414b392b2fb2d389512c",
       "postedAt": "2027-01-01T06:01:48.343Z"
+    },
+    "steam:2660890:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:2660890:permanent_free:1",
+      "store": "steam",
+      "productId": "2660890",
+      "generation": 1,
+      "title": "Hero Autobattler",
+      "storeUrl": "https://store.steampowered.com/app/2660890/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T09:01:11.872Z",
+      "lastSeenAt": "2027-01-01T09:01:11.872Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Free to play. Pick two heroes and build one deck. Your cards flip against your rival's, back sides turn when their moment comes, and every hero has their own trick. Climb the ranks in Adventure and online battles, or play your way with friends.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T09:01:11.872Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hero Autobattler』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/2660890/",
+        "attemptedAt": "2027-01-01T09:01:20.019Z",
+        "bufferPostId": "6b376b607dc5efb273208f48",
+        "submittedAt": "2027-01-01T09:01:22.088Z",
+        "postedAt": "2027-01-01T09:01:22.088Z"
+      },
+      "bufferPostId": "6b376b607dc5efb273208f48",
+      "postedAt": "2027-01-01T09:01:22.088Z"
+    },
+    "steam:5200180:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5200180:permanent_free:1",
+      "store": "steam",
+      "productId": "5200180",
+      "generation": 1,
+      "title": "Unglamorous",
+      "storeUrl": "https://store.steampowered.com/app/5200180/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T09:01:11.872Z",
+      "lastSeenAt": "2027-01-01T09:01:11.872Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "A punishing time-trial racer for dodgy cars and grassroot grit. Race real club-level motorsport disciplines against real or AI opponents on dynamic courses in cars not fit-for-purpose. Upgrade vehicles with haggled parts and bolt on freely placeable aerodynamic surfaces.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T09:01:11.872Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Unglamorous』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5200180/",
+        "attemptedAt": "2027-01-01T09:01:22.099Z",
+        "bufferPostId": "6b376b6285d68a419c1b2523",
+        "submittedAt": "2027-01-01T09:01:23.454Z",
+        "postedAt": "2027-01-01T09:01:23.454Z"
+      },
+      "bufferPostId": "6b376b6285d68a419c1b2523",
+      "postedAt": "2027-01-01T09:01:23.454Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T06:01:31.883Z",
+    "lastSuccessfulScanAt": "2027-01-01T09:01:11.872Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44578,6 +44646,7 @@
       "2613480": "2026-12-17T00:01:20.419Z",
       "2622100": "2026-10-28T03:01:23.689Z",
       "2658840": "2026-12-14T21:01:22.143Z",
+      "2660890": "2027-01-01T09:01:11.872Z",
       "2668600": "2026-12-31T18:01:22.418Z",
       "2678570": "2026-12-28T12:01:20.393Z",
       "2691250": "2026-12-03T15:01:19.874Z",
@@ -45273,6 +45342,7 @@
       "5198690": "2026-10-25T18:01:03.590Z",
       "5198770": "2026-11-11T18:01:09.437Z",
       "5199830": "2026-10-16T15:01:11.993Z",
+      "5200180": "2027-01-01T09:01:11.872Z",
       "5201590": "2026-12-10T03:01:14.607Z",
       "5203260": "2026-11-24T12:01:05.527Z",
       "5205880": "2026-11-13T06:01:03.560Z",
