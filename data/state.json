@@ -5152,6 +5152,22 @@
     "steam:4902130:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:4902130:permanent_free:1"
+    },
+    "steam:3089760:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3089760:permanent_free:1"
+    },
+    "steam:5040960:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5040960:permanent_free:1"
+    },
+    "steam:5212930:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5212930:permanent_free:1"
+    },
+    "steam:5705110:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5705110:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37653,7 +37669,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T12:01:10.731Z",
+      "lastSeenAt": "2027-01-01T15:01:11.092Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43925,16 +43941,16 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 8,
+      "postAttempts": 9,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
         "firstSeenAt": "2026-12-31T15:01:32.426Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Ashenreign』\n✨ いつでも無料でプレイ\n\nAshenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアル…\n\nhttps://store.steampowered.com/app/5798270/",
         "attemptedAt": "2026-12-31T15:01:58.474Z",
-        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+        "lastError": "Buffer API GraphQL error: An unexpected error occurred"
       },
-      "lastPostError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+      "lastPostError": "Buffer API GraphQL error: An unexpected error occurred"
     },
     "steam:2668600:permanent_free:1": {
       "kind": "permanent_free",
@@ -44655,11 +44671,131 @@
       },
       "bufferPostId": "6b37958e5491fab3501d2306",
       "postedAt": "2027-01-01T12:01:19.593Z"
+    },
+    "steam:3089760:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3089760:permanent_free:1",
+      "store": "steam",
+      "productId": "3089760",
+      "generation": 1,
+      "title": "Fable Grove",
+      "storeUrl": "https://store.steampowered.com/app/3089760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T15:01:11.092Z",
+      "lastSeenAt": "2027-01-01T15:01:11.092Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Experience the addictive joy of a chilled, pixel clicker game where capturing different monsters in varied weather feels as fun as popping bubble wrap. Level up by clicking monsters or passively over time, increasing your chance to encounter rare Shinys that reward you with Steam Marketplace items.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T15:01:11.092Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Fable Grove』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3089760/",
+        "attemptedAt": "2027-01-01T15:01:24.167Z",
+        "bufferPostId": "6b37bfc47dc5efb27346b0e1",
+        "submittedAt": "2027-01-01T15:01:26.053Z",
+        "postedAt": "2027-01-01T15:01:26.053Z"
+      },
+      "bufferPostId": "6b37bfc47dc5efb27346b0e1",
+      "postedAt": "2027-01-01T15:01:26.053Z"
+    },
+    "steam:5040960:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5040960:permanent_free:1",
+      "store": "steam",
+      "productId": "5040960",
+      "generation": 1,
+      "title": "Hush Darling",
+      "storeUrl": "https://store.steampowered.com/app/5040960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T15:01:11.092Z",
+      "lastSeenAt": "2027-01-01T15:01:11.092Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Hush Darling is a psychological point-and-click narrative game inspired by classic makeup and dress-up games. Follow a young woman as she uses makeup to hide the visible signs of an abusive relationship, while the cute facade gradually gives way to a much darker reality.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T15:01:11.092Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hush Darling』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5040960/",
+        "attemptedAt": "2027-01-01T15:01:26.066Z",
+        "bufferPostId": "6b37bfc67dc5efb27346b10c",
+        "submittedAt": "2027-01-01T15:01:27.536Z",
+        "postedAt": "2027-01-01T15:01:27.536Z"
+      },
+      "bufferPostId": "6b37bfc67dc5efb27346b10c",
+      "postedAt": "2027-01-01T15:01:27.536Z"
+    },
+    "steam:5212930:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5212930:permanent_free:1",
+      "store": "steam",
+      "productId": "5212930",
+      "generation": 1,
+      "title": "Task Bar Farm",
+      "storeUrl": "https://store.steampowered.com/app/5212930/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T15:01:11.092Z",
+      "lastSeenAt": "2027-01-01T15:01:11.092Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "タスクバーのすぐ上で動く放置系 RPG。15のティアにわたる装備でストレージを埋め、鍛冶屋で鍛えて融合し、ヒーローとペットを集め、コミュニティマーケットで最高の Steam アイテムをトレードしよう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T15:01:11.092Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Task Bar Farm』\n✨ いつでも無料でプレイ\n\nタスクバーのすぐ上で動く放置系 RPG。15のティアにわたる装備でストレージを埋め、鍛冶屋で鍛えて融合し、ヒーローとペットを集め、コミュニティマーケットで最高の Steam アイテムをトレードし…\n\nhttps://store.steampowered.com/app/5212930/",
+        "attemptedAt": "2027-01-01T15:01:27.547Z",
+        "bufferPostId": "6b37bfcc392b2fb2d3be805a",
+        "submittedAt": "2027-01-01T15:01:37.024Z",
+        "postedAt": "2027-01-01T15:01:37.024Z"
+      },
+      "bufferPostId": "6b37bfcc392b2fb2d3be805a",
+      "postedAt": "2027-01-01T15:01:37.024Z"
+    },
+    "steam:5705110:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5705110:permanent_free:1",
+      "store": "steam",
+      "productId": "5705110",
+      "generation": 1,
+      "title": "Akviyo",
+      "storeUrl": "https://store.steampowered.com/app/5705110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-01T15:01:11.092Z",
+      "lastSeenAt": "2027-01-01T15:01:11.092Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Build your dream aquarium, collect and breed 34 fish species, go fishing in four spots and race your friends in the Open Sea. A free-to-play online aquarium game.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-01T15:01:11.092Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Akviyo』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5705110/",
+        "attemptedAt": "2027-01-01T15:01:37.034Z",
+        "bufferPostId": "6b37bfd157624d7ef7cb0990",
+        "submittedAt": "2027-01-01T15:01:38.910Z",
+        "postedAt": "2027-01-01T15:01:38.910Z"
+      },
+      "bufferPostId": "6b37bfd157624d7ef7cb0990",
+      "postedAt": "2027-01-01T15:01:38.910Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T12:01:10.731Z",
+    "lastSuccessfulScanAt": "2027-01-01T15:01:11.092Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -44751,6 +44887,7 @@
       "3058500": "2026-11-25T21:01:01.066Z",
       "3063380": "2026-10-28T06:01:11.657Z",
       "3081070": "2026-11-09T18:01:24.470Z",
+      "3089760": "2027-01-01T15:01:11.092Z",
       "3102530": "2026-12-26T12:01:18.457Z",
       "3120010": "2026-10-30T03:01:09.846Z",
       "3138080": "2026-10-25T09:01:01.104Z",
@@ -45250,6 +45387,7 @@
       "5039290": "2026-10-23T12:01:18.754Z",
       "5040580": "2026-12-03T21:01:12.897Z",
       "5040660": "2026-10-28T06:01:11.657Z",
+      "5040960": "2027-01-01T15:01:11.092Z",
       "5041320": "2026-11-19T15:01:07.664Z",
       "5041770": "2026-12-31T12:01:29.024Z",
       "5043620": "2026-11-23T06:01:07.559Z",
@@ -45419,6 +45557,7 @@
       "5209250": "2026-10-25T09:01:01.104Z",
       "5210050": "2026-10-14T15:30:36.000Z",
       "5212740": "2026-12-01T09:01:16.360Z",
+      "5212930": "2027-01-01T15:01:11.092Z",
       "5213710": "2026-11-02T03:01:22.328Z",
       "5214360": "2026-12-01T12:01:15.999Z",
       "5217620": "2026-10-14T15:30:36.000Z",
@@ -45999,6 +46138,7 @@
       "5692520": "2026-12-29T09:01:21.873Z",
       "5694330": "2026-12-15T06:01:19.492Z",
       "5694980": "2026-12-23T00:01:20.718Z",
+      "5705110": "2027-01-01T15:01:11.092Z",
       "5706160": "2026-12-31T12:01:29.024Z",
       "5707270": "2026-12-28T12:01:20.393Z",
       "5709370": "2026-12-29T12:01:13.072Z",

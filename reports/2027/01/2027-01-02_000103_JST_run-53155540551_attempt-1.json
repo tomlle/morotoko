@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53155540551",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-01T15:01:03.514Z",
+    "finishedAt": "2027-01-01T15:01:38.936Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53155540551"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 15,
+    "verified": 5,
+    "newPromotions": 4,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 4,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "3089760",
+      "title": "Fable Grove",
+      "storeUrl": "https://store.steampowered.com/app/3089760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3089760/header.jpg?t=1798812845",
+      "officialDescription": "Experience the addictive joy of a chilled, pixel clicker game where capturing different monsters in varied weather feels as fun as popping bubble wrap. Level up by clicking monsters or passively over time, increasing your chance to encounter rare Shinys that reward you with Steam Marketplace items."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5040960",
+      "title": "Hush Darling",
+      "storeUrl": "https://store.steampowered.com/app/5040960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040960/9870e6d3eb06c53413d48a5920e35bd1075966ad/header.jpg?t=1798812108",
+      "officialDescription": "Hush Darling is a psychological point-and-click narrative game inspired by classic makeup and dress-up games. Follow a young woman as she uses makeup to hide the visible signs of an abusive relationship, while the cute facade gradually gives way to a much darker reality."
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5212930",
+      "title": "Task Bar Farm",
+      "storeUrl": "https://store.steampowered.com/app/5212930/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212930/05664496a6404aca895953ca5791993f614c6808/header.jpg?t=1798811971",
+      "officialDescription": "タスクバーのすぐ上で動く放置系 RPG。15のティアにわたる装備でストレージを埋め、鍛冶屋で鍛えて融合し、ヒーローとペットを集め、コミュニティマーケットで最高の Steam アイテムをトレードしよう。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5705110",
+      "title": "Akviyo",
+      "storeUrl": "https://store.steampowered.com/app/5705110/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5705110/7a30d4390d5a5007a4223c8195c77c23a112ec19/header.jpg?t=1798806393",
+      "officialDescription": "Build your dream aquarium, collect and breed 34 fish species, go fishing in four spots and race your friends in the Open Sea. A free-to-play online aquarium game."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer API GraphQL error: An unexpected error occurred"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:3089760:permanent_free:1",
+      "productId": "3089760",
+      "title": "Fable Grove",
+      "status": "sent",
+      "bufferPostId": "6b37bfc47dc5efb27346b0e1"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5040960:permanent_free:1",
+      "productId": "5040960",
+      "title": "Hush Darling",
+      "status": "sent",
+      "bufferPostId": "6b37bfc67dc5efb27346b10c"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5212930:permanent_free:1",
+      "productId": "5212930",
+      "title": "Task Bar Farm",
+      "status": "sent",
+      "bufferPostId": "6b37bfcc392b2fb2d3be805a"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5705110:permanent_free:1",
+      "productId": "5705110",
+      "title": "Akviyo",
+      "status": "sent",
+      "bufferPostId": "6b37bfd157624d7ef7cb0990"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer API GraphQL error: An unexpected error occurred",
+      "productId": "5798270",
+      "retryCount": 9
+    }
+  ]
+}
