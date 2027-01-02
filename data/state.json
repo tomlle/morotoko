@@ -5200,6 +5200,10 @@
     "steam:5176190:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5176190:permanent_free:1"
+    },
+    "steam:5110300:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5110300:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37701,7 +37705,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-02T00:01:10.907Z",
+      "lastSeenAt": "2027-01-02T03:01:15.863Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43973,7 +43977,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 12,
+      "postAttempts": 13,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -45063,11 +45067,41 @@
       },
       "bufferPostId": "6b383e507dc5efb27382fd74",
       "postedAt": "2027-01-02T00:01:22.118Z"
+    },
+    "steam:5110300:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5110300:permanent_free:1",
+      "store": "steam",
+      "productId": "5110300",
+      "generation": 1,
+      "title": "リサイクルショップ回向",
+      "storeUrl": "https://store.steampowered.com/app/5110300/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T03:01:15.863Z",
+      "lastSeenAt": "2027-01-02T03:01:15.863Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "3マッチ×人間観察×ホラーノベル リサイクルショップ回向はバイナリアートスタイルの3マッチパズルとホラーノベルのゲームです。 パズルで客の要望に応え、客の情報を収集し、隠された恐怖の世界を探求しましょう。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T03:01:15.863Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『リサイクルショップ回向』\n✨ いつでも無料でプレイ\n\n3マッチ×人間観察×ホラーノベル リサイクルショップ回向はバイナリアートスタイルの3マッチパズルとホラーノベルのゲームです。 パズルで客の要望に応え、客の情報を収集し、隠された恐…\n\nhttps://store.steampowered.com/app/5110300/",
+        "attemptedAt": "2027-01-02T03:01:19.705Z",
+        "bufferPostId": "6b38687f4ded4d9c914adb47",
+        "submittedAt": "2027-01-02T03:01:21.239Z",
+        "postedAt": "2027-01-02T03:01:21.239Z"
+      },
+      "bufferPostId": "6b38687f4ded4d9c914adb47",
+      "postedAt": "2027-01-02T03:01:21.239Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-02T00:01:10.907Z",
+    "lastSuccessfulScanAt": "2027-01-02T03:01:15.863Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -45732,6 +45766,7 @@
       "5105650": "2026-11-11T03:01:13.820Z",
       "5108310": "2026-10-18T12:00:59.249Z",
       "5109640": "2026-10-16T00:01:03.084Z",
+      "5110300": "2027-01-02T03:01:15.863Z",
       "5111020": "2026-11-22T03:01:13.730Z",
       "5111470": "2026-12-31T21:01:07.833Z",
       "5111880": "2026-11-06T06:01:16.414Z",
