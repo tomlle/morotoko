@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53294361004",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-02T12:01:21.193Z",
+    "finishedAt": "2027-01-02T12:01:34.461Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53294361004"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 13,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 0,
+    "skipped": 0,
+    "needsReview": 1
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4148760",
+      "title": "マギアリーナ(MagiArena)",
+      "storeUrl": "https://store.steampowered.com/app/4148760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4148760/762c66bbdac2aa4cb734ec552a5449503200550a/header_japanese.jpg?t=1798884882",
+      "officialDescription": "マギアリーナはプレイヤーが3体キャラを選び、彼らと共に相手を打ち倒すゲームです。 本作のキーポイントは『魔素システム』であり、キャラクターたちの様々な行動でフィールド上に\"3種類の魔素”が出現します。 フィールド内の同じマスに”魔素”が2つ揃うとバトルにおいて様々な効果を発揮してくれます。"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5863630",
+      "title": "Frozen Christmas Bells",
+      "storeUrl": "https://store.steampowered.com/app/5863630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5863630/cb288c11677bc8d2c063e2663b880767d2448a94/header.jpg?t=1798795566",
+      "officialDescription": "凍りついたクリスマスツリーに魔法のヘーゼルナッツを落とそう。枝から外れた飾りは、雪の斜面を転がって袋の中へ。連鎖をつなぎ、緑の靴下でボーナスを獲得して、自己ベストを目指すクリスマスのアーケードゲームです。"
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "needs_review",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4148760:permanent_free:1",
+      "productId": "4148760",
+      "title": "マギアリーナ(MagiArena)",
+      "status": "sent",
+      "bufferPostId": "6b38e71b4ded4d9c917f1324"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5863630:permanent_free:1",
+      "productId": "5863630",
+      "title": "Frozen Christmas Bells",
+      "status": "sent",
+      "bufferPostId": "6b38e71d4ded4d9c917f134c"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "warning",
+      "code": "BUFFER_POST_NEEDS_REVIEW",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270"
+    }
+  ]
+}

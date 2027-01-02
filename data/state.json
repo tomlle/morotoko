@@ -5212,6 +5212,14 @@
     "steam:5450960:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5450960:permanent_free:1"
+    },
+    "steam:4148760:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4148760:permanent_free:1"
+    },
+    "steam:5863630:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5863630:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37713,7 +37721,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-02T09:01:13.888Z",
+      "lastSeenAt": "2027-01-02T12:01:26.354Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -45168,11 +45176,71 @@
       },
       "bufferPostId": "6b38bcdf5871fb99d5e4824f",
       "postedAt": "2027-01-02T09:01:21.042Z"
+    },
+    "steam:4148760:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4148760:permanent_free:1",
+      "store": "steam",
+      "productId": "4148760",
+      "generation": 1,
+      "title": "マギアリーナ(MagiArena)",
+      "storeUrl": "https://store.steampowered.com/app/4148760/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T12:01:26.354Z",
+      "lastSeenAt": "2027-01-02T12:01:26.354Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "マギアリーナはプレイヤーが3体キャラを選び、彼らと共に相手を打ち倒すゲームです。 本作のキーポイントは『魔素システム』であり、キャラクターたちの様々な行動でフィールド上に\"3種類の魔素”が出現します。 フィールド内の同じマスに”魔素”が2つ揃うとバトルにおいて様々な効果を発揮してくれます。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T12:01:26.354Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『マギアリーナ(MagiArena)』\n✨ いつでも無料でプレイ\n\nマギアリーナはプレイヤーが3体キャラを選び、彼らと共に相手を打ち倒すゲームです。 本作のキーポイントは『魔素システム』であり、キャラクターたちの様々な行動でフィールド上に\"3…\n\nhttps://store.steampowered.com/app/4148760/",
+        "attemptedAt": "2027-01-02T12:01:31.726Z",
+        "bufferPostId": "6b38e71b4ded4d9c917f1324",
+        "submittedAt": "2027-01-02T12:01:33.042Z",
+        "postedAt": "2027-01-02T12:01:33.042Z"
+      },
+      "bufferPostId": "6b38e71b4ded4d9c917f1324",
+      "postedAt": "2027-01-02T12:01:33.042Z"
+    },
+    "steam:5863630:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5863630:permanent_free:1",
+      "store": "steam",
+      "productId": "5863630",
+      "generation": 1,
+      "title": "Frozen Christmas Bells",
+      "storeUrl": "https://store.steampowered.com/app/5863630/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T12:01:26.354Z",
+      "lastSeenAt": "2027-01-02T12:01:26.354Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "凍りついたクリスマスツリーに魔法のヘーゼルナッツを落とそう。枝から外れた飾りは、雪の斜面を転がって袋の中へ。連鎖をつなぎ、緑の靴下でボーナスを獲得して、自己ベストを目指すクリスマスのアーケードゲームです。",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T12:01:26.354Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Frozen Christmas Bells』\n✨ いつでも無料でプレイ\n\n凍りついたクリスマスツリーに魔法のヘーゼルナッツを落とそう。枝から外れた飾りは、雪の斜面を転がって袋の中へ。連鎖をつなぎ、緑の靴下でボーナスを獲得して、自己ベストを目指すク…\n\nhttps://store.steampowered.com/app/5863630/",
+        "attemptedAt": "2027-01-02T12:01:33.054Z",
+        "bufferPostId": "6b38e71d4ded4d9c917f134c",
+        "submittedAt": "2027-01-02T12:01:34.430Z",
+        "postedAt": "2027-01-02T12:01:34.430Z"
+      },
+      "bufferPostId": "6b38e71d4ded4d9c917f134c",
+      "postedAt": "2027-01-02T12:01:34.430Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-02T09:01:13.888Z",
+    "lastSuccessfulScanAt": "2027-01-02T12:01:26.354Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -45387,6 +45455,7 @@
       "4145150": "2026-12-18T18:01:24.421Z",
       "4146300": "2026-12-01T18:01:16.772Z",
       "4146650": "2026-11-06T06:01:16.414Z",
+      "4148760": "2027-01-02T12:01:26.354Z",
       "4150920": "2026-10-14T15:30:36.000Z",
       "4170240": "2026-10-30T21:01:07.872Z",
       "4171130": "2026-12-19T00:01:18.941Z",
@@ -46560,7 +46629,8 @@
       "5828670": "2027-01-01T12:01:10.731Z",
       "5835230": "2027-01-01T18:01:14.743Z",
       "5843300": "2026-12-31T18:01:22.418Z",
-      "5844750": "2026-12-31T09:01:36.480Z"
+      "5844750": "2026-12-31T09:01:36.480Z",
+      "5863630": "2027-01-02T12:01:26.354Z"
     }
   }
 }
