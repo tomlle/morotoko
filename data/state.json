@@ -5208,6 +5208,10 @@
     "steam:1605140:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:1605140:permanent_free:1"
+    },
+    "steam:5450960:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5450960:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37709,7 +37713,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-02T06:01:12.939Z",
+      "lastSeenAt": "2027-01-02T09:01:13.888Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43980,15 +43984,18 @@
       "lastSeenAt": "2026-12-31T15:01:32.426Z",
       "active": true,
       "consecutiveMisses": 0,
-      "postStatus": "uncertain",
-      "postAttempts": 14,
+      "postStatus": "needs_review",
+      "postAttempts": 15,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
-        "status": "uncertain",
+        "status": "needs_review",
         "firstSeenAt": "2026-12-31T15:01:32.426Z",
         "postText": "🎮 新作の無料ゲームを発見！\n\n『Ashenreign』\n✨ いつでも無料でプレイ\n\nAshenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアル…\n\nhttps://store.steampowered.com/app/5798270/",
         "attemptedAt": "2026-12-31T15:01:58.474Z",
-        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+        "lastError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+        "unconfirmedChecks": 1,
+        "reviewRequiredAt": "2027-01-02T09:01:19.513Z",
+        "reviewReason": "unconfirmed"
       },
       "lastPostError": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
     },
@@ -45131,11 +45138,41 @@
       },
       "bufferPostId": "6b3892af5871fb99d5d3060c",
       "postedAt": "2027-01-02T06:01:20.288Z"
+    },
+    "steam:5450960:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5450960:permanent_free:1",
+      "store": "steam",
+      "productId": "5450960",
+      "generation": 1,
+      "title": "Domino Checkers",
+      "storeUrl": "https://store.steampowered.com/app/5450960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T09:01:13.888Z",
+      "lastSeenAt": "2027-01-02T09:01:13.888Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Silver & gold move my the highest or lowest value of each tile. Bronze (player) moves by the highest value of the first tile, then moves by the value of matching tiles. Place tiles to score. Get the gold piece to score extra points. Silver enemy revokes points from placed tiles when landing on you.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T09:01:13.888Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Domino Checkers』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5450960/",
+        "attemptedAt": "2027-01-02T09:01:19.542Z",
+        "bufferPostId": "6b38bcdf5871fb99d5e4824f",
+        "submittedAt": "2027-01-02T09:01:21.042Z",
+        "postedAt": "2027-01-02T09:01:21.042Z"
+      },
+      "bufferPostId": "6b38bcdf5871fb99d5e4824f",
+      "postedAt": "2027-01-02T09:01:21.042Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-02T06:01:12.939Z",
+    "lastSuccessfulScanAt": "2027-01-02T09:01:13.888Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -46242,6 +46279,7 @@
       "5449680": "2026-11-18T15:01:17.672Z",
       "5450430": "2026-11-12T00:01:14.122Z",
       "5450820": "2026-12-16T03:01:09.916Z",
+      "5450960": "2027-01-02T09:01:13.888Z",
       "5451420": "2026-11-17T06:01:08.190Z",
       "5454640": "2026-11-20T18:01:12.152Z",
       "5454740": "2026-11-15T18:01:15.376Z",

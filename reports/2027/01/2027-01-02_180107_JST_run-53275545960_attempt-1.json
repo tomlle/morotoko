@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53275545960",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-02T09:01:07.117Z",
+    "finishedAt": "2027-01-02T09:01:21.107Z",
+    "timezone": "Asia/Tokyo",
+    "status": "success",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53275545960"
+  },
+  "detection": {
+    "searched": 160,
+    "candidates": 12,
+    "verified": 2,
+    "newPromotions": 1,
+    "knownPromotions": 1,
+    "excluded": 10,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 1,
+    "failed": 0,
+    "skipped": 0,
+    "needsReview": 1
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5450960",
+      "title": "Domino Checkers",
+      "storeUrl": "https://store.steampowered.com/app/5450960/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450960/21e3b4dbff08d2898fd4624a854a4ac22ff24aba/header.jpg?t=1798790431",
+      "officialDescription": "Silver & gold move my the highest or lowest value of each tile. Bronze (player) moves by the highest value of the first tile, then moves by the value of matching tiles. Place tiles to score. Get the gold piece to score extra points. Silver enemy revokes points from placed tiles when landing on you."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "needs_review",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5450960:permanent_free:1",
+      "productId": "5450960",
+      "title": "Domino Checkers",
+      "status": "sent",
+      "bufferPostId": "6b38bcdf5871fb99d5e4824f"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "warning",
+      "code": "BUFFER_POST_NEEDS_REVIEW",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270"
+    }
+  ]
+}
