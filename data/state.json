@@ -5220,6 +5220,10 @@
     "steam:5863630:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:5863630:permanent_free:1"
+    },
+    "steam:3808050:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:3808050:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37721,7 +37725,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-02T12:01:26.354Z",
+      "lastSeenAt": "2027-01-02T15:01:14.855Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -45236,11 +45240,41 @@
       },
       "bufferPostId": "6b38e71d4ded4d9c917f134c",
       "postedAt": "2027-01-02T12:01:34.430Z"
+    },
+    "steam:3808050:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:3808050:permanent_free:1",
+      "store": "steam",
+      "productId": "3808050",
+      "generation": 1,
+      "title": "Hurricane.io",
+      "storeUrl": "https://store.steampowered.com/app/3808050/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T15:01:14.855Z",
+      "lastSeenAt": "2027-01-02T15:01:14.855Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Hurricane.io is an online strategy game where you are the hurricane. Compete against real players from around the world to gain size and wind speed by absorbing clouds… or smaller hurricanes!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T15:01:14.855Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Hurricane.io』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/3808050/",
+        "attemptedAt": "2027-01-02T15:01:21.627Z",
+        "bufferPostId": "6b3911464ded4d9c9193ca88",
+        "submittedAt": "2027-01-02T15:01:36.553Z",
+        "postedAt": "2027-01-02T15:01:36.553Z"
+      },
+      "bufferPostId": "6b3911464ded4d9c9193ca88",
+      "postedAt": "2027-01-02T15:01:36.553Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-02T12:01:26.354Z",
+    "lastSuccessfulScanAt": "2027-01-02T15:01:14.855Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -45396,6 +45430,7 @@
       "3764180": "2027-01-01T06:01:31.883Z",
       "3775510": "2026-10-14T15:30:36.000Z",
       "3784840": "2026-11-30T12:01:11.173Z",
+      "3808050": "2027-01-02T15:01:14.855Z",
       "3810590": "2026-11-18T18:01:04.021Z",
       "3819330": "2026-10-31T18:01:01.493Z",
       "3839200": "2026-10-24T03:00:59.931Z",
