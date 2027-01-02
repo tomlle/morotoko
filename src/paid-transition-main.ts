@@ -123,14 +123,22 @@ async function run(): Promise<number> {
       const status = await deliverPost(
         publisher,
         event,
-        buildPaidTransitionPostText(transition),
+        event.postText ?? buildPaidTransitionPostText(transition),
         () => saveState(state),
       );
       posts.push({
         id: event.id,
         title: transition.title,
-        status: status === "sent" ? "sent" : "submitted",
-        bufferPostId: event.bufferPostId!,
+        status:
+          status === "needs_review"
+            ? "needs_review"
+            : status === "sent"
+              ? "sent"
+              : "submitted",
+        ...(event.bufferPostId ? { bufferPostId: event.bufferPostId } : {}),
+        ...(status === "needs_review"
+          ? { error: event.lastError ?? "Manual review required" }
+          : {}),
       });
     } catch (error) {
       event.lastError = error instanceof Error ? error.message : String(error);
@@ -151,7 +159,9 @@ async function run(): Promise<number> {
       !publisher ||
       !event ||
       !event.postText ||
-      !["submitted", "uncertain", "failed"].includes(event.status) ||
+      !["submitted", "uncertain", "failed", "needs_review"].includes(
+        event.status,
+      ) ||
       posts.some((post) => post.id === event.id)
     )
       continue;
@@ -162,8 +172,16 @@ async function run(): Promise<number> {
       posts.push({
         id: event.id,
         title: event.id,
-        status: status === "sent" ? "sent" : "submitted",
-        bufferPostId: event.bufferPostId!,
+        status:
+          status === "needs_review"
+            ? "needs_review"
+            : status === "sent"
+              ? "sent"
+              : "submitted",
+        ...(event.bufferPostId ? { bufferPostId: event.bufferPostId } : {}),
+        ...(status === "needs_review"
+          ? { error: event.lastError ?? "Manual review required" }
+          : {}),
       });
     } catch (error) {
       posts.push({
@@ -192,6 +210,8 @@ async function run(): Promise<number> {
     },
     posting: {
       submitted: posts.filter((post) => post.status === "submitted").length,
+      needsReview: posts.filter((post) => post.status === "needs_review")
+        .length,
       succeeded: posts.filter((post) => post.status === "sent").length,
       failed: posts.filter((post) => post.status === "failed").length,
       skipped: posts.filter((post) => post.status === "skipped").length,

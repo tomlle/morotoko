@@ -16,6 +16,7 @@ export interface PaidTransitionReport {
   };
   posting: {
     submitted?: number;
+    needsReview?: number;
     succeeded: number;
     failed: number;
     skipped: number;
@@ -64,6 +65,7 @@ export function renderPaidTransitionMarkdown(
     `- 検出ゲーム数: ${report.detection.detectedProducts}`,
     `- 投稿成功: ${report.posting.succeeded}`,
     `- 受付済み・送信確認待ち: ${report.posting.submitted ?? 0}`,
+    `- 要確認: ${report.posting.needsReview ?? 0}`,
     `- 投稿失敗: ${report.posting.failed}`,
     `- 投稿スキップ: ${report.posting.skipped}`,
     "",
@@ -75,6 +77,15 @@ export function renderPaidTransitionMarkdown(
             `- [${item.title}](${item.storeUrl}) — News ID: ${item.announcementId}, ${timingDescription(item)}`,
         )
       : ["検出されませんでした。"]),
+    "",
+    "## 投稿の要確認",
+    "",
+    ...report.posts
+      .filter((post) => post.status === "needs_review")
+      .map(
+        (post) =>
+          `- ${post.title ?? post.id}: ${post.error ?? "Manual review required"}`,
+      ),
     "",
     "## エラー",
     "",

@@ -16,6 +16,18 @@ export class BufferRateLimitError extends Error {
   }
 }
 
+// A typed rejection is distinct from an ambiguous transport/GraphQL error.
+// It is not sufficient proof that a duplicate cannot exist.
+export class BufferPostRejectedError extends Error {
+  constructor(
+    readonly responseType: string,
+    message: string,
+  ) {
+    super(`Buffer rejected the post: ${message}`);
+    this.name = "BufferPostRejectedError";
+  }
+}
+
 export interface BufferCredentials {
   apiKey: string;
   channelId: string;
@@ -506,9 +518,13 @@ export class BufferPublisher {
 
       const result = data.createPost;
       if (result?.__typename !== "PostActionSuccess" || !result.post) {
-        throw new Error(
-          `Buffer rejected the post: ${result?.message ?? result?.__typename ?? "unknown error"}`,
-        );
+        if (
+          result?.__typename &&
+          result.__typename !== "PostActionSuccess" &&
+          result.message
+        )
+          throw new BufferPostRejectedError(result.__typename, result.message);
+        throw new Error("Buffer createPost returned an unconfirmed result");
       }
       this.createdPosts.set(result.post.id, {
         ...result.post,

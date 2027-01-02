@@ -1,6 +1,28 @@
 import type { BufferPublisher, RecentBufferPost } from "./publishers/buffer.js";
-import { BufferRateLimitError } from "./publishers/buffer.js";
+import {
+  BufferPostRejectedError,
+  BufferRateLimitError,
+} from "./publishers/buffer.js";
 import type { CampaignState, DeliveryState } from "./types.js";
+
+const MAX_UNCONFIRMED_CHECKS = 3;
+const MAX_CONFIRMED_FAILURES = 3;
+const MAX_UNCONFIRMED_AGE_MS = 24 * 60 * 60 * 1000;
+
+function requireReview(
+  record: DeliveryState,
+  kind: NonNullable<DeliveryState["reviewReason"]>,
+  reason: string,
+): "needs_review" {
+  record.status = "needs_review";
+  record.reviewRequiredAt ??= new Date().toISOString();
+  record.reviewReason = kind;
+  record.lastError = reason.replace(
+    /((?:token|key|secret|cookie)=)[^\s&]+/giu,
+    "$1[REDACTED]",
+  );
+  return "needs_review";
+}
 
 export function campaignDelivery(campaign: CampaignState): DeliveryState {
   if (!campaign.delivery) {
@@ -58,6 +80,7 @@ export async function deliverPost(
   persist: () => Promise<void>,
 ): Promise<DeliveryState["status"]> {
   if (record.status === "sent") return "sent";
+  if (record.status === "needs_review") return "needs_review";
   record.postText ??= text;
   try {
     const lookup: {
@@ -123,6 +146,12 @@ export async function deliverPost(
         excludeIds: failedBufferPostIds,
       });
       record.failedBufferPostIds = failedBufferPostIds;
+      if (!existing && failedBufferPostIds.length >= MAX_CONFIRMED_FAILURES)
+        return requireReview(
+          record,
+          "repeated_failure",
+          "Repeated server-confirmed Buffer failures; manual review required before another submission",
+        );
       delete record.bufferPostId;
       delete record.submittedAt;
       record.status = "pending";
@@ -135,13 +164,24 @@ export async function deliverPost(
         record.status === "submitted" ||
         record.status === "failed"
       ) {
-        throw new Error(
-          "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+        const reason =
+          "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled";
+        record.unconfirmedChecks = (record.unconfirmedChecks ?? 0) + 1;
+        const attemptedAt = Date.parse(
+          record.attemptedAt ?? record.submittedAt ?? "",
         );
+        if (
+          record.unconfirmedChecks >= MAX_UNCONFIRMED_CHECKS ||
+          (Number.isFinite(attemptedAt) &&
+            Date.now() - attemptedAt >= MAX_UNCONFIRMED_AGE_MS)
+        )
+          return requireReview(record, "unconfirmed", reason);
+        throw new Error(reason);
       }
       // Commit this checkpoint before the external mutation. A crash or timeout
       // may leave a successfully created post behind, so never blindly resend.
       record.status = "uncertain";
+      delete record.unconfirmedChecks;
       record.attemptedAt = new Date().toISOString();
       await persist();
       let post;
@@ -149,15 +189,26 @@ export async function deliverPost(
         post = await publisher.publishText(record.postText);
       } catch (error) {
         if (error instanceof BufferRateLimitError) record.status = "pending";
+        if (error instanceof BufferPostRejectedError)
+          requireReview(
+            record,
+            "rejected",
+            `${error.responseType}: ${error.message}`,
+          );
         throw error;
       }
       recordPost(record, post);
     }
     delete record.lastError;
+    delete record.unconfirmedChecks;
     return record.status;
   } catch (error) {
     record.lastError = (
-      error instanceof Error ? error.message : String(error)
+      error instanceof BufferPostRejectedError
+        ? `${error.responseType}: ${error.message}`
+        : error instanceof Error
+          ? error.message
+          : String(error)
     ).replace(/((?:token|key|secret|cookie)=)[^\s&]+/giu, "$1[REDACTED]");
     throw error;
   } finally {

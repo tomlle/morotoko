@@ -26,8 +26,12 @@ export interface Promotion {
 }
 
 export interface DeliveryState {
-  status: "pending" | "submitted" | "uncertain" | "sent" | "failed";
+  status:
+    "pending" | "submitted" | "uncertain" | "sent" | "failed" | "needs_review";
   firstSeenAt: string;
+  unconfirmedChecks?: number;
+  reviewRequiredAt?: string;
+  reviewReason?: "rejected" | "unconfirmed" | "repeated_failure";
   postText?: string;
   attemptedAt?: string;
   submittedAt?: string;
@@ -105,7 +109,8 @@ export interface PostResult {
   campaignId: string;
   productId: string;
   title: string;
-  status: "sent" | "submitted" | "uncertain" | "failed" | "skipped";
+  status:
+    "sent" | "submitted" | "uncertain" | "failed" | "skipped" | "needs_review";
   reason?: string;
   bufferPostId?: string;
   xPostUrl?: string;
@@ -135,6 +140,7 @@ export interface RunReport {
   };
   posting: {
     submitted?: number;
+    needsReview?: number;
     succeeded: number;
     failed: number;
     skipped: number;

@@ -7,7 +7,10 @@ import {
 } from "../src/delivery.js";
 import type { CampaignState, DeliveryState } from "../src/types.js";
 import type { RecentBufferPost } from "../src/publishers/buffer.js";
-import { BufferRateLimitError } from "../src/publishers/buffer.js";
+import {
+  BufferPostRejectedError,
+  BufferRateLimitError,
+} from "../src/publishers/buffer.js";
 
 const fresh = (): DeliveryState => ({
   status: "pending",
@@ -435,4 +438,149 @@ describe("durable Buffer delivery", () => {
     assert.equal(campaign.postStatus, "sent");
     assert.equal(campaign.postedAt, "2026-10-01T01:00:00Z");
   });
+});
+
+describe("manual review isolation", () => {
+  it("quarantines after three missing history checks without another mutation", async () => {
+    const record = fresh();
+    let creates = 0;
+    let lookups = 0;
+    const publisher = {
+      findPost: async () => {
+        lookups++;
+        return undefined;
+      },
+      publishText: async () => {
+        creates++;
+        throw new Error("Timeout");
+      },
+    };
+    const persist = async () => {};
+    await assert.rejects(
+      deliverPost(publisher, record, text, persist),
+      /Timeout/,
+    );
+    for (let i = 0; i < 2; i++)
+      await assert.rejects(
+        deliverPost(publisher, record, text, persist),
+        /duplicate submission/,
+      );
+    assert.equal(
+      await deliverPost(publisher, record, text, persist),
+      "needs_review",
+    );
+    assert.ok(record.reviewRequiredAt);
+    assert.equal(creates, 1);
+    const prior = lookups;
+    assert.equal(
+      await deliverPost(publisher, record, text, persist),
+      "needs_review",
+    );
+    assert.equal(lookups, prior);
+    assert.equal(creates, 1);
+  });
+
+  it("isolates a legacy unresolved submission after a successful lookup, without inventing a receipt", async () => {
+    const record: DeliveryState = {
+      ...fresh(),
+      status: "uncertain",
+      attemptedAt: "2026-12-31T15:01:58Z",
+    };
+    record.attemptedAt = new Date(Date.now() - 25 * 3600_000).toISOString();
+    assert.equal(
+      await deliverPost(
+        {
+          findPost: async () => undefined,
+          publishText: async () => {
+            throw new Error("must not create");
+          },
+        },
+        record,
+        text,
+        async () => {},
+      ),
+      "needs_review",
+    );
+    assert.equal(record.bufferPostId, undefined);
+  });
+
+  it("distinguishes typed mutation rejection from transport uncertainty", async () => {
+    const record = fresh();
+    await assert.rejects(
+      deliverPost(
+        {
+          findPost: async () => undefined,
+          publishText: async () => {
+            throw new BufferPostRejectedError(
+              "PostPublishingError",
+              "Failed to create post",
+            );
+          },
+        },
+        record,
+        text,
+        async () => {},
+      ),
+      BufferPostRejectedError,
+    );
+    assert.equal(record.status, "needs_review");
+    assert.equal(record.reviewReason, "rejected");
+    assert.match(record.lastError!, /Buffer rejected the post/);
+    assert.equal(record.bufferPostId, undefined);
+  });
+
+  it("does not hide a prior ambiguous delivery behind an unavailable history service", async () => {
+    const record: DeliveryState = {
+      ...fresh(),
+      status: "uncertain",
+      attemptedAt: new Date(Date.now() - 2 * 86400_000).toISOString(),
+    };
+    await assert.rejects(
+      deliverPost(
+        {
+          findPost: async () => {
+            throw new Error("History API unavailable");
+          },
+          publishText: async () => {
+            throw new Error("must not create");
+          },
+        },
+        record,
+        text,
+        async () => {},
+      ),
+      /History API unavailable/,
+    );
+    assert.equal(record.status, "uncertain");
+    assert.equal(record.unconfirmedChecks, undefined);
+  });
+});
+
+it("limits repeated server-confirmed failures while retaining the failed receipt", async () => {
+  const record: DeliveryState = {
+    ...fresh(),
+    status: "failed",
+    bufferPostId: "third",
+    failedBufferPostIds: ["first", "second"],
+  };
+  let creates = 0;
+  assert.equal(
+    await deliverPost(
+      {
+        findPost: async (lookup) =>
+          lookup.id ? { id: lookup.id, status: "error", text } : undefined,
+        publishText: async () => {
+          creates++;
+          return { id: "fourth", status: "sent" };
+        },
+      },
+      record,
+      text,
+      async () => {},
+    ),
+    "needs_review",
+  );
+  assert.equal(record.reviewReason, "repeated_failure");
+  assert.equal(record.bufferPostId, "third");
+  assert.equal(creates, 0);
 });

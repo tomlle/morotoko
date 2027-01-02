@@ -150,7 +150,9 @@ async function run(): Promise<number> {
     );
     const pending = Object.values(state.campaigns).filter(
       (campaign) =>
-        ["submitted", "uncertain", "failed"].includes(campaign.postStatus) ||
+        ["submitted", "uncertain", "failed", "needs_review"].includes(
+          campaign.postStatus,
+        ) ||
         (campaign.active &&
           campaign.postStatus === "pending" &&
           activePromotionKeys.has(
@@ -174,24 +176,39 @@ async function run(): Promise<number> {
         continue;
       }
 
-      campaign.postAttempts += 1;
+      if (campaign.postStatus !== "needs_review") campaign.postAttempts += 1;
       try {
         const delivery = campaignDelivery(campaign);
         const status = await deliverPost(
           publisher,
           delivery,
-          buildPostText(campaign),
+          delivery.postText ?? buildPostText(campaign),
           async () => {
             syncCampaignDelivery(campaign);
             await saveState(STATE_PATH, state);
           },
         );
-        result.status = status === "sent" ? "sent" : "submitted";
+        result.status =
+          status === "needs_review"
+            ? "needs_review"
+            : status === "sent"
+              ? "sent"
+              : "submitted";
         if (delivery.bufferPostId) result.bufferPostId = delivery.bufferPostId;
-        if (status === "sent") report.posting.succeeded += 1;
+        if (status === "needs_review") {
+          report.posting.needsReview = (report.posting.needsReview ?? 0) + 1;
+          result.reason = delivery.lastError ?? "Manual review required";
+          report.errors.push({
+            stage: "buffer_post",
+            severity: "warning",
+            code: "BUFFER_POST_NEEDS_REVIEW",
+            message: result.reason,
+            productId: campaign.productId,
+          });
+        } else if (status === "sent") report.posting.succeeded += 1;
         else report.posting.submitted = (report.posting.submitted ?? 0) + 1;
       } catch (error) {
-        const message = sanitizeError(error);
+        const message = campaign.delivery?.lastError ?? sanitizeError(error);
         campaign.lastPostError = message;
         result.status = "failed";
         result.reason = message;
@@ -217,7 +234,7 @@ async function run(): Promise<number> {
         ) &&
           shouldSendEndingReminder(campaign, reminderNow, startedAt)) ||
         (campaign.endingReminderDelivery &&
-          ["submitted", "uncertain", "failed"].includes(
+          ["submitted", "uncertain", "failed", "needs_review"].includes(
             campaign.endingReminderDelivery.status,
           )),
     );
@@ -238,10 +255,10 @@ async function run(): Promise<number> {
         continue;
       }
 
-      campaign.endingReminderAttempts =
-        (campaign.endingReminderAttempts ?? 0) + 1;
+      if (campaign.endingReminderDelivery?.status !== "needs_review")
+        campaign.endingReminderAttempts =
+          (campaign.endingReminderAttempts ?? 0) + 1;
       try {
-        const text = buildEndingReminderPostText(campaign);
         const delivery = (campaign.endingReminderDelivery ??= {
           status: "pending",
           firstSeenAt: reminderNow,
@@ -249,7 +266,7 @@ async function run(): Promise<number> {
         const status = await deliverPost(
           publisher,
           delivery,
-          text,
+          delivery.postText ?? buildEndingReminderPostText(campaign),
           async () => {
             if (delivery.bufferPostId)
               campaign.endingReminderBufferPostId = delivery.bufferPostId;
@@ -259,10 +276,28 @@ async function run(): Promise<number> {
             await saveState(STATE_PATH, state);
           },
         );
-        delete campaign.lastEndingReminderError;
-        result.status = status === "sent" ? "sent" : "submitted";
+        if (status === "needs_review")
+          campaign.lastEndingReminderError =
+            delivery.lastError ?? "Manual review required";
+        else delete campaign.lastEndingReminderError;
+        result.status =
+          status === "needs_review"
+            ? "needs_review"
+            : status === "sent"
+              ? "sent"
+              : "submitted";
         if (delivery.bufferPostId) result.bufferPostId = delivery.bufferPostId;
-        if (status === "sent") report.posting.succeeded += 1;
+        if (status === "needs_review") {
+          report.posting.needsReview = (report.posting.needsReview ?? 0) + 1;
+          result.reason = delivery.lastError ?? "Manual review required";
+          report.errors.push({
+            stage: "buffer_post",
+            severity: "warning",
+            code: "BUFFER_POST_NEEDS_REVIEW",
+            message: result.reason,
+            productId: campaign.productId,
+          });
+        } else if (status === "sent") report.posting.succeeded += 1;
         else report.posting.submitted = (report.posting.submitted ?? 0) + 1;
       } catch (error) {
         const message = sanitizeError(error);
@@ -276,7 +311,7 @@ async function run(): Promise<number> {
           code: "BUFFER_REMINDER_FAILED",
           message,
           productId: campaign.productId,
-          retryCount: campaign.endingReminderAttempts,
+          retryCount: campaign.endingReminderAttempts ?? 0,
         });
         exitCode = 1;
       }

@@ -205,3 +205,79 @@ describe("entry-point delivery lifecycle", () => {
     }
   });
 });
+
+describe("isolated delivery entry point", () => {
+  for (const paid of [false, true]) {
+    it(
+      "quarantines one unresolved delivery without failing subsequent batches (" +
+        paid +
+        ")",
+      async () => {
+        const root = await mkdtemp(join(tmpdir(), "radar-review-"));
+        try {
+          assert.equal(execute(root, "timeout", paid).status, 1);
+          const path = join(
+            root,
+            paid ? "data/paid-transition-state.json" : "data/state.json",
+          );
+          const record = (state: any) =>
+            paid
+              ? state.products["steam:100"].event
+              : state.campaigns["steam:100:1"].delivery;
+          let state = await json(path);
+          record(state).attemptedAt = new Date(
+            Date.now() - 25 * 3600_000,
+          ).toISOString();
+          await writeFile(path, JSON.stringify(state));
+          const result = execute(root, "unconfirmed", paid);
+          assert.equal(result.status, 0, result.stderr);
+          const saved = record(await json(path));
+          assert.equal(saved.status, "needs_review");
+          assert.equal((await report(root)).posting.needsReview, 1);
+          const later = execute(root, "unconfirmed", paid);
+          assert.equal(later.status, 0, later.stderr);
+          assert.equal(record(await json(path)).status, "needs_review");
+          assert.equal(
+            (await json(join(root, "buffer-mutations.json"))).length,
+            1,
+          );
+        } finally {
+          await rm(root, { recursive: true, force: true });
+        }
+      },
+    );
+  }
+});
+
+it("keeps a new campaign posting while an old quarantined campaign remains visible", async () => {
+  const root = await mkdtemp(join(tmpdir(), "radar-isolation-"));
+  try {
+    assert.equal(execute(root, "timeout").status, 1);
+    const path = join(root, "data/state.json");
+    const state = await json(path);
+    const old = state.campaigns["steam:100:1"];
+    delete state.campaigns["steam:100:1"];
+    delete state.products["steam:100"];
+    old.id = "steam:999:1";
+    old.productId = "999";
+    old.title = "Old Game";
+    old.storeUrl = "https://store.steampowered.com/app/999/";
+    old.delivery.postText = "Old Game https://store.steampowered.com/app/999/";
+    old.delivery.attemptedAt = new Date(
+      Date.now() - 25 * 3600_000,
+    ).toISOString();
+    state.campaigns["steam:999:1"] = old;
+    state.products["steam:999"] = { generation: 1, activeCampaignId: old.id };
+    await writeFile(path, JSON.stringify(state));
+    const result = execute(root, "old-url");
+    assert.equal(result.status, 0, result.stderr);
+    const after = await json(path);
+    assert.equal(after.campaigns["steam:999:1"].postStatus, "needs_review");
+    assert.equal(after.campaigns["steam:100:1"].postStatus, "sent");
+    const mutations = await json(join(root, "buffer-mutations.json"));
+    assert.equal(mutations.length, 2);
+    assert.match(mutations[1].text, /app\/100\//u);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
