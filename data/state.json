@@ -5192,6 +5192,14 @@
     "steam:2415880:permanent_free": {
       "generation": 1,
       "activeCampaignId": "steam:2415880:permanent_free:1"
+    },
+    "steam:4783880:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:4783880:permanent_free:1"
+    },
+    "steam:5176190:permanent_free": {
+      "generation": 1,
+      "activeCampaignId": "steam:5176190:permanent_free:1"
     }
   },
   "campaigns": {
@@ -37693,7 +37701,7 @@
       "currency": "JPY",
       "discountPercent": 80,
       "firstSeenAt": "2026-12-17T21:01:17.845Z",
-      "lastSeenAt": "2027-01-01T21:01:08.897Z",
+      "lastSeenAt": "2027-01-02T00:01:10.907Z",
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "sent",
@@ -43965,7 +43973,7 @@
       "active": true,
       "consecutiveMisses": 0,
       "postStatus": "uncertain",
-      "postAttempts": 11,
+      "postAttempts": 12,
       "officialDescription": "Ashenreignは、ドット絵で描かれた無料のダークファンタジー放置MMORPG。ヒーローはオフライン中も自動で戦い、戦利品を集め続けます。ギルド、リアルタイムチャット、プレイヤーマーケット、リアルタイムのアリーナPvP、ギルド戦、サーバー全体で挑むワールドボスなど、本物のプレイヤーと一緒に遊べます。",
       "delivery": {
         "status": "uncertain",
@@ -44995,11 +45003,71 @@
       },
       "bufferPostId": "6b3814237dc5efb27370f309",
       "postedAt": "2027-01-01T21:01:25.334Z"
+    },
+    "steam:4783880:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:4783880:permanent_free:1",
+      "store": "steam",
+      "productId": "4783880",
+      "generation": 1,
+      "title": "Wild Magic",
+      "storeUrl": "https://store.steampowered.com/app/4783880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T00:01:10.907Z",
+      "lastSeenAt": "2027-01-02T00:01:10.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Welcome to Wild Magic! A multiplayer platform fighter based around randomness and a focus on fun. It is a 2D game where you and up to 7 other players will fight in random arenas with spells that will drop around the map. Ran out of mana? Don't worry, just punch someone in the face to get some back!",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T00:01:10.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Wild Magic』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/4783880/",
+        "attemptedAt": "2027-01-02T00:01:18.600Z",
+        "bufferPostId": "6b383e4f57624d7ef708309f",
+        "submittedAt": "2027-01-02T00:01:20.368Z",
+        "postedAt": "2027-01-02T00:01:20.368Z"
+      },
+      "bufferPostId": "6b383e4f57624d7ef708309f",
+      "postedAt": "2027-01-02T00:01:20.368Z"
+    },
+    "steam:5176190:permanent_free:1": {
+      "kind": "permanent_free",
+      "id": "steam:5176190:permanent_free:1",
+      "store": "steam",
+      "productId": "5176190",
+      "generation": 1,
+      "title": "Rasante",
+      "storeUrl": "https://store.steampowered.com/app/5176190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "firstSeenAt": "2027-01-02T00:01:10.907Z",
+      "lastSeenAt": "2027-01-02T00:01:10.907Z",
+      "active": true,
+      "consecutiveMisses": 0,
+      "postStatus": "sent",
+      "postAttempts": 1,
+      "officialDescription": "Islas Malvinas, 1982, from the Argentine cockpit. A retro arcade flight game about what our pilots faced: radar, Harriers, barely enough fuel and bombs that often didn't explode. Fly low, drop on time and come back. Game in development.",
+      "delivery": {
+        "status": "sent",
+        "firstSeenAt": "2027-01-02T00:01:10.907Z",
+        "postText": "🎮 新作の無料ゲームを発見！\n\n『Rasante』\n✨ いつでも無料でプレイ\n\nhttps://store.steampowered.com/app/5176190/",
+        "attemptedAt": "2027-01-02T00:01:20.383Z",
+        "bufferPostId": "6b383e507dc5efb27382fd74",
+        "submittedAt": "2027-01-02T00:01:22.118Z",
+        "postedAt": "2027-01-02T00:01:22.118Z"
+      },
+      "bufferPostId": "6b383e507dc5efb27382fd74",
+      "postedAt": "2027-01-02T00:01:22.118Z"
     }
   },
   "permanentFreeBaseline": {
     "initializedAt": "2026-10-14T15:30:36.000Z",
-    "lastSuccessfulScanAt": "2027-01-01T21:01:08.897Z",
+    "lastSuccessfulScanAt": "2027-01-02T00:01:10.907Z",
     "seenProductIds": {
       "804280": "2026-12-18T03:01:32.657Z",
       "839140": "2026-10-14T15:30:36.000Z",
@@ -45407,6 +45475,7 @@
       "4776360": "2026-11-02T06:01:05.538Z",
       "4781060": "2026-11-27T12:01:07.353Z",
       "4781090": "2026-12-19T21:01:14.979Z",
+      "4783880": "2027-01-02T00:01:10.907Z",
       "4784980": "2026-12-03T18:01:07.912Z",
       "4786480": "2026-12-06T00:01:13.840Z",
       "4788590": "2026-11-17T21:01:07.295Z",
@@ -45725,6 +45794,7 @@
       "5173610": "2026-12-22T09:01:14.048Z",
       "5173790": "2026-10-14T15:30:36.000Z",
       "5175130": "2026-11-19T21:01:06.896Z",
+      "5176190": "2027-01-02T00:01:10.907Z",
       "5178180": "2026-10-20T09:01:01.492Z",
       "5178350": "2026-10-14T15:30:36.000Z",
       "5178530": "2026-12-31T06:01:21.955Z",

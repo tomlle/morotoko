@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "run": {
+    "runId": "53219934065",
+    "attempt": 1,
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-02T00:01:04.935Z",
+    "finishedAt": "2027-01-02T00:01:22.171Z",
+    "timezone": "Asia/Tokyo",
+    "status": "partial_failure",
+    "actionsUrl": "https://github.com/tomlle/morotoko/actions/runs/53219934065"
+  },
+  "detection": {
+    "searched": 161,
+    "candidates": 14,
+    "verified": 3,
+    "newPromotions": 2,
+    "knownPromotions": 1,
+    "excluded": 11,
+    "sourceHealthy": true,
+    "emptyResultValidated": false
+  },
+  "posting": {
+    "succeeded": 2,
+    "failed": 1,
+    "skipped": 0
+  },
+  "activePromotions": [
+    {
+      "kind": "temporary_play",
+      "store": "steam",
+      "productId": "24010",
+      "title": "Train Simulator Classic",
+      "storeUrl": "https://store.steampowered.com/app/24010/",
+      "initialPrice": 340000,
+      "currency": "JPY",
+      "discountPercent": 80,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "officialDescription": "The ultimate railway hobby for more than 15 years! From historic steam locomotives to modern high-speed and heavy freight trains, and routes around the world, Train Simulator Classic is the simulation made by railfans for railfans.",
+      "tags": [
+        "シミュレーション",
+        "鉄道",
+        "シングルプレイヤー",
+        "ドライブ",
+        "リアル",
+        "リラックス",
+        "カジュアル",
+        "オープンワールド",
+        "MOD導入可能",
+        "建設",
+        "サンドボックス",
+        "レベルエディター",
+        "TrackIR",
+        "雰囲気",
+        "輸送",
+        "アドベンチャー",
+        "アクション",
+        "VR",
+        "ストラテジー",
+        "街づくり",
+        "+"
+      ]
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "4783880",
+      "title": "Wild Magic",
+      "storeUrl": "https://store.steampowered.com/app/4783880/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4783880/f5e72856a1bf2945aa769da36691ecc1f7b9e5b0/header.jpg?t=1798841821",
+      "officialDescription": "Welcome to Wild Magic! A multiplayer platform fighter based around randomness and a focus on fun. It is a 2D game where you and up to 7 other players will fight in random arenas with spells that will drop around the map. Ran out of mana? Don't worry, just punch someone in the face to get some back!"
+    },
+    {
+      "kind": "permanent_free",
+      "store": "steam",
+      "productId": "5176190",
+      "title": "Rasante",
+      "storeUrl": "https://store.steampowered.com/app/5176190/",
+      "initialPrice": 0,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5176190/a6af80900f11adcf55c3f4eb2389faa10e72c04d/header.jpg?t=1798839657",
+      "officialDescription": "Islas Malvinas, 1982, from the Argentine cockpit. A retro arcade flight game about what our pilots faced: radar, Harriers, barely enough fuel and bombs that often didn't explode. Fly low, drop on time and come back. Game in development."
+    }
+  ],
+  "posts": [
+    {
+      "type": "campaign",
+      "campaignId": "steam:5798270:permanent_free:1",
+      "productId": "5798270",
+      "title": "Ashenreign",
+      "status": "failed",
+      "reason": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:4783880:permanent_free:1",
+      "productId": "4783880",
+      "title": "Wild Magic",
+      "status": "sent",
+      "bufferPostId": "6b383e4f57624d7ef708309f"
+    },
+    {
+      "type": "campaign",
+      "campaignId": "steam:5176190:permanent_free:1",
+      "productId": "5176190",
+      "title": "Rasante",
+      "status": "sent",
+      "bufferPostId": "6b383e507dc5efb27382fd74"
+    }
+  ],
+  "errors": [
+    {
+      "stage": "buffer_post",
+      "severity": "error",
+      "code": "BUFFER_POST_FAILED",
+      "message": "Buffer delivery could not be confirmed from recent history; automatic duplicate submission is disabled",
+      "productId": "5798270",
+      "retryCount": 12
+    }
+  ]
+}
